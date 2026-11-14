@@ -31,6 +31,14 @@ RUN apt-get update && apt-get install -y \
     libarchive-tools \
     graphviz \
     libssl-dev \
+    libfreetype6-dev \
+    libfontconfig1-dev \
+    libjpeg-dev \
+    libopenjp2-7-dev \
+    libpng-dev \
+    libtiff-dev \
+    libreadline-dev \
+    tcl-dev \
     && rm -rf /var/lib/apt/lists/*
 
 # Set clang-11 as default compiler and configure gold linker

@@ -1,0 +1,132 @@
+#!/usr/bin/env bash
+# ==============================================================================
+# Build script for Poppler pdf_fuzzer (Magma PDF002 / CVE-2019-9959)
+# Evaluated in Magma, Halo, PBFuzz
+# ==============================================================================
+set -euo pipefail
+
+MODE="${1:-all}"  # "pass1", "distance", "pass2", or "all"
+SRC_DIR="${SRC_DIR:-/src/pdf002}"
+OUT_DIR="${OUT_DIR:-/out}"
+WORK_DIR="${WORK_DIR:-/work}"
+
+export PATH="/usr/lib/llvm-11/bin:${PATH}"
+if [ ! -f /usr/bin/opt ] && [ -f /usr/lib/llvm-11/bin/opt ]; then
+    ln -sf /usr/lib/llvm-11/bin/opt /usr/bin/opt 2>/dev/null || true
+fi
+
+chmod +x /fuzzer/aflgo-mod/distance/distance_calculator/distance.py 2>/dev/null || true
+chmod +x /fuzzer/aflgo-orig/distance/distance_calculator/distance.py 2>/dev/null || true
+
+if [ -z "${AFL_PATH:-}" ]; then
+    if [ -d "/fuzzer/aflgo-mod/instrument" ]; then export AFL_PATH="/fuzzer/aflgo-mod/instrument"; fi
+    if [ -d "/fuzzer/aflgo-orig/instrument" ]; then export AFL_PATH="/fuzzer/aflgo-orig/instrument"; fi
+fi
+
+if [ -z "${AFLGO:-}" ]; then
+    if [ -d "/fuzzer/aflgo-mod" ]; then export AFLGO="/fuzzer/aflgo-mod"; fi
+    if [ -d "/fuzzer/aflgo-orig" ]; then export AFLGO="/fuzzer/aflgo-orig"; fi
+fi
+
+export CC="afl-clang-fast"
+export CXX="afl-clang-fast++"
+
+mkdir -p "$OUT_DIR" "$WORK_DIR"
+cd "$SRC_DIR"
+
+# Apply PDF002 bug patch if not already applied
+if ! grep -q 'MAGMA_LOG("PDF002"' poppler/JPEG2000Stream.cc 2>/dev/null; then
+    echo "[*] Applying PDF002.patch..."
+    patch -p1 < /tmp/recipe/pdf002.patch || git apply /tmp/recipe/pdf002.patch
+fi
+
+# Locate exact line of MAGMA_LOG in JPEG2000Stream.cc
+TARGET_LINE=$(grep -n 'MAGMA_LOG("PDF002"' poppler/JPEG2000Stream.cc | head -n 1 | cut -d: -f1)
+echo "JPEG2000Stream.cc:$TARGET_LINE" > "$WORK_DIR/BBtargets.txt"
+echo "poppler/JPEG2000Stream.cc:$TARGET_LINE" >> "$WORK_DIR/BBtargets.txt"
+echo "[*] Target line set to JPEG2000Stream.cc:$TARGET_LINE"
+
+# Magma inline stubs via header include
+MAGMA_CFLAGS="-include /tmp/recipe/magma_stub.h"
+
+if [ "$MODE" = "pass1" ] || [ "$MODE" = "all" ]; then
+    echo "[*] Starting Pass 1: CFG / CallGraph Extraction for pdf002..."
+    rm -rf build_pass1
+    mkdir -p build_pass1
+    cd build_pass1
+
+    ADDITIONAL="-targets=$WORK_DIR/BBtargets.txt -outdir=$WORK_DIR -flto -fuse-ld=gold -Wl,-plugin-opt=save-temps"
+    export CFLAGS="-O1 -g -fno-inline $MAGMA_CFLAGS $ADDITIONAL"
+    export CXXFLAGS="-O1 -g -fno-inline $MAGMA_CFLAGS $ADDITIONAL"
+
+    cmake .. -G "Unix Makefiles" \
+        -DCMAKE_C_COMPILER="$CC" -DCMAKE_CXX_COMPILER="$CXX" \
+        -DCMAKE_C_FLAGS="$CFLAGS" -DCMAKE_CXX_FLAGS="$CXXFLAGS" \
+        -DBUILD_SHARED_LIBS=OFF \
+        -DENABLE_LIBPNG=ON -DENABLE_LIBTIFF=ON -DENABLE_LIBJPEG=ON -DENABLE_SPLASH=ON \
+        -DENABLE_UTILS=OFF -DWITH_Cairo=OFF -DENABLE_CMS=none -DENABLE_LIBCURL=OFF \
+        -DENABLE_GLIB=OFF -DENABLE_QT5=OFF -DFONT_CONFIGURATION=generic
+    make -j"$(nproc)" poppler poppler-cpp
+
+    echo "[*] Compiling pdf_fuzzer harness with driver for Pass 1..."
+    $CXX $CXXFLAGS -std=c++11 \
+        -I"$SRC_DIR/cpp" -I"$SRC_DIR/build_pass1/cpp" -I"$SRC_DIR" \
+        /tmp/recipe/pdf_fuzzer.cc /tmp/recipe/afl_driver.cpp \
+        -o "$SRC_DIR/build_pass1/pdf_fuzzer" \
+        cpp/libpoppler-cpp.a libpoppler.a \
+        -ljpeg -lopenjp2 -lpng -ltiff -lfreetype -lpthread -lm -lz
+    cp "$SRC_DIR/build_pass1/pdf_fuzzer"* "$SRC_DIR/" 2>/dev/null || true
+
+    echo "[*] Pass 1 complete. Graphs generated in $WORK_DIR"
+fi
+
+if [ "$MODE" = "distance" ] || [ "$MODE" = "all" ]; then
+    cd "$SRC_DIR"
+    if [ -n "${AFLGO:-}" ] && [ -f "$AFLGO/distance/gen_distance_fast.py" ]; then
+        echo "[*] Calculating distances using AFLGo ($AFLGO)..."
+        if [ -f "$WORK_DIR/BBcalls.txt" ]; then
+            awk -F',' 'NF==2 && $1!="" && $2!=""' "$WORK_DIR/BBcalls.txt" > "$WORK_DIR/BBcalls.txt.clean" && mv "$WORK_DIR/BBcalls.txt.clean" "$WORK_DIR/BBcalls.txt"
+        fi
+        if [ -f "$SRC_DIR/build_pass1/pdf_fuzzer.0.0.preopt.bc" ]; then
+            python3 "$AFLGO/distance/gen_distance_fast.py" "$SRC_DIR/build_pass1" "$WORK_DIR" pdf_fuzzer
+        else
+            python3 "$AFLGO/distance/gen_distance_fast.py" "$SRC_DIR" "$WORK_DIR" pdf_fuzzer
+        fi
+        echo "[*] Distance calculation complete: $WORK_DIR/distance.cfg.txt"
+    fi
+fi
+
+if [ "$MODE" = "pass2" ] || [ "$MODE" = "all" ]; then
+    echo "[*] Starting Pass 2: Binary Instrumentation for pdf002..."
+    rm -rf "$SRC_DIR/build_pass2"
+    mkdir -p "$SRC_DIR/build_pass2"
+    cd "$SRC_DIR/build_pass2"
+
+    DISTANCE_FILE="$WORK_DIR/distance.cfg.txt"
+    if [ ! -f "$DISTANCE_FILE" ]; then
+        echo "[!] Warning: $DISTANCE_FILE not found. Creating empty distance file."
+        touch "$DISTANCE_FILE"
+    fi
+
+    export CFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS -distance=$DISTANCE_FILE"
+    export CXXFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS -distance=$DISTANCE_FILE"
+
+    cmake .. -G "Unix Makefiles" \
+        -DCMAKE_C_COMPILER="$CC" -DCMAKE_CXX_COMPILER="$CXX" \
+        -DCMAKE_C_FLAGS="$CFLAGS" -DCMAKE_CXX_FLAGS="$CXXFLAGS" \
+        -DBUILD_SHARED_LIBS=OFF \
+        -DENABLE_LIBPNG=ON -DENABLE_LIBTIFF=ON -DENABLE_LIBJPEG=ON -DENABLE_SPLASH=ON \
+        -DENABLE_UTILS=OFF -DWITH_Cairo=OFF -DENABLE_CMS=none -DENABLE_LIBCURL=OFF \
+        -DENABLE_GLIB=OFF -DENABLE_QT5=OFF -DFONT_CONFIGURATION=generic
+    make -j"$(nproc)" poppler poppler-cpp
+
+    echo "[*] Compiling final instrumented binary pdf002..."
+    $CXX $CXXFLAGS -std=c++11 \
+        -I"$SRC_DIR/cpp" -I"$SRC_DIR/build_pass2/cpp" -I"$SRC_DIR" \
+        /tmp/recipe/pdf_fuzzer.cc /tmp/recipe/afl_driver.cpp \
+        -o "$OUT_DIR/pdf002" \
+        cpp/libpoppler-cpp.a libpoppler.a \
+        -ljpeg -lopenjp2 -lpng -ltiff -lfreetype -lpthread -lm -lz
+
+    echo "[+] Successfully built instrumented binary: $OUT_DIR/pdf002"
+fi

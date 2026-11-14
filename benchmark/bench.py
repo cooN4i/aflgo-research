@@ -19,6 +19,9 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple, Union
 
+def get_now_str() -> str:
+    return datetime.now().strftime("%d.%m.%Y %H:%M")
+
 try:
     import yaml
 except ImportError:
@@ -685,7 +688,7 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
         "bash", "-c", afl_cmd
     ])
 
-    print(f"[*] [Core {cpu_core}] Launching {fuzzer_id} on {target_id} (Trial {trial_idx})...")
+    print(f"[*] [Core {cpu_core}] Launching {fuzzer_id} on {target_id} (Trial {trial_idx})... [{get_now_str()}]")
     subprocess.run(docker_run_cmd, check=True)
 
     start_time = time.time()
@@ -714,6 +717,7 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
         while True:
             elapsed = time.time() - start_time
             if elapsed >= duration_sec:
+                print(f"\n[-] >>> TIMEOUT REACHED! [{fuzzer_id} on {target_id} Trial {trial_idx}] [{get_now_str()}] <<<\n")
                 break
 
             # 1. Check reachability (TTT / T_reach) on new queue files if target not yet reached
@@ -734,7 +738,7 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
                             for line in stats_file.read_text(encoding="utf-8", errors="replace").splitlines():
                                 if line.startswith("execs_done"):
                                     result["ett"] = int(line.split(":")[1].strip())
-                        print(f"\n[+] >>> TARGET REACHED (TTT)! [{fuzzer_id} on {target_id} Trial {trial_idx}] <<<")
+                        print(f"\n[+] >>> TARGET REACHED (TTT)! [{fuzzer_id} on {target_id} Trial {trial_idx}] [{get_now_str()}] <<<")
                         print(f"    Time-to-Target (TTT / T_reach): {result['ttt']}s | Execs: {result['ett']}\n")
 
             # 2. Check vulnerability exposure (TTE / T_trigger) on new crash files
@@ -768,7 +772,7 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
                                         result["ete"] = cur_execs
                                         if result["ett"] is None:
                                             result["ett"] = cur_execs
-                            print(f"\n[+] >>> BUG TRIGGERED (TTE)! [{fuzzer_id} on {target_id} Trial {trial_idx}] <<<")
+                            print(f"\n[+] >>> BUG TRIGGERED (TTE)! [{fuzzer_id} on {target_id} Trial {trial_idx}] [{get_now_str()}] <<<")
                             print(f"    Reachability (TTT):     {result['ttt']}s | Execs: {result['ett']}")
                             print(f"    Exposure (TTE):         {result['tte']}s | Execs: {result['ete']}\n")
                             break
@@ -825,16 +829,16 @@ def cmd_run(args, config: Dict[str, Any]):
                 cpu_core += 1
                 tasks.append((f, t, trial_idx, duration_sec, assigned_core, config))
 
-    print(f"[*] Total trials scheduled: {len(tasks)}. Executing pool...")
+    print(f"[*] Total trials scheduled: {len(tasks)}. Executing pool... [{get_now_str()}]")
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
         futures = [executor.submit(run_single_trial, *task) for task in tasks]
         for fut in futures:
             try:
                 res = fut.result()
                 if "error" in res:
-                    print(f"[!] Error: {res.get('fuzzer')} on {res.get('target')} trial {res.get('trial')}: {res['error']}")
+                    print(f"[!] Error: {res.get('fuzzer')} on {res.get('target')} trial {res.get('trial')}: {res['error']} [{get_now_str()}]")
                 else:
-                    print(f"[+] Completed: {res.get('fuzzer')} on {res.get('target')} trial {res.get('trial')}: {res.get('status')}")
+                    print(f"[+] Completed: {res.get('fuzzer')} on {res.get('target')} trial {res.get('trial')}: {res.get('status')} [{get_now_str()}]")
             except Exception as e:
                 print(f"[!] Trial error: {e}")
 

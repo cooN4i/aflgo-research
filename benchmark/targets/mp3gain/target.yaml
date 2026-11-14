@@ -1,0 +1,22 @@
+target:
+  id: "mp3gain"
+  name: "mp3gain (CVE-2018-10777 Stack Buffer Overflow in apetag.c)"
+  repo_url: "https://github.com/prosyslab-warehouse/mp3gain-1.5.2.git"
+  commit: "98185e3bace4700592df65dab8f7bc1a580e7fc6"
+  vulnerability:
+    type: "Buffer Overflow"
+    reference: "CVE-2018-10777"
+    target_file: "apetag.c"
+    target_line: "apetag.c:341"
+
+build:
+  configure_cmd: ""
+  make_cmd: "make -j$(nproc) mp3gain"
+  binary_path: "mp3gain"
+  sanitizer_flags: "-fsanitize=address"
+
+fuzzing:
+  target_args: "@@"
+  input_type: "file"
+  seed_dir: "seeds"
+

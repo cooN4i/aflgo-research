@@ -1,0 +1,21 @@
+target:
+  id: "lua004"
+  name: "Lua 5.4.0 (CVE-2020-15945 / Magma LUA004 segfault in changedline)"
+  repo_url: "https://github.com/lua/lua.git"
+  commit: "dbdc74dc5502c2e05e1c1e2ac894943f418c8431"
+  vulnerability:
+    type: "Segmentation Fault"
+    reference: "CVE-2020-15945 / Magma LUA004"
+    target_file: "ldebug.c"
+    target_line: "ldebug.c:902"
+
+build:
+  configure_cmd: ""
+  make_cmd: "make -j$(nproc) lua"
+  binary_path: "lua004"
+  sanitizer_flags: "-fsanitize=address"
+
+fuzzing:
+  target_args: "@@"
+  input_type: "file"
+  seed_dir: "seeds"

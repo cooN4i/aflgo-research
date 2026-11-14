@@ -1,0 +1,12 @@
+--- a/src/pragma.c
++++ b/src/pragma.c
+@@ -1589,6 +1589,9 @@ void sqlite3Pragma(
+           if( j==pTab->iPKey ) continue;
+           if( pTab->aCol[j].notNull==0 ) continue;
+           sqlite3ExprCodeGetColumnOfTable(v, pTab, iDataCur, j, 3);
++#ifdef MAGMA_ENABLE_CANARIES
++          MAGMA_LOG("SQL012", sqlite3VdbeGetOp(v,-1)->opcode!=OP_Column);
++#endif
+           sqlite3VdbeChangeP5(v, OPFLAG_TYPEOFARG);
+           jmp2 = sqlite3VdbeAddOp1(v, OP_NotNull, 3); VdbeCoverage(v);
+           zErr = sqlite3MPrintf(db, "NULL value in %s.%s", pTab->zName,

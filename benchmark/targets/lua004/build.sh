@@ -1,0 +1,96 @@
+#!/usr/bin/env bash
+# ==============================================================================
+# Build script for Lua 5.4.0 (Magma LUA004 / CVE-2020-15945)
+# Evaluated in Magma, PBFuzz
+# ==============================================================================
+set -euo pipefail
+
+MODE="${1:-all}"  # "pass1", "distance", "pass2", or "all"
+SRC_DIR="${SRC_DIR:-/src/lua004}"
+OUT_DIR="${OUT_DIR:-/out}"
+WORK_DIR="${WORK_DIR:-/work}"
+
+export PATH="/usr/lib/llvm-11/bin:${PATH}"
+if [ ! -f /usr/bin/opt ] && [ -f /usr/lib/llvm-11/bin/opt ]; then
+    ln -sf /usr/lib/llvm-11/bin/opt /usr/bin/opt 2>/dev/null || true
+fi
+
+chmod +x /fuzzer/aflgo-mod/distance/distance_calculator/distance.py 2>/dev/null || true
+chmod +x /fuzzer/aflgo-orig/distance/distance_calculator/distance.py 2>/dev/null || true
+
+if [ -z "${AFL_PATH:-}" ]; then
+    if [ -d "/fuzzer/aflgo-mod/instrument" ]; then export AFL_PATH="/fuzzer/aflgo-mod/instrument"; fi
+    if [ -d "/fuzzer/aflgo-orig/instrument" ]; then export AFL_PATH="/fuzzer/aflgo-orig/instrument"; fi
+fi
+
+if [ -z "${AFLGO:-}" ]; then
+    if [ -d "/fuzzer/aflgo-mod" ]; then export AFLGO="/fuzzer/aflgo-mod"; fi
+    if [ -d "/fuzzer/aflgo-orig" ]; then export AFLGO="/fuzzer/aflgo-orig"; fi
+fi
+
+export CC="afl-clang-fast"
+export CXX="afl-clang-fast++"
+
+mkdir -p "$OUT_DIR" "$WORK_DIR"
+cd "$SRC_DIR"
+
+# Apply LUA004 patch if not already applied
+if ! grep -q 'MAGMA_LOG("LUA004"' ldebug.c 2>/dev/null; then
+    echo "[*] Applying LUA004.patch..."
+    patch -p1 < /tmp/recipe/lua004.patch || git apply /tmp/recipe/lua004.patch
+fi
+
+# Locate exact line of MAGMA_LOG in ldebug.c
+TARGET_LINE=$(grep -n 'MAGMA_LOG("LUA004"' ldebug.c | head -n 1 | cut -d: -f1)
+echo "ldebug.c:$TARGET_LINE" > "$WORK_DIR/BBtargets.txt"
+echo "[*] Target line set to ldebug.c:$TARGET_LINE"
+
+# Magma inline stubs via header include
+MAGMA_CFLAGS="-include /tmp/recipe/magma_stub.h"
+
+# Patch makefile to allow CC and CFLAGS overrides and use CFLAGS in linker
+sed -i 's/^CC=/CC?=/g' makefile
+sed -i 's/^CFLAGS=/CFLAGS+=/g' makefile
+sed -i 's/-march=native//g' makefile
+sed -i 's/^MYLDFLAGS=.*/MYLDFLAGS= \$(CFLAGS) -Wl,-E/g' makefile
+
+if [ "$MODE" = "pass1" ] || [ "$MODE" = "all" ]; then
+    echo "[*] Starting Pass 1: CFG / CallGraph Extraction for lua004..."
+    make clean 2>/dev/null || true
+
+    ADDITIONAL="-targets=$WORK_DIR/BBtargets.txt -outdir=$WORK_DIR -flto -fuse-ld=gold -Wl,-plugin-opt=save-temps"
+    export CFLAGS="-O1 -g -fno-inline $MAGMA_CFLAGS $ADDITIONAL"
+
+    make -j"$(nproc)" liblua.a
+    make -j"$(nproc)" lua
+    echo "[*] Pass 1 complete. Graphs generated in $WORK_DIR"
+fi
+
+if [ "$MODE" = "distance" ] || [ "$MODE" = "all" ]; then
+    if [ -n "${AFLGO:-}" ] && [ -f "$AFLGO/distance/gen_distance_fast.py" ]; then
+        echo "[*] Calculating distances using AFLGo ($AFLGO)..."
+        if [ -f "$WORK_DIR/BBcalls.txt" ]; then
+            awk -F',' 'NF==2 && $1!="" && $2!=""' "$WORK_DIR/BBcalls.txt" > "$WORK_DIR/BBcalls.txt.clean" && mv "$WORK_DIR/BBcalls.txt.clean" "$WORK_DIR/BBcalls.txt"
+        fi
+        python3 "$AFLGO/distance/gen_distance_fast.py" "$SRC_DIR" "$WORK_DIR" lua
+        echo "[*] Distance calculation complete: $WORK_DIR/distance.cfg.txt"
+    fi
+fi
+
+if [ "$MODE" = "pass2" ] || [ "$MODE" = "all" ]; then
+    echo "[*] Starting Pass 2: Binary Instrumentation for lua004..."
+    make clean 2>/dev/null || true
+
+    DISTANCE_FILE="$WORK_DIR/distance.cfg.txt"
+    if [ ! -f "$DISTANCE_FILE" ]; then
+        echo "[!] Warning: $DISTANCE_FILE not found. Creating empty distance file."
+        touch "$DISTANCE_FILE"
+    fi
+
+    export CFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS -distance=$DISTANCE_FILE"
+    make -j"$(nproc)" liblua.a
+    make -j"$(nproc)" lua
+
+    cp "$SRC_DIR/lua" "$OUT_DIR/lua004"
+    echo "[+] Successfully built instrumented binary: $OUT_DIR/lua004"
+fi

@@ -105,29 +105,29 @@ fuzzers:
 # Benchmark Targets (5 Calibrated Diverse Targets: TTT > 30 min, TTT <= 12h)
 # ------------------------------------------------------------------------------
 targets:
-  - id: "objdump_8397"
-    name: "GNU Binutils objdump (CVE-2017-8397 Heap BOF)"
-    path: "targets/objdump_8397"
+  - id: "mp3gain"
+    name: "mp3gain (CVE-2018-10777 Stack Buffer Overflow)"
+    path: "targets/mp3gain"
     enabled: true
 
-  - id: "swftophp_11225"
-    name: "Ming swftophp (CVE-2018-11225 ActionScript Switch BOF)"
-    path: "targets/swftophp_11225"
+  - id: "pdf002"
+    name: "Poppler pdf_fuzzer (CVE-2019-9959 / Magma PDF002)"
+    path: "targets/pdf002"
     enabled: true
 
-  - id: "cjpeg_14498"
-    name: "libjpeg-turbo cjpeg (CVE-2018-14498 BMP Colormap Heap Over-read)"
-    path: "targets/cjpeg_14498"
+  - id: "lua004"
+    name: "Lua 5.4.0 (CVE-2020-15945 / Magma LUA004)"
+    path: "targets/lua004"
     enabled: true
 
-  - id: "libxml2_9047"
-    name: "GNOME libxml2 xmllint (CVE-2017-9047 DTD Element Stack Overflow)"
-    path: "targets/libxml2_9047"
+  - id: "sql002"
+    name: "SQLite sqlite3_fuzz (CVE-2019-20218 / Magma SQL002)"
+    path: "targets/sql002"
     enabled: true
 
-  - id: "tiff_3658"
-    name: "libtiff tiffcp (CVE-2016-3658 Long8Array OOB Read)"
-    path: "targets/tiff_3658"
+  - id: "sql012"
+    name: "SQLite sqlite3_fuzz (CVE-2019-19646 / Magma SQL012)"
+    path: "targets/sql012"
     enabled: true
 
   - id: "cxxfilt"

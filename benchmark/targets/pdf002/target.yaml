@@ -1,0 +1,21 @@
+target:
+  id: "pdf002"
+  name: "Poppler pdf_fuzzer (CVE-2019-9959 / Magma PDF002 Heap Over-read)"
+  repo_url: "https://gitlab.freedesktop.org/poppler/poppler.git"
+  commit: "1d23101ccebe14261c6afc024ea14f29d209e760"
+  vulnerability:
+    type: "Heap Out-Of-Bounds Read"
+    reference: "CVE-2019-9959 / Magma PDF002"
+    target_file: "JPEG2000Stream.cc"
+    target_line: "JPEG2000Stream.cc:255"
+
+build:
+  configure_cmd: "cmake -G 'Unix Makefiles' -DBUILD_SHARED_LIBS=OFF -DENABLE_LIBPNG=ON -DENABLE_LIBTIFF=ON -DENABLE_LIBJPEG=ON -DENABLE_SPLASH=ON -DENABLE_UTILS=OFF -DWITH_Cairo=OFF -DENABLE_CMS=none -DENABLE_LIBCURL=OFF -DENABLE_GLIB=OFF -DENABLE_QT5=OFF"
+  make_cmd: "make -j$(nproc) poppler poppler-cpp"
+  binary_path: "pdf002"
+  sanitizer_flags: "-fsanitize=address"
+
+fuzzing:
+  target_args: "@@"
+  input_type: "file"
+  seed_dir: "seeds"
