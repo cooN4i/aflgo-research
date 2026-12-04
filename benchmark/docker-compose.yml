@@ -11,6 +11,6 @@ services:
       - .:/benchmark
     environment:
       - PYTHONUNBUFFERED=1
-      - HOST_WORKDIR=${PWD}
+      - HOST_WORKDIR=/root/dgf-benchmark
     network_mode: host
 

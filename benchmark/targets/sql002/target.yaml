@@ -1,22 +1,19 @@
 target:
-  id: "sql002"
-  name: "SQLite sqlite3_fuzz (CVE-2019-20218 / Magma SQL002 selectExpander)"
-  repo_url: "https://github.com/sqlite/sqlite.git"
-  commit: "version-3.30.1"
+  id: sql002
+  name: SQLite sqlite3_fuzz (CVE-2019-20218 / Magma SQL002 selectExpander)
+  repo_url: https://github.com/sqlite/sqlite.git
+  commit: version-3.30.1
   vulnerability:
-    type: "Assertion Failure / Null Deref"
-    reference: "CVE-2019-20218 / Magma SQL002"
-    target_file: "sqlite3.c"
-    target_line: "sqlite3.c:130143"
-
+    type: Assertion Failure / Null Deref
+    reference: CVE-2019-20218 / Magma SQL002
+    target_file: sqlite3.c
+    target_line: sqlite3.c:130326
 build:
-  configure_cmd: "./configure --disable-shared --enable-rtree"
-  make_cmd: "make sqlite3.c"
-  binary_path: "sql002"
-  sanitizer_flags: "-fsanitize=address"
-
+  configure_cmd: ./configure --disable-shared --enable-rtree
+  make_cmd: make sqlite3.c
+  binary_path: sql002
+  sanitizer_flags: -fsanitize=address
 fuzzing:
-  target_args: "@@"
-  input_type: "file"
-  seed_dir: "seeds"
-
+  target_args: '@@'
+  input_type: file
+  seed_dir: seeds

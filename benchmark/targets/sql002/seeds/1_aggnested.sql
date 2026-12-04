@@ -1,0 +1,5 @@
+CREATE TABLE t1(a1 INTEGER, a2 TEXT);
+INSERT INTO t1 VALUES(1, 'x'), (2, 'y'), (3, 'z');
+CREATE TABLE t2(b1 INTEGER, b2 TEXT);
+INSERT INTO t2 VALUES(4, 'u'), (5, 'v');
+SELECT a2, (SELECT group_concat(a1, 'x') FROM t2) FROM t1 ORDER BY a1;

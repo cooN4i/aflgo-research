@@ -6,6 +6,9 @@
 set -euo pipefail
 
 MODE="${1:-all}"  # "pass1", "distance", "pass2", or "all"
+if [ "$MODE" = "all" ]; then
+    case "${FUZZER_NAME:-}" in dafl|fishfuzz|windranger) MODE="pass2";; esac
+fi
 SRC_DIR="${SRC_DIR:-/src/pdf002}"
 OUT_DIR="${OUT_DIR:-/out}"
 WORK_DIR="${WORK_DIR:-/work}"
@@ -62,6 +65,13 @@ if [ "$MODE" = "pass1" ] || [ "$MODE" = "all" ]; then
     cmake .. -G "Unix Makefiles" \
         -DCMAKE_C_COMPILER="$CC" -DCMAKE_CXX_COMPILER="$CXX" \
         -DCMAKE_C_FLAGS="$CFLAGS" -DCMAKE_CXX_FLAGS="$CXXFLAGS" \
+        -DFREETYPE_LIBRARY=/usr/lib/x86_64-linux-gnu/libfreetype.so \
+        -DJPEG_LIBRARY=/usr/lib/x86_64-linux-gnu/libjpeg.so -DJPEG_INCLUDE_DIR=/usr/include \
+        -DZLIB_LIBRARY=/usr/lib/x86_64-linux-gnu/libz.so -DZLIB_INCLUDE_DIR=/usr/include \
+        -DPNG_LIBRARY=/usr/lib/x86_64-linux-gnu/libpng.so -DPNG_PNG_INCLUDE_DIR=/usr/include \
+        -DTIFF_LIBRARY=/usr/lib/x86_64-linux-gnu/libtiff.so -DTIFF_INCLUDE_DIR=/usr/include/x86_64-linux-gnu \
+        -DOpenJPEG_DIR=/usr/lib/x86_64-linux-gnu/openjpeg-2.4 \
+        -DICONV_LIBRARIES=/usr/lib/x86_64-linux-gnu/libc.so \
         -DBUILD_SHARED_LIBS=OFF \
         -DENABLE_LIBPNG=ON -DENABLE_LIBTIFF=ON -DENABLE_LIBJPEG=ON -DENABLE_SPLASH=ON \
         -DENABLE_UTILS=OFF -DWITH_Cairo=OFF -DENABLE_CMS=none -DENABLE_LIBCURL=OFF \
@@ -108,12 +118,32 @@ if [ "$MODE" = "pass2" ] || [ "$MODE" = "all" ]; then
         touch "$DISTANCE_FILE"
     fi
 
-    export CFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS -distance=$DISTANCE_FILE"
-    export CXXFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS -distance=$DISTANCE_FILE"
+    DISTANCE_FLAG=""
+    if [[ "${FUZZER_NAME:-}" == aflgo_* ]]; then DISTANCE_FLAG="-distance=$DISTANCE_FILE"; fi
+    FISHFUZZ_FLAGS=""
+    if [ "${FUZZER_NAME:-}" = "fishfuzz" ]; then FISHFUZZ_FLAGS="-pmode=conly -outdir=$WORK_DIR"; fi
+    export CFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS $DISTANCE_FLAG $FISHFUZZ_FLAGS"
+    export CXXFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS $DISTANCE_FLAG $FISHFUZZ_FLAGS"
+
+    CMAKE_PLATFORM_FLAGS=()
+    if [ "${FUZZER_NAME:-}" = "fishfuzz" ]; then
+        CMAKE_PLATFORM_FLAGS=(-DHAVE_DIRENT_H=1 -DHAVE_STRTOK_R=1
+            -DHAVE_STDLIB_H=1 -DHAVE_UNISTD_H=1 -DHAVE_FCNTL_H=1
+            -DHAVE_SYS_STAT_H=1 -DHAVE_SYS_MMAN_H=1 -DHAVE_DLFCN_H=1
+            -DCMAKE_HAVE_LIBC_PTHREAD=1)
+    fi
 
     cmake .. -G "Unix Makefiles" \
         -DCMAKE_C_COMPILER="$CC" -DCMAKE_CXX_COMPILER="$CXX" \
         -DCMAKE_C_FLAGS="$CFLAGS" -DCMAKE_CXX_FLAGS="$CXXFLAGS" \
+        -DFREETYPE_LIBRARY=/usr/lib/x86_64-linux-gnu/libfreetype.so \
+        -DJPEG_LIBRARY=/usr/lib/x86_64-linux-gnu/libjpeg.so -DJPEG_INCLUDE_DIR=/usr/include \
+        -DZLIB_LIBRARY=/usr/lib/x86_64-linux-gnu/libz.so -DZLIB_INCLUDE_DIR=/usr/include \
+        -DPNG_LIBRARY=/usr/lib/x86_64-linux-gnu/libpng.so -DPNG_PNG_INCLUDE_DIR=/usr/include \
+        -DTIFF_LIBRARY=/usr/lib/x86_64-linux-gnu/libtiff.so -DTIFF_INCLUDE_DIR=/usr/include/x86_64-linux-gnu \
+        -DOpenJPEG_DIR=/usr/lib/x86_64-linux-gnu/openjpeg-2.4 \
+        -DICONV_LIBRARIES=/usr/lib/x86_64-linux-gnu/libc.so \
+        "${CMAKE_PLATFORM_FLAGS[@]}" \
         -DBUILD_SHARED_LIBS=OFF \
         -DENABLE_LIBPNG=ON -DENABLE_LIBTIFF=ON -DENABLE_LIBJPEG=ON -DENABLE_SPLASH=ON \
         -DENABLE_UTILS=OFF -DWITH_Cairo=OFF -DENABLE_CMS=none -DENABLE_LIBCURL=OFF \

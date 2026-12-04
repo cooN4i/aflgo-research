@@ -6,6 +6,9 @@
 set -euo pipefail
 
 MODE="${1:-all}"  # "pass1", "distance", "pass2", or "all"
+if [ "$MODE" = "all" ]; then
+    case "${FUZZER_NAME:-}" in dafl|fishfuzz|windranger) MODE="pass2";; esac
+fi
 SRC_DIR="${SRC_DIR:-/src/lua004}"
 OUT_DIR="${OUT_DIR:-/out}"
 WORK_DIR="${WORK_DIR:-/work}"
@@ -87,7 +90,11 @@ if [ "$MODE" = "pass2" ] || [ "$MODE" = "all" ]; then
         touch "$DISTANCE_FILE"
     fi
 
-    export CFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS -distance=$DISTANCE_FILE"
+    DISTANCE_FLAG=""
+    if [[ "${FUZZER_NAME:-}" == aflgo_* ]]; then DISTANCE_FLAG="-distance=$DISTANCE_FILE"; fi
+    FISHFUZZ_FLAGS=""
+    if [ "${FUZZER_NAME:-}" = "fishfuzz" ]; then FISHFUZZ_FLAGS="-pmode=conly -outdir=$WORK_DIR"; fi
+    export CFLAGS="-O1 -g -fno-inline -fsanitize=address $MAGMA_CFLAGS $DISTANCE_FLAG $FISHFUZZ_FLAGS"
     make -j"$(nproc)" liblua.a
     make -j"$(nproc)" lua
 

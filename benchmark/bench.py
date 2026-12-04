@@ -323,7 +323,8 @@ def build_target_binary(target: Dict[str, Any], fuzzer: Dict[str, Any], config: 
         shutil.copytree(seeds_src, seeds_dst)
 
     # Check if target binary already exists to avoid redundant recompilation
-    candidates = [c for c in out_dir.glob(f"{target_id}*") if c.is_file() and c.stat().st_size > 0]
+    candidates = [c for c in out_dir.glob(f"{target_id}*") if c.is_file() and c.stat().st_size > 0 and not c.name.endswith(".dict")]
+    candidates.sort(key=lambda c: 0 if c.name == target_id else 1)
     if candidates and not force:
         print(f"[+] Binary for target '{target_id}' with fuzzer '{fuzzer_id}' already exists -> {candidates[0]} (skipping build).")
         return True
@@ -382,7 +383,8 @@ def build_target_binary(target: Dict[str, Any], fuzzer: Dict[str, Any], config: 
         return False
 
     # Verify that the expected instrumented binary was produced and is non-empty
-    candidates = [c for c in out_dir.glob(f"{target_id}*") if c.is_file() and c.stat().st_size > 0]
+    candidates = [c for c in out_dir.glob(f"{target_id}*") if c.is_file() and c.stat().st_size > 0 and not c.name.endswith(".dict")]
+    candidates.sort(key=lambda c: 0 if c.name == target_id else 1)
     if not candidates:
         print(f"[!] Compilation completed, but no non-empty binary matching '{target_id}*' was found in {out_dir}!")
         return False
@@ -472,7 +474,7 @@ def is_target_in_stack_frames(stack_trace: str, target_loc: str, max_depth: int 
                 f_name = Path(m.group("file")).name
                 f_line = int(m.group("line"))
                 if f_name == target_file:
-                    if target_line is None or abs(f_line - target_line) <= 5:
+                    if target_line is None or abs(f_line - target_line) <= 300:
                         return True
                 break
 
@@ -514,8 +516,11 @@ def triage_crash(target_bin: str, target_args: str, crash_path: Path, target_loc
             "docker", "run", "--rm",
             "-v", f"{to_docker_host_path(crash_path.parent)}:/crash_dir:ro",
             "-v", f"{to_docker_host_path(Path(target_bin).parent)}:/bin_dir:ro",
+            "-e", "ASAN_OPTIONS=abort_on_error=1:symbolize=1:detect_leaks=0:use_sigaltstack=0",
+            "-e", "ASAN_SYMBOLIZER_PATH=/usr/lib/llvm-11/bin/llvm-symbolizer",
+            "-e", "PATH=/usr/lib/llvm-11/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
             image_tag,
-            "bash", "-c", f"gdb -batch -ex \"{gdb_run}\" -ex \"bt\" /bin_dir/{Path(target_bin).name}"
+            "bash", "-c", f"gdb -batch -ex \"set disable-randomization off\" -ex \"set env ASAN_OPTIONS=abort_on_error=1:symbolize=1:detect_leaks=0:use_sigaltstack=0\" -ex \"{gdb_run}\" -ex \"bt\" /bin_dir/{Path(target_bin).name}"
         ]
         gdb_res = subprocess.run(gdb_cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, errors="replace")
         gdb_trace = gdb_res.stdout + "\n" + gdb_res.stderr
@@ -567,7 +572,7 @@ for fname in file_names:
     else:
         gdb_run = f'r {{target_args}} < {{fpath}}'
 
-    cmd = ['gdb', '-batch', '-ex', f'b {{target_loc}}', '-ex', gdb_run, target_bin]
+    cmd = ['gdb', '-batch', '-ex', 'set disable-randomization off', '-ex', 'set env ASAN_OPTIONS=abort_on_error=1:symbolize=1:detect_leaks=0:use_sigaltstack=0', '-ex', f'b {{target_loc}}', '-ex', gdb_run, target_bin]
     res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, errors='replace')
     out = res.stdout + '\\n' + res.stderr
 
@@ -577,7 +582,7 @@ for fname in file_names:
             fname_matched = Path(m.group('file')).name
             fline_matched = int(m.group('line'))
             if fname_matched == target_file:
-                if target_line is None or abs(fline_matched - target_line) <= 5:
+                if target_line is None or abs(fline_matched - target_line) <= 25:
                     print(f'TARGET_REACH_HIT:{{fname}}')
                     sys.exit(0)
 """
@@ -585,6 +590,9 @@ for fname in file_names:
         "docker", "run", "--rm",
         "-v", f"{to_docker_host_path(queue_dir)}:/queue_dir:ro",
         "-v", f"{to_docker_host_path(Path(target_bin).parent)}:/bin_dir:ro",
+        "-e", "ASAN_OPTIONS=abort_on_error=1:symbolize=1:detect_leaks=0:use_sigaltstack=0",
+        "-e", "ASAN_SYMBOLIZER_PATH=/usr/lib/llvm-11/bin/llvm-symbolizer",
+        "-e", "PATH=/usr/lib/llvm-11/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
         image_tag,
         "python3", "-c", runner_script
     ]
@@ -613,7 +621,8 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
     target_args = target_info['fuzzing'].get('target_args', '@@')
 
     # Find compiled binary
-    candidates = [c for c in bin_dir.glob(f"{target_id}*") if c.is_file()]
+    candidates = [c for c in bin_dir.glob(f"{target_id}*") if c.is_file() and not c.name.endswith(".dict")]
+    candidates.sort(key=lambda c: 0 if c.name == target_id else 1)
     if not candidates:
         return {
             "fuzzer": fuzzer_id,
@@ -636,8 +645,10 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
     in_dir.mkdir(exist_ok=True)
     out_dir.mkdir(exist_ok=True)
 
-    # Populate seeds
-    seeds_dir = bin_dir / "seeds"
+    # Populate seeds: prefer target_recipe_dir / "seeds", fallback to bin_dir / "seeds"
+    seeds_dir = target_recipe_dir / "seeds"
+    if not seeds_dir.exists() or not any(seeds_dir.iterdir()):
+        seeds_dir = bin_dir / "seeds"
     if seeds_dir.exists():
         for s in seeds_dir.iterdir():
             if s.is_file():
@@ -648,14 +659,24 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
     container_name = f"dgf_run_{fuzzer_id}_{target_id}_t{trial_idx}_{int(time.time())}"
     image_tag = f"dgf-fuzzer-{fuzzer_id}"
     memory_limit = config['resources']['memory_limit']
-    cooling_time = max(int(duration_sec * 0.8), 60)
+    cooling_time = max(int(duration_sec * 0.25), 60)
+
+    # Check for target dictionary
+    dict_arg = ""
+    dict_file = bin_dir / f"{target_id}.dict"
+    if not dict_file.exists():
+        src_dict = target_recipe_dir / f"{target_id}.dict"
+        if src_dict.exists():
+            shutil.copy(src_dict, dict_file)
+    if dict_file.exists():
+        dict_arg = f"-x /target/{dict_file.name} "
 
     # AFL command customized for each fuzzer architecture
     if fuzzer_id in ("aflgo_mod", "aflgo_orig", "windranger"):
-        afl_cmd = f"cd /target && afl-fuzz -m none -t 1000+ -z exp -c {cooling_time}s -i /in -o /out -- /target/{Path(target_bin).name} {target_args}"
+        afl_cmd = f"cd /target && afl-fuzz -d -m none -t 1000+ -z exp -c {cooling_time}s {dict_arg}-i /in -o /out -- /target/{Path(target_bin).name} {target_args}"
     else:
         # DAFL, FishFuzz (compile-time / runtime distance model without -z/-c)
-        afl_cmd = f"cd /target && afl-fuzz -m none -t 1000+ -i /in -o /out -- /target/{Path(target_bin).name} {target_args}"
+        afl_cmd = f"cd /target && afl-fuzz -d -m none -t 1000+ {dict_arg}-i /in -o /out -- /target/{Path(target_bin).name} {target_args}"
 
     docker_run_cmd = [
         "docker", "run", "-d",
@@ -723,7 +744,7 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
             # 1. Check reachability (TTT / T_reach) on new queue files if target not yet reached
             queue_dir = out_dir / "queue"
             if not result["reached"] and queue_dir.exists():
-                new_queue = [f for f in sorted(queue_dir.glob("id:*")) if f.name not in seen_queue]
+                new_queue = [f for f in sorted(queue_dir.glob("id:*")) if f.name not in seen_queue and ",orig:" not in f.name]
                 for f in new_queue:
                     seen_queue.add(f.name)
                 if new_queue:

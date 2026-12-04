@@ -1,3 +1,5 @@
+FROM docker:29.2.0-cli AS docker_cli
+
 FROM python:3.10-slim
 
 # Install Docker CLI, git, tar, gzip, curl
@@ -7,9 +9,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     tar \
     gzip \
     ca-certificates \
-    && curl -fsSL https://download.docker.com/linux/static/stable/x86_64/docker-24.0.7.tgz | tar -xzC /tmp \
-    && mv /tmp/docker/docker /usr/local/bin/ \
-    && rm -rf /tmp/docker /var/lib/apt/lists/*
+    && rm -rf /var/lib/apt/lists/*
+
+COPY --from=docker_cli /usr/local/bin/docker /usr/local/bin/docker
 
 RUN pip install --no-cache-dir pyyaml scipy numpy
 

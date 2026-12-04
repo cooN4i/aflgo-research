@@ -5,6 +5,9 @@
 set -euo pipefail
 
 MODE="${1:-all}"  # "pass1", "distance", "pass2", or "all"
+if [ "$MODE" = "all" ]; then
+    case "${FUZZER_NAME:-}" in dafl|fishfuzz|windranger) MODE="pass2";; esac
+fi
 SRC_DIR="${SRC_DIR:-/src/sql002}"
 OUT_DIR="${OUT_DIR:-/out}"
 WORK_DIR="${WORK_DIR:-/work}"
@@ -42,15 +45,14 @@ fi
 # 2. Configure SQLite if Makefile does not exist
 if [ ! -f Makefile ]; then
     echo "[*] Configuring SQLite 3.30.1..."
-    ./configure --disable-shared --enable-rtree
+    CC=clang CXX=clang++ ./configure --disable-shared --enable-rtree
 fi
 
 # 3. Generate amalgamation sqlite3.c containing the patch
 if [ ! -f sqlite3.c ] || [ ! -f sqlite3.h ]; then
     echo "[*] Generating sqlite3.c amalgamation..."
     make clean 2>/dev/null || true
-    make -j"$(nproc)"
-    make sqlite3.c
+    CC=gcc CXX=g++ make sqlite3.c
 fi
 
 # 4. Locate target line inside sqlite3.c
@@ -71,7 +73,7 @@ if [ "$MODE" = "pass1" ] || [ "$MODE" = "all" ]; then
     export CXXFLAGS="-O1 -g -fno-inline $SQLITE_OPTS $MAGMA_CFLAGS $ADDITIONAL"
 
     $CXX $CXXFLAGS -I. \
-        test/ossfuzz.c sqlite3.c /tmp/recipe/afl_driver.cpp \
+        -x c test/ossfuzz.c -x c sqlite3.c -x c++ /tmp/recipe/afl_driver.cpp \
         -o "$SRC_DIR/sqlite3_fuzz" \
         -pthread -ldl -lm
 
@@ -99,11 +101,15 @@ if [ "$MODE" = "pass2" ] || [ "$MODE" = "all" ]; then
         touch "$DISTANCE_FILE"
     fi
 
-    export CFLAGS="-O1 -g -fno-inline -fsanitize=address $SQLITE_OPTS $MAGMA_CFLAGS -distance=$DISTANCE_FILE"
-    export CXXFLAGS="-O1 -g -fno-inline -fsanitize=address $SQLITE_OPTS $MAGMA_CFLAGS -distance=$DISTANCE_FILE"
+    DISTANCE_FLAG=""
+    if [[ "${FUZZER_NAME:-}" == aflgo_* ]]; then DISTANCE_FLAG="-distance=$DISTANCE_FILE"; fi
+    FISHFUZZ_FLAGS=""
+    if [ "${FUZZER_NAME:-}" = "fishfuzz" ]; then FISHFUZZ_FLAGS="-pmode=conly -outdir=$WORK_DIR"; fi
+    export CFLAGS="-O1 -g -fno-inline -fsanitize=address $SQLITE_OPTS $MAGMA_CFLAGS $DISTANCE_FLAG $FISHFUZZ_FLAGS"
+    export CXXFLAGS="-O1 -g -fno-inline -fsanitize=address $SQLITE_OPTS $MAGMA_CFLAGS $DISTANCE_FLAG $FISHFUZZ_FLAGS"
 
     $CXX $CXXFLAGS -I. \
-        test/ossfuzz.c sqlite3.c /tmp/recipe/afl_driver.cpp \
+        -x c test/ossfuzz.c -x c sqlite3.c -x c++ /tmp/recipe/afl_driver.cpp \
         -o "$OUT_DIR/sql002" \
         -pthread -ldl -lm
 

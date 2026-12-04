@@ -1,0 +1,7 @@
+CREATE TABLE cfg_kv(k TEXT, v INT);
+INSERT INTO cfg_kv VALUES('mode', 1), ('tier', 2);
+CREATE TABLE t2(a INT NOT NULL, b NUMERIC, c TEXT NOT NULL);
+INSERT INTO t2 VALUES(10, 1.0, 'u'), (20, 2.0, 'v');
+CREATE VIEW v2 AS SELECT a, c FROM t2 WHERE a >= 10;
+SELECT a, c FROM v2 ORDER BY a DESC;
+PRAGMA foreign_key_check;
