@@ -88,6 +88,23 @@ if [ "$MODE" = "distance" ] || [ "$MODE" = "all" ]; then
         fi
         python3 "$AFLGO/distance/gen_distance_fast.py" "$SRC_DIR" "$WORK_DIR" sqlite3_fuzz
         echo "[*] Distance calculation complete: $WORK_DIR/distance.cfg.txt"
+        # --- AFLGo instrumentation guard ------------------------------------------
+        # A silent loss of distance instrumentation turns AFLGo into plain AFL: that
+        # is exactly what happened when Pass 2 could not match the distance keys
+        if [[ "${FUZZER_NAME:-}" == aflgo_* ]]; then
+            python3 - "$WORK_DIR" <<'AFLGO_CHECK'
+import pathlib, sys
+work = pathlib.Path(sys.argv[1])
+names = {l.strip().rstrip(':') for l in open(work / 'BBnames.txt', errors='ignore') if l.strip()}
+keys = {l.split(',')[0].strip().rstrip(':') for l in open(work / 'distance.cfg.txt', errors='ignore') if l.strip()}
+hit = len(names & keys)
+print("[+] AFLGo distance keys matched to BB names: %d (keys=%d, blocks=%d)" % (hit, len(keys), len(names)))
+if not keys:
+    sys.exit("[!] ERROR: distance.cfg.txt is empty -> directed instrumentation would be a no-op.")
+if hit == 0:
+    sys.exit("[!] ERROR: no distance key matches any BB name (trailing ':' mismatch?) -> directed instrumentation would be a no-op.")
+AFLGO_CHECK
+        fi
     fi
 fi
 
@@ -114,4 +131,14 @@ if [ "$MODE" = "pass2" ] || [ "$MODE" = "all" ]; then
         -pthread -ldl -lm
 
     echo "[+] Successfully built instrumented binary: $OUT_DIR/sql002"
+    # Binary-level verification: the pass can silently attach no distance even
+    # when distance.cfg.txt is non-empty (name mismatch), so check the artifact.
+    if [[ "${FUZZER_NAME:-}" == aflgo_* ]]; then
+        DIST_WRITES=$(objdump -d "$OUT_DIR/sql002" 2>/dev/null | grep -cE '0x1000[048]\(' || true)
+        if [ "${DIST_WRITES:-0}" -eq 0 ]; then
+            echo "[!] ERROR: no AFLGo distance-map writes in $OUT_DIR/sql002; directed fuzzing would be a silent no-op." >&2
+            exit 1
+        fi
+        echo "[+] AFLGo distance instrumentation verified in $OUT_DIR/sql002: ${DIST_WRITES} distance-map writes."
+    fi
 fi

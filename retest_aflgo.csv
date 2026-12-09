@@ -1,0 +1,11 @@
+target,fuzzer,status,exit_code,log
+mp3gain,aflgo_orig,OK,0,D:\Õ»–\retest_mp3gain_aflgo_orig.log
+pdf002,aflgo_orig,OK,0,D:\Õ»–\retest_pdf002_aflgo_orig.log
+lua004,aflgo_orig,OK,0,D:\Õ»–\retest_lua004_aflgo_orig.log
+sql002,aflgo_orig,OK,0,D:\Õ»–\retest_sql002_aflgo_orig.log
+sql012,aflgo_orig,OK,0,D:\Õ»–\retest_sql012_aflgo_orig.log
+mp3gain,aflgo_mod,OK,0,D:\Õ»–\retest_mp3gain_aflgo_mod.log
+pdf002,aflgo_mod,OK,0,D:\Õ»–\retest_pdf002_aflgo_mod.log
+lua004,aflgo_mod,OK,0,D:\Õ»–\retest_lua004_aflgo_mod.log
+sql002,aflgo_mod,OK,0,D:\Õ»–\retest_sql002_aflgo_mod.log
+sql012,aflgo_mod,OK,0,D:\Õ»–\retest_sql012_aflgo_mod.log

@@ -872,6 +872,9 @@ def calculate_mann_whitney_and_a12(sample1: List[float], sample2: List[float]) -
     Computes two-sided Mann-Whitney U test and Vargha-Delaney A12 effect size.
     sample1: Candidate (e.g. aflgo_mod)
     sample2: Baseline (e.g. aflgo_orig)
+
+    Returns (p_value, a12) where a12 = P(sample1 > sample2). For time metrics
+    (TTT/TTE) a LARGER value is WORSE, so a12 > 0.5 means sample1 is slower.
     """
     try:
         from scipy.stats import mannwhitneyu
@@ -1018,10 +1021,13 @@ def cmd_analyze(args, config: Dict[str, Any]):
                 role = "Competitor"
 
             sig_verdict = "**Significant** ($p < 0.05$)" if p_val < 0.05 else "Inconclusive ($p \\ge 0.05$)"
+            # FIX(A12 sign): a12 = P(mod > competitor). For TTT/TTE lower is
+            # better (timeouts are encoded as 2 * wall_time), so a12 > 0.5
+            # means "ours" is SLOWER -> the competitor is superior.
             if a12 > 0.5:
-                sig_verdict += " (Ours Superior)"
-            elif a12 < 0.5:
                 sig_verdict += " (Competitor Superior)"
+            elif a12 < 0.5:
+                sig_verdict += " (Ours Superior)"
             else:
                 sig_verdict += " (Equivalent)"
 

@@ -1,0 +1,16 @@
+target,fuzzer,status,exit_code,log
+mp3gain,dafl,OK,0,D:\Õ»–\retest_mp3gain_dafl.log
+mp3gain,fishfuzz,OK,0,D:\Õ»–\retest_mp3gain_fishfuzz.log
+mp3gain,windranger,OK,0,D:\Õ»–\retest_mp3gain_windranger.log
+pdf002,dafl,FAIL,1,D:\Õ»–\retest_pdf002_dafl.log
+pdf002,fishfuzz,FAIL,1,D:\Õ»–\retest_pdf002_fishfuzz.log
+pdf002,windranger,OK,0,D:\Õ»–\retest_pdf002_windranger.log
+lua004,dafl,OK,0,D:\Õ»–\retest_lua004_dafl.log
+lua004,fishfuzz,OK,0,D:\Õ»–\retest_lua004_fishfuzz.log
+lua004,windranger,OK,0,D:\Õ»–\retest_lua004_windranger.log
+sql002,dafl,OK,0,D:\Õ»–\retest_sql002_dafl.log
+sql002,fishfuzz,FAIL,1,D:\Õ»–\retest_sql002_fishfuzz.log
+sql002,windranger,OK,0,D:\Õ»–\retest_sql002_windranger.log
+sql012,dafl,OK,0,D:\Õ»–\retest_sql012_dafl.log
+sql012,fishfuzz,OK,0,D:\Õ»–\retest_sql012_fishfuzz.log
+sql012,windranger,OK,0,D:\Õ»–\retest_sql012_windranger.log

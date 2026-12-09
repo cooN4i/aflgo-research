@@ -40,7 +40,10 @@ def node_name (name):
   if is_cg:
     return "\"{%s}\"" % name
   else:
-    return "\"{%s:" % name
+    # FIX(colon): BBnames.txt names end with ':' -> strip it before appending,
+    # otherwise the key is "{file.c:123::" and never matches the dot label.
+    base = name[:-1] if name.endswith(":") else name
+    return "\"{%s:" % base
 
 #################################
 # Find the graph node for a name

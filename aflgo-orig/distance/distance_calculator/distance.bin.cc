@@ -39,7 +39,14 @@ static inline std::string node_name(const std::string &name) {
     if (is_cg) {
         return "{" + name + "}";
     } else {
-        return "{" + name + ":";
+        /* FIX(colon): BBnames.txt stores names with a trailing ':'
+           ("file.c:123:"), so appending another ':' produced "{file.c:123::"
+           which never matched the "{file.c:123:}" label of the dot file and
+           left every *.distances.txt empty. */
+        std::string base = (!name.empty() && name.back() == ':')
+                               ? name.substr(0, name.size() - 1)
+                               : name;
+        return "{" + base + ":";
     }
 }
 

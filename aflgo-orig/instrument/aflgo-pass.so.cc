@@ -207,6 +207,12 @@ bool AFLCoverage::runOnModule(Module &M) {
 
         std::size_t pos = line.find(",");
         std::string bb_name = line.substr(0, pos);
+        /* FIX(colon): Pass 1 writes basic-block names with a trailing ':'
+           ("apetag.c:341:"), while the instrumentation below builds them
+           without it ("apetag.c:341"). The exact compare in the BB loop
+           therefore never fired, 'distance' stayed -1 and no distance was
+           ever attached to any block. Normalize the key here. */
+        if (!bb_name.empty() && bb_name.back() == ':') bb_name.pop_back();
         int bb_dis = (int) (100.0 * atof(line.substr(pos + 1, line.length()).c_str()));
 
         bb_to_dis.emplace(bb_name, bb_dis);
@@ -273,6 +279,7 @@ bool AFLCoverage::runOnModule(Module &M) {
   /* Instrument all the things! */
 
   int inst_blocks = 0;
+  int inst_dist_blocks = 0;  /* blocks that received a distance */
 
   if (is_aflgo_preprocessing) {
 
@@ -538,6 +545,8 @@ bool AFLCoverage::runOnModule(Module &M) {
 
         }
 
+        if (distance >= 0) inst_dist_blocks++;
+
         inst_blocks++;
 
       }
@@ -545,6 +554,23 @@ bool AFLCoverage::runOnModule(Module &M) {
   }
 
   /* Say something nice. */
+
+  if (!is_aflgo_preprocessing && is_aflgo) {
+
+    /* A single translation unit may legitimately contain no block listed in
+       the distance file (only functions on a path to the target get
+       distances), so "no match here" is not an error. Only an empty/unusable
+       distance file is fatal; the whole-build sanity check lives in the
+       per-target build script (benchmark targets recipe). */
+    if (bb_to_dis.empty())
+      FATAL("AFLGo: distance file '%s' produced no usable entries; distance "
+            "instrumentation would be a silent no-op.", DistanceFile.c_str());
+
+    if (!be_quiet)
+      SAYF("aflgo-llvm-pass: distance attached to %u of %u instrumented blocks.\n",
+           inst_dist_blocks, inst_blocks);
+
+  }
 
   if (!is_aflgo_preprocessing && !be_quiet) {
 
