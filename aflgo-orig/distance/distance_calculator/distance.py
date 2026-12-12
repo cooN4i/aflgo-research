@@ -57,10 +57,15 @@ def find_nodes (name):
 # Calculate Distance
 ##################################
 def distance (name):
-  if not is_cg and name in bb_distance.keys():
+  # FIX(colon): names coming from BBnames.txt carry a trailing ':', while keys
+  # in bb_distance come from the targets file and do not. The short-circuit
+  # therefore never fired and target blocks received a non-zero distance from
+  # the general formula instead of 0.
+  key = name[:-1] if name.endswith(':') else name
+  if not is_cg and key in bb_distance.keys():
     out.write(name)
     out.write(",")
-    out.write(str(10 * bb_distance[name]))
+    out.write(str(10 * bb_distance[key]))
     out.write("\n")
     return
   distance = -1

@@ -92,8 +92,13 @@ void distance(
     std::ofstream &out,
     unordered_map<std::string, double> &bb_distance
 ) {
-    if (not is_cg and bb_distance.find(name) != bb_distance.end()) {
-        out << name << "," << bo::lexical_cast<std::string>(10 * bb_distance[name]) << "\n";
+    // FIX(colon): names from BBnames.txt end with ':' while target keys do not,
+    // so this short-circuit never fired and target blocks did not get distance 0.
+    std::string key = (!name.empty() && name.back() == ':')
+                          ? name.substr(0, name.size() - 1)
+                          : name;
+    if (not is_cg and bb_distance.find(key) != bb_distance.end()) {
+        out << name << "," << bo::lexical_cast<std::string>(10 * bb_distance[key]) << "\n";
         return;
     }
 

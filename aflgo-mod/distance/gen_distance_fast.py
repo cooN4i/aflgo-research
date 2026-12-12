@@ -4,9 +4,15 @@ Construct CG and calculate distances, similarly to gen_distance_orig.sh.
 The distance is parallelized and uses the compiled distance calculation
 version by default, so that it's much faster.
 
-MODIFIED: Complexity-based edge weighting.
-- Reads block complexity from BBnames.txt (format: bb_name,complexity).
-- For CFG dot files, increases weight of edges leading to complex blocks.
+MODIFIED: branch-aware, scale-preserving complexity weighting.
+- Reads block complexity from BBcomplexities.txt (format: bb_name,complexity).
+- Weights the OUTGOING edge(s) of a comparison block that lead toward a
+  target, instead of penalising every edge entering the block.
+- Complexity -> weight uses a graded log mapping with a low cap, and edge
+  weights are centred on 1.0 so the distance scale matches the unweighted
+  baseline and only the ordering changes.
+- Dominator / ideal-path discounts are applied to every edge; pseudo-targets
+  are derived from the call graph for functions without an explicit BB target.
 - Uses Python distance calculator for CFG to respect edge weights.
 """
 import argparse
@@ -178,6 +184,51 @@ def load_block_complexities(bbnames_path):
     return complexities
 
 
+def load_cg_distance(path):
+    """Parse callgraph.distance.txt into {function_name: distance}."""
+    d = {}
+    with path.open("r", encoding="utf-8", errors="ignore") as f:
+        for line in f:
+            s = line.strip().split(",")
+            if len(s) >= 2:
+                try:
+                    d[s[0]] = float(s[1])
+                except ValueError:
+                    pass
+    return d
+
+
+def load_bbcalls(path):
+    """Parse BBcalls.txt into {bb_name: called_function_name}."""
+    d = {}
+    with path.open("r", encoding="utf-8", errors="ignore") as f:
+        for line in f:
+            s = line.strip().split(",")
+            if len(s) >= 2:
+                d[s[0].strip()] = s[1].strip()
+    return d
+
+
+def resolve_local_targets(dot_path, bbcalls_map, cg_dist):
+    """Pseudo-targets for a function without an explicit BB target: the blocks
+    that call the function with the smallest call-graph distance to the real
+    target. This lets dominator / ideal-path discounts work in every function,
+    not only in the one containing the target line."""
+    if not bbcalls_map or not cg_dist:
+        return set()
+    content = dot_path.read_text(encoding="utf-8", errors="ignore")
+    node_to_bb = parse_node_mapping(content)
+    cands = []
+    for nid, bb in node_to_bb.items():
+        called = bbcalls_map.get(bb.rstrip(':')) or bbcalls_map.get(bb)
+        if called in cg_dist:
+            cands.append((cg_dist[called], nid))
+    if not cands:
+        return set()
+    min_d = min(d for d, _ in cands)
+    return {nid for d, nid in cands if d == min_d}
+
+
 def parse_node_mapping(dot_content):
     """Maps graph node identifiers (e.g. Node0x...) to basic block names (e.g. file.c:123:)."""
     node_to_bb = {}
@@ -189,23 +240,35 @@ def parse_node_mapping(dot_content):
     return node_to_bb
 
 
-def compute_dominator_factor(dot_path, target_nodes):
-    try:
-        G = nx.DiGraph(nx.drawing.nx_pydot.read_dot(dot_path))
-    except Exception:
-        return {}
+def parse_cfg_content(content):
+    """Return (node_to_bb, edges, DiGraph) parsed from a CFG dot file body."""
+    node_to_bb = parse_node_mapping(content)
+    edge_pattern = re.compile(
+        r'^\s*"?([a-zA-Z0-9_]+)"?(?::[a-zA-Z0-9_]+)?\s*->\s*"?([a-zA-Z0-9_]+)"?(?::[a-zA-Z0-9_]+)?\s*(?:\[(.*?)\])?\s*;?\s*$'
+    )
+    G = nx.DiGraph()
+    edges = []
+    for line in content.split('\n'):
+        m = edge_pattern.match(line)
+        if m:
+            src, dst = m.group(1), m.group(2)
+            G.add_node(src)
+            G.add_node(dst)
+            G.add_edge(src, dst)
+            edges.append((src, dst))
+    return node_to_bb, edges, G
 
-    entry = None
+
+def find_entry(G):
     for node in G.nodes():
         if G.in_degree(node) == 0:
-            entry = node
-            break
-    if entry is None:
-        entry = next(iter(G.nodes())) if G.nodes() else None
+            return node
+    return next(iter(G.nodes())) if G.nodes() else None
+
+
+def compute_dominator_factors(G, entry, target_nodes):
     if entry is None:
         return {}
-
-    # 1. вычисляем строгие доминаторы (скидка 80% к стоимости)
     try:
         idoms = immediate_dominators(G, entry)
     except Exception:
@@ -213,78 +276,110 @@ def compute_dominator_factor(dot_path, target_nodes):
 
     dominator_set = set()
     if idoms:
-        for target in target_nodes:
-            if target not in G:
+        for t in target_nodes:
+            if t not in G:
                 continue
-            current = target
-            while current in idoms and current != entry:
-                dominator_set.add(current)
-                current = idoms[current]
-            if current == entry:
+            cur = t
+            while cur in idoms and cur != entry:
+                dominator_set.add(cur)
+                cur = idoms[cur]
+            if cur == entry:
                 dominator_set.add(entry)
 
-    # 2. вычисляем идеальный маршрут (скидка 50%)
     shortest_path_set = set()
-    for target in target_nodes:
-        if target in G:
+    for t in target_nodes:
+        if t in G:
             try:
-                # ищем кратчайший путь (по количеству блоков) от входа к цели
-                path = nx.dijkstra_path(G, source=entry, target=target)
-                shortest_path_set.update(path)
+                # ideal route = plain block-count Dijkstra (weights applied later)
+                shortest_path_set.update(nx.dijkstra_path(G, entry, t))
             except nx.NetworkXNoPath:
                 continue
 
-    # 3. раздаем коэффициенты
     factors = {}
     for node in G.nodes():
         if node in dominator_set:
-            factors[node] = 0.2  # обязательный чекпоинт (доминатор)
+            factors[node] = 0.2   # mandatory checkpoint (dominator)
         elif node in shortest_path_set:
-            factors[node] = 0.5  # мягкий чекпоинт (подсказка)
+            factors[node] = 0.5   # soft checkpoint (hint)
         else:
-            factors[node] = 1.0  # обычная дорога
-
+            factors[node] = 1.0
     return factors
 
 
-def apply_complexity_weights(dot_path, complexities, target_nodes, penalty_factor=5.0):
+def reaching_set(G, target_nodes):
+    """Nodes from which at least one target node is reachable."""
+    if not target_nodes:
+        return set(G.nodes())
+    rev = G.reverse()
+    seen = set()
+    stack = [t for t in target_nodes if t in G]
+    while stack:
+        n = stack.pop()
+        if n in seen:
+            continue
+        seen.add(n)
+        stack.extend(rev.neighbors(n))
+    return seen
+
+
+def complexity_weight(comp):
+    """Graded, bounded mapping from accumulated comparison weight to an edge
+    multiplier. Logarithmic so a single `x == 0` is no longer indistinguishable
+    from a 160-way comparison, and capped low so the gradient does not saturate."""
+    return min(1.0 + 0.15 * math.log2(1.0 + comp), 2.5)
+
+
+def apply_complexity_weights(dot_path, complexities, target_nodes):
     if not dot_path.exists() or not complexities:
         return None
 
-    dom_factors = compute_dominator_factor(dot_path, target_nodes)
+    content = dot_path.read_text(encoding="utf-8", errors="ignore")
+    node_to_bb, _edges, G = parse_cfg_content(content)
+    entry = find_entry(G)
+    factors = compute_dominator_factors(G, entry, target_nodes)
+    reach = reaching_set(G, target_nodes) if target_nodes else None
 
-    with dot_path.open("r", encoding="utf-8", errors="ignore") as f:
-        content = f.read()
-
-    node_to_bb = parse_node_mapping(content)
+    # Centre edge weights on 1.0 so that only the *ordering* of distances
+    # changes relative to the unweighted baseline (AFLGo normalises by
+    # min/max, so a global scale shift is invisible to it). The mean is taken
+    # over ALL edges with the same gating used below, so the average weight of
+    # an edge really is 1.0 and the spread is not compressed.
     edge_pattern = re.compile(
         r'^(\s*"?([a-zA-Z0-9_]+)"?(?::[a-zA-Z0-9_]+)?\s*->\s*"?([a-zA-Z0-9_]+)"?(?::[a-zA-Z0-9_]+)?\s*)(?:\[(.*?)\])?\s*;?\s*$'
     )
-
     lines = content.split('\n')
-    new_lines = []
-    for line in lines:
+    parsed = []
+    for idx, line in enumerate(lines):
         m = edge_pattern.match(line)
         if m:
-            prefix = m.group(1).rstrip()
-            dst_id = m.group(3)
-            attrs = m.group(4) or ""
+            parsed.append([idx, m.group(1).rstrip(), m.group(2), m.group(3), m.group(4) or ""])
 
-            bb_name = node_to_bb.get(dst_id, "")
-            comp = complexities.get(bb_name, complexities.get(bb_name.rstrip(':'), 0))
+    bases = []
+    for _, _, src_id, dst_id, _ in parsed:
+        bb = node_to_bb.get(src_id, "").rstrip(':')
+        comp = complexities.get(bb, 0)
+        # Penalise only the branch that leads toward a target (the check
+        # actually guards that branch); other successors keep unit weight.
+        toward = (reach is None) or (dst_id in reach)
+        bases.append(complexity_weight(comp) if (comp > 0 and toward) else 1.0)
 
-            if comp > 0:
-                base_weight = min(1.0 + 0.2 * math.sqrt(comp), 5.0)
-                factor = dom_factors.get(dst_id, 1.0)
-                weight = round(base_weight * factor, 3)
+    mean_base = (sum(bases) / len(bases)) if bases else 1.0
 
-                if 'weight=' in attrs:
-                    attrs = re.sub(r'weight=\d+(\.\d+)?', f'weight={weight}', attrs)
-                else:
-                    attrs = f'{attrs}, weight={weight}' if attrs else f'weight={weight}'
-                line = f'{prefix} [{attrs}];'
-        new_lines.append(line)
-    return '\n'.join(new_lines)
+    for (idx, prefix, _src_id, dst_id, attrs), base in zip(parsed, bases):
+        penalized = base > 1.0
+        # A dominator / ideal-path discount must not cancel the complexity
+        # penalty on the very edge that carries it, otherwise the two effects
+        # annihilate each other and the distance spread collapses.
+        factor = 1.0 if penalized else factors.get(dst_id, 1.0)
+        weight = round((base / mean_base) * factor, 3)
+
+        if abs(weight - 1.0) >= 1e-6:
+            if 'weight=' in attrs:
+                attrs = re.sub(r'weight=\d+(\.\d+)?', f'weight={weight}', attrs)
+            else:
+                attrs = f'{attrs}, weight={weight}' if attrs else f'weight={weight}'
+            lines[idx] = f'{prefix} [{attrs}];'
+    return '\n'.join(lines)
 
 
 def calculating_distances(args):
@@ -333,6 +428,9 @@ def calculating_distances(args):
             abort(args)
         next_step(args)
 
+    cg_dist = load_cg_distance(callgraph_distance) if callgraph_distance.exists() else {}
+    bbcalls_map = load_bbcalls(bbcalls) if bbcalls.exists() else {}
+
     with callgraph.open("r", encoding="utf-8", errors="ignore") as f:
         callgraph_dot = f.read()
 
@@ -350,7 +448,7 @@ def calculating_distances(args):
                 # Matches if target line (e.g. file.c:123) is in or matches basic block name
                 t_clean = tline.rstrip(':')
                 bb_clean = bb_name.rstrip(':')
-                if t_clean == bb_clean or bb_clean.startswith(t_clean + ':') or t_clean in bb_clean:
+                if t_clean == bb_clean or bb_clean.startswith(t_clean + ':'):
                     resolved.add(node_id)
                     break
         return resolved
@@ -361,6 +459,8 @@ def calculating_distances(args):
 
         if complexities:
             relevant_targets = resolve_target_nodes(cfg, target_nodes)
+            if not relevant_targets:
+                relevant_targets = resolve_local_targets(cfg, bbcalls_map, cg_dist)
             new_dot = apply_complexity_weights(
                 cfg, complexities, relevant_targets)
             if new_dot is not None:

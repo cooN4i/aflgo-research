@@ -43,8 +43,12 @@ sed -i 's/^CFLAGS=/CFLAGS+=/g' Makefile
 sed -i 's/\$(CC) -o mp3gain/\$(CC) \$(CFLAGS) -o mp3gain/g' Makefile
 
 # Target lines for CVE-2018-10777 in apetag.c
+# NOTE: 245 is the declared target line from target.yaml (the line the gdb
+# reachability check uses), 266 is the memcpy overflow site and 277 a nearby
+# anchor. 341 never formed a basic block in this TU, so the distance
+# calculator silently ignored it and one third of the target set was lost.
 cat << 'EOF' > "$WORK_DIR/BBtargets.txt"
-apetag.c:341
+apetag.c:245
 apetag.c:266
 apetag.c:277
 EOF
