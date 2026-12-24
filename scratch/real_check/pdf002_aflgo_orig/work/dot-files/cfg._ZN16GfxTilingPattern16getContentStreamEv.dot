@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16GfxTilingPattern16getContentStreamEv' function" {
-	label="CFG for '_ZN16GfxTilingPattern16getContentStreamEv' function";
-
-	Node0x17da12d0 [shape=record,label="{GfxState.h:814:}"];
-}

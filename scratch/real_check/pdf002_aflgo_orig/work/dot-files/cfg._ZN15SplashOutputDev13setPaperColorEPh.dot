@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev13setPaperColorEPh' function" {
-	label="CFG for '_ZN15SplashOutputDev13setPaperColorEPh' function";
-
-	Node0x174f0ce0 [shape=record,label="{SplashOutputDev.cc:4149:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8TextWordD2Ev' function" {
-	label="CFG for '_ZN8TextWordD2Ev' function";
-
-	Node0x10fc0710 [shape=record,label="{TextOutputDev.cc:434:}"];
-}

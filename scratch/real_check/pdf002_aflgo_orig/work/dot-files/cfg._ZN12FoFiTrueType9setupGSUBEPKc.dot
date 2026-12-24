@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12FoFiTrueType9setupGSUBEPKc' function" {
-	label="CFG for '_ZN12FoFiTrueType9setupGSUBEPKc' function";
-
-	Node0x3b69d810 [shape=record,label="{FoFiTrueType.cc:1719:}"];
-}

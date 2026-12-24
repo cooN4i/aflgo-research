@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10FileStream13makeSubStreamExbxO6Object' function" {
-	label="CFG for '_ZN10FileStream13makeSubStreamExbxO6Object' function";
-
-	Node0x26d25260 [shape=record,label="{Stream.cc:928:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'luaU_dump' function" {
-	label="CFG for 'luaU_dump' function";
-
-	Node0x376c4d20 [shape=record,label="{ldump.c:215:}"];
-}

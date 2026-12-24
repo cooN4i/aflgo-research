@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4Page9getArtBoxEv' function" {
-	label="CFG for '_ZNK4Page9getArtBoxEv' function";
-
-	Node0x17fa48d0 [shape=record,label="{Page.h:165:}"];
-}

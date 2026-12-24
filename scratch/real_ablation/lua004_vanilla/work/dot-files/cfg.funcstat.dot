@@ -1,5 +1,0 @@
-digraph "CFG for 'funcstat' function" {
-	label="CFG for 'funcstat' function";
-
-	Node0x252b5090 [shape=record,label="{lparser.c:1784:}"];
-}

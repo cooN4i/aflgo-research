@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN23SplashBitmapCMYKEncoder6getPosEv' function" {
-	label="CFG for '_ZN23SplashBitmapCMYKEncoder6getPosEv' function";
-
-	Node0x2713eeb0 [shape=record,label="{Stream.cc:5231:}"];
-}

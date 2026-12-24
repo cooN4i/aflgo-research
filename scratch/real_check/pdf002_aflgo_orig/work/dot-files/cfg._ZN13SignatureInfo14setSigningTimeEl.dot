@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13SignatureInfo14setSigningTimeEl' function" {
-	label="CFG for '_ZN13SignatureInfo14setSigningTimeEl' function";
-
-	Node0x281f8ac0 [shape=record,label="{SignatureInfo.cc:158:}"];
-}

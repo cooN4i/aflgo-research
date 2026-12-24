@@ -1,3 +1,0 @@
-lbaselib.c:400:,90.0
-lbaselib.c:403:,60.0
-lbaselib.c:404:,50.0

@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK6Object10dictGetValEi' function" {
-	label="CFG for '_ZNK6Object10dictGetValEi' function";
-
-	Node0x2fb91ca0 [shape=record,label="{Object.h:639:}"];
-	Node0x2fb91ca0 -> Node0x2fb93790;
-	Node0x2fb91ca0 -> Node0x2fb93000;
-	Node0x2fb93000 [shape=record,label="{Object.h:639:}"];
-	Node0x2fb93790 [shape=record,label="{Object.h:640:}"];
-}

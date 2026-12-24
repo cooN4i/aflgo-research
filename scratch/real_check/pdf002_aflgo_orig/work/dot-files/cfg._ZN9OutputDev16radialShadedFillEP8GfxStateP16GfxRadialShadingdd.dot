@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev16radialShadedFillEP8GfxStateP16GfxRadialShadingdd' function" {
-	label="CFG for '_ZN9OutputDev16radialShadedFillEP8GfxStateP16GfxRadialShadingdd' function";
-
-	Node0x12f2f890 [shape=record,label="{OutputDev.h:240:}"];
-}

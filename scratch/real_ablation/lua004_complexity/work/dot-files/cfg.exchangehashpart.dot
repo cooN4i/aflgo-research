@@ -1,5 +1,0 @@
-digraph "CFG for 'exchangehashpart' function" {
-	label="CFG for 'exchangehashpart' function";
-
-	Node0x3ab3e520 [shape=record,label="{ltable.c:529:}"];
-}

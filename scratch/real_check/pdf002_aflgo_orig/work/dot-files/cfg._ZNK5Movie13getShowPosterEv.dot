@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK5Movie13getShowPosterEv' function" {
-	label="CFG for '_ZNK5Movie13getShowPosterEv' function";
-
-	Node0x179dd460 [shape=record,label="{Movie.h:97:}"];
-}

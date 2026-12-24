@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL26libopenjpeg_error_callbackPKcPv' function" {
-	label="CFG for '_ZL26libopenjpeg_error_callbackPKcPv' function";
-
-	Node0x29cd3c70 [shape=record,label="{JPEG2000Stream.cc:187:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7EmbFile8mimeTypeEv' function" {
-	label="CFG for '_ZNK7EmbFile8mimeTypeEv' function";
-
-	Node0x232bc720 [shape=record,label="{FileSpec.h:35:}"];
-}

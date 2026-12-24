@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK11PSOutputDev14getEnableFlateEv' function" {
-	label="CFG for '_ZNK11PSOutputDev14getEnableFlateEv' function";
-
-	Node0x2fc19060 [shape=record,label="{PSOutputDev.h:328:}"];
-}

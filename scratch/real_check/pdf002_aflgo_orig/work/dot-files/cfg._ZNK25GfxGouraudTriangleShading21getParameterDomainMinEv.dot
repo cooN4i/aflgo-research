@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK25GfxGouraudTriangleShading21getParameterDomainMinEv' function" {
-	label="CFG for '_ZNK25GfxGouraudTriangleShading21getParameterDomainMinEv' function";
-
-	Node0x3d158290 [shape=record,label="{GfxState.h:1070:}"];
-	Node0x3d158290 -> Node0x404c8560;
-	Node0x3d158290 -> Node0x404c8510;
-	Node0x404c8510 [shape=record,label="{GfxState.h:1070:}"];
-	Node0x404c8560 [shape=record,label="{GfxState.h:1071:}"];
-}

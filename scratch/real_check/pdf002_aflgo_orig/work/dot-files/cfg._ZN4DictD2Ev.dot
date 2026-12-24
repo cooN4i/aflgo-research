@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4DictD2Ev' function" {
-	label="CFG for '_ZN4DictD2Ev' function";
-
-	Node0x3f8abe70 [shape=record,label="{Dict.h:47:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13TextOutputDev17setMergeCombiningEb' function" {
-	label="CFG for '_ZN13TextOutputDev17setMergeCombiningEb' function";
-
-	Node0x12882360 [shape=record,label="{TextOutputDev.cc:5822:}"];
-}

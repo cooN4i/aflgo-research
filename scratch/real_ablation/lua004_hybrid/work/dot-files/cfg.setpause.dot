@@ -1,5 +1,0 @@
-digraph "CFG for 'setpause' function" {
-	label="CFG for 'setpause' function";
-
-	Node0xedf0080 [shape=record,label="{lgc.c:1459:}"];
-}

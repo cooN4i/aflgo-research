@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8LinkDest10getPageNumEv' function" {
-	label="CFG for '_ZNK8LinkDest10getPageNumEv' function";
-
-	Node0x3daba390 [shape=record,label="{Link.h:131:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL8nop_funcRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPv' function" {
-	label="CFG for '_ZL8nop_funcRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPv' function";
-
-	Node0xfcafda0 [shape=record,label="{pdf_fuzzer.cc:26:}"];
-}

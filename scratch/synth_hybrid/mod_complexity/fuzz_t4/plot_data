@@ -1,6 +1,0 @@
-# unix_time, cycles_done, cur_path, paths_total, pending_total, pending_favs, map_size, unique_crashes, unique_hangs, max_depth, execs_per_sec
-1798133630, 0, 0, 2, 2, 2, 0.02%, 0, 0, 1, 13.77
-1798133635, 0, 0, 8, 8, 2, 0.04%, 0, 0, 2, 31.34
-1798133645, 0, 0, 9, 9, 2, 0.04%, 0, 0, 2, 38.63
-1798133656, 0, 1, 9, 8, 8, 0.04%, 0, 0, 2, 36.41
-1798133661, 0, 5, 9, 4, 4, 0.04%, 0, 0, 2, 36.61

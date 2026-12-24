@@ -1,5 +1,0 @@
-digraph "CFG for 'prepstate' function" {
-	label="CFG for 'prepstate' function";
-
-	Node0x1f53ed60 [shape=record,label="{lstrlib.c:759:}"];
-}

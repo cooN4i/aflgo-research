@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11ProfileDataC2Ev' function" {
-	label="CFG for '_ZN11ProfileDataC2Ev' function";
-
-	Node0x40ac45c0 [shape=record,label="{ProfileData.h:29:}"];
-}

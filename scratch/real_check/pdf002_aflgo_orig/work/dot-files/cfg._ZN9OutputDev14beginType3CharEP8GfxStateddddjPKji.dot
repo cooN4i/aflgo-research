@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev14beginType3CharEP8GfxStateddddjPKji' function" {
-	label="CFG for '_ZN9OutputDev14beginType3CharEP8GfxStateddddjPKji' function";
-
-	Node0x2f703b60 [shape=record,label="{OutputDev.cc:103:}"];
-}

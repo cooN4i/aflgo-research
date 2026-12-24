@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9EOFStream5resetEv' function" {
-	label="CFG for '_ZN9EOFStream5resetEv' function";
-
-	Node0x27095e00 [shape=record,label="{Stream.h:1218:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8GfxState13getPageHeightEv' function" {
-	label="CFG for '_ZNK8GfxState13getPageHeightEv' function";
-
-	Node0x122be990 [shape=record,label="{GfxState.h:1470:}"];
-}

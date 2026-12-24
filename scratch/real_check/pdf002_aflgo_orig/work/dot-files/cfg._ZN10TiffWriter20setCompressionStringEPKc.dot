@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10TiffWriter20setCompressionStringEPKc' function" {
-	label="CFG for '_ZN10TiffWriter20setCompressionStringEPKc' function";
-
-	Node0x221db7c0 [shape=record,label="{TiffWriter.cc:59:}"];
-}

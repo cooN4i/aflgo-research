@@ -1,5 +1,0 @@
-digraph "CFG for 'newgotoentry' function" {
-	label="CFG for 'newgotoentry' function";
-
-	Node0x17d20700 [shape=record,label="{lparser.c:575:}"];
-}

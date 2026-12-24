@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler13image_privateC2EiiNS_5image11format_enumE' function" {
-	label="CFG for '_ZN7poppler13image_privateC2EiiNS_5image11format_enumE' function";
-
-	Node0x408aa730 [shape=record,label="{poppler-image.cpp:108:}"];
-}

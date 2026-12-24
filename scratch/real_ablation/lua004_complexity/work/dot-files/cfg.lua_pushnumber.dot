@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_pushnumber' function" {
-	label="CFG for 'lua_pushnumber' function";
-
-	Node0x2298070 [shape=record,label="{lapi.c:509:}"];
-}

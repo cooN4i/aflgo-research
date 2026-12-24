@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK23GfxDeviceGrayColorSpace7getGrayEPK8GfxColorPi' function" {
-	label="CFG for '_ZNK23GfxDeviceGrayColorSpace7getGrayEPK8GfxColorPi' function";
-
-	Node0x3a3131b0 [shape=record,label="{GfxState.cc:536:}"];
-}

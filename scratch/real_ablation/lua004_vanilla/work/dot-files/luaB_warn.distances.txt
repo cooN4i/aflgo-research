@@ -1,5 +1,0 @@
-lbaselib.c:46:,110
-lbaselib.c:51:,102
-lbaselib.c:50:,110
-lbaselib.c:52:,100
-lbaselib.c:53:,100

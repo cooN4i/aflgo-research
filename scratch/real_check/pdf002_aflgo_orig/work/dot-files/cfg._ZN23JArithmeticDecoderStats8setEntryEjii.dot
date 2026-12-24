@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN23JArithmeticDecoderStats8setEntryEjii' function" {
-	label="CFG for '_ZN23JArithmeticDecoderStats8setEntryEjii' function";
-
-	Node0x7f21340 [shape=record,label="{JArithmeticDecoder.cc:69:}"];
-}

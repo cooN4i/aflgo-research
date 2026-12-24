@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14AnnotRichMedia5AssetD2Ev' function" {
-	label="CFG for '_ZN14AnnotRichMedia5AssetD2Ev' function";
-
-	Node0x16b8d3d0 [shape=record,label="{Annot.cc:6744:}"];
-}

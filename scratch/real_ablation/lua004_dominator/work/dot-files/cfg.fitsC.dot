@@ -1,5 +1,0 @@
-digraph "CFG for 'fitsC' function" {
-	label="CFG for 'fitsC' function";
-
-	Node0xdc1bd30 [shape=record,label="{lcode.c:660:}"];
-}

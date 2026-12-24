@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler23text_box_font_info_dataD2Ev' function" {
-	label="CFG for '_ZN7poppler23text_box_font_info_dataD2Ev' function";
-
-	Node0x17e75af0 [shape=record,label="{poppler-page.cpp:304:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState12setFillColorEPK8GfxColor' function" {
-	label="CFG for '_ZN8GfxState12setFillColorEPK8GfxColor' function";
-
-	Node0x12e53650 [shape=record,label="{GfxState.h:1568:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'luaB_corunning' function" {
-	label="CFG for 'luaB_corunning' function";
-
-	Node0x18514cf0 [shape=record,label="{lcorolib.c:164:}"];
-}

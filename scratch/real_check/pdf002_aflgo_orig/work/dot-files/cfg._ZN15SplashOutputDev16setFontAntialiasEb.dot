@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev16setFontAntialiasEb' function" {
-	label="CFG for '_ZN15SplashOutputDev16setFontAntialiasEb' function";
-
-	Node0x27625100 [shape=record,label="{SplashOutputDev.h:346:}"];
-}

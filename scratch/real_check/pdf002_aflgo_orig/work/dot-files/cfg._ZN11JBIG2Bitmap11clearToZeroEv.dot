@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11JBIG2Bitmap11clearToZeroEv' function" {
-	label="CFG for '_ZN11JBIG2Bitmap11clearToZeroEv' function";
-
-	Node0x26f4a820 [shape=record,label="{JBIG2Stream.cc:709:}"];
-}

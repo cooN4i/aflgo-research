@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState11setFlatnessEi' function" {
-	label="CFG for '_ZN8GfxState11setFlatnessEi' function";
-
-	Node0x40592510 [shape=record,label="{GfxState.h:1581:}"];
-}

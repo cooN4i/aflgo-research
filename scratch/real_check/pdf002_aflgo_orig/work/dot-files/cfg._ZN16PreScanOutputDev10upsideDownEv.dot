@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16PreScanOutputDev10upsideDownEv' function" {
-	label="CFG for '_ZN16PreScanOutputDev10upsideDownEv' function";
-
-	Node0x210e8190 [shape=record,label="{PreScanOutputDev.h:52:}"];
-}

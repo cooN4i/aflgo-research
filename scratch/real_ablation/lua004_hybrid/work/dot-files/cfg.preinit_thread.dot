@@ -1,5 +1,0 @@
-digraph "CFG for 'preinit_thread' function" {
-	label="CFG for 'preinit_thread' function";
-
-	Node0x1a0826b0 [shape=record,label="{lstate.c:250:}"];
-}

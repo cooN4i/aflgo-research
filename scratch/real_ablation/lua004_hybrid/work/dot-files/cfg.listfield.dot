@@ -1,5 +1,0 @@
-digraph "CFG for 'listfield' function" {
-	label="CFG for 'listfield' function";
-
-	Node0x36ee33d0 [shape=record,label="{lparser.c:897:}"];
-}

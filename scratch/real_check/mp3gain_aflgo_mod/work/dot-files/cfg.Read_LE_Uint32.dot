@@ -1,5 +1,0 @@
-digraph "CFG for 'Read_LE_Uint32' function" {
-	label="CFG for 'Read_LE_Uint32' function";
-
-	Node0x30bab380 [shape=record,label="{apetag.c:120:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev22beginTransparencyGroupEP8GfxStatePKdP13GfxColorSpacebbb' function" {
-	label="CFG for '_ZN9OutputDev22beginTransparencyGroupEP8GfxStatePKdP13GfxColorSpacebbb' function";
-
-	Node0x2fe51200 [shape=record,label="{OutputDev.h:335:}"];
-}

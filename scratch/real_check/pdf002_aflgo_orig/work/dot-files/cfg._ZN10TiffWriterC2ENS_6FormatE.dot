@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10TiffWriterC2ENS_6FormatE' function" {
-	label="CFG for '_ZN10TiffWriterC2ENS_6FormatE' function";
-
-	Node0x221d7e30 [shape=record,label="{TiffWriter.cc:46:}"];
-}

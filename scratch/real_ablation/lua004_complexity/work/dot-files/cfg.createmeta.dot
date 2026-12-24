@@ -1,5 +1,0 @@
-digraph "CFG for 'createmeta' function" {
-	label="CFG for 'createmeta' function";
-
-	Node0x38d6ba60 [shape=record,label="{liolib.c:785:}"];
-}

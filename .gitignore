@@ -29,3 +29,14 @@ results.md
 __pycache__/
 benchmark/storage/
 test_benchmark/
+
+# локальные артефакты и временные проверки
+Dockerfile.modtest
+campaign-*.zip
+campaign-review-*/
+scratch/real_ablation/
+scratch/real_check/
+scratch/run_hybrid_eval.py
+scratch/synth_hybrid/
+карты_расстояний/
+старые_карты_расстояний.zip

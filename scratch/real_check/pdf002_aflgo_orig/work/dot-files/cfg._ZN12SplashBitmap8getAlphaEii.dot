@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12SplashBitmap8getAlphaEii' function" {
-	label="CFG for '_ZN12SplashBitmap8getAlphaEii' function";
-
-	Node0xe751690 [shape=record,label="{SplashBitmap.cc:327:}"];
-}

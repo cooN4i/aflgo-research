@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15JBIG2MMRDecoder6skipToEj' function" {
-	label="CFG for '_ZN15JBIG2MMRDecoder6skipToEj' function";
-
-	Node0x26f32eb0 [shape=record,label="{JBIG2Stream.cc:533:}"];
-}

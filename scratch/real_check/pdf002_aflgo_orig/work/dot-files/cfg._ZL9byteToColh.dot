@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL9byteToColh' function" {
-	label="CFG for '_ZL9byteToColh' function";
-
-	Node0xe923f70 [shape=record,label="{GfxState.h:139:}"];
-}

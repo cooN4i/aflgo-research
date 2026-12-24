@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN17AttributeDefaultsD2Ev' function" {
-	label="CFG for '_ZN17AttributeDefaultsD2Ev' function";
-
-	Node0x2405fbf0 [shape=record,label="{StructElement.cc:193:}"];
-}

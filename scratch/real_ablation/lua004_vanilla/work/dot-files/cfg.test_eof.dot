@@ -1,5 +1,0 @@
-digraph "CFG for 'test_eof' function" {
-	label="CFG for 'test_eof' function";
-
-	Node0x14ef9820 [shape=record,label="{liolib.c:512:}"];
-}

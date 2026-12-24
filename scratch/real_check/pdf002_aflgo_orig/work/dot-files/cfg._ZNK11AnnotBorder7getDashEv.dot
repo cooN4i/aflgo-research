@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK11AnnotBorder7getDashEv' function" {
-	label="CFG for '_ZNK11AnnotBorder7getDashEv' function";
-
-	Node0x17ad7a10 [shape=record,label="{Annot.h:274:}"];
-}

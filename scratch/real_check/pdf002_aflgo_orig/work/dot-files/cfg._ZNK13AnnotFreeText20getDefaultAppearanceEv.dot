@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13AnnotFreeText20getDefaultAppearanceEv' function" {
-	label="CFG for '_ZNK13AnnotFreeText20getDefaultAppearanceEv' function";
-
-	Node0x164a0170 [shape=record,label="{Annot.cc:2861:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'str_checkname' function" {
-	label="CFG for 'str_checkname' function";
-
-	Node0x252e05a0 [shape=record,label="{lparser.c:145:}"];
-}

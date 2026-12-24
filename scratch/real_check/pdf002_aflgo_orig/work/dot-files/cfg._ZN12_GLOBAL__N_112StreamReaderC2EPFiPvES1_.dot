@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12_GLOBAL__N_112StreamReaderC2EPFiPvES1_' function" {
-	label="CFG for '_ZN12_GLOBAL__N_112StreamReaderC2EPFiPvES1_' function";
-
-	Node0x10cefdd0 [shape=record,label="{FoFiIdentifier.cc:318:}"];
-}

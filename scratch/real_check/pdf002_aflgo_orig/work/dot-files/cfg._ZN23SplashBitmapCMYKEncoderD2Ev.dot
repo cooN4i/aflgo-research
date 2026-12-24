@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN23SplashBitmapCMYKEncoderD2Ev' function" {
-	label="CFG for '_ZN23SplashBitmapCMYKEncoderD2Ev' function";
-
-	Node0x2688c380 [shape=record,label="{Stream.cc:5190:}"];
-}

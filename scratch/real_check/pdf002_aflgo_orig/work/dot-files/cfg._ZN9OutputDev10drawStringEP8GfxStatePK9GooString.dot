@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev10drawStringEP8GfxStatePK9GooString' function" {
-	label="CFG for '_ZN9OutputDev10drawStringEP8GfxStatePK9GooString' function";
-
-	Node0x1791bd30 [shape=record,label="{OutputDev.h:282:}"];
-}

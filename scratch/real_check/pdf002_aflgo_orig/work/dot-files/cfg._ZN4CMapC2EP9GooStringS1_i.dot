@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4CMapC2EP9GooStringS1_i' function" {
-	label="CFG for '_ZN4CMapC2EP9GooStringS1_i' function";
-
-	Node0x23422ee0 [shape=record,label="{CMap.cc:214:}"];
-}

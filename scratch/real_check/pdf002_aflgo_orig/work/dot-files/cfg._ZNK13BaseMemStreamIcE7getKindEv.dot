@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13BaseMemStreamIcE7getKindEv' function" {
-	label="CFG for '_ZNK13BaseMemStreamIcE7getKindEv' function";
-
-	Node0x17b98010 [shape=record,label="{Stream.h:654:}"];
-}

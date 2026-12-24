@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK6Object6isNoneEv' function" {
-	label="CFG for '_ZNK6Object6isNoneEv' function";
-
-	Node0x179df4d0 [shape=record,label="{Object.h:356:}"];
-	Node0x179df4d0 -> Node0x179e0260;
-	Node0x179df4d0 -> Node0x179e02b0;
-	Node0x179e0260 [shape=record,label="{Object.h:356:}"];
-	Node0x179e02b0 [shape=record,label="{Object.h:357:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK5Links7getLinkEi' function" {
-	label="CFG for '_ZNK5Links7getLinkEi' function";
-
-	Node0x108d2ed0 [shape=record,label="{Link.h:564:}"];
-}

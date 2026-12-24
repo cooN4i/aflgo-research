@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev20updateFillColorSpaceEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev20updateFillColorSpaceEP8GfxState' function";
-
-	Node0x12ef3f00 [shape=record,label="{OutputDev.h:201:}"];
-}

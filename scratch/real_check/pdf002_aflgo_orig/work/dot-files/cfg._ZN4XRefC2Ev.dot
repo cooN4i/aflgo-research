@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4XRefC2Ev' function" {
-	label="CFG for '_ZN4XRefC2Ev' function";
-
-	Node0x125c0b30 [shape=record,label="{XRef.cc:234:}"];
-}

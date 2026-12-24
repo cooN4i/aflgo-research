@@ -1,5 +1,0 @@
-digraph "CFG for 'setfield' function" {
-	label="CFG for 'setfield' function";
-
-	Node0x1294c230 [shape=record,label="{loslib.c:214:}"];
-}

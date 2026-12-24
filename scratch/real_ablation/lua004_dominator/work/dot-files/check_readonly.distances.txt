@@ -1,8 +1,0 @@
-lparser.c:278:,81.9
-lparser.c:282:,81.4
-lparser.c:286:,82.4
-lparser.c:288:,81.4
-lparser.c:292:,82.4
-lparser.c:294:,81.4
-lparser.c:300:,81.2
-lparser.c:301:,80.0

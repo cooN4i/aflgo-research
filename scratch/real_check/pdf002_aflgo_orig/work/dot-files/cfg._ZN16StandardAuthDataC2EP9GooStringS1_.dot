@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16StandardAuthDataC2EP9GooStringS1_' function" {
-	label="CFG for '_ZN16StandardAuthDataC2EP9GooStringS1_' function";
-
-	Node0x12236660 [shape=record,label="{SecurityHandler.cc:98:}"];
-}

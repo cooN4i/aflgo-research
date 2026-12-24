@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7poppler8document9page_modeEv' function" {
-	label="CFG for '_ZNK7poppler8document9page_modeEv' function";
-
-	Node0x3ef637e0 [shape=record,label="{poppler-document.cpp:198:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14JBIG2CodeTableC2EjP17JBIG2HuffmanTable' function" {
-	label="CFG for '_ZN14JBIG2CodeTableC2EjP17JBIG2HuffmanTable' function";
-
-	Node0x27011880 [shape=record,label="{JBIG2Stream.cc:1081:}"];
-}

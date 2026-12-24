@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK22AnnotAppearanceCharacs14getBorderColorEv' function" {
-	label="CFG for '_ZNK22AnnotAppearanceCharacs14getBorderColorEv' function";
-
-	Node0x1799b400 [shape=record,label="{Annot.h:500:}"];
-}

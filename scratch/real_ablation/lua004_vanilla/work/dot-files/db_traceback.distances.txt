@@ -1,3 +1,0 @@
-ldblib.c:436:,100
-ldblib.c:439:,92
-ldblib.c:442:,90

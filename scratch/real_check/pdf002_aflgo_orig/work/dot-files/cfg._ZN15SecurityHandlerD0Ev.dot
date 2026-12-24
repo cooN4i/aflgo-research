@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SecurityHandlerD0Ev' function" {
-	label="CFG for '_ZN15SecurityHandlerD0Ev' function";
-
-	Node0x11f3dae0 [shape=record,label="{SecurityHandler.cc:63:}"];
-}

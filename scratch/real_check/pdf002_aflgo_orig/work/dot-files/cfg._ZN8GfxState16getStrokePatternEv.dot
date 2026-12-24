@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState16getStrokePatternEv' function" {
-	label="CFG for '_ZN8GfxState16getStrokePatternEv' function";
-
-	Node0x17db63c0 [shape=record,label="{GfxState.h:1485:}"];
-}

@@ -1,6 +1,0 @@
-lmathlib.c:560:,88.87478886981422
-lmathlib.c:569:,100.0
-lmathlib.c:577:,100.0
-lmathlib.c:581:,70.0
-lmathlib.c:584:,80.0
-lmathlib.c:584:,80.0

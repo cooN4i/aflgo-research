@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16BaseStreamStream13getDictObjectEv' function" {
-	label="CFG for '_ZN16BaseStreamStream13getDictObjectEv' function";
-
-	Node0x27542220 [shape=record,label="{Stream.cc:245:}"];
-}

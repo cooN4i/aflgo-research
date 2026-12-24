@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15StreamPredictor4isOkEv' function" {
-	label="CFG for '_ZN15StreamPredictor4isOkEv' function";
-
-	Node0x2702c430 [shape=record,label="{Stream.h:491:}"];
-}

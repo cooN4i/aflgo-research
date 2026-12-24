@@ -1,5 +1,0 @@
-digraph "CFG for 'showVersion' function" {
-	label="CFG for 'showVersion' function";
-
-	Node0x2957bc10 [shape=record,label="{mp3gain.c:1229:}"];
-}

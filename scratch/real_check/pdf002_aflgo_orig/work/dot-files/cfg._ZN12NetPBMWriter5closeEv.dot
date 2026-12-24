@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12NetPBMWriter5closeEv' function" {
-	label="CFG for '_ZN12NetPBMWriter5closeEv' function";
-
-	Node0x164c65c0 [shape=record,label="{NetPBMWriter.cc:79:}"];
-}

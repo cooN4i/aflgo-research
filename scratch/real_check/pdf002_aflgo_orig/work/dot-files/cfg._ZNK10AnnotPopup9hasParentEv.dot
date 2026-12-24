@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10AnnotPopup9hasParentEv' function" {
-	label="CFG for '_ZNK10AnnotPopup9hasParentEv' function";
-
-	Node0x10882ea0 [shape=record,label="{Annot.h:813:}"];
-}

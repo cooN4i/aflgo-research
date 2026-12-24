@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK17StitchingFunction8getScaleEv' function" {
-	label="CFG for '_ZNK17StitchingFunction8getScaleEv' function";
-
-	Node0x2fdc7750 [shape=record,label="{Function.h:207:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc9okToPrintEb' function" {
-	label="CFG for '_ZN6PDFDoc9okToPrintEb' function";
-
-	Node0x3f1fee70 [shape=record,label="{PDFDoc.h:227:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13DecryptStreamD0Ev' function" {
-	label="CFG for '_ZN13DecryptStreamD0Ev' function";
-
-	Node0x301db4e0 [shape=record,label="{Decrypt.cc:480:}"];
-}

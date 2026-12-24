@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11AnnotBorderC2Ev' function" {
-	label="CFG for '_ZN11AnnotBorderC2Ev' function";
-
-	Node0x15bd81b0 [shape=record,label="{Annot.cc:488:}"];
-}

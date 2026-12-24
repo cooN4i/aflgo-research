@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13SplashFontSrc7setFileEP9GooStringb' function" {
-	label="CFG for '_ZN13SplashFontSrc7setFileEP9GooStringb' function";
-
-	Node0x363caff0 [shape=record,label="{SplashFontFile.cc:105:}"];
-}

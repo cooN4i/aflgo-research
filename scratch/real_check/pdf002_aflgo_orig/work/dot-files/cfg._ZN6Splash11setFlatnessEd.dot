@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash11setFlatnessEd' function" {
-	label="CFG for '_ZN6Splash11setFlatnessEd' function";
-
-	Node0xbcad9e0 [shape=record,label="{Splash.cc:1668:}"];
-}

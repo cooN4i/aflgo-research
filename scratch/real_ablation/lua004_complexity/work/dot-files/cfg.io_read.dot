@@ -1,5 +1,0 @@
-digraph "CFG for 'io_read' function" {
-	label="CFG for 'io_read' function";
-
-	Node0x38e27bd0 [shape=record,label="{liolib.c:617:}"];
-}

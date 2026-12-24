@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK20GfxIndexedColorSpace9getNCompsEv' function" {
-	label="CFG for '_ZNK20GfxIndexedColorSpace9getNCompsEv' function";
-
-	Node0x3b4ba270 [shape=record,label="{GfxState.h:635:}"];
-}

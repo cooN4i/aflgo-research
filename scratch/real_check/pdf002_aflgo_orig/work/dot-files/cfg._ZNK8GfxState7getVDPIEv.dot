@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8GfxState7getVDPIEv' function" {
-	label="CFG for '_ZNK8GfxState7getVDPIEv' function";
-
-	Node0x17bd4d20 [shape=record,label="{GfxState.h:1462:}"];
-}

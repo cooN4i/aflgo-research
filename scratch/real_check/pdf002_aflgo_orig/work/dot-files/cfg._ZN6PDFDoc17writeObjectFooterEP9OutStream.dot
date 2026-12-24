@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc17writeObjectFooterEP9OutStream' function" {
-	label="CFG for '_ZN6PDFDoc17writeObjectFooterEP9OutStream' function";
-
-	Node0x9bd0820 [shape=record,label="{PDFDoc.cc:1509:}"];
-}

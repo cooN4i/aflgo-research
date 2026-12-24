@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK6Object12getHexStringEv' function" {
-	label="CFG for '_ZNK6Object12getHexStringEv' function";
-
-	Node0xb4c4e50 [shape=record,label="{Object.h:421:}"];
-	Node0xb4c4e50 -> Node0xb4c5320;
-	Node0xb4c4e50 -> Node0xb4c52d0;
-	Node0xb4c52d0 [shape=record,label="{Object.h:421:}"];
-	Node0xb4c5320 [shape=record,label="{Object.h:422:}"];
-}

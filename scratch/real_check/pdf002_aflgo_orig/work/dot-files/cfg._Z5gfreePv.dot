@@ -1,5 +1,0 @@
-digraph "CFG for '_Z5gfreePv' function" {
-	label="CFG for '_Z5gfreePv' function";
-
-	Node0xc6074d0 [shape=record,label="{gmem.h:63:}"];
-}

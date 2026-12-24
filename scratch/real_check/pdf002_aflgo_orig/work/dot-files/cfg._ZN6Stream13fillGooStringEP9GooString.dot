@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Stream13fillGooStringEP9GooString' function" {
-	label="CFG for '_ZN6Stream13fillGooStringEP9GooString' function";
-
-	Node0x3bdc19e0 [shape=record,label="{Stream.h:153:}"];
-}

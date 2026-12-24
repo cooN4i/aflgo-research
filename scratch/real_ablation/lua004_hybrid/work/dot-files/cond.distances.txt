@@ -1,3 +1,0 @@
-lparser.c:1407:,100.0
-lparser.c:1409:,112.0
-lparser.c:1410:,110.0

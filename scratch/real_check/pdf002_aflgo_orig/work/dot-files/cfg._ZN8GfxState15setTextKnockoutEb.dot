@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState15setTextKnockoutEb' function" {
-	label="CFG for '_ZN8GfxState15setTextKnockoutEb' function";
-
-	Node0x405a6e20 [shape=record,label="{GfxState.h:1587:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11PSOutputDev8drawFormE3Ref' function" {
-	label="CFG for '_ZN11PSOutputDev8drawFormE3Ref' function";
-
-	Node0x2ef931e0 [shape=record,label="{PSOutputDev.cc:7132:}"];
-}

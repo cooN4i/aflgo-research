@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx10opTextMoveEP6Objecti' function" {
-	label="CFG for '_ZN3Gfx10opTextMoveEP6Objecti' function";
-
-	Node0x3f9a08c0 [shape=record,label="{Gfx.cc:3653:}"];
-}

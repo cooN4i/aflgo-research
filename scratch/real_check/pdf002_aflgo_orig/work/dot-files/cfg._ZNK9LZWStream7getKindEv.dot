@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9LZWStream7getKindEv' function" {
-	label="CFG for '_ZNK9LZWStream7getKindEv' function";
-
-	Node0x27585550 [shape=record,label="{Stream.h:852:}"];
-}

@@ -1,5 +1,0 @@
-ldblib.c:326:,80
-ldblib.c:329:,100
-ldblib.c:331:,52
-ldblib.c:332:,52
-ldblib.c:334:,50

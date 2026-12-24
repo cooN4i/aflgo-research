@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc21writeXRefTableTrailerEO6ObjectP4XRefbxP9OutStreamS3_' function" {
-	label="CFG for '_ZN6PDFDoc21writeXRefTableTrailerEO6ObjectP4XRefbxP9OutStreamS3_' function";
-
-	Node0x9bea250 [shape=record,label="{PDFDoc.cc:1599:}"];
-}

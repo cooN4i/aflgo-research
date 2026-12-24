@@ -1,3 +1,0 @@
-lauxlib.c:454:,100
-lauxlib.c:454:,100
-lauxlib.c:454:,100

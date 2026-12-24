@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9DCTStream11hasGetCharsEv' function" {
-	label="CFG for '_ZN9DCTStream11hasGetCharsEv' function";
-
-	Node0x35d118f0 [shape=record,label="{DCTStream.h:73:}"];
-}

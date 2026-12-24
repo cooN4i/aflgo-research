@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK14AnnotRichMedia6Params12getFlashVarsEv' function" {
-	label="CFG for '_ZNK14AnnotRichMedia6Params12getFlashVarsEv' function";
-
-	Node0x16c16e80 [shape=record,label="{Annot.cc:6902:}"];
-}

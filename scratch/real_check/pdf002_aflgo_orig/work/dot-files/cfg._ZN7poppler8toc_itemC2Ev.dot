@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler8toc_itemC2Ev' function" {
-	label="CFG for '_ZN7poppler8toc_itemC2Ev' function";
-
-	Node0x2bf99d40 [shape=record,label="{poppler-toc.cpp:133:}"];
-}

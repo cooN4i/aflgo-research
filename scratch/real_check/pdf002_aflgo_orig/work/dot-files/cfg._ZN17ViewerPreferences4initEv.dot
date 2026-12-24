@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN17ViewerPreferences4initEv' function" {
-	label="CFG for '_ZN17ViewerPreferences4initEv' function";
-
-	Node0x189e6f40 [shape=record,label="{ViewerPreferences.cc:118:}"];
-}

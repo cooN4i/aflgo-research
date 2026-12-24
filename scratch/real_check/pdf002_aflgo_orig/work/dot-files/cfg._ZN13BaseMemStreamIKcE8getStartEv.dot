@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13BaseMemStreamIKcE8getStartEv' function" {
-	label="CFG for '_ZN13BaseMemStreamIKcE8getStartEv' function";
-
-	Node0x3efe0cf0 [shape=record,label="{Stream.h:683:}"];
-}

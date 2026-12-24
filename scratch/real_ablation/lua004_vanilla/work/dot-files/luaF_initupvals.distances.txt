@@ -1,6 +1,0 @@
-lfunc.c:50:,132
-lfunc.c:50:,132
-lfunc.c:51:,130
-lfunc.c:56:,133
-lfunc.c:56:,133
-lfunc.c:50:,132

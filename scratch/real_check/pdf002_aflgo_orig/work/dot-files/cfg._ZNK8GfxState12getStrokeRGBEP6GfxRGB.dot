@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8GfxState12getStrokeRGBEP6GfxRGB' function" {
-	label="CFG for '_ZNK8GfxState12getStrokeRGBEP6GfxRGB' function";
-
-	Node0x17be6c50 [shape=record,label="{GfxState.h:1477:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN17DefaultAppearance13setFontPtSizeEd' function" {
-	label="CFG for '_ZN17DefaultAppearance13setFontPtSizeEd' function";
-
-	Node0x15b28a60 [shape=record,label="{Annot.cc:826:}"];
-}

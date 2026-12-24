@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN21SplashFunctionPattern12testPositionEii' function" {
-	label="CFG for '_ZN21SplashFunctionPattern12testPositionEii' function";
-
-	Node0x17e27b40 [shape=record,label="{SplashOutputDev.h:68:}"];
-}

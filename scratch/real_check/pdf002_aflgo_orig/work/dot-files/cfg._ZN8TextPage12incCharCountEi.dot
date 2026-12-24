@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8TextPage12incCharCountEi' function" {
-	label="CFG for '_ZN8TextPage12incCharCountEi' function";
-
-	Node0x12352740 [shape=record,label="{TextOutputDev.cc:2803:}"];
-}

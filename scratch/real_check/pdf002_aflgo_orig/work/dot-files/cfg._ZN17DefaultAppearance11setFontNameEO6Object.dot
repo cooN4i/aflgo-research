@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN17DefaultAppearance11setFontNameEO6Object' function" {
-	label="CFG for '_ZN17DefaultAppearance11setFontNameEO6Object' function";
-
-	Node0x15ce1400 [shape=record,label="{Annot.cc:821:}"];
-}

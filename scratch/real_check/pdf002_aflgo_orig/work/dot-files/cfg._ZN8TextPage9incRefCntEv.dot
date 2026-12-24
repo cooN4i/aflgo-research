@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8TextPage9incRefCntEv' function" {
-	label="CFG for '_ZN8TextPage9incRefCntEv' function";
-
-	Node0x122c27c0 [shape=record,label="{TextOutputDev.cc:2458:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8TextWord13hasSpaceAfterEv' function" {
-	label="CFG for '_ZNK8TextWord13hasSpaceAfterEv' function";
-
-	Node0x184bca30 [shape=record,label="{TextOutputDev.h:208:}"];
-}

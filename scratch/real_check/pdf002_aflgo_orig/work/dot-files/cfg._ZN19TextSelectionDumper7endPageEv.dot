@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19TextSelectionDumper7endPageEv' function" {
-	label="CFG for '_ZN19TextSelectionDumper7endPageEv' function";
-
-	Node0x125d9750 [shape=record,label="{TextOutputDev.cc:4518:}"];
-}

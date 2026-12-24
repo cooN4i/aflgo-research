@@ -1,9 +1,0 @@
-digraph "CFG for '_ZN6ObjectC2EP6Stream' function" {
-	label="CFG for '_ZN6ObjectC2EP6Stream' function";
-
-	Node0x88775e0 [shape=record,label="{Object.h:227:}"];
-	Node0x88775e0 -> Node0xaa26080;
-	Node0x88775e0 -> Node0xaa260d0;
-	Node0xaa26080 [shape=record,label="{Object.h:227:}"];
-	Node0xaa260d0 [shape=record,label="{Object.h:228:}"];
-}

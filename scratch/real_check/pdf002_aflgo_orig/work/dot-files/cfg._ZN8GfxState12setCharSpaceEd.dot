@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState12setCharSpaceEd' function" {
-	label="CFG for '_ZN8GfxState12setCharSpaceEd' function";
-
-	Node0x406b7f10 [shape=record,label="{GfxState.h:1598:}"];
-}

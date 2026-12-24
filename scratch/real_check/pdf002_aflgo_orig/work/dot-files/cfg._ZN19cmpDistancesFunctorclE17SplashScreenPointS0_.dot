@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19cmpDistancesFunctorclE17SplashScreenPointS0_' function" {
-	label="CFG for '_ZN19cmpDistancesFunctorclE17SplashScreenPointS0_' function";
-
-	Node0x32fb2cf0 [shape=record,label="{SplashScreen.cc:52:}"];
-}

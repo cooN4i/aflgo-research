@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9FoFiType14makeEPKci' function" {
-	label="CFG for '_ZN9FoFiType14makeEPKci' function";
-
-	Node0x25ee0300 [shape=record,label="{FoFiType1.cc:46:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8TextPage8getFlowsEv' function" {
-	label="CFG for '_ZNK8TextPage8getFlowsEv' function";
-
-	Node0x12eb3b40 [shape=record,label="{TextOutputDev.h:652:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18SplashXPathScannerD2Ev' function" {
-	label="CFG for '_ZN18SplashXPathScannerD2Ev' function";
-
-	Node0xb2ec640 [shape=record,label="{SplashXPathScanner.cc:115:}"];
-}

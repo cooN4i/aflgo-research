@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK11PSOutputDev13getEmbedType1Ev' function" {
-	label="CFG for '_ZNK11PSOutputDev13getEmbedType1Ev' function";
-
-	Node0x3bddcf90 [shape=record,label="{PSOutputDev.h:317:}"];
-}

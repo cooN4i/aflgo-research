@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18JArithmeticDecoder16resetByteCounterEv' function" {
-	label="CFG for '_ZN18JArithmeticDecoder16resetByteCounterEv' function";
-
-	Node0x27be40e0 [shape=record,label="{JArithmeticDecoder.h:106:}"];
-}

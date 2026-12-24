@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler16document_privateC2Ev' function" {
-	label="CFG for '_ZN7poppler16document_privateC2Ev' function";
-
-	Node0x3ee52080 [shape=record,label="{poppler-document.cpp:79:}"];
-}

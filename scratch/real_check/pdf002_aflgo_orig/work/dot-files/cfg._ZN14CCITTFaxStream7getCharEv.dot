@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14CCITTFaxStream7getCharEv' function" {
-	label="CFG for '_ZN14CCITTFaxStream7getCharEv' function";
-
-	Node0x2758f110 [shape=record,label="{Stream.h:946:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev11useDrawCharEv' function" {
-	label="CFG for '_ZN15SplashOutputDev11useDrawCharEv' function";
-
-	Node0x17e36cf0 [shape=record,label="{SplashOutputDev.h:220:}"];
-}

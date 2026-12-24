@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev15getBitmapHeightEv' function" {
-	label="CFG for '_ZN15SplashOutputDev15getBitmapHeightEv' function";
-
-	Node0x179d4d70 [shape=record,label="{SplashOutputDev.cc:4159:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Stream14getImageParamsEPiP20StreamColorSpaceMode' function" {
-	label="CFG for '_ZN6Stream14getImageParamsEPiP20StreamColorSpaceMode' function";
-
-	Node0x3f23f9f0 [shape=record,label="{Stream.h:237:}"];
-}

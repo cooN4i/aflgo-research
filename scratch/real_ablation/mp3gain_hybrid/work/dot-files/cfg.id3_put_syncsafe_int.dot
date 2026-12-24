@@ -1,5 +1,0 @@
-digraph "CFG for 'id3_put_syncsafe_int' function" {
-	label="CFG for 'id3_put_syncsafe_int' function";
-
-	Node0x18f24ca0 [shape=record,label="{id3tag.c:156:}"];
-}

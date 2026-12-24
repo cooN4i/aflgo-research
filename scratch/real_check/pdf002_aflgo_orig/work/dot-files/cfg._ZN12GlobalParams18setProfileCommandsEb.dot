@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12GlobalParams18setProfileCommandsEb' function" {
-	label="CFG for '_ZN12GlobalParams18setProfileCommandsEb' function";
-
-	Node0x81fd9e0 [shape=record,label="{GlobalParams.cc:1264:}"];
-}

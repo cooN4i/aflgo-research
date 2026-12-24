@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16GfxTilingPattern12getPaintTypeEv' function" {
-	label="CFG for '_ZNK16GfxTilingPattern12getPaintTypeEv' function";
-
-	Node0x17d97470 [shape=record,label="{GfxState.h:807:}"];
-}

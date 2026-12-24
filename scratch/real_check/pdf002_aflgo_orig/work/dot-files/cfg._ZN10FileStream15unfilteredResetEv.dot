@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10FileStream15unfilteredResetEv' function" {
-	label="CFG for '_ZN10FileStream15unfilteredResetEv' function";
-
-	Node0x27560780 [shape=record,label="{Stream.h:537:}"];
-}

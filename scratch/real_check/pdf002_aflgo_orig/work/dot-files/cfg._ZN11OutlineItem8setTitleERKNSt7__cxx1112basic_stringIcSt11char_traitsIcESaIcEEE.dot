@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11OutlineItem8setTitleERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function" {
-	label="CFG for '_ZN11OutlineItem8setTitleERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function";
-
-	Node0xaf39c90 [shape=record,label="{Outline.cc:493:}"];
-}

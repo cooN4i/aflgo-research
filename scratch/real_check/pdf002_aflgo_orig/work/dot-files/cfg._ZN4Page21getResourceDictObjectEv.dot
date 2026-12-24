@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4Page21getResourceDictObjectEv' function" {
-	label="CFG for '_ZN4Page21getResourceDictObjectEv' function";
-
-	Node0xe802500 [shape=record,label="{Page.cc:337:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL26TextOutputDev_outputToFilePvPKci' function" {
-	label="CFG for '_ZL26TextOutputDev_outputToFilePvPKci' function";
-
-	Node0x12eabe60 [shape=record,label="{TextOutputDev.cc:5527:}"];
-}

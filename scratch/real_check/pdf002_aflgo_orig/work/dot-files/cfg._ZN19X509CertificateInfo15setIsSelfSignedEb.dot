@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19X509CertificateInfo15setIsSelfSignedEb' function" {
-	label="CFG for '_ZN19X509CertificateInfo15setIsSelfSignedEb' function";
-
-	Node0x1e252d60 [shape=record,label="{CertificateInfo.cc:154:}"];
-}

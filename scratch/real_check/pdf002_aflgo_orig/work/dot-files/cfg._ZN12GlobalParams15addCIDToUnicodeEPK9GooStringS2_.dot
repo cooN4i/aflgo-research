@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12GlobalParams15addCIDToUnicodeEPK9GooStringS2_' function" {
-	label="CFG for '_ZN12GlobalParams15addCIDToUnicodeEPK9GooStringS2_' function";
-
-	Node0x810c380 [shape=record,label="{GlobalParams.cc:514:}"];
-}

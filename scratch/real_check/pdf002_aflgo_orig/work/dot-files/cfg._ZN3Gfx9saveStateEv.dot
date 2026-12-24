@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx9saveStateEv' function" {
-	label="CFG for '_ZN3Gfx9saveStateEv' function";
-
-	Node0x3fc32bf0 [shape=record,label="{Gfx.cc:5311:}"];
-}

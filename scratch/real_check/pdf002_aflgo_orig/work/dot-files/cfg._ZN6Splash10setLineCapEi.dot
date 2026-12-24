@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash10setLineCapEi' function" {
-	label="CFG for '_ZN6Splash10setLineCapEi' function";
-
-	Node0xbcaae00 [shape=record,label="{Splash.cc:1653:}"];
-}

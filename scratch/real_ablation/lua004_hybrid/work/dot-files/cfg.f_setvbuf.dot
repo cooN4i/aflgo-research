@@ -1,5 +1,0 @@
-digraph "CFG for 'f_setvbuf' function" {
-	label="CFG for 'f_setvbuf' function";
-
-	Node0x2cf9d6d0 [shape=record,label="{liolib.c:719:}"];
-}

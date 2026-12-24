@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash9transformEPKdddPdS2_' function" {
-	label="CFG for '_ZN6Splash9transformEPKdddPdS2_' function";
-
-	Node0xc5e0f30 [shape=record,label="{Splash.cc:1418:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12_GLOBAL__N_110FileCloserD2Ev' function" {
-	label="CFG for '_ZN12_GLOBAL__N_110FileCloserD2Ev' function";
-
-	Node0x40e89cd0 [shape=record,label="{poppler-image.cpp:55:}"];
-}

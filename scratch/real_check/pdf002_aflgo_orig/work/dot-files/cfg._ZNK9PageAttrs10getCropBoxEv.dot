@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9PageAttrs10getCropBoxEv' function" {
-	label="CFG for '_ZNK9PageAttrs10getCropBoxEv' function";
-
-	Node0x1719c4e0 [shape=record,label="{Page.h:97:}"];
-}

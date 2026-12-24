@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13GfxColorSpace13createMappingEPSt6vectorIP23GfxSeparationColorSpaceSaIS2_EEi' function" {
-	label="CFG for '_ZN13GfxColorSpace13createMappingEPSt6vectorIP23GfxSeparationColorSpaceSaIS2_EEi' function";
-
-	Node0x3a161cd0 [shape=record,label="{GfxState.cc:371:}"];
-}

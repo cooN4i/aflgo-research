@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK23StandardSecurityHandler14getEncRevisionEv' function" {
-	label="CFG for '_ZNK23StandardSecurityHandler14getEncRevisionEv' function";
-
-	Node0x122428e0 [shape=record,label="{SecurityHandler.h:110:}"];
-}

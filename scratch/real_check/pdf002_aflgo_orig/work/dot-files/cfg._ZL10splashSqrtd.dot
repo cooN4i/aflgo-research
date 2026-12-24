@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL10splashSqrtd' function" {
-	label="CFG for '_ZL10splashSqrtd' function";
-
-	Node0xaf0ce60 [shape=record,label="{SplashMath.h:188:}"];
-}

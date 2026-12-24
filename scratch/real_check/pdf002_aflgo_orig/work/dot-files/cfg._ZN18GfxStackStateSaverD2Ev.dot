@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18GfxStackStateSaverD2Ev' function" {
-	label="CFG for '_ZN18GfxStackStateSaverD2Ev' function";
-
-	Node0x407202f0 [shape=record,label="{Gfx.cc:5080:}"];
-}

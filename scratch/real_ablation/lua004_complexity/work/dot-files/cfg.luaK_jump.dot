@@ -1,5 +1,0 @@
-digraph "CFG for 'luaK_jump' function" {
-	label="CFG for 'luaK_jump' function";
-
-	Node0x38eeb8a0 [shape=record,label="{lcode.c:200:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'luaD_call' function" {
-	label="CFG for 'luaD_call' function";
-
-	Node0x34446af0 [shape=record,label="{ldo.c:602:}"];
-}

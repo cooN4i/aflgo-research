@@ -1,5 +1,0 @@
-digraph "CFG for 'pushmode' function" {
-	label="CFG for 'pushmode' function";
-
-	Node0x1301d550 [shape=record,label="{lbaselib.c:185:}"];
-}

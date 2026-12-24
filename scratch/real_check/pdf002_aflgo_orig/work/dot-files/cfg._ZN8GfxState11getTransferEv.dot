@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState11getTransferEv' function" {
-	label="CFG for '_ZN8GfxState11getTransferEv' function";
-
-	Node0x2fc8f2e0 [shape=record,label="{GfxState.h:1492:}"];
-}

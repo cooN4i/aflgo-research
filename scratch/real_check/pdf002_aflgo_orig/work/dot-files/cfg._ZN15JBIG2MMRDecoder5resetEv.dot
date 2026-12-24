@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15JBIG2MMRDecoder5resetEv' function" {
-	label="CFG for '_ZN15JBIG2MMRDecoder5resetEv' function";
-
-	Node0x26f3b360 [shape=record,label="{JBIG2Stream.cc:383:}"];
-}

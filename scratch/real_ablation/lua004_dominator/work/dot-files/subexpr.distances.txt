@@ -1,7 +1,0 @@
-lparser.c:1262:,80.0
-lparser.c:1265:,90.0
-lparser.c:1270:,100.0
-lparser.c:1272:,94.0
-lparser.c:1273:,92.0
-lparser.c:1273:,92.0
-lparser.c:1274:,90.0

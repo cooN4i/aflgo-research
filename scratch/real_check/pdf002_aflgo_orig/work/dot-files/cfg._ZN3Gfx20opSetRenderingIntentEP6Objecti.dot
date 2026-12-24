@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx20opSetRenderingIntentEP6Objecti' function" {
-	label="CFG for '_ZN3Gfx20opSetRenderingIntentEP6Objecti' function";
-
-	Node0x3f6e0cc0 [shape=record,label="{Gfx.cc:1295:}"];
-}

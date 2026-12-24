@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18FixedLengthEncoderD0Ev' function" {
-	label="CFG for '_ZN18FixedLengthEncoderD0Ev' function";
-
-	Node0x2704a8a0 [shape=record,label="{Stream.cc:4651:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7GfxFont4isOkEv' function" {
-	label="CFG for '_ZNK7GfxFont4isOkEv' function";
-
-	Node0x3be80200 [shape=record,label="{GfxFont.h:189:}"];
-}

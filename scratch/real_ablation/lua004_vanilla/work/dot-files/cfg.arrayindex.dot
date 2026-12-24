@@ -1,5 +1,0 @@
-digraph "CFG for 'arrayindex' function" {
-	label="CFG for 'arrayindex' function";
-
-	Node0x30b23850 [shape=record,label="{ltable.c:320:}"];
-}

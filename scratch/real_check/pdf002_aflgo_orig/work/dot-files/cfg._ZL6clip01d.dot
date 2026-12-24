@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL6clip01d' function" {
-	label="CFG for '_ZL6clip01d' function";
-
-	Node0xe927900 [shape=record,label="{GfxState_helpers.h:36:}"];
-}

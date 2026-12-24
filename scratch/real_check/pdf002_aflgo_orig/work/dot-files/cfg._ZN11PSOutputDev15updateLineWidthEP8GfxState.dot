@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11PSOutputDev15updateLineWidthEP8GfxState' function" {
-	label="CFG for '_ZN11PSOutputDev15updateLineWidthEP8GfxState' function";
-
-	Node0x2eb82a80 [shape=record,label="{PSOutputDev.cc:3946:}"];
-}

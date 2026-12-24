@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev24setSoftMaskFromImageMaskEP8GfxStateP6ObjectP6StreamiibbPd' function" {
-	label="CFG for '_ZN9OutputDev24setSoftMaskFromImageMaskEP8GfxStateP6ObjectP6StreamiibbPd' function";
-
-	Node0x2f722480 [shape=record,label="{OutputDev.cc:121:}"];
-}

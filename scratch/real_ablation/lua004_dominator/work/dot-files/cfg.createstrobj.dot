@@ -1,5 +1,0 @@
-digraph "CFG for 'createstrobj' function" {
-	label="CFG for 'createstrobj' function";
-
-	Node0x3be77d50 [shape=record,label="{lstring.c:147:}"];
-}

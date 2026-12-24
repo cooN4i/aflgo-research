@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8Function21hasDifferentResultSetEPKS_' function" {
-	label="CFG for '_ZNK8Function21hasDifferentResultSetEPKS_' function";
-
-	Node0x3cec1ec0 [shape=record,label="{Function.h:81:}"];
-}

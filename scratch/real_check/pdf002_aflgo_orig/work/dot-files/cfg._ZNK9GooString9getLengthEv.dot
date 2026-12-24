@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9GooString9getLengthEv' function" {
-	label="CFG for '_ZNK9GooString9getLengthEv' function";
-
-	Node0x3f2f1eb0 [shape=record,label="{GooString.h:144:}"];
-}

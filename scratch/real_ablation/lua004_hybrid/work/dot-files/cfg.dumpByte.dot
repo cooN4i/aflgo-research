@@ -1,5 +1,0 @@
-digraph "CFG for 'dumpByte' function" {
-	label="CFG for 'dumpByte' function";
-
-	Node0x2dbd2f30 [shape=record,label="{ldump.c:53:}"];
-}

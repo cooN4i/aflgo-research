@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19BaseSeekInputStreamC2ExbxO6Object' function" {
-	label="CFG for '_ZN19BaseSeekInputStreamC2ExbxO6Object' function";
-
-	Node0x26c3b1c0 [shape=record,label="{Stream.cc:459:}"];
-}

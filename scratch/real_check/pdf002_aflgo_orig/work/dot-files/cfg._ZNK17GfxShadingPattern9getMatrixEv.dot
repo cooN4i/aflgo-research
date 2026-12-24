@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK17GfxShadingPattern9getMatrixEv' function" {
-	label="CFG for '_ZNK17GfxShadingPattern9getMatrixEv' function";
-
-	Node0x405fa040 [shape=record,label="{GfxState.h:841:}"];
-}

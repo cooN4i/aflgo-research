@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20TextSelectionPainter9visitLineEP8TextLineP8TextWordS3_iiPK12PDFRectangle' function" {
-	label="CFG for '_ZN20TextSelectionPainter9visitLineEP8TextLineP8TextWordS3_iiPK12PDFRectangle' function";
-
-	Node0x1264cf90 [shape=record,label="{TextOutputDev.cc:4658:}"];
-}

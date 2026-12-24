@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL9dblToByted' function" {
-	label="CFG for '_ZL9dblToByted' function";
-
-	Node0xe927780 [shape=record,label="{GfxState.h:125:}"];
-}

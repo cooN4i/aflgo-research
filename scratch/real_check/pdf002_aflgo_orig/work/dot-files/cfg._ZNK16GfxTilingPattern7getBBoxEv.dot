@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16GfxTilingPattern7getBBoxEv' function" {
-	label="CFG for '_ZNK16GfxTilingPattern7getBBoxEv' function";
-
-	Node0x17d937e0 [shape=record,label="{GfxState.h:809:}"];
-}

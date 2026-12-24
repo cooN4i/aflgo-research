@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash18setVectorAntialiasEb' function" {
-	label="CFG for '_ZN6Splash18setVectorAntialiasEb' function";
-
-	Node0x17d92180 [shape=record,label="{Splash.h:249:}"];
-}

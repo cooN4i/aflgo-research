@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState16setOverprintModeEi' function" {
-	label="CFG for '_ZN8GfxState16setOverprintModeEi' function";
-
-	Node0x405a1100 [shape=record,label="{GfxState.h:1577:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14JBIG2CodeTable7getTypeEv' function" {
-	label="CFG for '_ZN14JBIG2CodeTable7getTypeEv' function";
-
-	Node0x27cb29e0 [shape=record,label="{JBIG2Stream.cc:1073:}"];
-}

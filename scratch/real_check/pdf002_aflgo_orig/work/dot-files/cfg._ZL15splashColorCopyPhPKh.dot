@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL15splashColorCopyPhPKh' function" {
-	label="CFG for '_ZL15splashColorCopyPhPKh' function";
-
-	Node0x17bcce50 [shape=record,label="{SplashTypes.h:172:}"];
-}

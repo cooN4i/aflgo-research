@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK5Lexer7hasXRefEv' function" {
-	label="CFG for '_ZNK5Lexer7hasXRefEv' function";
-
-	Node0x37577cf0 [shape=record,label="{Lexer.h:97:}"];
-}

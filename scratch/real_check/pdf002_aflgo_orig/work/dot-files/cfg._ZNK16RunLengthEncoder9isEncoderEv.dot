@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16RunLengthEncoder9isEncoderEv' function" {
-	label="CFG for '_ZNK16RunLengthEncoder9isEncoderEv' function";
-
-	Node0x275b89f0 [shape=record,label="{Stream.h:1339:}"];
-}

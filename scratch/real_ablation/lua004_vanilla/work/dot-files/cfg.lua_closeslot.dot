@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_closeslot' function" {
-	label="CFG for 'lua_closeslot' function";
-
-	Node0x4589db0 [shape=record,label="{lapi.c:213:}"];
-}

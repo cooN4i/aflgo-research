@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13TextOutputDev11useDrawCharEv' function" {
-	label="CFG for '_ZN13TextOutputDev11useDrawCharEv' function";
-
-	Node0x12ec68b0 [shape=record,label="{TextOutputDev.h:787:}"];
-}

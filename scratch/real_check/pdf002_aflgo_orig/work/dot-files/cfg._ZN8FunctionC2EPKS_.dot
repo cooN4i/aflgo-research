@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8FunctionC2EPKS_' function" {
-	label="CFG for '_ZN8FunctionC2EPKS_' function";
-
-	Node0x3bf9c010 [shape=record,label="{Function.cc:106:}"];
-}

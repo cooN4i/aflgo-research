@@ -1,3 +1,0 @@
-lbaselib.c:25:,74.29915966386555
-lbaselib.c:28:,70.0
-lbaselib.c:28:,70.0

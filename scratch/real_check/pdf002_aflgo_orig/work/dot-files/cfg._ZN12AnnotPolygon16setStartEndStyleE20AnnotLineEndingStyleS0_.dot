@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12AnnotPolygon16setStartEndStyleE20AnnotLineEndingStyleS0_' function" {
-	label="CFG for '_ZN12AnnotPolygon16setStartEndStyleE20AnnotLineEndingStyleS0_' function";
-
-	Node0x1697f0f0 [shape=record,label="{Annot.cc:5690:}"];
-}

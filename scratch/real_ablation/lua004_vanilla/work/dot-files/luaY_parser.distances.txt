@@ -1,7 +1,0 @@
-lparser.c:1943:,80
-lparser.c:1952:,92.497297297297294
-lparser.c:1952:,92.497297297297294
-lparser.c:1953:,90
-lparser.c:1954:,92
-lparser.c:1954:,92
-lparser.c:1958:,90

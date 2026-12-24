@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState15setHorizScalingEd' function" {
-	label="CFG for '_ZN8GfxState15setHorizScalingEd' function";
-
-	Node0x406c1da0 [shape=record,label="{GfxState.h:1600:}"];
-}

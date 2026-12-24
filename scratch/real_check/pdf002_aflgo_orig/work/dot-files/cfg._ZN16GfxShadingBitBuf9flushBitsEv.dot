@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16GfxShadingBitBuf9flushBitsEv' function" {
-	label="CFG for '_ZN16GfxShadingBitBuf9flushBitsEv' function";
-
-	Node0x3aa81e00 [shape=record,label="{GfxState.cc:4583:}"];
-}

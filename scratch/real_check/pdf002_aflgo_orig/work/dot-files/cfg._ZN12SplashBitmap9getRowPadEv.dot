@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12SplashBitmap9getRowPadEv' function" {
-	label="CFG for '_ZN12SplashBitmap9getRowPadEv' function";
-
-	Node0xc64e070 [shape=record,label="{SplashBitmap.h:66:}"];
-}

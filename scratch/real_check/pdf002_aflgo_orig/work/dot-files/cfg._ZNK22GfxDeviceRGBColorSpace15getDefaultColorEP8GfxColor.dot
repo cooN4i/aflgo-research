@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK22GfxDeviceRGBColorSpace15getDefaultColorEP8GfxColor' function" {
-	label="CFG for '_ZNK22GfxDeviceRGBColorSpace15getDefaultColorEP8GfxColor' function";
-
-	Node0x3a3f6130 [shape=record,label="{GfxState.cc:1014:}"];
-}

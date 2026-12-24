@@ -1,5 +1,0 @@
-digraph "CFG for 'db_setcstacklimit' function" {
-	label="CFG for 'db_setcstacklimit' function";
-
-	Node0x25169a30 [shape=record,label="{ldblib.c:450:}"];
-}

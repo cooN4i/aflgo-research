@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13LinearizationD2Ev' function" {
-	label="CFG for '_ZN13LinearizationD2Ev' function";
-
-	Node0x39a63aa0 [shape=record,label="{Linearization.cc:44:}"];
-}

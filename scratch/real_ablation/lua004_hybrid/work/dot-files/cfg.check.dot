@@ -1,9 +1,0 @@
-digraph "CFG for 'check' function" {
-	label="CFG for 'check' function";
-
-	Node0x373319e0 [shape=record,label="{lparser.c:108:}"];
-	Node0x373319e0 -> Node0x3733cfe0;
-	Node0x373319e0 -> Node0x3733ced0 [weight=4.75];
-	Node0x3733ced0 [shape=record,label="{lparser.c:109:}"];
-	Node0x3733cfe0 [shape=record,label="{lparser.c:110:}"];
-}

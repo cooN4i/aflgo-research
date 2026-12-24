@@ -1,5 +1,0 @@
-digraph "CFG for 'luaG_opinterror' function" {
-	label="CFG for 'luaG_opinterror' function";
-
-	Node0x3b1cc810 [shape=record,label="{ldebug.c:755:}"];
-}

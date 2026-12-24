@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7Catalog10getBaseURIEv' function" {
-	label="CFG for '_ZN7Catalog10getBaseURIEv' function";
-
-	Node0x1717b8c0 [shape=record,label="{Catalog.h:135:}"];
-}

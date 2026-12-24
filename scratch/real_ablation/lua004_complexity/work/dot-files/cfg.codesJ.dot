@@ -1,5 +1,0 @@
-digraph "CFG for 'codesJ' function" {
-	label="CFG for 'codesJ' function";
-
-	Node0x39026c20 [shape=record,label="{lcode.c:433:}"];
-}

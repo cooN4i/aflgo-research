@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16SplashFTFontFileD0Ev' function" {
-	label="CFG for '_ZN16SplashFTFontFileD0Ev' function";
-
-	Node0xdbe5160 [shape=record,label="{SplashFTFontFile.cc:109:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'finishbinexpval' function" {
-	label="CFG for 'finishbinexpval' function";
-
-	Node0xdd3ced0 [shape=record,label="{lcode.c:1377:}"];
-}

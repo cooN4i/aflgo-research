@@ -1,5 +1,0 @@
-digraph "CFG for 'luaK_code' function" {
-	label="CFG for 'luaK_code' function";
-
-	Node0xdbbc870 [shape=record,label="{lcode.c:383:}"];
-}

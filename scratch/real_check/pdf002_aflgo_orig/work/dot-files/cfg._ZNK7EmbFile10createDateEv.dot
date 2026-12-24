@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7EmbFile10createDateEv' function" {
-	label="CFG for '_ZNK7EmbFile10createDateEv' function";
-
-	Node0x235552d0 [shape=record,label="{FileSpec.h:33:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash15getStrokeAdjustEv' function" {
-	label="CFG for '_ZN6Splash15getStrokeAdjustEv' function";
-
-	Node0xbbd0d40 [shape=record,label="{Splash.cc:1560:}"];
-}

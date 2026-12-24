@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13GfxColorSpace10getMappingEv' function" {
-	label="CFG for '_ZNK13GfxColorSpace10getMappingEv' function";
-
-	Node0x3b47b070 [shape=record,label="{GfxState.h:274:}"];
-}

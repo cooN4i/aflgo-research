@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK11JBIG2Bitmap4isOkEv' function" {
-	label="CFG for '_ZNK11JBIG2Bitmap4isOkEv' function";
-
-	Node0x27bc4780 [shape=record,label="{JBIG2Stream.cc:601:}"];
-}

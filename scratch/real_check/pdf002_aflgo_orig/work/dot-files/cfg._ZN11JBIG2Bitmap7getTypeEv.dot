@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11JBIG2Bitmap7getTypeEv' function" {
-	label="CFG for '_ZN11JBIG2Bitmap7getTypeEv' function";
-
-	Node0x27cb10d0 [shape=record,label="{JBIG2Stream.cc:584:}"];
-}

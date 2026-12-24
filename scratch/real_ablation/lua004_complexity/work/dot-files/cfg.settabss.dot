@@ -1,5 +1,0 @@
-digraph "CFG for 'settabss' function" {
-	label="CFG for 'settabss' function";
-
-	Node0x34f3b860 [shape=record,label="{ldblib.c:112:}"];
-}

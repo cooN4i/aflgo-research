@@ -1,5 +1,0 @@
-digraph "CFG for 'luaB_rawset' function" {
-	label="CFG for 'luaB_rawset' function";
-
-	Node0x2e3d77b0 [shape=record,label="{lbaselib.c:175:}"];
-}

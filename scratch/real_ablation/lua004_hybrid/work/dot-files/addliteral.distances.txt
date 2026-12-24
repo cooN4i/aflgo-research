@@ -1,5 +1,0 @@
-lstrlib.c:1158:,86.21303699811091
-lstrlib.c:1160:,100.0
-lstrlib.c:1166:,90.0
-lstrlib.c:1181:,70.0
-lstrlib.c:1186:,80.0

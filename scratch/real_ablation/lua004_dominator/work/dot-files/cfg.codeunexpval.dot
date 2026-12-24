@@ -1,5 +1,0 @@
-digraph "CFG for 'codeunexpval' function" {
-	label="CFG for 'codeunexpval' function";
-
-	Node0xdc9b320 [shape=record,label="{lcode.c:1360:}"];
-}

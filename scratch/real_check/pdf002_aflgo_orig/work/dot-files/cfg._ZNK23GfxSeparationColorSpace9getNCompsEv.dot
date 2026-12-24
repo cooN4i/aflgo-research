@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK23GfxSeparationColorSpace9getNCompsEv' function" {
-	label="CFG for '_ZNK23GfxSeparationColorSpace9getNCompsEv' function";
-
-	Node0x3b4bbe90 [shape=record,label="{GfxState.h:676:}"];
-}

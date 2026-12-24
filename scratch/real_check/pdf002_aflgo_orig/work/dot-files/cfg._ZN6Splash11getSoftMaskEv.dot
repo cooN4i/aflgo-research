@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash11getSoftMaskEv' function" {
-	label="CFG for '_ZN6Splash11getSoftMaskEv' function";
-
-	Node0xbc96d70 [shape=record,label="{Splash.cc:1570:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19BaseSeekInputStream8getStartEv' function" {
-	label="CFG for '_ZN19BaseSeekInputStream8getStartEv' function";
-
-	Node0x275542c0 [shape=record,label="{Stream.h:373:}"];
-}

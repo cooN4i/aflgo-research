@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4XRef10getRootNumEv' function" {
-	label="CFG for '_ZNK4XRef10getRootNumEv' function";
-
-	Node0xb45bcb0 [shape=record,label="{XRef.h:177:}"];
-}

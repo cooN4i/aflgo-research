@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc18setDocInfoKeywordsEP9GooString' function" {
-	label="CFG for '_ZN6PDFDoc18setDocInfoKeywordsEP9GooString' function";
-
-	Node0x3f1f43e0 [shape=record,label="{PDFDoc.h:256:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'digit' function" {
-	label="CFG for 'digit' function";
-
-	Node0x21e27180 [shape=record,label="{lstrlib.c:1387:}"];
-}

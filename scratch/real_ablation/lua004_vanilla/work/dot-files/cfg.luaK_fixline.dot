@@ -1,5 +1,0 @@
-digraph "CFG for 'luaK_fixline' function" {
-	label="CFG for 'luaK_fixline' function";
-
-	Node0x1c2f31e0 [shape=record,label="{lcode.c:1745:}"];
-}

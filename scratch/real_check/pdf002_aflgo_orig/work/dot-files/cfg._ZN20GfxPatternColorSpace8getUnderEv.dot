@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20GfxPatternColorSpace8getUnderEv' function" {
-	label="CFG for '_ZN20GfxPatternColorSpace8getUnderEv' function";
-
-	Node0x405b9830 [shape=record,label="{GfxState.h:762:}"];
-}

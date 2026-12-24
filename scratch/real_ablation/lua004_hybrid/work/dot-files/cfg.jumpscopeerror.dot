@@ -1,5 +1,0 @@
-digraph "CFG for 'jumpscopeerror' function" {
-	label="CFG for 'jumpscopeerror' function";
-
-	Node0x372b6620 [shape=record,label="{lparser.c:514:}"];
-}

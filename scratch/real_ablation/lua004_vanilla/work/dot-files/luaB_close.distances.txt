@@ -1,3 +1,0 @@
-lcorolib.c:171:,100
-lcorolib.c:175:,110
-lcorolib.c:187:,70

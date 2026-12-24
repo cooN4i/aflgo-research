@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Object9setToNullEv' function" {
-	label="CFG for '_ZN6Object9setToNullEv' function";
-
-	Node0x12dd0700 [shape=record,label="{Object.h:262:}"];
-}

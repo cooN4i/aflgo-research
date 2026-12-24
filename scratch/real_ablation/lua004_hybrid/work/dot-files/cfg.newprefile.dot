@@ -1,5 +1,0 @@
-digraph "CFG for 'newprefile' function" {
-	label="CFG for 'newprefile' function";
-
-	Node0x2cedee90 [shape=record,label="{liolib.c:202:}"];
-}

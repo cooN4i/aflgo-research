@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev15updateBlendModeEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev15updateBlendModeEP8GfxState' function";
-
-	Node0x2fe2f8e0 [shape=record,label="{OutputDev.h:205:}"];
-}

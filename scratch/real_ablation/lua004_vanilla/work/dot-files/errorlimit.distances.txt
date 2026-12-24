@@ -1,3 +1,0 @@
-lparser.c:75:,82
-lparser.c:80:,80
-lparser.c:78:,80

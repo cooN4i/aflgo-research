@@ -1,5 +1,0 @@
-digraph "CFG for 'whilestat' function" {
-	label="CFG for 'whilestat' function";
-
-	Node0x371f0520 [shape=record,label="{lparser.c:1469:}"];
-}

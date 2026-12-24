@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12JBIG2Segment9setSegNumEj' function" {
-	label="CFG for '_ZN12JBIG2Segment9setSegNumEj' function";
-
-	Node0x279f2fd0 [shape=record,label="{JBIG2Stream.cc:557:}"];
-}

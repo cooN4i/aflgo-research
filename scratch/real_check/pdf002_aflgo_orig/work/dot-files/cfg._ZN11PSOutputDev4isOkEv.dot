@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11PSOutputDev4isOkEv' function" {
-	label="CFG for '_ZN11PSOutputDev4isOkEv' function";
-
-	Node0x2fe65240 [shape=record,label="{PSOutputDev.h:137:}"];
-}

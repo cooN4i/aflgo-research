@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10CachedFile4tellEv' function" {
-	label="CFG for '_ZN10CachedFile4tellEv' function";
-
-	Node0x13145a40 [shape=record,label="{CachedFile.cc:61:}"];
-}

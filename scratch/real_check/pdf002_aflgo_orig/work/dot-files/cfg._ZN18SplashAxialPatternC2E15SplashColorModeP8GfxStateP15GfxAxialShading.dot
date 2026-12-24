@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18SplashAxialPatternC2E15SplashColorModeP8GfxStateP15GfxAxialShading' function" {
-	label="CFG for '_ZN18SplashAxialPatternC2E15SplashColorModeP8GfxStateP15GfxAxialShading' function";
-
-	Node0x1733cd00 [shape=record,label="{SplashOutputDev.cc:432:}"];
-}

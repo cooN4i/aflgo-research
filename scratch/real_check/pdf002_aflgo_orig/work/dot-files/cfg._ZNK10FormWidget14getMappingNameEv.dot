@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10FormWidget14getMappingNameEv' function" {
-	label="CFG for '_ZNK10FormWidget14getMappingNameEv' function";
-
-	Node0x25bb51d0 [shape=record,label="{Form.cc:179:}"];
-}

@@ -1,3 +1,0 @@
-bug_sink,1
-run_mandatory,2
-main,3

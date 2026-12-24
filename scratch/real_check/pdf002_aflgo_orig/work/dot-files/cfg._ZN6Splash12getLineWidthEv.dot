@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash12getLineWidthEv' function" {
-	label="CFG for '_ZN6Splash12getLineWidthEv' function";
-
-	Node0xbc8f570 [shape=record,label="{Splash.cc:1520:}"];
-}

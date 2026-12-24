@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11AnnotMarkup10setOpacityEd' function" {
-	label="CFG for '_ZN11AnnotMarkup10setOpacityEd' function";
-
-	Node0x162be8f0 [shape=record,label="{Annot.cc:2129:}"];
-}

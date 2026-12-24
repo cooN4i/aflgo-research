@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10SplashPathD2Ev' function" {
-	label="CFG for '_ZN10SplashPathD2Ev' function";
-
-	Node0xfdd6b60 [shape=record,label="{SplashPath.cc:94:}"];
-}

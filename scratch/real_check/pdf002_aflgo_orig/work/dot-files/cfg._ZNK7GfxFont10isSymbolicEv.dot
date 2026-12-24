@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7GfxFont10isSymbolicEv' function" {
-	label="CFG for '_ZNK7GfxFont10isSymbolicEv' function";
-
-	Node0x17d0da60 [shape=record,label="{GfxFont.h:252:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6ParserD2Ev' function" {
-	label="CFG for '_ZN6ParserD2Ev' function";
-
-	Node0x3724a0c0 [shape=record,label="{Parser.cc:63:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8TextWord7getCharEi' function" {
-	label="CFG for '_ZNK8TextWord7getCharEi' function";
-
-	Node0x12e3fd50 [shape=record,label="{TextOutputDev.h:181:}"];
-}

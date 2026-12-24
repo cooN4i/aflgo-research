@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10LZWEncoder8isBinaryEb' function" {
-	label="CFG for '_ZNK10LZWEncoder8isBinaryEb' function";
-
-	Node0x275b9c00 [shape=record,label="{Stream.h:1372:}"];
-}

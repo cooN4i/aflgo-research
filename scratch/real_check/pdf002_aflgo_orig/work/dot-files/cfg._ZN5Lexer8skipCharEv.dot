@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN5Lexer8skipCharEv' function" {
-	label="CFG for '_ZN5Lexer8skipCharEv' function";
-
-	Node0x3757d9b0 [shape=record,label="{Lexer.h:68:}"];
-}

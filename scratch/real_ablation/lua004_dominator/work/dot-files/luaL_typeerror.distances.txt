@@ -1,5 +1,0 @@
-lauxlib.c:196:,110.0
-lauxlib.c:197:,100.0
-lauxlib.c:198:,81.2
-lauxlib.c:201:,81.2
-lauxlib.c:202:,80.0

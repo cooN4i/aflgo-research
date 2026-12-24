@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash16setFillOverprintEb' function" {
-	label="CFG for '_ZN6Splash16setFillOverprintEb' function";
-
-	Node0xbca6a90 [shape=record,label="{Splash.cc:1633:}"];
-}

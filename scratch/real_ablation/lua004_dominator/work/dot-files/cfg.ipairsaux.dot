@@ -1,5 +1,0 @@
-digraph "CFG for 'ipairsaux' function" {
-	label="CFG for 'ipairsaux' function";
-
-	Node0x13042220 [shape=record,label="{lbaselib.c:288:}"];
-}

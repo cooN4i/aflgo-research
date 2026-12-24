@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19X509CertificateInfo15setSerialNumberERK9GooString' function" {
-	label="CFG for '_ZN19X509CertificateInfo15setSerialNumberERK9GooString' function";
-
-	Node0x1efcce50 [shape=record,label="{CertificateInfo.cc:114:}"];
-}

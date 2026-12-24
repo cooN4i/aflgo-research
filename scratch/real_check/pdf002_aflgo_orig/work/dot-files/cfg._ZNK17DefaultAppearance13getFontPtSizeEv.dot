@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK17DefaultAppearance13getFontPtSizeEv' function" {
-	label="CFG for '_ZNK17DefaultAppearance13getFontPtSizeEv' function";
-
-	Node0x163e53c0 [shape=record,label="{Annot.h:383:}"];
-}

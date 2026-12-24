@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler8text_boxC2EPNS_13text_box_dataE' function" {
-	label="CFG for '_ZN7poppler8text_boxC2EPNS_13text_box_dataE' function";
-
-	Node0x181ae0a0 [shape=record,label="{poppler-page.cpp:316:}"];
-}

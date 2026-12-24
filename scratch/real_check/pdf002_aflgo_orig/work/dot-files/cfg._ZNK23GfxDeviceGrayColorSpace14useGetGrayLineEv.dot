@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK23GfxDeviceGrayColorSpace14useGetGrayLineEv' function" {
-	label="CFG for '_ZNK23GfxDeviceGrayColorSpace14useGetGrayLineEv' function";
-
-	Node0x3b4a0850 [shape=record,label="{GfxState.h:337:}"];
-}

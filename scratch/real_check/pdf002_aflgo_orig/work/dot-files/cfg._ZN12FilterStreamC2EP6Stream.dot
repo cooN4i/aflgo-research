@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12FilterStreamC2EP6Stream' function" {
-	label="CFG for '_ZN12FilterStreamC2EP6Stream' function";
-
-	Node0x26c6d760 [shape=record,label="{Stream.cc:555:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14DeviceNRecoderC2EP6StreamiiP16GfxImageColorMap' function" {
-	label="CFG for '_ZN14DeviceNRecoderC2EP6StreamiiP16GfxImageColorMap' function";
-
-	Node0x2e228710 [shape=record,label="{PSOutputDev.cc:1023:}"];
-}

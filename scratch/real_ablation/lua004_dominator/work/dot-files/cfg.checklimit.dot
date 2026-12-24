@@ -1,9 +1,0 @@
-digraph "CFG for 'checklimit' function" {
-	label="CFG for 'checklimit' function";
-
-	Node0x2bb2d430 [shape=record,label="{lparser.c:88:}"];
-	Node0x2bb2d430 -> Node0x2bb3a0b0 [weight=0.2];
-	Node0x2bb2d430 -> Node0x2bb3a100;
-	Node0x2bb3a0b0 [shape=record,label="{lparser.c:88:}"];
-	Node0x2bb3a100 [shape=record,label="{lparser.c:89:}"];
-}

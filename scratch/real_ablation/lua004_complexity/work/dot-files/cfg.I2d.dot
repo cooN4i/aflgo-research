@@ -1,5 +1,0 @@
-digraph "CFG for 'I2d' function" {
-	label="CFG for 'I2d' function";
-
-	Node0xc918290 [shape=record,label="{lmathlib.c:338:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK20GfxIndexedColorSpace16getDefaultRangesEPdS0_i' function" {
-	label="CFG for '_ZNK20GfxIndexedColorSpace16getDefaultRangesEPdS0_i' function";
-
-	Node0x3a5a6080 [shape=record,label="{GfxState.cc:2560:}"];
-}

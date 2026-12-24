@@ -1,5 +1,0 @@
-digraph "CFG for 'luaO_hexavalue' function" {
-	label="CFG for 'luaO_hexavalue' function";
-
-	Node0x2a0d1aa0 [shape=record,label="{lobject.c:136:}"];
-}

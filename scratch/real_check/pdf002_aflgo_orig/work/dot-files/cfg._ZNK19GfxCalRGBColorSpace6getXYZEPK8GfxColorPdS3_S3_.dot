@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK19GfxCalRGBColorSpace6getXYZEPK8GfxColorPdS3_S3_' function" {
-	label="CFG for '_ZNK19GfxCalRGBColorSpace6getXYZEPK8GfxColorPdS3_S3_' function";
-
-	Node0x38b266a0 [shape=record,label="{GfxState.cc:1115:}"];
-}

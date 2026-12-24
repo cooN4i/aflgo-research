@@ -1,5 +1,0 @@
-digraph "CFG for 'ExtractI4' function" {
-	label="CFG for 'ExtractI4' function";
-
-	Node0x191b030 [shape=record,label="{interface.c:204:}"];
-}

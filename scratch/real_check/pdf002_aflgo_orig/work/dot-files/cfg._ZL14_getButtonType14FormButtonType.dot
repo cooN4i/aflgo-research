@@ -1,9 +1,0 @@
-digraph "CFG for '_ZL14_getButtonType14FormButtonType' function" {
-	label="CFG for '_ZL14_getButtonType14FormButtonType' function";
-
-	Node0x27268210 [shape=record,label="{Form.cc:1286:}"];
-	Node0x27268210 -> Node0x27136010;
-	Node0x27268210 -> Node0x27268260;
-	Node0x27136010 [shape=record,label="{Form.cc:1286:}"];
-	Node0x27268260 [shape=record,label="{Form.cc:1297:}"];
-}

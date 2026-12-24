@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13StructElement10StructDataC2Ev' function" {
-	label="CFG for '_ZN13StructElement10StructDataC2Ev' function";
-
-	Node0x21a76ad0 [shape=record,label="{StructElement.cc:682:}"];
-}

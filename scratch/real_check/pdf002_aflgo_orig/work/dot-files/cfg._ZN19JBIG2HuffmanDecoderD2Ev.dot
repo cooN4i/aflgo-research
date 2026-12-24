@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19JBIG2HuffmanDecoderD2Ev' function" {
-	label="CFG for '_ZN19JBIG2HuffmanDecoderD2Ev' function";
-
-	Node0x26ee5b20 [shape=record,label="{JBIG2Stream.cc:218:}"];
-}

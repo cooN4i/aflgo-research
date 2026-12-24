@@ -1,4 +1,0 @@
-lauxlib.c:381:,80.0
-lauxlib.c:382:,71.2
-lauxlib.c:383:,70.0
-lauxlib.c:385:,70.0

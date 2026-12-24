@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9GDirEntry11getFullPathEv' function" {
-	label="CFG for '_ZNK9GDirEntry11getFullPathEv' function";
-
-	Node0x8743cd0 [shape=record,label="{gdir.h:56:}"];
-}

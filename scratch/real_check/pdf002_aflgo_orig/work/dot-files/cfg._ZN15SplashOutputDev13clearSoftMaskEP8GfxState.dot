@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev13clearSoftMaskEP8GfxState' function" {
-	label="CFG for '_ZN15SplashOutputDev13clearSoftMaskEP8GfxState' function";
-
-	Node0x179cddd0 [shape=record,label="{SplashOutputDev.cc:4144:}"];
-}

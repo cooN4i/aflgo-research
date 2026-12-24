@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10GfxCIDFont8getWidthEPci' function" {
-	label="CFG for '_ZNK10GfxCIDFont8getWidthEPci' function";
-
-	Node0x3badebd0 [shape=record,label="{GfxFont.cc:2345:}"];
-}

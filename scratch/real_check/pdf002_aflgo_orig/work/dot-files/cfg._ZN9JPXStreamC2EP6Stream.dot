@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9JPXStreamC2EP6Stream' function" {
-	label="CFG for '_ZN9JPXStreamC2EP6Stream' function";
-
-	Node0x29a1c570 [shape=record,label="{JPEG2000Stream.cc:79:}"];
-}

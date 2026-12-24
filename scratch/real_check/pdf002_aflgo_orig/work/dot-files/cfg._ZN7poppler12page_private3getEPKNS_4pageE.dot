@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler12page_private3getEPKNS_4pageE' function" {
-	label="CFG for '_ZN7poppler12page_private3getEPKNS_4pageE' function";
-
-	Node0x27474640 [shape=record,label="{poppler-page-private.h:48:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState9closePathEv' function" {
-	label="CFG for '_ZN8GfxState9closePathEv' function";
-
-	Node0x17db1290 [shape=record,label="{GfxState.h:1650:}"];
-}

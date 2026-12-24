@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12_GLOBAL__N_18StatMtimI4statvE5valueERKS1_' function" {
-	label="CFG for '_ZN12_GLOBAL__N_18StatMtimI4statvE5valueERKS1_' function";
-
-	Node0x372c8290 [shape=record,label="{gfile.cc:77:}"];
-}

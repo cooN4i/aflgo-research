@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN5Movie21getFloatingWindowSizeEPiS0_' function" {
-	label="CFG for '_ZN5Movie21getFloatingWindowSizeEPiS0_' function";
-
-	Node0x139f52e0 [shape=record,label="{Movie.cc:275:}"];
-}

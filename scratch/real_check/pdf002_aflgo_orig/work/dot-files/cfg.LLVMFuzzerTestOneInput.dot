@@ -1,5 +1,0 @@
-digraph "CFG for 'LLVMFuzzerTestOneInput' function" {
-	label="CFG for 'LLVMFuzzerTestOneInput' function";
-
-	Node0x144ce150 [shape=record,label="{afl_driver.cpp:149:}"];
-}

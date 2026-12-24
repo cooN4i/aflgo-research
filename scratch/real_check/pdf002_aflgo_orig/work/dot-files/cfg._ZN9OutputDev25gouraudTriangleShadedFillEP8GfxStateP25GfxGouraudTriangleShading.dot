@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev25gouraudTriangleShadedFillEP8GfxStateP25GfxGouraudTriangleShading' function" {
-	label="CFG for '_ZN9OutputDev25gouraudTriangleShadedFillEP8GfxStateP25GfxGouraudTriangleShading' function";
-
-	Node0x2fe3a9f0 [shape=record,label="{OutputDev.h:242:}"];
-}

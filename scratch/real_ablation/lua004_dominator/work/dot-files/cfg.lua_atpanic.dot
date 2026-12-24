@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_atpanic' function" {
-	label="CFG for 'lua_atpanic' function";
-
-	Node0xde886c0 [shape=record,label="{lapi.c:148:}"];
-}

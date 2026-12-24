@@ -1,5 +1,0 @@
-digraph "CFG for 'luaF_newproto' function" {
-	label="CFG for 'luaF_newproto' function";
-
-	Node0x4b53e60 [shape=record,label="{lfunc.c:241:}"];
-}

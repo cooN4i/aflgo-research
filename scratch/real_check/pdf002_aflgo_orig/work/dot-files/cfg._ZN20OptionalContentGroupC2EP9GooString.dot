@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20OptionalContentGroupC2EP9GooString' function" {
-	label="CFG for '_ZN20OptionalContentGroupC2EP9GooString' function";
-
-	Node0x398aeb50 [shape=record,label="{OptionalContent.cc:329:}"];
-}

@@ -1,5 +1,0 @@
-lcorolib.c:33:,80
-lcorolib.c:35:,100
-lcorolib.c:38:,100
-lcorolib.c:41:,80
-lcorolib.c:42:,100

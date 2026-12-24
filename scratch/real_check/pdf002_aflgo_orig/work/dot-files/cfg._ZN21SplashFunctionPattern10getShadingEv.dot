@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN21SplashFunctionPattern10getShadingEv' function" {
-	label="CFG for '_ZN21SplashFunctionPattern10getShadingEv' function";
-
-	Node0x17e2b410 [shape=record,label="{SplashOutputDev.h:74:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11PSOutputDev11useDrawFormEv' function" {
-	label="CFG for '_ZN11PSOutputDev11useDrawFormEv' function";
-
-	Node0x2fe1e700 [shape=record,label="{PSOutputDev.h:160:}"];
-}

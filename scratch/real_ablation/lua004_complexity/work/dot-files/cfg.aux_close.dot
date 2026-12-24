@@ -1,5 +1,0 @@
-digraph "CFG for 'aux_close' function" {
-	label="CFG for 'aux_close' function";
-
-	Node0x38cb4e90 [shape=record,label="{liolib.c:216:}"];
-}

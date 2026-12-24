@@ -1,6 +1,0 @@
-liolib.c:319:,86.206612713809776
-liolib.c:320:,100
-liolib.c:322:,80
-liolib.c:324:,80
-liolib.c:327:,80
-liolib.c:330:,80

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4Page11getDurationEv' function" {
-	label="CFG for '_ZN4Page11getDurationEv' function";
-
-	Node0x183db190 [shape=record,label="{Page.h:210:}"];
-}

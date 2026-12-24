@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev10updateFontEP8GfxState' function" {
-	label="CFG for '_ZN15SplashOutputDev10updateFontEP8GfxState' function";
-
-	Node0x17560ce0 [shape=record,label="{SplashOutputDev.cc:1821:}"];
-}

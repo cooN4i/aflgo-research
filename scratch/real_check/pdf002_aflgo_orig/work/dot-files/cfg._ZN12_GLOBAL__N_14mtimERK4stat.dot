@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12_GLOBAL__N_14mtimERK4stat' function" {
-	label="CFG for '_ZN12_GLOBAL__N_14mtimERK4stat' function";
-
-	Node0x3733b9a0 [shape=record,label="{gfile.cc:89:}"];
-}

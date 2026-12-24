@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11SplashState4copyEv' function" {
-	label="CFG for '_ZN11SplashState4copyEv' function";
-
-	Node0xaf0b610 [shape=record,label="{SplashState.h:61:}"];
-}

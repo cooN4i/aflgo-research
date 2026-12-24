@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13LinkRendition4isOkEv' function" {
-	label="CFG for '_ZNK13LinkRendition4isOkEv' function";
-
-	Node0x28cefdb0 [shape=record,label="{Link.h:351:}"];
-}

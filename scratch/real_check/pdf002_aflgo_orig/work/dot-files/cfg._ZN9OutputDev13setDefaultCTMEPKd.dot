@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev13setDefaultCTMEPKd' function" {
-	label="CFG for '_ZN9OutputDev13setDefaultCTMEPKd' function";
-
-	Node0x2f584130 [shape=record,label="{OutputDev.cc:56:}"];
-}

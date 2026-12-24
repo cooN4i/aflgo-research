@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler13page_renderer16set_render_hintsEj' function" {
-	label="CFG for '_ZN7poppler13page_renderer16set_render_hintsEj' function";
-
-	Node0x27045c70 [shape=record,label="{poppler-page-renderer.cpp:181:}"];
-}

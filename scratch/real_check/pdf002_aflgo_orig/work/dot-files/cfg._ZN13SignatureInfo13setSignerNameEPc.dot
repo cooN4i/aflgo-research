@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13SignatureInfo13setSignerNameEPc' function" {
-	label="CFG for '_ZN13SignatureInfo13setSignerNameEPc' function";
-
-	Node0x28200420 [shape=record,label="{SignatureInfo.cc:129:}"];
-}

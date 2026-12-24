@@ -1,2 +1,0 @@
-lbaselib.c:127:,90.0
-lbaselib.c:132:,110.0

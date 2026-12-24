@@ -1,7 +1,0 @@
-ldebug.c:785:,81.7
-ldebug.c:787:,81.2
-ldebug.c:787:,81.2
-ldebug.c:787:,81.2
-ldebug.c:787:,81.2
-ldebug.c:789:,81.2
-ldebug.c:791:,80.0

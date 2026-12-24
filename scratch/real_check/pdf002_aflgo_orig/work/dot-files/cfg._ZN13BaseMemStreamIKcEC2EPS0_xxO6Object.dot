@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13BaseMemStreamIKcEC2EPS0_xxO6Object' function" {
-	label="CFG for '_ZN13BaseMemStreamIKcEC2EPS0_xxO6Object' function";
-
-	Node0x3f1fbba0 [shape=record,label="{Stream.h:632:}"];
-}

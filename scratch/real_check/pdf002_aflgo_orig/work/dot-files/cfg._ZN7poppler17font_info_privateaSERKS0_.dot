@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler17font_info_privateaSERKS0_' function" {
-	label="CFG for '_ZN7poppler17font_info_privateaSERKS0_' function";
-
-	Node0x1d812e20 [shape=record,label="{poppler-font-private.h:31:}"];
-}

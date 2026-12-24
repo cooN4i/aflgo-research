@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN17TextWordSelectionC2EPK8TextWordii' function" {
-	label="CFG for '_ZN17TextWordSelectionC2EPK8TextWordii' function";
-
-	Node0x12e489e0 [shape=record,label="{TextOutputDev.h:536:}"];
-}

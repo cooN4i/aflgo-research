@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9MemStreamC2EPKcxxO6Object' function" {
-	label="CFG for '_ZN9MemStreamC2EPKcxxO6Object' function";
-
-	Node0x3f1f82b0 [shape=record,label="{Stream.h:730:}"];
-}

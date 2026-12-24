@@ -1,4 +1,0 @@
-lundump.c:111:,110.0
-lundump.c:116:,82.0
-lundump.c:117:,80.0
-lundump.c:122:,80.0

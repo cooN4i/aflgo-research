@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15ASCIIHexEncoderC2EP6Stream' function" {
-	label="CFG for '_ZN15ASCIIHexEncoderC2EP6Stream' function";
-
-	Node0x27052020 [shape=record,label="{Stream.cc:4687:}"];
-}

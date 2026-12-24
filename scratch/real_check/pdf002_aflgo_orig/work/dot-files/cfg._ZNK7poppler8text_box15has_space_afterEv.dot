@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7poppler8text_box15has_space_afterEv' function" {
-	label="CFG for '_ZNK7poppler8text_box15has_space_afterEv' function";
-
-	Node0x181b4ca0 [shape=record,label="{poppler-page.cpp:342:}"];
-}

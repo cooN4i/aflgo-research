@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9JPXStream8isBinaryEb' function" {
-	label="CFG for '_ZNK9JPXStream8isBinaryEb' function";
-
-	Node0x29a85710 [shape=record,label="{JPEG2000Stream.cc:155:}"];
-}

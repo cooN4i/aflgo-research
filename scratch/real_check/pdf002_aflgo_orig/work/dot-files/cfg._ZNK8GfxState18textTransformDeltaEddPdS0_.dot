@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8GfxState18textTransformDeltaEddPdS0_' function" {
-	label="CFG for '_ZNK8GfxState18textTransformDeltaEddPdS0_' function";
-
-	Node0x3b4894f0 [shape=record,label="{GfxState.h:1554:}"];
-}

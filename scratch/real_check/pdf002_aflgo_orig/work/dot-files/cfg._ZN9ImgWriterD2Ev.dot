@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9ImgWriterD2Ev' function" {
-	label="CFG for '_ZN9ImgWriterD2Ev' function";
-
-	Node0x10105d30 [shape=record,label="{ImgWriter.cc:13:}"];
-}

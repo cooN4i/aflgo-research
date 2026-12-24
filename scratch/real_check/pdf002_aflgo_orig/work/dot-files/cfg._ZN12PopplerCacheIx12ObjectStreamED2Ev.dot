@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12PopplerCacheIx12ObjectStreamED2Ev' function" {
-	label="CFG for '_ZN12PopplerCacheIx12ObjectStreamED2Ev' function";
-
-	Node0x127684e0 [shape=record,label="{PopplerCache.h:23:}"];
-}

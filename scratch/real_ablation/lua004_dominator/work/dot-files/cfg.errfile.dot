@@ -1,5 +1,0 @@
-digraph "CFG for 'errfile' function" {
-	label="CFG for 'errfile' function";
-
-	Node0x3c555e50 [shape=record,label="{lauxlib.c:734:}"];
-}

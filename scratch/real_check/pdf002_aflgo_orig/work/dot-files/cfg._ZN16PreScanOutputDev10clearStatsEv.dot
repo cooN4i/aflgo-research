@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16PreScanOutputDev10clearStatsEv' function" {
-	label="CFG for '_ZN16PreScanOutputDev10clearStatsEv' function";
-
-	Node0x1e88b7a0 [shape=record,label="{PreScanOutputDev.cc:308:}"];
-}

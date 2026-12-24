@@ -1,6 +1,0 @@
-loadlib.c:590:,110.0
-loadlib.c:594:,80.0
-loadlib.c:597:,90.0
-loadlib.c:599:,80.0
-loadlib.c:601:,80.0
-loadlib.c:605:,100.0

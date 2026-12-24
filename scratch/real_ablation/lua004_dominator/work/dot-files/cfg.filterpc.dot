@@ -1,5 +1,0 @@
-digraph "CFG for 'filterpc' function" {
-	label="CFG for 'filterpc' function";
-
-	Node0x1c4d5c20 [shape=record,label="{ldebug.c:459:}"];
-}

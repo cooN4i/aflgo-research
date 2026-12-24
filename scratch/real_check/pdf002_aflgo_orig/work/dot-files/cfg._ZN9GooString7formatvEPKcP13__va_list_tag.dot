@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9GooString7formatvEPKcP13__va_list_tag' function" {
-	label="CFG for '_ZN9GooString7formatvEPKcP13__va_list_tag' function";
-
-	Node0x40616690 [shape=record,label="{GooString.cc:138:}"];
-}

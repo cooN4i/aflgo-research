@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash12setBlendFuncEPFvPhS0_S0_15SplashColorModeE' function" {
-	label="CFG for '_ZN6Splash12setBlendFuncEPFvPhS0_S0_15SplashColorModeE' function";
-
-	Node0xbc9da90 [shape=record,label="{Splash.cc:1604:}"];
-}

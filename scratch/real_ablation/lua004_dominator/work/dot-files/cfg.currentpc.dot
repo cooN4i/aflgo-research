@@ -1,5 +1,0 @@
-digraph "CFG for 'currentpc' function" {
-	label="CFG for 'currentpc' function";
-
-	Node0x1c5bcd00 [shape=record,label="{ldebug.c:43:}"];
-}

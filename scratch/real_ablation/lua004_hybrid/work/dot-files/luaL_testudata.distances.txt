@@ -1,3 +1,0 @@
-lauxlib.c:331:,73.0
-lauxlib.c:333:,72.0
-lauxlib.c:334:,70.0

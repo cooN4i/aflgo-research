@@ -1,5 +1,0 @@
-digraph "CFG for '_Z10GoffsetMaxv' function" {
-	label="CFG for '_Z10GoffsetMaxv' function";
-
-	Node0x37196670 [shape=record,label="{gfile.cc:317:}"];
-}

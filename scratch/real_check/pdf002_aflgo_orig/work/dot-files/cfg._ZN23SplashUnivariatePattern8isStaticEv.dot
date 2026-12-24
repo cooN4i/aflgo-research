@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN23SplashUnivariatePattern8isStaticEv' function" {
-	label="CFG for '_ZN23SplashUnivariatePattern8isStaticEv' function";
-
-	Node0x17e2c380 [shape=record,label="{SplashOutputDev.h:98:}"];
-}

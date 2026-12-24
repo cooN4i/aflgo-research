@@ -1,5 +1,0 @@
-lstrlib.c:509:,84
-lstrlib.c:509:,84
-lstrlib.c:512:,83
-lstrlib.c:508:,82
-lstrlib.c:513:,80

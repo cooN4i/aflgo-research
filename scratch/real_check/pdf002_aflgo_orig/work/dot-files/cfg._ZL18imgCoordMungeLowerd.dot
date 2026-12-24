@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL18imgCoordMungeLowerd' function" {
-	label="CFG for '_ZL18imgCoordMungeLowerd' function";
-
-	Node0xc63bf50 [shape=record,label="{Splash.cc:103:}"];
-}

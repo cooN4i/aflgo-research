@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7EmbFile8checksumEv' function" {
-	label="CFG for '_ZNK7EmbFile8checksumEv' function";
-
-	Node0x22f62400 [shape=record,label="{FileSpec.h:34:}"];
-}

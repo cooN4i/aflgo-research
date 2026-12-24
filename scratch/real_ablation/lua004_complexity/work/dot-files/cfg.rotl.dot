@@ -1,5 +1,0 @@
-digraph "CFG for 'rotl' function" {
-	label="CFG for 'rotl' function";
-
-	Node0xc891410 [shape=record,label="{lmathlib.c:305:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19AnnotFileAttachmentD2Ev' function" {
-	label="CFG for '_ZN19AnnotFileAttachmentD2Ev' function";
-
-	Node0x16a0a810 [shape=record,label="{Annot.cc:6107:}"];
-}

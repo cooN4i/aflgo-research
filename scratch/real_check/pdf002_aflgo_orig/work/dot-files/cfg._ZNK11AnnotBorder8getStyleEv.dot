@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK11AnnotBorder8getStyleEv' function" {
-	label="CFG for '_ZNK11AnnotBorder8getStyleEv' function";
-
-	Node0x17ad8840 [shape=record,label="{Annot.h:275:}"];
-}

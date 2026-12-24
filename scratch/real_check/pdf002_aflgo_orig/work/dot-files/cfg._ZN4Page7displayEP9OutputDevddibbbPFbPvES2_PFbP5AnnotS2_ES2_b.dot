@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4Page7displayEP9OutputDevddibbbPFbPvES2_PFbP5AnnotS2_ES2_b' function" {
-	label="CFG for '_ZN4Page7displayEP9OutputDevddibbbPFbPvES2_PFbP5AnnotS2_ES2_b' function";
-
-	Node0xdc90fb0 [shape=record,label="{Page.cc:521:}"];
-}

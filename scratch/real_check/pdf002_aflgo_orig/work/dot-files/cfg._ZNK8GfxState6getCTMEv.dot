@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8GfxState6getCTMEv' function" {
-	label="CFG for '_ZNK8GfxState6getCTMEv' function";
-
-	Node0x12e525c0 [shape=record,label="{GfxState.h:1463:}"];
-}

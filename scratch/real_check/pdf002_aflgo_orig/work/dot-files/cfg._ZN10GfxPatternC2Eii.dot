@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10GfxPatternC2Eii' function" {
-	label="CFG for '_ZN10GfxPatternC2Eii' function";
-
-	Node0x3a7e24c0 [shape=record,label="{GfxState.cc:3203:}"];
-}

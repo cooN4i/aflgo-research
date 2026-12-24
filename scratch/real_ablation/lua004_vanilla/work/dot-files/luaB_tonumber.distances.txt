@@ -1,7 +1,0 @@
-lbaselib.c:82:,94.788638936655161
-lbaselib.c:83:,97.292307692307688
-lbaselib.c:88:,100
-lbaselib.c:90:,92
-lbaselib.c:93:,90
-lbaselib.c:97:,100
-lbaselib.c:103:,80

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState11setLineJoinEi' function" {
-	label="CFG for '_ZN8GfxState11setLineJoinEi' function";
-
-	Node0x40595380 [shape=record,label="{GfxState.h:1582:}"];
-}

@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK13AnnotBorderBS12getStyleNameEv' function" {
-	label="CFG for '_ZNK13AnnotBorderBS12getStyleNameEv' function";
-
-	Node0x15c4ea50 [shape=record,label="{Annot.cc:652:}"];
-	Node0x15c4ea50 -> Node0x17eeb5f0;
-	Node0x15c4ea50 -> Node0x15c4efc0;
-	Node0x17eeb5f0 [shape=record,label="{Annot.cc:652:}"];
-	Node0x15c4efc0 [shape=record,label="{Annot.cc:666:}"];
-}

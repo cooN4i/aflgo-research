@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash18pipeRunSimpleXBGR8EP10SplashPipe' function" {
-	label="CFG for '_ZN6Splash18pipeRunSimpleXBGR8EP10SplashPipe' function";
-
-	Node0xbbcfac0 [shape=record,label="{Splash.cc:782:}"];
-}

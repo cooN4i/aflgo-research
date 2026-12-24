@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12FoFiTrueTypeD0Ev' function" {
-	label="CFG for '_ZN12FoFiTrueTypeD0Ev' function";
-
-	Node0x3b466c10 [shape=record,label="{FoFiTrueType.cc:497:}"];
-}

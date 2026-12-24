@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Stream6incRefEv' function" {
-	label="CFG for '_ZN6Stream6incRefEv' function";
-
-	Node0x18858250 [shape=record,label="{Stream.h:253:}"];
-}

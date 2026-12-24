@@ -1,5 +1,0 @@
-digraph "CFG for 'math_rad' function" {
-	label="CFG for 'math_rad' function";
-
-	Node0xc8ec2f0 [shape=record,label="{lmathlib.c:201:}"];
-}

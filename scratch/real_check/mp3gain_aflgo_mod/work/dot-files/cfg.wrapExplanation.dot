@@ -1,5 +1,0 @@
-digraph "CFG for 'wrapExplanation' function" {
-	label="CFG for 'wrapExplanation' function";
-
-	Node0xbb48310 [shape=record,label="{mp3gain.c:1236:}"];
-}

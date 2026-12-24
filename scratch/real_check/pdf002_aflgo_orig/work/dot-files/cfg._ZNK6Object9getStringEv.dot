@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK6Object9getStringEv' function" {
-	label="CFG for '_ZNK6Object9getStringEv' function";
-
-	Node0x3f579640 [shape=record,label="{Object.h:409:}"];
-	Node0x3f579640 -> Node0x3f5799f0;
-	Node0x3f579640 -> Node0x3f5799a0;
-	Node0x3f5799a0 [shape=record,label="{Object.h:409:}"];
-	Node0x3f5799f0 [shape=record,label="{Object.h:410:}"];
-}

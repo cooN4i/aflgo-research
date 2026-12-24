@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler7ustringC2Emt' function" {
-	label="CFG for '_ZN7poppler7ustringC2Emt' function";
-
-	Node0x1429cc50 [shape=record,label="{poppler-global.cpp:210:}"];
-}

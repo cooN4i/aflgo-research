@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx11bottomGuardEv' function" {
-	label="CFG for '_ZN3Gfx11bottomGuardEv' function";
-
-	Node0x3fc31ff0 [shape=record,label="{Gfx.cc:5294:}"];
-}

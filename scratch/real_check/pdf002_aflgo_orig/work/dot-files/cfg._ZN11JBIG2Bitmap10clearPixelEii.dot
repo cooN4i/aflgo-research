@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11JBIG2Bitmap10clearPixelEii' function" {
-	label="CFG for '_ZN11JBIG2Bitmap10clearPixelEii' function";
-
-	Node0x27ca4ff0 [shape=record,label="{JBIG2Stream.cc:594:}"];
-}

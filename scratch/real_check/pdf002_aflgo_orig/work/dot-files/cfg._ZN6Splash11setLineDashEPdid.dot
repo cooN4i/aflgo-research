@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash11setLineDashEPdid' function" {
-	label="CFG for '_ZN6Splash11setLineDashEPdid' function";
-
-	Node0xbcade40 [shape=record,label="{Splash.cc:1677:}"];
-}

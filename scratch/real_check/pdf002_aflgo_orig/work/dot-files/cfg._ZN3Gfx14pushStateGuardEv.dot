@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx14pushStateGuardEv' function" {
-	label="CFG for '_ZN3Gfx14pushStateGuardEv' function";
-
-	Node0x3f6067f0 [shape=record,label="{Gfx.cc:5299:}"];
-}

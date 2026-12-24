@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8TextPage12makeWordListEb' function" {
-	label="CFG for '_ZN8TextPage12makeWordListEb' function";
-
-	Node0x12795fa0 [shape=record,label="{TextOutputDev.cc:5452:}"];
-}

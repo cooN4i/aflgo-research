@@ -1,5 +1,0 @@
-digraph "CFG for 'luaM_free_' function" {
-	label="CFG for 'luaM_free_' function";
-
-	Node0x2c879a20 [shape=record,label="{lmem.c:133:}"];
-}

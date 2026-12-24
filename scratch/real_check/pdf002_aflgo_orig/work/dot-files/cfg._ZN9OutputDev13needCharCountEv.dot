@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev13needCharCountEv' function" {
-	label="CFG for '_ZN9OutputDev13needCharCountEv' function";
-
-	Node0x2fe20eb0 [shape=record,label="{OutputDev.h:108:}"];
-}

@@ -1,4 +1,0 @@
-lauxlib.c:548:,75.77215189873418
-lauxlib.c:551:,80
-lauxlib.c:556:,70
-lauxlib.c:558:,70

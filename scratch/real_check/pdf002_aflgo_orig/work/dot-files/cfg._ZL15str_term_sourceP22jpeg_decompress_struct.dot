@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL15str_term_sourceP22jpeg_decompress_struct' function" {
-	label="CFG for '_ZL15str_term_sourceP22jpeg_decompress_struct' function";
-
-	Node0x35d71e30 [shape=record,label="{DCTStream.cc:57:}"];
-}

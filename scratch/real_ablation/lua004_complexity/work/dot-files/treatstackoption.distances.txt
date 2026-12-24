@@ -1,4 +1,0 @@
-ldblib.c:135:,84.25
-ldblib.c:136:,82.0
-ldblib.c:138:,82.0
-ldblib.c:139:,80.0

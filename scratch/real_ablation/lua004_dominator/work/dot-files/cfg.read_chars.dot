@@ -1,5 +1,0 @@
-digraph "CFG for 'read_chars' function" {
-	label="CFG for 'read_chars' function";
-
-	Node0x36eddcf0 [shape=record,label="{liolib.c:556:}"];
-}

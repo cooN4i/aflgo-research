@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK18FormFieldSignature16getSignatureTypeEv' function" {
-	label="CFG for '_ZNK18FormFieldSignature16getSignatureTypeEv' function";
-
-	Node0x272b1f80 [shape=record,label="{Form.h:612:}"];
-}

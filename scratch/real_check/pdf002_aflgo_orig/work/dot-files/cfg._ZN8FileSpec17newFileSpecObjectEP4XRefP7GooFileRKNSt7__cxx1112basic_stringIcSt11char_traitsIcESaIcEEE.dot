@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8FileSpec17newFileSpecObjectEP4XRefP7GooFileRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function" {
-	label="CFG for '_ZN8FileSpec17newFileSpecObjectEP4XRefP7GooFileRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function";
-
-	Node0x30055380 [shape=record,label="{FileSpec.cc:173:}"];
-}

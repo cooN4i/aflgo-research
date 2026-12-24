@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK20GfxCalGrayColorSpace7getModeEv' function" {
-	label="CFG for '_ZNK20GfxCalGrayColorSpace7getModeEv' function";
-
-	Node0x3b4a3f90 [shape=record,label="{GfxState.h:357:}"];
-}

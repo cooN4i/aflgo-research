@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState14getFillDeviceNEP8GfxColor' function" {
-	label="CFG for '_ZN8GfxState14getFillDeviceNEP8GfxColor' function";
-
-	Node0x17be42e0 [shape=record,label="{GfxState.h:1479:}"];
-}

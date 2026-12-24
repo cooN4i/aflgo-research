@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19X509CertificateInfo13PublicKeyInfoD2Ev' function" {
-	label="CFG for '_ZN19X509CertificateInfo13PublicKeyInfoD2Ev' function";
-
-	Node0x1f10cab0 [shape=record,label="{CertificateInfo.h:52:}"];
-}

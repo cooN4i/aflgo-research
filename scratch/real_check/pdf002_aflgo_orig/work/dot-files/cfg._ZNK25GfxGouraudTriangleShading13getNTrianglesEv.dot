@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK25GfxGouraudTriangleShading13getNTrianglesEv' function" {
-	label="CFG for '_ZNK25GfxGouraudTriangleShading13getNTrianglesEv' function";
-
-	Node0x17e201b0 [shape=record,label="{GfxState.h:1061:}"];
-}

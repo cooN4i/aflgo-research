@@ -1,5 +1,0 @@
-digraph "CFG for 'math_tan' function" {
-	label="CFG for 'math_tan' function";
-
-	Node0xc8f23c0 [shape=record,label="{lmathlib.c:51:}"];
-}

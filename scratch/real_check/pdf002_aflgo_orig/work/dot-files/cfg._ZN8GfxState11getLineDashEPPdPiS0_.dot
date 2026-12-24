@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState11getLineDashEPPdPiS0_' function" {
-	label="CFG for '_ZN8GfxState11getLineDashEPPdPiS0_' function";
-
-	Node0x2fc6a740 [shape=record,label="{GfxState.h:1496:}"];
-}

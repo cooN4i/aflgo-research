@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10FoFiType1CD0Ev' function" {
-	label="CFG for '_ZN10FoFiType1CD0Ev' function";
-
-	Node0x30bdf0f0 [shape=record,label="{FoFiType1C.cc:88:}"];
-}

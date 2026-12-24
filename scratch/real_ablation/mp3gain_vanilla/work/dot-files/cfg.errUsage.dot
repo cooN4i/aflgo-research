@@ -1,5 +1,0 @@
-digraph "CFG for 'errUsage' function" {
-	label="CFG for 'errUsage' function";
-
-	Node0x375c7100 [shape=record,label="{mp3gain.c:1280:}"];
-}

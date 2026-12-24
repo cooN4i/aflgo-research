@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev16endMarkedContentEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev16endMarkedContentEP8GfxState' function";
-
-	Node0x2f748de0 [shape=record,label="{OutputDev.cc:153:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11JBIG2Stream18readEndOfStripeSegEj' function" {
-	label="CFG for '_ZN11JBIG2Stream18readEndOfStripeSegEj' function";
-
-	Node0x26532880 [shape=record,label="{JBIG2Stream.cc:3861:}"];
-}

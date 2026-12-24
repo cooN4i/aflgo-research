@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12TextLineFrag4initEP8TextLineii' function" {
-	label="CFG for '_ZN12TextLineFrag4initEP8TextLineii' function";
-
-	Node0x12051e70 [shape=record,label="{TextOutputDev.cc:1290:}"];
-}

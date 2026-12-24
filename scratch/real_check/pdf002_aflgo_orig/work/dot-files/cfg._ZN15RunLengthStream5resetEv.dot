@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15RunLengthStream5resetEv' function" {
-	label="CFG for '_ZN15RunLengthStream5resetEv' function";
-
-	Node0x26e4def0 [shape=record,label="{Stream.cc:1695:}"];
-}

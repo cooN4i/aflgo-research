@@ -1,5 +1,0 @@
-digraph "CFG for 'correctpointers' function" {
-	label="CFG for 'correctpointers' function";
-
-	Node0xece4920 [shape=record,label="{lgc.c:1000:}"];
-}

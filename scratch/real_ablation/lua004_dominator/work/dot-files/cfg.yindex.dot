@@ -1,5 +1,0 @@
-digraph "CFG for 'yindex' function" {
-	label="CFG for 'yindex' function";
-
-	Node0x2bb97e10 [shape=record,label="{lparser.c:823:}"];
-}

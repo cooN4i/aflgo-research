@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6JSInfoC2EP6PDFDoci' function" {
-	label="CFG for '_ZN6JSInfoC2EP6PDFDoci' function";
-
-	Node0x1dd842b0 [shape=record,label="{JSInfo.cc:33:}"];
-}

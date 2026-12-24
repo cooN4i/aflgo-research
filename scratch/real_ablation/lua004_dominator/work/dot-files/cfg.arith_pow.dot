@@ -1,5 +1,0 @@
-digraph "CFG for 'arith_pow' function" {
-	label="CFG for 'arith_pow' function";
-
-	Node0x21e68c60 [shape=record,label="{lstrlib.c:314:}"];
-}

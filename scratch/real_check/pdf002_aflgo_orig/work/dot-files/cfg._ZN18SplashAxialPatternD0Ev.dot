@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18SplashAxialPatternD0Ev' function" {
-	label="CFG for '_ZN18SplashAxialPatternD0Ev' function";
-
-	Node0x1735ad80 [shape=record,label="{SplashOutputDev.cc:449:}"];
-}

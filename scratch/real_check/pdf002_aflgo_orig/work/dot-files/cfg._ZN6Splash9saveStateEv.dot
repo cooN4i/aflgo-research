@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash9saveStateEv' function" {
-	label="CFG for '_ZN6Splash9saveStateEv' function";
-
-	Node0xbcc43e0 [shape=record,label="{Splash.cc:1732:}"];
-}

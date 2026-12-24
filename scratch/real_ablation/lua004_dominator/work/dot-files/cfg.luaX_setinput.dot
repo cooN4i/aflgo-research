@@ -1,5 +1,0 @@
-digraph "CFG for 'luaX_setinput' function" {
-	label="CFG for 'luaX_setinput' function";
-
-	Node0x22551230 [shape=record,label="{llex.c:169:}"];
-}

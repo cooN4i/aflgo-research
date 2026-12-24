@@ -1,5 +1,0 @@
-digraph "CFG for 'RemoveMP3GainID3Tag' function" {
-	label="CFG for 'RemoveMP3GainID3Tag' function";
-
-	Node0x21d0b910 [shape=record,label="{id3tag.c:1293:}"];
-}

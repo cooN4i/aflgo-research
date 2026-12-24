@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK19AnnotAppearanceBBox11getPageXMaxEv' function" {
-	label="CFG for '_ZNK19AnnotAppearanceBBox11getPageXMaxEv' function";
-
-	Node0x15c6c2b0 [shape=record,label="{Annot.cc:1165:}"];
-}

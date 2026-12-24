@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13FormFieldText10isRichTextEv' function" {
-	label="CFG for '_ZNK13FormFieldText10isRichTextEv' function";
-
-	Node0x27143e90 [shape=record,label="{Form.h:484:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16PSOutCustomColorC2EddddP9GooString' function" {
-	label="CFG for '_ZN16PSOutCustomColorC2EddddP9GooString' function";
-
-	Node0x2cd37f80 [shape=record,label="{PSOutputDev.cc:955:}"];
-}

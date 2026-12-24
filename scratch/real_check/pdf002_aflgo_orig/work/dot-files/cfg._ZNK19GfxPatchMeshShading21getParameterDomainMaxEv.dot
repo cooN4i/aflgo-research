@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK19GfxPatchMeshShading21getParameterDomainMaxEv' function" {
-	label="CFG for '_ZNK19GfxPatchMeshShading21getParameterDomainMaxEv' function";
-
-	Node0x3fc01190 [shape=record,label="{GfxState.h:1172:}"];
-	Node0x3fc01190 -> Node0x3fc016d0;
-	Node0x3fc01190 -> Node0x3fc01680;
-	Node0x3fc01680 [shape=record,label="{GfxState.h:1172:}"];
-	Node0x3fc016d0 [shape=record,label="{GfxState.h:1173:}"];
-}

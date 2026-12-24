@@ -1,5 +1,0 @@
-digraph "CFG for 'addlenmod' function" {
-	label="CFG for 'addlenmod' function";
-
-	Node0x21d8cc70 [shape=record,label="{lstrlib.c:1218:}"];
-}

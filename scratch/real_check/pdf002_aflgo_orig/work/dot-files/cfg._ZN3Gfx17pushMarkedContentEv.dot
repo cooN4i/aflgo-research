@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx17pushMarkedContentEv' function" {
-	label="CFG for '_ZN3Gfx17pushMarkedContentEv' function";
-
-	Node0x3fbd23b0 [shape=record,label="{Gfx.cc:4966:}"];
-}

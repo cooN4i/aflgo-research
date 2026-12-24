@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN22AnnotAppearanceBuilder21drawCircleBottomRightEddd' function" {
-	label="CFG for '_ZN22AnnotAppearanceBuilder21drawCircleBottomRightEddd' function";
-
-	Node0x160b84a0 [shape=record,label="{Annot.cc:1693:}"];
-}

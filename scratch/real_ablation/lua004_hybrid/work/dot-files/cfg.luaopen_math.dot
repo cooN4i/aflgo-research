@@ -1,5 +1,0 @@
-digraph "CFG for 'luaopen_math' function" {
-	label="CFG for 'luaopen_math' function";
-
-	Node0x24969680 [shape=record,label="{lmathlib.c:752:}"];
-}

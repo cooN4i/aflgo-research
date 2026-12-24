@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13ASCII85Stream7getKindEv' function" {
-	label="CFG for '_ZNK13ASCII85Stream7getKindEv' function";
-
-	Node0x275827e0 [shape=record,label="{Stream.h:824:}"];
-}

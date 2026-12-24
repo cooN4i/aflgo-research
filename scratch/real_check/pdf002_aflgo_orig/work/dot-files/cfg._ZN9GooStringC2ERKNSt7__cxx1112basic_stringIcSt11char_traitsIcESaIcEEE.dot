@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9GooStringC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function" {
-	label="CFG for '_ZN9GooStringC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function";
-
-	Node0x13821690 [shape=record,label="{GooString.h:71:}"];
-}

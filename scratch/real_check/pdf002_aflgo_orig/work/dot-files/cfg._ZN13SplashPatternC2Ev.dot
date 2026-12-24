@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13SplashPatternC2Ev' function" {
-	label="CFG for '_ZN13SplashPatternC2Ev' function";
-
-	Node0x198d7600 [shape=record,label="{SplashPattern.cc:32:}"];
-}

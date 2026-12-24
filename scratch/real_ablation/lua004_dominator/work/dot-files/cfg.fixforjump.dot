@@ -1,9 +1,0 @@
-digraph "CFG for 'fixforjump' function" {
-	label="CFG for 'fixforjump' function";
-
-	Node0x2bc40ac0 [shape=record,label="{lparser.c:1530:}"];
-	Node0x2bc40ac0 -> Node0x2bc44760 [weight=0.2];
-	Node0x2bc40ac0 -> Node0x2bc447b0;
-	Node0x2bc44760 [shape=record,label="{lparser.c:1535:}"];
-	Node0x2bc447b0 [shape=record,label="{lparser.c:1536:}"];
-}

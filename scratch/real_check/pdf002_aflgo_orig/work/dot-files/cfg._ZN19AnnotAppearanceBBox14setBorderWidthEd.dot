@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19AnnotAppearanceBBox14setBorderWidthEd' function" {
-	label="CFG for '_ZN19AnnotAppearanceBBox14setBorderWidthEd' function";
-
-	Node0x1793ed50 [shape=record,label="{Annot.h:533:}"];
-}

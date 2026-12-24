@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8LinkGoToD2Ev' function" {
-	label="CFG for '_ZN8LinkGoToD2Ev' function";
-
-	Node0x27d4fe80 [shape=record,label="{Link.cc:455:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'luaH_free' function" {
-	label="CFG for 'luaH_free' function";
-
-	Node0x3aabc5d0 [shape=record,label="{ltable.c:640:}"];
-}

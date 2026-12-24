@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler11destinationC2EPNS_19destination_privateE' function" {
-	label="CFG for '_ZN7poppler11destinationC2EPNS_19destination_privateE' function";
-
-	Node0x3d179fb0 [shape=record,label="{poppler-destination.cpp:166:}"];
-}

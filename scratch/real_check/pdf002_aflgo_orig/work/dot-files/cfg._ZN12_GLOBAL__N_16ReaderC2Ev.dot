@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12_GLOBAL__N_16ReaderC2Ev' function" {
-	label="CFG for '_ZN12_GLOBAL__N_16ReaderC2Ev' function";
-
-	Node0x10cea2b0 [shape=record,label="{FoFiIdentifier.cc:40:}"];
-}

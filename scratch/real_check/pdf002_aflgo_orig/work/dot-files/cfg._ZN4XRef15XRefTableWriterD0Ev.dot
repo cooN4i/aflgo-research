@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4XRef15XRefTableWriterD0Ev' function" {
-	label="CFG for '_ZN4XRef15XRefTableWriterD0Ev' function";
-
-	Node0x12e4c6b0 [shape=record,label="{XRef.h:279:}"];
-}

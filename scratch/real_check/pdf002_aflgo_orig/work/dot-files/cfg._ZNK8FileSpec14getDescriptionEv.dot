@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8FileSpec14getDescriptionEv' function" {
-	label="CFG for '_ZNK8FileSpec14getDescriptionEv' function";
-
-	Node0x234e9ce0 [shape=record,label="{FileSpec.h:65:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7GfxPath8getLastYEv' function" {
-	label="CFG for '_ZNK7GfxPath8getLastYEv' function";
-
-	Node0x17db4a20 [shape=record,label="{GfxState.h:1351:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK23GfxDeviceGrayColorSpace4copyEv' function" {
-	label="CFG for '_ZNK23GfxDeviceGrayColorSpace4copyEv' function";
-
-	Node0x3a30fae0 [shape=record,label="{GfxState.cc:531:}"];
-}

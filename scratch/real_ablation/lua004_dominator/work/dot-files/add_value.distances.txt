@@ -1,9 +1,0 @@
-lstrlib.c:908:,74.59191251797424
-lstrlib.c:912:,50.0
-lstrlib.c:918:,70.0
-lstrlib.c:923:,80.0
-lstrlib.c:927:,84.9355876886814
-lstrlib.c:928:,90.0
-lstrlib.c:932:,80.78048780487805
-lstrlib.c:934:,70.0
-lstrlib.c:936:,90.0

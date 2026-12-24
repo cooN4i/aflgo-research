@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12_GLOBAL__N_19MemReader4makeEPKci' function" {
-	label="CFG for '_ZN12_GLOBAL__N_19MemReader4makeEPKci' function";
-
-	Node0x10d26350 [shape=record,label="{FoFiIdentifier.cc:92:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'upvalname' function" {
-	label="CFG for 'upvalname' function";
-
-	Node0x1c588e30 [shape=record,label="{ldebug.c:182:}"];
-}

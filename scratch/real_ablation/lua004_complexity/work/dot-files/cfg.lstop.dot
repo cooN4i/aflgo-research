@@ -1,5 +1,0 @@
-digraph "CFG for 'lstop' function" {
-	label="CFG for 'lstop' function";
-
-	Node0x3476c380 [shape=record,label="{lua.c:65:}"];
-}

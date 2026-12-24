@@ -1,5 +1,0 @@
-digraph "CFG for 'gatof' function" {
-	label="CFG for 'gatof' function";
-
-	Node0x3d2451f0 [shape=record,label="{gstrtod.cc:35:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19AnnotQuadrilateralsD2Ev' function" {
-	label="CFG for '_ZN19AnnotQuadrilateralsD2Ev' function";
-
-	Node0x15bc51b0 [shape=record,label="{Annot.cc:422:}"];
-}

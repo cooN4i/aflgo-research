@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14ASCIIHexStream5resetEv' function" {
-	label="CFG for '_ZN14ASCIIHexStream5resetEv' function";
-
-	Node0x26dc4420 [shape=record,label="{Stream.cc:1290:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16GfxLabColorSpace7getModeEv' function" {
-	label="CFG for '_ZNK16GfxLabColorSpace7getModeEv' function";
-
-	Node0x3b4b1a20 [shape=record,label="{GfxState.h:510:}"];
-}

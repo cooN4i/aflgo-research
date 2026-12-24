@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9JPXStream5resetEv' function" {
-	label="CFG for '_ZN9JPXStream5resetEv' function";
-
-	Node0x28eef970 [shape=record,label="{JPEG2000Stream.cc:96:}"];
-}

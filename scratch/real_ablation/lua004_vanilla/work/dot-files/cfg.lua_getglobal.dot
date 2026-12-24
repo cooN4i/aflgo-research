@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_getglobal' function" {
-	label="CFG for 'lua_getglobal' function";
-
-	Node0x45f6880 [shape=record,label="{lapi.c:671:}"];
-}

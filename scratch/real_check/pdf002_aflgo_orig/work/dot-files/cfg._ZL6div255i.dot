@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL6div255i' function" {
-	label="CFG for '_ZL6div255i' function";
-
-	Node0x17d2af40 [shape=record,label="{SplashOutputDev.cc:482:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN17GfxShadingPatternD0Ev' function" {
-	label="CFG for '_ZN17GfxShadingPatternD0Ev' function";
-
-	Node0x3a84cb40 [shape=record,label="{GfxState.cc:3390:}"];
-}

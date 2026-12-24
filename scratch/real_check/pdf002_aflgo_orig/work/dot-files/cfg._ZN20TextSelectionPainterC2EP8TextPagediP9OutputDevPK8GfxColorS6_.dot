@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20TextSelectionPainterC2EP8TextPagediP9OutputDevPK8GfxColorS6_' function" {
-	label="CFG for '_ZN20TextSelectionPainterC2EP8TextPagediP9OutputDevPK8GfxColorS6_' function";
-
-	Node0x12635a60 [shape=record,label="{TextOutputDev.cc:4630:}"];
-}

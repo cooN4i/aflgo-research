@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState13setMiterLimitEd' function" {
-	label="CFG for '_ZN8GfxState13setMiterLimitEd' function";
-
-	Node0x40597f10 [shape=record,label="{GfxState.h:1584:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10JpegWriter11supportCMYKEv' function" {
-	label="CFG for '_ZN10JpegWriter11supportCMYKEv' function";
-
-	Node0x322f74c0 [shape=record,label="{JpegWriter.cc:198:}"];
-}

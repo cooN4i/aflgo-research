@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7poppler13font_iterator12current_pageEv' function" {
-	label="CFG for '_ZNK7poppler13font_iterator12current_pageEv' function";
-
-	Node0x1d758db0 [shape=record,label="{poppler-font.cpp:189:}"];
-}

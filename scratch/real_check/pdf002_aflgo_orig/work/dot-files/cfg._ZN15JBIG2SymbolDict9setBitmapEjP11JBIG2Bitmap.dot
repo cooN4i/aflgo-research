@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15JBIG2SymbolDict9setBitmapEjP11JBIG2Bitmap' function" {
-	label="CFG for '_ZN15JBIG2SymbolDict9setBitmapEjP11JBIG2Bitmap' function";
-
-	Node0x27c1fe20 [shape=record,label="{JBIG2Stream.cc:968:}"];
-}

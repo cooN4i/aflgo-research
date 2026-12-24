@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8Function11getRangeMaxEi' function" {
-	label="CFG for '_ZNK8Function11getRangeMaxEi' function";
-
-	Node0x2fdb8120 [shape=record,label="{Function.h:79:}"];
-}

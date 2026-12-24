@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_setcstacklimit' function" {
-	label="CFG for 'lua_setcstacklimit' function";
-
-	Node0x2369c4d0 [shape=record,label="{lstate.c:101:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler10delete_allISt6vectorIPNS_8toc_itemESaIS3_EEEEvRKT_' function" {
-	label="CFG for '_ZN7poppler10delete_allISt6vectorIPNS_8toc_itemESaIS3_EEEEvRKT_' function";
-
-	Node0x2c020eb0 [shape=record,label="{poppler-private.h:70:}"];
-}

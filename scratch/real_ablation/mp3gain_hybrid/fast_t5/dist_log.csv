@@ -1,3 +1,0 @@
-time_s,fname,distance,min_d,max_d,T,power_factor,perf_score
-21,/out/queue/id:000000,orig:1_clean.mp3,4932.1680,4932.1680,4932.1680,0.3505,9.4985,949
-131,/out/queue/id:000003,22180,src:000000,op:havoc,rep:32,+cov,4846.7446,2264.6930,6128.7500,0.0014,0.3121,31

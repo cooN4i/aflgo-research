@@ -1,4 +1,0 @@
-lauxlib.c:969:,80.0
-lauxlib.c:972:,50.0
-lauxlib.c:979:,81.2
-lauxlib.c:981:,80.0

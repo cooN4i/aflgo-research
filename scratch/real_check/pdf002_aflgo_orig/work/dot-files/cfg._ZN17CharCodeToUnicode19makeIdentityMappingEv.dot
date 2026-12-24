@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN17CharCodeToUnicode19makeIdentityMappingEv' function" {
-	label="CFG for '_ZN17CharCodeToUnicode19makeIdentityMappingEv' function";
-
-	Node0x3d2e5c0 [shape=record,label="{CharCodeToUnicode.cc:125:}"];
-}

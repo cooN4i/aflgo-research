@@ -1,5 +1,0 @@
-digraph "CFG for 'luaC_fix' function" {
-	label="CFG for 'luaC_fix' function";
-
-	Node0xec43330 [shape=record,label="{lgc.c:244:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13SignatureInfo11getLocationEv' function" {
-	label="CFG for '_ZNK13SignatureInfo11getLocationEv' function";
-
-	Node0x281f86e0 [shape=record,label="{SignatureInfo.cc:92:}"];
-}

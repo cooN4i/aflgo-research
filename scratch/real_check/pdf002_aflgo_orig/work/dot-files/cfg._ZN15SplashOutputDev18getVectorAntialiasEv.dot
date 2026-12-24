@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev18getVectorAntialiasEv' function" {
-	label="CFG for '_ZN15SplashOutputDev18getVectorAntialiasEv' function";
-
-	Node0x179d98c0 [shape=record,label="{SplashOutputDev.cc:4174:}"];
-}

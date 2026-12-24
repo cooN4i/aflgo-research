@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13FormFieldText12isFileSelectEv' function" {
-	label="CFG for '_ZNK13FormFieldText12isFileSelectEv' function";
-
-	Node0x27141dc0 [shape=record,label="{Form.h:480:}"];
-}

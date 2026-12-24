@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10GfxCIDFont12getToUnicodeEv' function" {
-	label="CFG for '_ZNK10GfxCIDFont12getToUnicodeEv' function";
-
-	Node0x3b96f450 [shape=record,label="{GfxFont.cc:2078:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev17needClipToCropBoxEv' function" {
-	label="CFG for '_ZN9OutputDev17needClipToCropBoxEv' function";
-
-	Node0x17e47700 [shape=record,label="{OutputDev.h:112:}"];
-}

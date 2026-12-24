@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15JBIG2MMRDecoder16resetByteCounterEv' function" {
-	label="CFG for '_ZN15JBIG2MMRDecoder16resetByteCounterEv' function";
-
-	Node0x27be87e0 [shape=record,label="{JBIG2Stream.cc:360:}"];
-}

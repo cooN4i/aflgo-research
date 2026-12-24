@@ -1,5 +1,0 @@
-digraph "CFG for 'correctgraylists' function" {
-	label="CFG for 'correctgraylists' function";
-
-	Node0xedc01c0 [shape=record,label="{lgc.c:1179:}"];
-}

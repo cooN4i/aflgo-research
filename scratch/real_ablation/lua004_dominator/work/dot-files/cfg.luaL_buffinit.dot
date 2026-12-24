@@ -1,5 +1,0 @@
-digraph "CFG for 'luaL_buffinit' function" {
-	label="CFG for 'luaL_buffinit' function";
-
-	Node0x3c663170 [shape=record,label="{lauxlib.c:630:}"];
-}

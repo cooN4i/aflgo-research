@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19TextSelectionDumper10visitBlockEP9TextBlockP8TextLineS3_PK12PDFRectangle' function" {
-	label="CFG for '_ZN19TextSelectionDumper10visitBlockEP9TextBlockP8TextLineS3_PK12PDFRectangle' function";
-
-	Node0x12eb4920 [shape=record,label="{TextOutputDev.cc:4414:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK20OptionalContentGroup6getRefEv' function" {
-	label="CFG for '_ZNK20OptionalContentGroup6getRefEv' function";
-
-	Node0x398bcc70 [shape=record,label="{OptionalContent.cc:345:}"];
-}

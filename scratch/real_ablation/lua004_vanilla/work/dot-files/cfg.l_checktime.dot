@@ -1,5 +1,0 @@
-digraph "CFG for 'l_checktime' function" {
-	label="CFG for 'l_checktime' function";
-
-	Node0xf9b8f50 [shape=record,label="{loslib.c:294:}"];
-}

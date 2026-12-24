@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_pushvalue' function" {
-	label="CFG for 'lua_pushvalue' function";
-
-	Node0xdeb55e0 [shape=record,label="{lapi.c:274:}"];
-}

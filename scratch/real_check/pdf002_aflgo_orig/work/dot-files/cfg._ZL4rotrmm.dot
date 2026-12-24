@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL4rotrmm' function" {
-	label="CFG for '_ZL4rotrmm' function";
-
-	Node0x30250e50 [shape=record,label="{Decrypt.cc:1530:}"];
-}

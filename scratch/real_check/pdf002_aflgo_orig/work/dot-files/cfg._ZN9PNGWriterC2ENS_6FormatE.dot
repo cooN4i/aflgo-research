@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9PNGWriterC2ENS_6FormatE' function" {
-	label="CFG for '_ZN9PNGWriterC2ENS_6FormatE' function";
-
-	Node0x3e24be90 [shape=record,label="{PNGWriter.cc:42:}"];
-}

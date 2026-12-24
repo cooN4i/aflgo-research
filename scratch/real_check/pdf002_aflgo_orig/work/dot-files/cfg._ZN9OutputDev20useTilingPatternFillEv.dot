@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev20useTilingPatternFillEv' function" {
-	label="CFG for '_ZN9OutputDev20useTilingPatternFillEv' function";
-
-	Node0x12ec7760 [shape=record,label="{OutputDev.h:86:}"];
-}

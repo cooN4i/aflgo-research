@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19GfxPatchMeshShadingC2EiP8GfxPatchiOSt6vectorISt10unique_ptrI8FunctionSt14default_deleteIS4_EESaIS7_EE' function" {
-	label="CFG for '_ZN19GfxPatchMeshShadingC2EiP8GfxPatchiOSt6vectorISt10unique_ptrI8FunctionSt14default_deleteIS4_EESaIS7_EE' function";
-
-	Node0x3ab23d30 [shape=record,label="{GfxState.cc:4938:}"];
-}

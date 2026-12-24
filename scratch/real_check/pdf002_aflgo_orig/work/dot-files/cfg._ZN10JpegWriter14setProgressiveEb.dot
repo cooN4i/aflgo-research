@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10JpegWriter14setProgressiveEb' function" {
-	label="CFG for '_ZN10JpegWriter14setProgressiveEb' function";
-
-	Node0x322d2190 [shape=record,label="{JpegWriter.cc:74:}"];
-}

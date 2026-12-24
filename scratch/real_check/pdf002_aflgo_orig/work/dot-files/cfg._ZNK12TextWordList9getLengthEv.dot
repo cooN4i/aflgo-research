@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK12TextWordList9getLengthEv' function" {
-	label="CFG for '_ZNK12TextWordList9getLengthEv' function";
-
-	Node0x12208250 [shape=record,label="{TextOutputDev.cc:2386:}"];
-}

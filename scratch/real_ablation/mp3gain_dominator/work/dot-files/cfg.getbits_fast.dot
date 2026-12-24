@@ -1,5 +1,0 @@
-digraph "CFG for 'getbits_fast' function" {
-	label="CFG for 'getbits_fast' function";
-
-	Node0x2d8c21f0 [shape=record,label="{common.c:301:}"];
-}

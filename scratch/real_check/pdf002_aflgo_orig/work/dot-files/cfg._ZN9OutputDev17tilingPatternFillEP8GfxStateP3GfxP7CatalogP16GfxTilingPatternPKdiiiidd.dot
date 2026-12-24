@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev17tilingPatternFillEP8GfxStateP3GfxP7CatalogP16GfxTilingPatternPKdiiiidd' function" {
-	label="CFG for '_ZN9OutputDev17tilingPatternFillEP8GfxStateP3GfxP7CatalogP16GfxTilingPatternPKdiiiidd' function";
-
-	Node0x12f22290 [shape=record,label="{OutputDev.h:235:}"];
-}

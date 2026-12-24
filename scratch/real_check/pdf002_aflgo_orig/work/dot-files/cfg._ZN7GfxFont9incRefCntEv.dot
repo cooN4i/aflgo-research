@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7GfxFont9incRefCntEv' function" {
-	label="CFG for '_ZN7GfxFont9incRefCntEv' function";
-
-	Node0x3b681c60 [shape=record,label="{GfxFont.cc:256:}"];
-}

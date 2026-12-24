@@ -1,5 +1,0 @@
-digraph "CFG for 'dumpTaginfo' function" {
-	label="CFG for 'dumpTaginfo' function";
-
-	Node0x374de490 [shape=record,label="{mp3gain.c:1399:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN25GfxGouraudTriangleShadingC2EiP16GfxGouraudVertexiPA3_iiOSt6vectorISt10unique_ptrI8FunctionSt14default_deleteIS6_EESaIS9_EE' function" {
-	label="CFG for '_ZN25GfxGouraudTriangleShadingC2EiP16GfxGouraudVertexiPA3_iiOSt6vectorISt10unique_ptrI8FunctionSt14default_deleteIS6_EESaIS9_EE' function";
-
-	Node0x3aa82420 [shape=record,label="{GfxState.cc:4593:}"];
-}

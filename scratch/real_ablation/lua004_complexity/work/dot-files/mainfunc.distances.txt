@@ -1,4 +1,0 @@
-lparser.c:1924:,80.0
-lparser.c:1933:,102.0
-lparser.c:1933:,102.0
-lparser.c:1934:,100.0

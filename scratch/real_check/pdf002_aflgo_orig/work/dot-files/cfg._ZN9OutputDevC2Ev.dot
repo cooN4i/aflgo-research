@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDevC2Ev' function" {
-	label="CFG for '_ZN9OutputDevC2Ev' function";
-
-	Node0x2f592d10 [shape=record,label="{OutputDev.cc:45:}"];
-}

@@ -1,2 +1,0 @@
-lobject.c:128:,90.0
-lobject.c:130:,70.0

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18SplashXPathScanner15addIntersectionEddiiii' function" {
-	label="CFG for '_ZN18SplashXPathScanner15addIntersectionEddiiii' function";
-
-	Node0xb5556c0 [shape=record,label="{SplashXPathScanner.cc:324:}"];
-}

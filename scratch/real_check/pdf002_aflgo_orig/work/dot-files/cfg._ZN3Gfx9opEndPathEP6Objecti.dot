@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx9opEndPathEP6Objecti' function" {
-	label="CFG for '_ZN3Gfx9opEndPathEP6Objecti' function";
-
-	Node0x3f789620 [shape=record,label="{Gfx.cc:1709:}"];
-}

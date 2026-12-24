@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12PDFRectangleC2Edddd' function" {
-	label="CFG for '_ZN12PDFRectangleC2Edddd' function";
-
-	Node0x12dfc710 [shape=record,label="{Page.h:68:}"];
-}

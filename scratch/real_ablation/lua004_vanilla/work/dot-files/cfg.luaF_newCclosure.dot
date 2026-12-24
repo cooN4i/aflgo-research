@@ -1,5 +1,0 @@
-digraph "CFG for 'luaF_newCclosure' function" {
-	label="CFG for 'luaF_newCclosure' function";
-
-	Node0x22c16000 [shape=record,label="{lfunc.c:28:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13TextOutputDev12makeWordListEv' function" {
-	label="CFG for '_ZN13TextOutputDev12makeWordListEv' function";
-
-	Node0x12884b10 [shape=record,label="{TextOutputDev.cc:5828:}"];
-}

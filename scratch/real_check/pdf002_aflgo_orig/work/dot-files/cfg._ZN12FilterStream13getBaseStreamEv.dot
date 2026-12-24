@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12FilterStream13getBaseStreamEv' function" {
-	label="CFG for '_ZN12FilterStream13getBaseStreamEv' function";
-
-	Node0x2fe0aa50 [shape=record,label="{Stream.h:416:}"];
-}

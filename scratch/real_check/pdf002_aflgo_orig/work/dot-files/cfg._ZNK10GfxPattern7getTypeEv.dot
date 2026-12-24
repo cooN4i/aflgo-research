@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10GfxPattern7getTypeEv' function" {
-	label="CFG for '_ZNK10GfxPattern7getTypeEv' function";
-
-	Node0x3e2785e0 [shape=record,label="{GfxState.h:786:}"];
-}

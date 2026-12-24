@@ -1,5 +1,0 @@
-digraph "CFG for 'nextrand' function" {
-	label="CFG for 'nextrand' function";
-
-	Node0x249dae80 [shape=record,label="{lmathlib.c:309:}"];
-}

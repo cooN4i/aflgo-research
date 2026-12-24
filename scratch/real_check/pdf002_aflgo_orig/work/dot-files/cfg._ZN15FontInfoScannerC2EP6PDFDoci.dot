@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15FontInfoScannerC2EP6PDFDoci' function" {
-	label="CFG for '_ZN15FontInfoScannerC2EP6PDFDoci' function";
-
-	Node0xd3c9f80 [shape=record,label="{FontInfo.cc:47:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_gethook' function" {
-	label="CFG for 'lua_gethook' function";
-
-	Node0x23a7e2f0 [shape=record,label="{ldebug.c:150:}"];
-}

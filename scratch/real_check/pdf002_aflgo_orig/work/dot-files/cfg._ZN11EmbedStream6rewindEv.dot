@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11EmbedStream6rewindEv' function" {
-	label="CFG for '_ZN11EmbedStream6rewindEv' function";
-
-	Node0x26d9d6a0 [shape=record,label="{Stream.cc:1166:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'luaG_concaterror' function" {
-	label="CFG for 'luaG_concaterror' function";
-
-	Node0x23b03420 [shape=record,label="{ldebug.c:748:}"];
-}

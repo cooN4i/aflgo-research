@@ -1,5 +1,0 @@
-ltablib.c:91:,80.0
-ltablib.c:95:,80.0
-ltablib.c:97:,70.0
-ltablib.c:99:,70.0
-ltablib.c:102:,70.0

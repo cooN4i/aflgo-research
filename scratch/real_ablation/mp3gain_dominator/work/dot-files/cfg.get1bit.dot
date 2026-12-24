@@ -1,5 +1,0 @@
-digraph "CFG for 'get1bit' function" {
-	label="CFG for 'get1bit' function";
-
-	Node0x3484df00 [shape=record,label="{layer3.c:114:}"];
-}

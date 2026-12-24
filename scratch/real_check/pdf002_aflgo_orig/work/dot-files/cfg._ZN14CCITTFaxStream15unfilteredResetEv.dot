@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14CCITTFaxStream15unfilteredResetEv' function" {
-	label="CFG for '_ZN14CCITTFaxStream15unfilteredResetEv' function";
-
-	Node0x26e7c950 [shape=record,label="{Stream.cc:1833:}"];
-}

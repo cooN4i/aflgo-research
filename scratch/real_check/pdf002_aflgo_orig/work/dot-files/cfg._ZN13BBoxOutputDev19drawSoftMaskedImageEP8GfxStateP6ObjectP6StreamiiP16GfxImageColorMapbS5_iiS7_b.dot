@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13BBoxOutputDev19drawSoftMaskedImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbS5_iiS7_b' function" {
-	label="CFG for '_ZN13BBoxOutputDev19drawSoftMaskedImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbS5_iiS7_b' function";
-
-	Node0x40f9fb00 [shape=record,label="{BBoxOutputDev.cc:91:}"];
-}

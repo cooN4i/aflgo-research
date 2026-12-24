@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK11OutlineItem6isOpenEv' function" {
-	label="CFG for '_ZNK11OutlineItem6isOpenEv' function";
-
-	Node0x2bf5ab70 [shape=record,label="{Outline.h:100:}"];
-}

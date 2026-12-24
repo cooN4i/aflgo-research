@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7GooFileC2Ei' function" {
-	label="CFG for '_ZN7GooFileC2Ei' function";
-
-	Node0x37181fd0 [shape=record,label="{gfile.cc:410:}"];
-}

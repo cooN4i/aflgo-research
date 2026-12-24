@@ -1,5 +1,0 @@
-digraph "CFG for 'luaL_addstring' function" {
-	label="CFG for 'luaL_addstring' function";
-
-	Node0x1004d460 [shape=record,label="{lauxlib.c:589:}"];
-}

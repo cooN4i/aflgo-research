@@ -1,4 +1,0 @@
-lparser.c:1570:,80
-lparser.c:1581:,110
-lparser.c:1583:,90
-lparser.c:1571:,90

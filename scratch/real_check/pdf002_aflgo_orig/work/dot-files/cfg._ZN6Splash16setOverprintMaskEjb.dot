@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash16setOverprintMaskEjb' function" {
-	label="CFG for '_ZN6Splash16setOverprintMaskEjb' function";
-
-	Node0xbc8e200 [shape=record,label="{Splash.cc:1720:}"];
-}

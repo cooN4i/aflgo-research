@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13StructElement11ContentDataC2E3Ref' function" {
-	label="CFG for '_ZN13StructElement11ContentDataC2E3Ref' function";
-
-	Node0x241b17e0 [shape=record,label="{StructElement.h:374:}"];
-}

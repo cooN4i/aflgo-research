@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK6Object8getInt64Ev' function" {
-	label="CFG for '_ZNK6Object8getInt64Ev' function";
-
-	Node0xb482e00 [shape=record,label="{Object.h:472:}"];
-	Node0xb482e00 -> Node0xb483280;
-	Node0xb482e00 -> Node0xb483be0;
-	Node0xb483be0 [shape=record,label="{Object.h:472:}"];
-	Node0xb483280 [shape=record,label="{Object.h:473:}"];
-}

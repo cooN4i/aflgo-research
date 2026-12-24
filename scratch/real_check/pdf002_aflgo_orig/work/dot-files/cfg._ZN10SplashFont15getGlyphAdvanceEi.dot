@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10SplashFont15getGlyphAdvanceEi' function" {
-	label="CFG for '_ZN10SplashFont15getGlyphAdvanceEi' function";
-
-	Node0x1d960220 [shape=record,label="{SplashFont.h:85:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8FontInfo9getSubsetEv' function" {
-	label="CFG for '_ZNK8FontInfo9getSubsetEv' function";
-
-	Node0x1d833fe0 [shape=record,label="{FontInfo.h:72:}"];
-}

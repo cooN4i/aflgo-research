@@ -1,2 +1,0 @@
-lstrlib.c:488:,72
-lstrlib.c:489:,70

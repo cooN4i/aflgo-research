@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL14readFromStreamPv' function" {
-	label="CFG for '_ZL14readFromStreamPv' function";
-
-	Node0x3bd8faa0 [shape=record,label="{GfxFont.cc:165:}"];
-}

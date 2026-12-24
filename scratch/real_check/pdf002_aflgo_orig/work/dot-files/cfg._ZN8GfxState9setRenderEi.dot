@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState9setRenderEi' function" {
-	label="CFG for '_ZN8GfxState9setRenderEi' function";
-
-	Node0x406bf620 [shape=record,label="{GfxState.h:1603:}"];
-}

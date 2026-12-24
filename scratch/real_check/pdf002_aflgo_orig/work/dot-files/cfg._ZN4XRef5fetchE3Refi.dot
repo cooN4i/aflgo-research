@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4XRef5fetchE3Refi' function" {
-	label="CFG for '_ZN4XRef5fetchE3Refi' function";
-
-	Node0x127be800 [shape=record,label="{XRef.cc:1138:}"];
-}

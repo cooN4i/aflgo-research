@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18LocalPDFDocBuilderC2Ev' function" {
-	label="CFG for '_ZN18LocalPDFDocBuilderC2Ev' function";
-
-	Node0x27832800 [shape=record,label="{LocalPDFDocBuilder.h:24:}"];
-}

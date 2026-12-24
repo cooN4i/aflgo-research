@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11SplashXPath4copyEv' function" {
-	label="CFG for '_ZN11SplashXPath4copyEv' function";
-
-	Node0xbc9d3e0 [shape=record,label="{SplashXPath.h:69:}"];
-}

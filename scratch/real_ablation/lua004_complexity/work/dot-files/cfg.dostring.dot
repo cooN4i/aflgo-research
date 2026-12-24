@@ -1,5 +1,0 @@
-digraph "CFG for 'dostring' function" {
-	label="CFG for 'dostring' function";
-
-	Node0x348d1cc0 [shape=record,label="{lua.c:205:}"];
-}

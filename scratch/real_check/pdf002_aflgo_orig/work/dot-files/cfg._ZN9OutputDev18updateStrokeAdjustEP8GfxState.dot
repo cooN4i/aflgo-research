@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev18updateStrokeAdjustEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev18updateStrokeAdjustEP8GfxState' function";
-
-	Node0x2fe25dc0 [shape=record,label="{OutputDev.h:198:}"];
-}

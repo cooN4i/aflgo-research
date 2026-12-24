@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16AnnotBorderArrayD0Ev' function" {
-	label="CFG for '_ZN16AnnotBorderArrayD0Ev' function";
-
-	Node0x17ada690 [shape=record,label="{Annot.h:296:}"];
-}

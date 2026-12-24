@@ -1,5 +1,0 @@
-digraph "CFG for 'choosePivot' function" {
-	label="CFG for 'choosePivot' function";
-
-	Node0x2d03b2b0 [shape=record,label="{ltablib.c:334:}"];
-}

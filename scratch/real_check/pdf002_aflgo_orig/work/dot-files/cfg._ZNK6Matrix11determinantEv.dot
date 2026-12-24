@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK6Matrix11determinantEv' function" {
-	label="CFG for '_ZNK6Matrix11determinantEv' function";
-
-	Node0x3afea510 [shape=record,label="{GfxState.h:76:}"];
-}

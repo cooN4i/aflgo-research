@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16CachedFileStream7getKindEv' function" {
-	label="CFG for '_ZNK16CachedFileStream7getKindEv' function";
-
-	Node0x2756b920 [shape=record,label="{Stream.h:596:}"];
-}

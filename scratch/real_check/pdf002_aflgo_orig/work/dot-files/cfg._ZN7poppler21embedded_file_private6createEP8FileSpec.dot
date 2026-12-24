@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler21embedded_file_private6createEP8FileSpec' function" {
-	label="CFG for '_ZN7poppler21embedded_file_private6createEP8FileSpec' function";
-
-	Node0x22e0fb80 [shape=record,label="{poppler-embedded-file.cpp:46:}"];
-}

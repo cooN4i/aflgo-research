@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14LinkJavaScriptD2Ev' function" {
-	label="CFG for '_ZN14LinkJavaScriptD2Ev' function";
-
-	Node0x28892c50 [shape=record,label="{Link.cc:765:}"];
-}

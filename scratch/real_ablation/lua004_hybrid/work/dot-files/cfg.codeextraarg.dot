@@ -1,5 +1,0 @@
-digraph "CFG for 'codeextraarg' function" {
-	label="CFG for 'codeextraarg' function";
-
-	Node0x1b1cd4d0 [shape=record,label="{lcode.c:442:}"];
-}

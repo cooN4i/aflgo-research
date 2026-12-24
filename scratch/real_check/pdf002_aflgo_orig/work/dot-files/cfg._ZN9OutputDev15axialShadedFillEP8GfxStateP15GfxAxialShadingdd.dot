@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev15axialShadedFillEP8GfxStateP15GfxAxialShadingdd' function" {
-	label="CFG for '_ZN9OutputDev15axialShadedFillEP8GfxStateP15GfxAxialShadingdd' function";
-
-	Node0x12f266c0 [shape=record,label="{OutputDev.h:238:}"];
-}

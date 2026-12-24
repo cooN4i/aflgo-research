@@ -1,5 +1,0 @@
-digraph "CFG for 'str_match' function" {
-	label="CFG for 'str_match' function";
-
-	Node0xb60bea0 [shape=record,label="{lstrlib.c:825:}"];
-}

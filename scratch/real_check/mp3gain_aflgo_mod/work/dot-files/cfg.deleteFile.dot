@@ -1,5 +1,0 @@
-digraph "CFG for 'deleteFile' function" {
-	label="CFG for 'deleteFile' function";
-
-	Node0xb9f52f0 [shape=record,label="{mp3gain.c:510:}"];
-}

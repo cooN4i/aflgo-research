@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx9opRestoreEP6Objecti' function" {
-	label="CFG for '_ZN3Gfx9opRestoreEP6Objecti' function";
-
-	Node0x3f67b680 [shape=record,label="{Gfx.cc:871:}"];
-}

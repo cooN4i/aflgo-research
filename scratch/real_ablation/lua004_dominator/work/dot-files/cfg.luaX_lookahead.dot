@@ -1,5 +1,0 @@
-digraph "CFG for 'luaX_lookahead' function" {
-	label="CFG for 'luaX_lookahead' function";
-
-	Node0x223e6b10 [shape=record,label="{llex.c:578:}"];
-}

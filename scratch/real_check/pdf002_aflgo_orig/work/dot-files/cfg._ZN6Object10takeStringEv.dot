@@ -1,9 +1,0 @@
-digraph "CFG for '_ZN6Object10takeStringEv' function" {
-	label="CFG for '_ZN6Object10takeStringEv' function";
-
-	Node0xb434bb0 [shape=record,label="{Object.h:415:}"];
-	Node0xb434bb0 -> Node0xb4346e0;
-	Node0xb434bb0 -> Node0xb435150;
-	Node0xb435150 [shape=record,label="{Object.h:415:}"];
-	Node0xb4346e0 [shape=record,label="{Object.h:416:}"];
-}

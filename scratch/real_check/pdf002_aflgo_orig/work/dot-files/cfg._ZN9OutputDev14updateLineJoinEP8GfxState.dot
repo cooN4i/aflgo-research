@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev14updateLineJoinEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev14updateLineJoinEP8GfxState' function";
-
-	Node0x12ee4040 [shape=record,label="{OutputDev.h:194:}"];
-}

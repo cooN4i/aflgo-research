@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14JBIG2CodeTable12getHuffTableEv' function" {
-	label="CFG for '_ZN14JBIG2CodeTable12getHuffTableEv' function";
-
-	Node0x27bfa970 [shape=record,label="{JBIG2Stream.cc:1074:}"];
-}

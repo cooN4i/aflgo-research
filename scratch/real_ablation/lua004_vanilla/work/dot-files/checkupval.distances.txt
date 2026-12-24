@@ -1,3 +1,0 @@
-ldblib.c:287:,100
-ldblib.c:291:,80
-ldblib.c:291:,80

@@ -1,8 +1,0 @@
-lauxlib.c:101:,90.0
-lauxlib.c:102:,80.0
-lauxlib.c:105:,90.55970570846746
-lauxlib.c:106:,80.0
-lauxlib.c:107:,93.97579425113464
-lauxlib.c:108:,100.0
-lauxlib.c:110:,80.0
-lauxlib.c:112:,100.0

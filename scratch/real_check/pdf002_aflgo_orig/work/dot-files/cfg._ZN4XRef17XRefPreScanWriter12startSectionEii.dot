@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4XRef17XRefPreScanWriter12startSectionEii' function" {
-	label="CFG for '_ZN4XRef17XRefPreScanWriter12startSectionEii' function";
-
-	Node0x12749690 [shape=record,label="{XRef.cc:1551:}"];
-}

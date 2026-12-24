@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash17getLineDashLengthEv' function" {
-	label="CFG for '_ZN6Splash17getLineDashLengthEv' function";
-
-	Node0xbbd1110 [shape=record,label="{Splash.cc:1550:}"];
-}

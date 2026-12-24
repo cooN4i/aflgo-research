@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState20ReusablePathIterator5resetEv' function" {
-	label="CFG for '_ZN8GfxState20ReusablePathIterator5resetEv' function";
-
-	Node0x3ae4b260 [shape=record,label="{GfxState.cc:6381:}"];
-}

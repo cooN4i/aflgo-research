@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK19JBIG2HuffmanDecoder14getByteCounterEv' function" {
-	label="CFG for '_ZNK19JBIG2HuffmanDecoder14getByteCounterEv' function";
-
-	Node0x27bea050 [shape=record,label="{JBIG2Stream.cc:202:}"];
-}

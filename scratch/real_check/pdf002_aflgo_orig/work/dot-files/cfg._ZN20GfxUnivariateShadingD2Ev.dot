@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20GfxUnivariateShadingD2Ev' function" {
-	label="CFG for '_ZN20GfxUnivariateShadingD2Ev' function";
-
-	Node0x3a9751e0 [shape=record,label="{GfxState.cc:3768:}"];
-}

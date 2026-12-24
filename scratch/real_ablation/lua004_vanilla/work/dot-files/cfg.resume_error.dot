@@ -1,5 +1,0 @@
-digraph "CFG for 'resume_error' function" {
-	label="CFG for 'resume_error' function";
-
-	Node0x28a6da0 [shape=record,label="{ldo.c:726:}"];
-}

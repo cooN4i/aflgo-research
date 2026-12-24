@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN25MovieActivationParametersD2Ev' function" {
-	label="CFG for '_ZN25MovieActivationParametersD2Ev' function";
-
-	Node0x13858520 [shape=record,label="{Movie.cc:48:}"];
-}

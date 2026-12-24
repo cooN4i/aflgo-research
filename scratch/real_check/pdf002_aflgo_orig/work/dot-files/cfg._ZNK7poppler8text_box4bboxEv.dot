@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7poppler8text_box4bboxEv' function" {
-	label="CFG for '_ZNK7poppler8text_box4bboxEv' function";
-
-	Node0x181b0db0 [shape=record,label="{poppler-page.cpp:325:}"];
-}

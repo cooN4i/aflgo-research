@@ -1,5 +1,0 @@
-digraph "CFG for 'codename' function" {
-	label="CFG for 'codename' function";
-
-	Node0x2bb947e0 [shape=record,label="{lparser.c:167:}"];
-}

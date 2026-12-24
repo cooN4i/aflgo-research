@@ -1,5 +1,0 @@
-digraph "CFG for 'io_input' function" {
-	label="CFG for 'io_input' function";
-
-	Node0x14d64b30 [shape=record,label="{liolib.c:336:}"];
-}

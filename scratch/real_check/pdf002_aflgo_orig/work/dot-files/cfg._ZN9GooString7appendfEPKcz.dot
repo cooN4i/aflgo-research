@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9GooString7appendfEPKcz' function" {
-	label="CFG for '_ZN9GooString7appendfEPKcz' function";
-
-	Node0x406195d0 [shape=record,label="{GooString.cc:147:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7poppler11destination4typeEv' function" {
-	label="CFG for '_ZNK7poppler11destination4typeEv' function";
-
-	Node0x3d8cd460 [shape=record,label="{poppler-destination.cpp:181:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12FilterStream18getUndecodedStreamEv' function" {
-	label="CFG for '_ZN12FilterStream18getUndecodedStreamEv' function";
-
-	Node0x2fe0ad90 [shape=record,label="{Stream.h:417:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4XRef12isXRefStreamEv' function" {
-	label="CFG for '_ZNK4XRef12isXRefStreamEv' function";
-
-	Node0xb45ef70 [shape=record,label="{XRef.h:122:}"];
-}

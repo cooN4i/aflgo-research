@@ -1,5 +1,0 @@
-digraph "CFG for 'luaG_tointerror' function" {
-	label="CFG for 'luaG_tointerror' function";
-
-	Node0x1c568a60 [shape=record,label="{ldebug.c:765:}"];
-}

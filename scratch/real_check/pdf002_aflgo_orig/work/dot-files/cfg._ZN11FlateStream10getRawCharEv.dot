@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11FlateStream10getRawCharEv' function" {
-	label="CFG for '_ZN11FlateStream10getRawCharEv' function";
-
-	Node0x26fc1240 [shape=record,label="{Stream.cc:4224:}"];
-}

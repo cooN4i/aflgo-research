@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4Page6getRefEv' function" {
-	label="CFG for '_ZN4Page6getRefEv' function";
-
-	Node0x17137bf0 [shape=record,label="{Page.h:174:}"];
-}

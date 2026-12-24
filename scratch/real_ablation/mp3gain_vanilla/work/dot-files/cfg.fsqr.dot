@@ -1,5 +1,0 @@
-digraph "CFG for 'fsqr' function" {
-	label="CFG for 'fsqr' function";
-
-	Node0x35814600 [shape=record,label="{gain_analysis.c:297:}"];
-}

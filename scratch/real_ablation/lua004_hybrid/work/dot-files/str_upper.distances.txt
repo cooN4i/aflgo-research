@@ -1,4 +1,0 @@
-lstrlib.c:138:,90.0
-lstrlib.c:143:,110.0
-lstrlib.c:144:,112.0
-lstrlib.c:143:,110.0

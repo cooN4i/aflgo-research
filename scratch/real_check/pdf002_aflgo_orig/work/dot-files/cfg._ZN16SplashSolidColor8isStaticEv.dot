@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16SplashSolidColor8isStaticEv' function" {
-	label="CFG for '_ZN16SplashSolidColor8isStaticEv' function";
-
-	Node0x19b9c340 [shape=record,label="{SplashPattern.h:79:}"];
-}

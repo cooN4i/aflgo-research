@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc15getDocInfoTitleEv' function" {
-	label="CFG for '_ZN6PDFDoc15getDocInfoTitleEv' function";
-
-	Node0x3f1239b0 [shape=record,label="{PDFDoc.h:267:}"];
-}

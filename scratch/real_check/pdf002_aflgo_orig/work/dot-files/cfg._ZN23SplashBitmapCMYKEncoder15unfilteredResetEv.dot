@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN23SplashBitmapCMYKEncoder15unfilteredResetEv' function" {
-	label="CFG for '_ZN23SplashBitmapCMYKEncoder15unfilteredResetEv' function";
-
-	Node0x275caa60 [shape=record,label="{Stream.h:1464:}"];
-}

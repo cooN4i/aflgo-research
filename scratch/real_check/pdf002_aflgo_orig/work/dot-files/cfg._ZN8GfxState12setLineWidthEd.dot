@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState12setLineWidthEd' function" {
-	label="CFG for '_ZN8GfxState12setLineWidthEd' function";
-
-	Node0x405992b0 [shape=record,label="{GfxState.h:1579:}"];
-}

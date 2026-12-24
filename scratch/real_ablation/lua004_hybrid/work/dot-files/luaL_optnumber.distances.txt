@@ -1,3 +1,0 @@
-lauxlib.c:430:,110.0
-lauxlib.c:430:,110.0
-lauxlib.c:430:,110.0

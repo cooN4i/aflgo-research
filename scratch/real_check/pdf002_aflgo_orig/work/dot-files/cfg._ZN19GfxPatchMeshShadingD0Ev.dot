@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19GfxPatchMeshShadingD0Ev' function" {
-	label="CFG for '_ZN19GfxPatchMeshShadingD0Ev' function";
-
-	Node0x3ab32db0 [shape=record,label="{GfxState.cc:4954:}"];
-}

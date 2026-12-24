@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev15updateBlendModeEP8GfxState' function" {
-	label="CFG for '_ZN15SplashOutputDev15updateBlendModeEP8GfxState' function";
-
-	Node0x17531590 [shape=record,label="{SplashOutputDev.cc:1738:}"];
-}

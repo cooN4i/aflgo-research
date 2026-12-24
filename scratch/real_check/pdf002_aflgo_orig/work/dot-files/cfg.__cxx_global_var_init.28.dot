@@ -1,5 +1,0 @@
-digraph "CFG for '__cxx_global_var_init.28' function" {
-	label="CFG for '__cxx_global_var_init.28' function";
-
-	Node0x820fad0 [shape=record,label="{GlobalParams.cc:1312:}"];
-}

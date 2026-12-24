@@ -1,5 +1,0 @@
-digraph "CFG for 'luaG_forerror' function" {
-	label="CFG for 'luaG_forerror' function";
-
-	Node0x23af6680 [shape=record,label="{ldebug.c:743:}"];
-}

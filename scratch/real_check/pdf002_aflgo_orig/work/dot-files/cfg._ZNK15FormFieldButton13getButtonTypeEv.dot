@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK15FormFieldButton13getButtonTypeEv' function" {
-	label="CFG for '_ZNK15FormFieldButton13getButtonTypeEv' function";
-
-	Node0x179a1040 [shape=record,label="{Form.h:423:}"];
-}

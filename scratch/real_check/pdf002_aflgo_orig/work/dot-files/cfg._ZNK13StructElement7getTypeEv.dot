@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13StructElement7getTypeEv' function" {
-	label="CFG for '_ZNK13StructElement7getTypeEv' function";
-
-	Node0x23b08f40 [shape=record,label="{StructElement.h:233:}"];
-}

@@ -1,9 +1,0 @@
-digraph "CFG for 'match_capture' function" {
-	label="CFG for 'match_capture' function";
-
-	Node0x21d376a0 [shape=record,label="{lstrlib.c:561:}"];
-	Node0x21d376a0 -> Node0x21d478c0;
-	Node0x21d376a0 -> Node0x21d46850;
-	Node0x21d46850 [shape=record,label="{lstrlib.c:564:}"];
-	Node0x21d478c0 [shape=record,label="{lstrlib.c:567:}"];
-}

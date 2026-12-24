@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4OCGs7hasOCGsEv' function" {
-	label="CFG for '_ZNK4OCGs7hasOCGsEv' function";
-
-	Node0x38aea640 [shape=record,label="{OptionalContent.cc:119:}"];
-}

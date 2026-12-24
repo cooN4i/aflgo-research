@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN22AnnotAppearanceBuilder16drawLineEndArrowEdddibbRK6Matrix' function" {
-	label="CFG for '_ZN22AnnotAppearanceBuilder16drawLineEndArrowEdddibbRK6Matrix' function";
-
-	Node0x15f56ca0 [shape=record,label="{Annot.cc:1758:}"];
-}

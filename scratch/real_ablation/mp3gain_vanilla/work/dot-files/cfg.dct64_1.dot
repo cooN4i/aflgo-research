@@ -1,5 +1,0 @@
-digraph "CFG for 'dct64_1' function" {
-	label="CFG for 'dct64_1' function";
-
-	Node0x1c60ba60 [shape=record,label="{dct64_i386.c:26:}"];
-}

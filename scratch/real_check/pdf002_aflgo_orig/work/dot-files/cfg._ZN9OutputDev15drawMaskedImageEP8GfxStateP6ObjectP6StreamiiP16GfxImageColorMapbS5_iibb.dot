@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev15drawMaskedImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbS5_iibb' function" {
-	label="CFG for '_ZN9OutputDev15drawMaskedImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbS5_iibb' function";
-
-	Node0x2f706660 [shape=record,label="{OutputDev.cc:144:}"];
-}

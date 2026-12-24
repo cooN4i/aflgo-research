@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6JSInfo6scanJSEiP8_IO_FILEPK10UnicodeMap' function" {
-	label="CFG for '_ZN6JSInfo6scanJSEiP8_IO_FILEPK10UnicodeMap' function";
-
-	Node0x1ddcfc50 [shape=record,label="{JSInfo.cc:99:}"];
-}

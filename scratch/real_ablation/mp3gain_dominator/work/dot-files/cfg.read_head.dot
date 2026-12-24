@@ -1,5 +1,0 @@
-digraph "CFG for 'read_head' function" {
-	label="CFG for 'read_head' function";
-
-	Node0x13d515a0 [shape=record,label="{interface.c:159:}"];
-}

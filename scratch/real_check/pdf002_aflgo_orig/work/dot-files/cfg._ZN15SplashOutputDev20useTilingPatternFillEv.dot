@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev20useTilingPatternFillEv' function" {
-	label="CFG for '_ZN15SplashOutputDev20useTilingPatternFillEv' function";
-
-	Node0x17d265f0 [shape=record,label="{SplashOutputDev.h:208:}"];
-}

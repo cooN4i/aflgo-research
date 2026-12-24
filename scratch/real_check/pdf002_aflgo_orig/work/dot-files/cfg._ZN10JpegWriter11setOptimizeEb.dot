@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10JpegWriter11setOptimizeEb' function" {
-	label="CFG for '_ZN10JpegWriter11setOptimizeEb' function";
-
-	Node0x322d4570 [shape=record,label="{JpegWriter.cc:79:}"];
-}

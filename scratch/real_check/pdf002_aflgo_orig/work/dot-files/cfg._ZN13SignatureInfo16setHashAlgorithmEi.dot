@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13SignatureInfo16setHashAlgorithmEi' function" {
-	label="CFG for '_ZN13SignatureInfo16setHashAlgorithmEi' function";
-
-	Node0x28206550 [shape=record,label="{SignatureInfo.cc:153:}"];
-}

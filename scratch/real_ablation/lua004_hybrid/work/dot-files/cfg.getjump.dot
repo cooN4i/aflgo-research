@@ -1,5 +1,0 @@
-digraph "CFG for 'getjump' function" {
-	label="CFG for 'getjump' function";
-
-	Node0x1b11a800 [shape=record,label="{lcode.c:155:}"];
-}

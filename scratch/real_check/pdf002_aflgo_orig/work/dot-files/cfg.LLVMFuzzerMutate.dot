@@ -1,5 +1,0 @@
-digraph "CFG for 'LLVMFuzzerMutate' function" {
-	label="CFG for 'LLVMFuzzerMutate' function";
-
-	Node0x13c0c070 [shape=record,label="{afl_driver.cpp:142:}"];
-}

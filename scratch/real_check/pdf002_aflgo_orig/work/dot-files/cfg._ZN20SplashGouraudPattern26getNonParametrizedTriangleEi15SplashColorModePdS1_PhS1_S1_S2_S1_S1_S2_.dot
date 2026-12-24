@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20SplashGouraudPattern26getNonParametrizedTriangleEi15SplashColorModePdS1_PhS1_S1_S2_S1_S1_S2_' function" {
-	label="CFG for '_ZN20SplashGouraudPattern26getNonParametrizedTriangleEi15SplashColorModePdS1_PhS1_S1_S2_S1_S1_S2_' function";
-
-	Node0x172ca7a0 [shape=record,label="{SplashOutputDev.cc:187:}"];
-}

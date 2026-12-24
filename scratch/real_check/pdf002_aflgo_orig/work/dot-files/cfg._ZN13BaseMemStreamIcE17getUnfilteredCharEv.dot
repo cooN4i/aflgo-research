@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13BaseMemStreamIcE17getUnfilteredCharEv' function" {
-	label="CFG for '_ZN13BaseMemStreamIcE17getUnfilteredCharEv' function";
-
-	Node0x1743be10 [shape=record,label="{Stream.h:692:}"];
-}

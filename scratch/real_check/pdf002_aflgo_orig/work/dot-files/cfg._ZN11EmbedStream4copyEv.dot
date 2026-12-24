@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11EmbedStream4copyEv' function" {
-	label="CFG for '_ZN11EmbedStream4copyEv' function";
-
-	Node0x26d96c30 [shape=record,label="{Stream.cc:1154:}"];
-}

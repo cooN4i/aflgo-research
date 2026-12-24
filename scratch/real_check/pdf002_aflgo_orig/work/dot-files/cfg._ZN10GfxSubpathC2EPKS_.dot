@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10GfxSubpathC2EPKS_' function" {
-	label="CFG for '_ZN10GfxSubpathC2EPKS_' function";
-
-	Node0x3ae0ac20 [shape=record,label="{GfxState.cc:6167:}"];
-}

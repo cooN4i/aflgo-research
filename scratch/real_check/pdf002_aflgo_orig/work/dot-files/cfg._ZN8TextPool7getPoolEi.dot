@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8TextPool7getPoolEi' function" {
-	label="CFG for '_ZN8TextPool7getPoolEi' function";
-
-	Node0x12df39c0 [shape=record,label="{TextOutputDev.h:270:}"];
-}

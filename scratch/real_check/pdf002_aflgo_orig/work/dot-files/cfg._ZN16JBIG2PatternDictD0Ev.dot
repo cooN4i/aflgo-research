@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16JBIG2PatternDictD0Ev' function" {
-	label="CFG for '_ZN16JBIG2PatternDictD0Ev' function";
-
-	Node0x27013720 [shape=record,label="{JBIG2Stream.cc:1055:}"];
-}

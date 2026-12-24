@@ -1,8 +1,0 @@
-lparser.c:1375:,101.94469975031822
-lparser.c:1376:,100
-lparser.c:1377:,90
-lparser.c:1379:,110
-lparser.c:1383:,100
-lparser.c:1384:,80
-lparser.c:1390:,110
-lparser.c:1393:,110

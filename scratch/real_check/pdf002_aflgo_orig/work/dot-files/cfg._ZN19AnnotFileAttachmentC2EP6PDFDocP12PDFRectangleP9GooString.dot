@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19AnnotFileAttachmentC2EP6PDFDocP12PDFRectangleP9GooString' function" {
-	label="CFG for '_ZN19AnnotFileAttachmentC2EP6PDFDocP12PDFRectangleP9GooString' function";
-
-	Node0x16a5d3e0 [shape=record,label="{Annot.cc:6092:}"];
-}

@@ -1,4 +1,0 @@
-lbaselib.c:423:,94.768656716417922
-lbaselib.c:424:,100
-lbaselib.c:429:,100
-lbaselib.c:432:,80

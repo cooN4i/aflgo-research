@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK6Object7getDictEv' function" {
-	label="CFG for '_ZNK6Object7getDictEv' function";
-
-	Node0x3f2a5b10 [shape=record,label="{Object.h:442:}"];
-	Node0x3f2a5b10 -> Node0x3efee540;
-	Node0x3f2a5b10 -> Node0x3efee4f0;
-	Node0x3efee4f0 [shape=record,label="{Object.h:442:}"];
-	Node0x3efee540 [shape=record,label="{Object.h:443:}"];
-}

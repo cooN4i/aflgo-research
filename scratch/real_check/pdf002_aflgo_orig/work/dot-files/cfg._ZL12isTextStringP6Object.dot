@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL12isTextStringP6Object' function" {
-	label="CFG for '_ZL12isTextStringP6Object' function";
-
-	Node0x23c80990 [shape=record,label="{StructElement.cc:149:}"];
-}

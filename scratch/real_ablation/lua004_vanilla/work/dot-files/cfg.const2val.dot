@@ -1,5 +1,0 @@
-digraph "CFG for 'const2val' function" {
-	label="CFG for 'const2val' function";
-
-	Node0x1c321190 [shape=record,label="{lcode.c:76:}"];
-}

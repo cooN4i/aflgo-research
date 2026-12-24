@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK15GfxAxialShading11getDistanceEdd' function" {
-	label="CFG for '_ZNK15GfxAxialShading11getDistanceEdd' function";
-
-	Node0x3aa0b3f0 [shape=record,label="{GfxState.cc:4047:}"];
-}

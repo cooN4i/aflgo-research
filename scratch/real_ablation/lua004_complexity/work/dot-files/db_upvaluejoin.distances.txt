@@ -1,4 +1,0 @@
-ldblib.c:309:,90.0
-ldblib.c:312:,80.0
-ldblib.c:313:,80.0
-ldblib.c:313:,80.0

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9LinkMovie11hasAnnotRefEv' function" {
-	label="CFG for '_ZNK9LinkMovie11hasAnnotRefEv' function";
-
-	Node0x28ce5ed0 [shape=record,label="{Link.h:313:}"];
-}

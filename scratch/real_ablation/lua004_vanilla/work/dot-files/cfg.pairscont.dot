@@ -1,5 +1,0 @@
-digraph "CFG for 'pairscont' function" {
-	label="CFG for 'pairscont' function";
-
-	Node0x1474aa00 [shape=record,label="{lbaselib.c:266:}"];
-}

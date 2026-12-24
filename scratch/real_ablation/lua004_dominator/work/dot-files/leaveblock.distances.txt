@@ -1,8 +1,0 @@
-lparser.c:672:,87.91067698498259
-lparser.c:677:,80.0
-lparser.c:678:,91.39956236323852
-lparser.c:678:,91.39956236323852
-lparser.c:679:,90.0
-lparser.c:680:,91.4
-lparser.c:688:,91.2
-lparser.c:689:,90.0

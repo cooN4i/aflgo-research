@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK15ASCIIHexEncoder8isBinaryEb' function" {
-	label="CFG for '_ZNK15ASCIIHexEncoder8isBinaryEb' function";
-
-	Node0x275aa2f0 [shape=record,label="{Stream.h:1284:}"];
-}

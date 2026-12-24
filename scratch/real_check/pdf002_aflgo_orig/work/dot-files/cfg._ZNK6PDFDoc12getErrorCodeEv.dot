@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK6PDFDoc12getErrorCodeEv' function" {
-	label="CFG for '_ZNK6PDFDoc12getErrorCodeEv' function";
-
-	Node0x3f276620 [shape=record,label="{PDFDoc.h:143:}"];
-}

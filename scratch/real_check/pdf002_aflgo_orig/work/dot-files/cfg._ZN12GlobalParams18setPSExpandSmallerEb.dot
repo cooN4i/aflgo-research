@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12GlobalParams18setPSExpandSmallerEb' function" {
-	label="CFG for '_ZN12GlobalParams18setPSExpandSmallerEb' function";
-
-	Node0x81f1730 [shape=record,label="{GlobalParams.cc:1233:}"];
-}

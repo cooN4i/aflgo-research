@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10SplashPath14noCurrentPointEv' function" {
-	label="CFG for '_ZN10SplashPath14noCurrentPointEv' function";
-
-	Node0xfdfdd20 [shape=record,label="{SplashPath.h:127:}"];
-}

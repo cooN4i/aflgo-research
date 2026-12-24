@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK5Annot7getRectEPdS0_S0_S0_' function" {
-	label="CFG for '_ZNK5Annot7getRectEPdS0_S0_S0_' function";
-
-	Node0x15ff5ef0 [shape=record,label="{Annot.cc:1352:}"];
-}

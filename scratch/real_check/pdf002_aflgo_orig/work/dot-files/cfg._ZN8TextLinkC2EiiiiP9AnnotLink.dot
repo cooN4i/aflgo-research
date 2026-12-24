@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8TextLinkC2EiiiiP9AnnotLink' function" {
-	label="CFG for '_ZN8TextLinkC2EiiiiP9AnnotLink' function";
-
-	Node0x12e1d160 [shape=record,label="{TextOutputDev.cc:328:}"];
-}

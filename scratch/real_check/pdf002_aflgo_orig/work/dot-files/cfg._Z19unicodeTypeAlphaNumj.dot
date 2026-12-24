@@ -1,9 +1,0 @@
-digraph "CFG for '_Z19unicodeTypeAlphaNumj' function" {
-	label="CFG for '_Z19unicodeTypeAlphaNumj' function";
-
-	Node0x69b1710 [shape=record,label="{UnicodeTypeTable.cc:619:}"];
-	Node0x69b1710 -> Node0x6b9adb0;
-	Node0x69b1710 -> Node0x69b3040;
-	Node0x6b9adb0 [shape=record,label="{UnicodeTypeTable.cc:620:}"];
-	Node0x69b3040 [shape=record,label="{UnicodeTypeTable.cc:620:}"];
-}

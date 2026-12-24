@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9AnnotPathC2EOSt6vectorI10AnnotCoordSaIS1_EE' function" {
-	label="CFG for '_ZN9AnnotPathC2EOSt6vectorI10AnnotCoordSaIS1_EE' function";
-
-	Node0x15b6c7b0 [shape=record,label="{Annot.cc:302:}"];
-}

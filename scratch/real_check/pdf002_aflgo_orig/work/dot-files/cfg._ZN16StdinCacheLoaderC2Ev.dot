@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16StdinCacheLoaderC2Ev' function" {
-	label="CFG for '_ZN16StdinCacheLoaderC2Ev' function";
-
-	Node0x1c243d40 [shape=record,label="{StdinCachedFile.h:17:}"];
-}

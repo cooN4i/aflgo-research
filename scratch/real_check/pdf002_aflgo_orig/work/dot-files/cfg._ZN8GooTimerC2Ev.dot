@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GooTimerC2Ev' function" {
-	label="CFG for '_ZN8GooTimerC2Ev' function";
-
-	Node0x21b9cb80 [shape=record,label="{GooTimer.cc:27:}"];
-}

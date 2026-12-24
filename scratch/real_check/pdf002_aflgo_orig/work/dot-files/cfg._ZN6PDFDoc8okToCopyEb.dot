@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc8okToCopyEb' function" {
-	label="CFG for '_ZN6PDFDoc8okToCopyEb' function";
-
-	Node0x3f2d6ca0 [shape=record,label="{PDFDoc.h:230:}"];
-}

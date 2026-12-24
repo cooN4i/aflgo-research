@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev8drawFormE3Ref' function" {
-	label="CFG for '_ZN9OutputDev8drawFormE3Ref' function";
-
-	Node0x17e7e5c0 [shape=record,label="{OutputDev.h:323:}"];
-}

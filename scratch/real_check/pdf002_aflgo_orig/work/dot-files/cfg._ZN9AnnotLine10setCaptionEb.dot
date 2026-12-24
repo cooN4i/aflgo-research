@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9AnnotLine10setCaptionEb' function" {
-	label="CFG for '_ZN9AnnotLine10setCaptionEb' function";
-
-	Node0x165bed30 [shape=record,label="{Annot.cc:3240:}"];
-}

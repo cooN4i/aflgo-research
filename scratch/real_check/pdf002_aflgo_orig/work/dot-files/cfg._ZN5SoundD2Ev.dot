@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN5SoundD2Ev' function" {
-	label="CFG for '_ZN5SoundD2Ev' function";
-
-	Node0x313665c0 [shape=record,label="{Sound.cc:103:}"];
-}

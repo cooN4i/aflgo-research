@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4CMap8getWModeEv' function" {
-	label="CFG for '_ZNK4CMap8getWModeEv' function";
-
-	Node0x3be73ac0 [shape=record,label="{CMap.h:80:}"];
-}

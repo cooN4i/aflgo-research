@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11SysFontInfoC2EP9GooStringbbbbS1_11SysFontTypeiS1_' function" {
-	label="CFG for '_ZN11SysFontInfoC2EP9GooStringbbbbS1_11SysFontTypeiS1_' function";
-
-	Node0x6635060 [shape=record,label="{GlobalParams.cc:183:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13PageLabelInfoD2Ev' function" {
-	label="CFG for '_ZN13PageLabelInfoD2Ev' function";
-
-	Node0x2f093eb0 [shape=record,label="{PageLabelInfo.h:28:}"];
-}

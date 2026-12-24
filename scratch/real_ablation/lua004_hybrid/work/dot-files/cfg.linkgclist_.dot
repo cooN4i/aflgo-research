@@ -1,5 +1,0 @@
-digraph "CFG for 'linkgclist_' function" {
-	label="CFG for 'linkgclist_' function";
-
-	Node0xecb7cd0 [shape=record,label="{lgc.c:150:}"];
-}

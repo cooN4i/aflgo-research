@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev13updateTextPosEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev13updateTextPosEP8GfxState' function";
-
-	Node0x17e5a580 [shape=record,label="{OutputDev.h:224:}"];
-}

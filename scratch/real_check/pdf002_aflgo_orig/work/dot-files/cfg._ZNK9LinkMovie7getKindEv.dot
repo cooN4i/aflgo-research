@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9LinkMovie7getKindEv' function" {
-	label="CFG for '_ZNK9LinkMovie7getKindEv' function";
-
-	Node0x28ce70c0 [shape=record,label="{Link.h:308:}"];
-}

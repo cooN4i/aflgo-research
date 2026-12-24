@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK23StandardSecurityHandler10getFileKeyEv' function" {
-	label="CFG for '_ZNK23StandardSecurityHandler10getFileKeyEv' function";
-
-	Node0x1223e0f0 [shape=record,label="{SecurityHandler.h:107:}"];
-}

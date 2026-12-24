@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState10textMoveToEdd' function" {
-	label="CFG for '_ZN8GfxState10textMoveToEdd' function";
-
-	Node0x406b37e0 [shape=record,label="{GfxState.h:1669:}"];
-}

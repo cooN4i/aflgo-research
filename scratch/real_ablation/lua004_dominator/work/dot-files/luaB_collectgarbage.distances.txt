@@ -1,8 +1,0 @@
-lbaselib.c:198:,90.0
-lbaselib.c:201:,160.0
-lbaselib.c:207:,110.0
-lbaselib.c:214:,110.0
-lbaselib.c:220:,160.0
-lbaselib.c:225:,110.0
-lbaselib.c:230:,110.0
-lbaselib.c:236:,160.0

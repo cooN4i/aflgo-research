@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4XRef12getErrorCodeEv' function" {
-	label="CFG for '_ZNK4XRef12getErrorCodeEv' function";
-
-	Node0xa187f90 [shape=record,label="{XRef.h:125:}"];
-}

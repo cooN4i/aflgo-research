@@ -1,6 +1,0 @@
-ReadMP3APETag,1
-ReadMP3GainAPETag,2
-RemoveMP3GainAPETag,3
-changeGainAndTag,5
-WriteMP3GainTag,4
-main,3

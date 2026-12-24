@@ -1,5 +1,0 @@
-digraph "CFG for 'skipBits' function" {
-	label="CFG for 'skipBits' function";
-
-	Node0x3948ca70 [shape=record,label="{mp3gain.c:275:}"];
-}

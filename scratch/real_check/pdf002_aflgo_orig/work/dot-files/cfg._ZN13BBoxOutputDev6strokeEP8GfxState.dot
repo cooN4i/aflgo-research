@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13BBoxOutputDev6strokeEP8GfxState' function" {
-	label="CFG for '_ZN13BBoxOutputDev6strokeEP8GfxState' function";
-
-	Node0x40e00cf0 [shape=record,label="{BBoxOutputDev.cc:60:}"];
-}

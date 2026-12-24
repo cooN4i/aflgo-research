@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_rawgeti' function" {
-	label="CFG for 'lua_rawgeti' function";
-
-	Node0x38d0dda0 [shape=record,label="{lapi.c:749:}"];
-}

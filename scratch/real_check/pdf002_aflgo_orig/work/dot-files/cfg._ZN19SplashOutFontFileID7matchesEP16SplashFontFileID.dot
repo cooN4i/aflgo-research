@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19SplashOutFontFileID7matchesEP16SplashFontFileID' function" {
-	label="CFG for '_ZN19SplashOutFontFileID7matchesEP16SplashFontFileID' function";
-
-	Node0x17e31160 [shape=record,label="{SplashOutputDev.cc:1075:}"];
-}

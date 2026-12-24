@@ -1,3 +1,0 @@
-apetag.c:245
-apetag.c:266
-apetag.c:277

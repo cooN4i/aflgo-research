@@ -1,9 +1,0 @@
-digraph "CFG for '_ZN6Object10dictRemoveEPKc' function" {
-	label="CFG for '_ZN6Object10dictRemoveEPKc' function";
-
-	Node0x12dfe620 [shape=record,label="{Object.h:604:}"];
-	Node0x12dfe620 -> Node0x12dfe030;
-	Node0x12dfe620 -> Node0x12dfdfe0;
-	Node0x12dfdfe0 [shape=record,label="{Object.h:604:}"];
-	Node0x12dfe030 [shape=record,label="{Object.h:605:}"];
-}

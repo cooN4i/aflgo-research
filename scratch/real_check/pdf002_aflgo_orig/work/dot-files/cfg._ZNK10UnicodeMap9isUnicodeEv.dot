@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10UnicodeMap9isUnicodeEv' function" {
-	label="CFG for '_ZNK10UnicodeMap9isUnicodeEv' function";
-
-	Node0x12df3190 [shape=record,label="{UnicodeMap.h:86:}"];
-}

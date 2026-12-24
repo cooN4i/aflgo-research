@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7FNVHashC2Ev' function" {
-	label="CFG for '_ZN7FNVHashC2Ev' function";
-
-	Node0x3baf9690 [shape=record,label="{GfxFont.cc:2424:}"];
-}

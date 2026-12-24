@@ -1,5 +1,0 @@
-digraph "CFG for 'codebinexpval' function" {
-	label="CFG for 'codebinexpval' function";
-
-	Node0xdd5a890 [shape=record,label="{lcode.c:1394:}"];
-}

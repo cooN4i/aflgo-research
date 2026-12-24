@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10FileStream24getNeedsEncryptionOnSaveEv' function" {
-	label="CFG for '_ZNK10FileStream24getNeedsEncryptionOnSaveEv' function";
-
-	Node0xb4ce910 [shape=record,label="{Stream.h:539:}"];
-}

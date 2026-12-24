@@ -1,9 +1,0 @@
-digraph "CFG for '_ZNK6Object5isCmdEv' function" {
-	label="CFG for '_ZNK6Object5isCmdEv' function";
-
-	Node0x12de5af0 [shape=record,label="{Object.h:341:}"];
-	Node0x12de5af0 -> Node0x12de4830;
-	Node0x12de5af0 -> Node0x12de60c0;
-	Node0x12de4830 [shape=record,label="{Object.h:341:}"];
-	Node0x12de60c0 [shape=record,label="{Object.h:342:}"];
-}

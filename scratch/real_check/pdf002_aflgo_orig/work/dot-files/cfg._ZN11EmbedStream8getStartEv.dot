@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11EmbedStream8getStartEv' function" {
-	label="CFG for '_ZN11EmbedStream8getStartEv' function";
-
-	Node0x26db6d60 [shape=record,label="{Stream.cc:1264:}"];
-}

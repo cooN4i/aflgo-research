@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10SplashFont11getFontFileEv' function" {
-	label="CFG for '_ZN10SplashFont11getFontFileEv' function";
-
-	Node0x2d337590 [shape=record,label="{SplashFont.h:59:}"];
-}

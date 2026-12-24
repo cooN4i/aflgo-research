@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK5Hints4isOkEv' function" {
-	label="CFG for '_ZNK5Hints4isOkEv' function";
-
-	Node0x1d0aa230 [shape=record,label="{Hints.cc:448:}"];
-}

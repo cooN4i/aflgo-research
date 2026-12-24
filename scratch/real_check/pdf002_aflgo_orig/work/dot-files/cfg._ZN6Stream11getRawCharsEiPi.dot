@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Stream11getRawCharsEiPi' function" {
-	label="CFG for '_ZN6Stream11getRawCharsEiPi' function";
-
-	Node0x26a05080 [shape=record,label="{Stream.cc:120:}"];
-}

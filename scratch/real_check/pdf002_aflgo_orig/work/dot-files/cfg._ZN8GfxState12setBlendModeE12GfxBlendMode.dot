@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState12setBlendModeE12GfxBlendMode' function" {
-	label="CFG for '_ZN8GfxState12setBlendModeE12GfxBlendMode' function";
-
-	Node0x4059b3b0 [shape=record,label="{GfxState.h:1572:}"];
-}

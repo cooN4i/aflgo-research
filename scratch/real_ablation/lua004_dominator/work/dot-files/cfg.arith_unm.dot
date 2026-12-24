@@ -1,5 +1,0 @@
-digraph "CFG for 'arith_unm' function" {
-	label="CFG for 'arith_unm' function";
-
-	Node0x21e6ba60 [shape=record,label="{lstrlib.c:326:}"];
-}

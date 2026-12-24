@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7Outline11removeChildEj' function" {
-	label="CFG for '_ZN7Outline11removeChildEj' function";
-
-	Node0xae5db10 [shape=record,label="{Outline.cc:263:}"];
-}

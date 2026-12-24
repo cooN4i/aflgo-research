@@ -1,5 +1,0 @@
-digraph "CFG for 'moveFile' function" {
-	label="CFG for 'moveFile' function";
-
-	Node0x2cd0b520 [shape=record,label="{mp3gain.c:515:}"];
-}

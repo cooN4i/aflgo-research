@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12SplashScreen4copyEv' function" {
-	label="CFG for '_ZN12SplashScreen4copyEv' function";
-
-	Node0x1d61c5e0 [shape=record,label="{SplashScreen.h:42:}"];
-}

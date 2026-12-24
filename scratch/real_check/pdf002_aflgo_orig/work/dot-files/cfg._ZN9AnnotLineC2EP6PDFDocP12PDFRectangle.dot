@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9AnnotLineC2EP6PDFDocP12PDFRectangle' function" {
-	label="CFG for '_ZN9AnnotLineC2EP6PDFDocP12PDFRectangle' function";
-
-	Node0x165337e0 [shape=record,label="{Annot.cc:3047:}"];
-}

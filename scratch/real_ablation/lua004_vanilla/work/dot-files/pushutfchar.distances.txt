@@ -1,3 +1,0 @@
-lutf8lib.c:152:,100
-lutf8lib.c:153:,80
-lutf8lib.c:154:,80

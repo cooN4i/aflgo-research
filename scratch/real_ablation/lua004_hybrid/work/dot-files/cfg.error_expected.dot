@@ -1,5 +1,0 @@
-digraph "CFG for 'error_expected' function" {
-	label="CFG for 'error_expected' function";
-
-	Node0x3723a0d0 [shape=record,label="{lparser.c:70:}"];
-}

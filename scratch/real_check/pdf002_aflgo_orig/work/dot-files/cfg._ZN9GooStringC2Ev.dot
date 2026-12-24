@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9GooStringC2Ev' function" {
-	label="CFG for '_ZN9GooStringC2Ev' function";
-
-	Node0x3f2dc6f0 [shape=record,label="{GooString.h:56:}"];
-}

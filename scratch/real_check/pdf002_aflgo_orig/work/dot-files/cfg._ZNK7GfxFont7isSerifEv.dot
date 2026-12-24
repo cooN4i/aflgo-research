@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7GfxFont7isSerifEv' function" {
-	label="CFG for '_ZNK7GfxFont7isSerifEv' function";
-
-	Node0x3be37220 [shape=record,label="{GfxFont.h:251:}"];
-}

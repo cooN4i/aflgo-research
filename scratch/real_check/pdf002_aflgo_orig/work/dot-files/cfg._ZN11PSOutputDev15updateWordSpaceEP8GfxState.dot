@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11PSOutputDev15updateWordSpaceEP8GfxState' function" {
-	label="CFG for '_ZN11PSOutputDev15updateWordSpaceEP8GfxState' function";
-
-	Node0x2ebeeac0 [shape=record,label="{PSOutputDev.cc:4262:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15FontInfoScannerD2Ev' function" {
-	label="CFG for '_ZN15FontInfoScannerD2Ev' function";
-
-	Node0xd581e20 [shape=record,label="{FontInfo.cc:53:}"];
-}

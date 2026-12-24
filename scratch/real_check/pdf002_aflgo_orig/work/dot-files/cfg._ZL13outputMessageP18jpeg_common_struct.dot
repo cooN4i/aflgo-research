@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL13outputMessageP18jpeg_common_struct' function" {
-	label="CFG for '_ZL13outputMessageP18jpeg_common_struct' function";
-
-	Node0x3236f1d0 [shape=record,label="{JpegWriter.cc:40:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9GooString6appendEc' function" {
-	label="CFG for '_ZN9GooString6appendEc' function";
-
-	Node0x2fc0c250 [shape=record,label="{GooString.h:165:}"];
-}

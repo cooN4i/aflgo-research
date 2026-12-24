@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK11Gfx8BitFont12getToUnicodeEv' function" {
-	label="CFG for '_ZNK11Gfx8BitFont12getToUnicodeEv' function";
-
-	Node0x3b9c93f0 [shape=record,label="{GfxFont.cc:1562:}"];
-}

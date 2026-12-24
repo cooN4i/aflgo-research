@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN23GfxSeparationColorSpaceC2EP9GooStringP13GfxColorSpaceP8FunctionbjPi' function" {
-	label="CFG for '_ZN23GfxSeparationColorSpaceC2EP9GooStringP13GfxColorSpaceP8FunctionbjPi' function";
-
-	Node0x3a5a9b20 [shape=record,label="{GfxState.cc:2588:}"];
-}

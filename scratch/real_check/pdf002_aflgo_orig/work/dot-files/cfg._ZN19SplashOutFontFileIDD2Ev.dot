@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19SplashOutFontFileIDD2Ev' function" {
-	label="CFG for '_ZN19SplashOutFontFileIDD2Ev' function";
-
-	Node0x17372450 [shape=record,label="{SplashOutputDev.cc:1081:}"];
-}

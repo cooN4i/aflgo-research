@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc4initEv' function" {
-	label="CFG for '_ZN6PDFDoc4initEv' function";
-
-	Node0x94c9700 [shape=record,label="{PDFDoc.cc:121:}"];
-}

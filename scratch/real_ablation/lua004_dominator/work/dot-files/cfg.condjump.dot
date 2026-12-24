@@ -1,5 +1,0 @@
-digraph "CFG for 'condjump' function" {
-	label="CFG for 'condjump' function";
-
-	Node0xdd27e00 [shape=record,label="{lcode.c:223:}"];
-}

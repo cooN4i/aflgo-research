@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK12TextFontInfo7matchesEPKS_' function" {
-	label="CFG for '_ZNK12TextFontInfo7matchesEPKS_' function";
-
-	Node0x11ef1970 [shape=record,label="{TextOutputDev.cc:373:}"];
-}

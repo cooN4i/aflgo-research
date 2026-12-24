@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20GfxUnivariateShadingC2EiddOSt6vectorISt10unique_ptrI8FunctionSt14default_deleteIS2_EESaIS5_EEbb' function" {
-	label="CFG for '_ZN20GfxUnivariateShadingC2EiddOSt6vectorISt10unique_ptrI8FunctionSt14default_deleteIS2_EESaIS5_EEbb' function";
-
-	Node0x3a95f800 [shape=record,label="{GfxState.cc:3737:}"];
-}

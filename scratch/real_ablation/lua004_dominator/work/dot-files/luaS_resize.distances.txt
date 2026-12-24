@@ -1,3 +1,0 @@
-lstring.c:86:,181.2
-lstring.c:90:,181.2
-lstring.c:91:,180.0

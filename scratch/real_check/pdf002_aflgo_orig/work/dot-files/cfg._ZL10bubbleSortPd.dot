@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL10bubbleSortPd' function" {
-	label="CFG for '_ZL10bubbleSortPd' function";
-
-	Node0x406101c0 [shape=record,label="{Gfx.cc:2533:}"];
-}

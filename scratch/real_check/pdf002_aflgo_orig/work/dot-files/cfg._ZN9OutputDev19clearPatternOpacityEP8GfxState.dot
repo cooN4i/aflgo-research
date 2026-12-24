@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev19clearPatternOpacityEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev19clearPatternOpacityEP8GfxState' function";
-
-	Node0x2fe356e0 [shape=record,label="{OutputDev.h:209:}"];
-}

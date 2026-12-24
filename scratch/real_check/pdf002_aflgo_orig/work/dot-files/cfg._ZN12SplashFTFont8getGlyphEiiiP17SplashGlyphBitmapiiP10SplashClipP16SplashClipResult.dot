@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12SplashFTFont8getGlyphEiiiP17SplashGlyphBitmapiiP10SplashClipP16SplashClipResult' function" {
-	label="CFG for '_ZN12SplashFTFont8getGlyphEiiiP17SplashGlyphBitmapiiP10SplashClipP16SplashClipResult' function";
-
-	Node0xf84f080 [shape=record,label="{SplashFTFont.cc:154:}"];
-}

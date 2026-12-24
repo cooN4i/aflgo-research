@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK20GfxIndexedColorSpace10getDeviceNEPK8GfxColorPS0_' function" {
-	label="CFG for '_ZNK20GfxIndexedColorSpace10getDeviceNEPK8GfxColorPS0_' function";
-
-	Node0x3a59ea90 [shape=record,label="{GfxState.cc:2548:}"];
-}

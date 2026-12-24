@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16PreScanOutputDev9startPageEiP8GfxStateP4XRef' function" {
-	label="CFG for '_ZN16PreScanOutputDev9startPageEiP8GfxStateP4XRef' function";
-
-	Node0x20cdf9c0 [shape=record,label="{PreScanOutputDev.cc:49:}"];
-}

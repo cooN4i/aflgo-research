@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK15SampledFunction7getTypeEv' function" {
-	label="CFG for '_ZNK15SampledFunction7getTypeEv' function";
-
-	Node0x3cec6a70 [shape=record,label="{Function.h:128:}"];
-}

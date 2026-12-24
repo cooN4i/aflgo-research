@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL15glyphPathLineToPK10FT_Vector_Pv' function" {
-	label="CFG for '_ZL15glyphPathLineToPK10FT_Vector_Pv' function";
-
-	Node0xf8e1ad0 [shape=record,label="{SplashFTFont.cc:380:}"];
-}

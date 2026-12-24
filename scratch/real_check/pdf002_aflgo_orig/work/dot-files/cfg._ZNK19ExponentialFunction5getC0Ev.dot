@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK19ExponentialFunction5getC0Ev' function" {
-	label="CFG for '_ZNK19ExponentialFunction5getC0Ev' function";
-
-	Node0x2fdbda00 [shape=record,label="{Function.h:175:}"];
-}

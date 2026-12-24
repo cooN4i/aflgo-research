@@ -1,5 +1,0 @@
-digraph "CFG for 'iter_codes' function" {
-	label="CFG for 'iter_codes' function";
-
-	Node0x139e860 [shape=record,label="{lutf8lib.c:258:}"];
-}

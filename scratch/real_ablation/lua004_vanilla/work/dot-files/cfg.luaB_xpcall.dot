@@ -1,5 +1,0 @@
-digraph "CFG for 'luaB_xpcall' function" {
-	label="CFG for 'luaB_xpcall' function";
-
-	Node0x14773850 [shape=record,label="{lbaselib.c:473:}"];
-}

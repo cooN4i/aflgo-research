@@ -1,9 +1,0 @@
-bug_sink,1.0
-easy_s3,2.0
-easy_s2,3.0
-easy_s1,4.0
-hard_s3,2.0
-hard_s2,3.0
-hard_s1,4.0
-run_branching,5.0
-main,6.0

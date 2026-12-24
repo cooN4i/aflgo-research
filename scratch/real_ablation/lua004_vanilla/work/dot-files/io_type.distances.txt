@@ -1,4 +1,0 @@
-liolib.c:165:,80
-liolib.c:169:,102
-liolib.c:170:,100
-liolib.c:172:,100

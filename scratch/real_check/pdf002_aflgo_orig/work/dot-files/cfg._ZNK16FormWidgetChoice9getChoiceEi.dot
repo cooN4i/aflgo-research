@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16FormWidgetChoice9getChoiceEi' function" {
-	label="CFG for '_ZNK16FormWidgetChoice9getChoiceEi' function";
-
-	Node0x269a99a0 [shape=record,label="{Form.cc:487:}"];
-}

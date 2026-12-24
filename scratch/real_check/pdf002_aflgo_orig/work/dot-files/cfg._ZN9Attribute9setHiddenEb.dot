@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9Attribute9setHiddenEb' function" {
-	label="CFG for '_ZN9Attribute9setHiddenEb' function";
-
-	Node0x241a5f60 [shape=record,label="{StructElement.h:139:}"];
-}

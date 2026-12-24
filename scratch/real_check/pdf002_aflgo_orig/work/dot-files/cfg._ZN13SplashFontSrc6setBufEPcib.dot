@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13SplashFontSrc6setBufEPcib' function" {
-	label="CFG for '_ZN13SplashFontSrc6setBufEPcib' function";
-
-	Node0x363d0e00 [shape=record,label="{SplashFontFile.cc:119:}"];
-}

@@ -1,9 +1,0 @@
-digraph "CFG for '_ZN15AnnotTextMarkup7setTypeEN5Annot12AnnotSubtypeE' function" {
-	label="CFG for '_ZN15AnnotTextMarkup7setTypeEN5Annot12AnnotSubtypeE' function";
-
-	Node0x16621f80 [shape=record,label="{Annot.cc:3543:}"];
-	Node0x16621f80 -> Node0x1661cff0;
-	Node0x16621f80 -> Node0x16625a30;
-	Node0x16625a30 [shape=record,label="{Annot.cc:3557:}"];
-	Node0x1661cff0 [shape=record,label="{Annot.cc:3543:}"];
-}

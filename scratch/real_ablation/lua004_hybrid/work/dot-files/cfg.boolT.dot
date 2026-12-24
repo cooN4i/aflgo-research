@@ -1,5 +1,0 @@
-digraph "CFG for 'boolT' function" {
-	label="CFG for 'boolT' function";
-
-	Node0x1b172480 [shape=record,label="{lcode.c:636:}"];
-}

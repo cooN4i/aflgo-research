@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18SplashFTFontEngine13loadType1FontEP16SplashFontFileIDP13SplashFontSrcPPKc' function" {
-	label="CFG for '_ZN18SplashFTFontEngine13loadType1FontEP16SplashFontFileIDP13SplashFontSrcPPKc' function";
-
-	Node0x35866c0 [shape=record,label="{SplashFTFontEngine.cc:75:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11PSOutputDev6eoClipEP8GfxState' function" {
-	label="CFG for '_ZN11PSOutputDev6eoClipEP8GfxState' function";
-
-	Node0x2e5686c0 [shape=record,label="{PSOutputDev.cc:4938:}"];
-}

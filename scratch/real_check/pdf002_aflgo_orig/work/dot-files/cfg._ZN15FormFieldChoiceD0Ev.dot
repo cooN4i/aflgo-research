@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15FormFieldChoiceD0Ev' function" {
-	label="CFG for '_ZN15FormFieldChoiceD0Ev' function";
-
-	Node0x26cd1580 [shape=record,label="{Form.cc:1811:}"];
-}

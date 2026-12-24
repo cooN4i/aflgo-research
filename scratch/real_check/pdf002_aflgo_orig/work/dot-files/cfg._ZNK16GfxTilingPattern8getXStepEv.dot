@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16GfxTilingPattern8getXStepEv' function" {
-	label="CFG for '_ZNK16GfxTilingPattern8getXStepEv' function";
-
-	Node0x3e2812b0 [shape=record,label="{GfxState.h:810:}"];
-}

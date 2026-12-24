@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10UnicodeMap5matchERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function" {
-	label="CFG for '_ZNK10UnicodeMap5matchERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function";
-
-	Node0x849f3a0 [shape=record,label="{UnicodeMap.cc:233:}"];
-}

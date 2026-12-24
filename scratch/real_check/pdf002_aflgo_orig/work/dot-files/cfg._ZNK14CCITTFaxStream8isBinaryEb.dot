@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK14CCITTFaxStream8isBinaryEb' function" {
-	label="CFG for '_ZNK14CCITTFaxStream8isBinaryEb' function";
-
-	Node0x26f42f30 [shape=record,label="{Stream.cc:2562:}"];
-}

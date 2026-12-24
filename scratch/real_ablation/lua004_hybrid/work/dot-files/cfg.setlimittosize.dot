@@ -1,5 +1,0 @@
-digraph "CFG for 'setlimittosize' function" {
-	label="CFG for 'setlimittosize' function";
-
-	Node0x1d5df6c0 [shape=record,label="{ltable.c:285:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler16toc_item_private4loadEPK11OutlineItem' function" {
-	label="CFG for '_ZN7poppler16toc_item_private4loadEPK11OutlineItem' function";
-
-	Node0x2bf85ad0 [shape=record,label="{poppler-toc.cpp:64:}"];
-}

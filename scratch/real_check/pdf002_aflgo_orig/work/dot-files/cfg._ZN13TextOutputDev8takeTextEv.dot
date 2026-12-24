@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13TextOutputDev8takeTextEv' function" {
-	label="CFG for '_ZN13TextOutputDev8takeTextEv' function";
-
-	Node0x12886740 [shape=record,label="{TextOutputDev.cc:5836:}"];
-}

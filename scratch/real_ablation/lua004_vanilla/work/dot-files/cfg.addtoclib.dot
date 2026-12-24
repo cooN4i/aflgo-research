@@ -1,5 +1,0 @@
-digraph "CFG for 'addtoclib' function" {
-	label="CFG for 'addtoclib' function";
-
-	Node0x33620330 [shape=record,label="{loadlib.c:350:}"];
-}

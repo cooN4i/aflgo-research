@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12GlobalParams20mapNameToUnicodeTextEPKc' function" {
-	label="CFG for '_ZN12GlobalParams20mapNameToUnicodeTextEPKc' function";
-
-	Node0x8162e20 [shape=record,label="{GlobalParams.cc:580:}"];
-}

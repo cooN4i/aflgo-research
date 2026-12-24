@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN5ArrayD2Ev' function" {
-	label="CFG for '_ZN5ArrayD2Ev' function";
-
-	Node0x3d2b850 [shape=record,label="{Array.cc:47:}"];
-}

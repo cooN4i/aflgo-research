@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Matrix9translateEdd' function" {
-	label="CFG for '_ZN6Matrix9translateEdd' function";
-
-	Node0x3a1448d0 [shape=record,label="{GfxState.cc:96:}"];
-}

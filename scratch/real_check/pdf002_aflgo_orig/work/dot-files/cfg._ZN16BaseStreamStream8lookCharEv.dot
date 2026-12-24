@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16BaseStreamStream8lookCharEv' function" {
-	label="CFG for '_ZN16BaseStreamStream8lookCharEv' function";
-
-	Node0x27516640 [shape=record,label="{Stream.cc:236:}"];
-}

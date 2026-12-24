@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash11setSoftMaskEP12SplashBitmap' function" {
-	label="CFG for '_ZN6Splash11setSoftMaskEP12SplashBitmap' function";
-
-	Node0xbcb87c0 [shape=record,label="{Splash.cc:1702:}"];
-}

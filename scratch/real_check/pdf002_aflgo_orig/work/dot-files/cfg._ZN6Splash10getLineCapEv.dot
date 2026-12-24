@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash10getLineCapEv' function" {
-	label="CFG for '_ZN6Splash10getLineCapEv' function";
-
-	Node0xbc90450 [shape=record,label="{Splash.cc:1525:}"];
-}

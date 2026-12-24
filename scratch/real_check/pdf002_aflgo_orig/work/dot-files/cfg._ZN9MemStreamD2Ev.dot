@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9MemStreamD2Ev' function" {
-	label="CFG for '_ZN9MemStreamD2Ev' function";
-
-	Node0x26bfad70 [shape=record,label="{Stream.cc:1099:}"];
-}

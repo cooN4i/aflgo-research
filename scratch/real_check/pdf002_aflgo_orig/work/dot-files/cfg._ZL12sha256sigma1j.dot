@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL12sha256Sigma1j' function" {
-	label="CFG for '_ZL12sha256Sigma1j' function";
-
-	Node0x30221a70 [shape=record,label="{Decrypt.cc:1396:}"];
-}

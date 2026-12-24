@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15RunLengthStreamC2EP6Stream' function" {
-	label="CFG for '_ZN15RunLengthStreamC2EP6Stream' function";
-
-	Node0x26e44790 [shape=record,label="{Stream.cc:1683:}"];
-}

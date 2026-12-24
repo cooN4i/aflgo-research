@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12SplashBitmap7getModeEv' function" {
-	label="CFG for '_ZN12SplashBitmap7getModeEv' function";
-
-	Node0x17d283b0 [shape=record,label="{SplashBitmap.h:67:}"];
-}

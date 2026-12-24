@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK14PageTransition7getTypeEv' function" {
-	label="CFG for '_ZNK14PageTransition7getTypeEv' function";
-
-	Node0x63caf10 [shape=record,label="{PageTransition.h:74:}"];
-}

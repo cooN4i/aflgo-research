@@ -1,9 +1,0 @@
-digraph "CFG for '_ZN6Object14streamGetCharsEiPh' function" {
-	label="CFG for '_ZN6Object14streamGetCharsEiPh' function";
-
-	Node0x3b33b870 [shape=record,label="{Object.h:675:}"];
-	Node0x3b33b870 -> Node0x3b33d010;
-	Node0x3b33b870 -> Node0x3b33cfc0;
-	Node0x3b33cfc0 [shape=record,label="{Object.h:675:}"];
-	Node0x3b33d010 [shape=record,label="{Object.h:676:}"];
-}

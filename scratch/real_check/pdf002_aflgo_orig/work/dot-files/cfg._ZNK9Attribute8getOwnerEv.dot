@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9Attribute8getOwnerEv' function" {
-	label="CFG for '_ZNK9Attribute8getOwnerEv' function";
-
-	Node0x241ce2e0 [shape=record,label="{StructElement.h:124:}"];
-}

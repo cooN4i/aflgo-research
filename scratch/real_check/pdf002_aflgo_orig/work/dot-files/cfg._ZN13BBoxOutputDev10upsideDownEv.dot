@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13BBoxOutputDev10upsideDownEv' function" {
-	label="CFG for '_ZN13BBoxOutputDev10upsideDownEv' function";
-
-	Node0x40fc9460 [shape=record,label="{BBoxOutputDev.h:18:}"];
-}

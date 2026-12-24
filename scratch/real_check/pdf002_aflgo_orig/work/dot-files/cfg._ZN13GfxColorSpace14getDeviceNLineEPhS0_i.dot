@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13GfxColorSpace14getDeviceNLineEPhS0_i' function" {
-	label="CFG for '_ZN13GfxColorSpace14getDeviceNLineEPhS0_i' function";
-
-	Node0x3b497d70 [shape=record,label="{GfxState.h:270:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash14setFillPatternEP13SplashPattern' function" {
-	label="CFG for '_ZN6Splash14setFillPatternEP13SplashPattern' function";
-
-	Node0xbc9aae0 [shape=record,label="{Splash.cc:1594:}"];
-}

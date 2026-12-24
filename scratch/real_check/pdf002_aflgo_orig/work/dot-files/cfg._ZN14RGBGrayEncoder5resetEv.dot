@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14RGBGrayEncoder5resetEv' function" {
-	label="CFG for '_ZN14RGBGrayEncoder5resetEv' function";
-
-	Node0x27110440 [shape=record,label="{Stream.cc:5149:}"];
-}

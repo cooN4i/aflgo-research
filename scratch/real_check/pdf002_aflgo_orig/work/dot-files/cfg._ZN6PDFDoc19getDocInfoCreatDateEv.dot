@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc19getDocInfoCreatDateEv' function" {
-	label="CFG for '_ZN6PDFDoc19getDocInfoCreatDateEv' function";
-
-	Node0x3f1cc3c0 [shape=record,label="{PDFDoc.h:273:}"];
-}

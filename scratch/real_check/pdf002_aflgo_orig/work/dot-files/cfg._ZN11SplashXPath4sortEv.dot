@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11SplashXPath4sortEv' function" {
-	label="CFG for '_ZN11SplashXPath4sortEv' function";
-
-	Node0x352a7990 [shape=record,label="{SplashXPath.cc:449:}"];
-}

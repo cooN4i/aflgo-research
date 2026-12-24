@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc11writeHeaderEP9OutStreamii' function" {
-	label="CFG for '_ZN6PDFDoc11writeHeaderEP9OutStreamii' function";
-
-	Node0x9aa6140 [shape=record,label="{PDFDoc.cc:1646:}"];
-}

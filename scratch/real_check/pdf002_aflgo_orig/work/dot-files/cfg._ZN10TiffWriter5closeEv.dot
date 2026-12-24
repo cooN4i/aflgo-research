@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10TiffWriter5closeEv' function" {
-	label="CFG for '_ZN10TiffWriter5closeEv' function";
-
-	Node0x222231f0 [shape=record,label="{TiffWriter.cc:238:}"];
-}

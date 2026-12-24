@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK14FormWidgetText10getContentEv' function" {
-	label="CFG for '_ZNK14FormWidgetText10getContentEv' function";
-
-	Node0x26960950 [shape=record,label="{Form.cc:339:}"];
-}

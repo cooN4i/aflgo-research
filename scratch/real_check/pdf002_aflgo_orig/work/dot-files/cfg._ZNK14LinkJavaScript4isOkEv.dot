@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK14LinkJavaScript4isOkEv' function" {
-	label="CFG for '_ZNK14LinkJavaScript4isOkEv' function";
-
-	Node0x28cf0b60 [shape=record,label="{Link.h:414:}"];
-}

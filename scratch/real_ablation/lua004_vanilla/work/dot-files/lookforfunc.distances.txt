@@ -1,6 +1,0 @@
-loadlib.c:391:,90
-loadlib.c:393:,110
-loadlib.c:395:,90
-loadlib.c:397:,132.7709090909091
-loadlib.c:402:,110
-loadlib.c:405:,160

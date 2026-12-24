@@ -1,5 +1,0 @@
-digraph "CFG for 'loadInteger' function" {
-	label="CFG for 'loadInteger' function";
-
-	Node0x24bfa520 [shape=record,label="{lundump.c:101:}"];
-}

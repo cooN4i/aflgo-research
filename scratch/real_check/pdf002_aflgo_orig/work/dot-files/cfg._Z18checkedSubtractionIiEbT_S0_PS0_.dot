@@ -1,5 +1,0 @@
-digraph "CFG for '_Z18checkedSubtractionIiEbT_S0_PS0_' function" {
-	label="CFG for '_Z18checkedSubtractionIiEbT_S0_PS0_' function";
-
-	Node0x2fe77fd0 [shape=record,label="{GooCheckedOps.h:72:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN22MarkedContentOutputDev7endPageEv' function" {
-	label="CFG for '_ZN22MarkedContentOutputDev7endPageEv' function";
-
-	Node0x2b585950 [shape=record,label="{MarkedContentOutputDev.cc:54:}"];
-}

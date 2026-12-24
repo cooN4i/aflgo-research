@@ -1,9 +1,0 @@
-lauxlib.c:53:,83.74915646295972
-lauxlib.c:53:,83.74915646295972
-lauxlib.c:55:,90.0
-lauxlib.c:56:,81.66945560188006
-lauxlib.c:57:,81.46773919946212
-lauxlib.c:58:,70.0
-lauxlib.c:62:,80.0
-lauxlib.c:64:,80.0
-lauxlib.c:70:,90.0

@@ -1,4 +1,0 @@
-lutf8lib.c:94:,110.0
-lutf8lib.c:99:,80.0
-lutf8lib.c:101:,80.0
-lutf8lib.c:101:,80.0

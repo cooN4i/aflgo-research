@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8FoFiBaseC2EPKcib' function" {
-	label="CFG for '_ZN8FoFiBaseC2EPKcib' function";
-
-	Node0x30258730 [shape=record,label="{FoFiBase.cc:41:}"];
-}

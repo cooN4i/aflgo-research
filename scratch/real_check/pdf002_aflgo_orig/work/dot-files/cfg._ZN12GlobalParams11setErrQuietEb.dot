@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12GlobalParams11setErrQuietEb' function" {
-	label="CFG for '_ZN12GlobalParams11setErrQuietEb' function";
-
-	Node0x81fdcc0 [shape=record,label="{GlobalParams.cc:1270:}"];
-}

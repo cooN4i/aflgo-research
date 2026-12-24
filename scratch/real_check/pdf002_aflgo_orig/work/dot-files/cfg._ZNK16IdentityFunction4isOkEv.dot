@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16IdentityFunction4isOkEv' function" {
-	label="CFG for '_ZNK16IdentityFunction4isOkEv' function";
-
-	Node0x3cec4660 [shape=record,label="{Function.h:113:}"];
-}

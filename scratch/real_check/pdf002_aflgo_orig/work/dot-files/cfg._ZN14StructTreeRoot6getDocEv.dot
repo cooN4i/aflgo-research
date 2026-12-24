@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14StructTreeRoot6getDocEv' function" {
-	label="CFG for '_ZN14StructTreeRoot6getDocEv' function";
-
-	Node0x241ddf10 [shape=record,label="{StructTreeRoot.h:34:}"];
-}

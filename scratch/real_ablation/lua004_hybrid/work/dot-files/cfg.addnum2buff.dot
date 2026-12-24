@@ -1,5 +1,0 @@
-digraph "CFG for 'addnum2buff' function" {
-	label="CFG for 'addnum2buff' function";
-
-	Node0x403b6ff0 [shape=record,label="{lobject.c:460:}"];
-}

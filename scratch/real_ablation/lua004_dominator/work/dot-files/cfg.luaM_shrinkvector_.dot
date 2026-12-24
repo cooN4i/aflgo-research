@@ -1,5 +1,0 @@
-digraph "CFG for 'luaM_shrinkvector_' function" {
-	label="CFG for 'luaM_shrinkvector_' function";
-
-	Node0x255cf3f0 [shape=record,label="{lmem.c:113:}"];
-}

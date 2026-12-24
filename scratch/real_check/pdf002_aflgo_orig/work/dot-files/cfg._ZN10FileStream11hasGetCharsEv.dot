@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10FileStream11hasGetCharsEv' function" {
-	label="CFG for '_ZN10FileStream11hasGetCharsEv' function";
-
-	Node0x27562ff0 [shape=record,label="{Stream.h:545:}"];
-}

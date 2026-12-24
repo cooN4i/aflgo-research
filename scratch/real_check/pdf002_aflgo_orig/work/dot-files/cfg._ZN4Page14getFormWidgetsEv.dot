@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN4Page14getFormWidgetsEv' function" {
-	label="CFG for '_ZN4Page14getFormWidgetsEv' function";
-
-	Node0x105871d0 [shape=record,label="{Page.cc:512:}"];
-}

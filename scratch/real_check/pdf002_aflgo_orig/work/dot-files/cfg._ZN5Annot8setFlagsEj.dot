@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN5Annot8setFlagsEj' function" {
-	label="CFG for '_ZN5Annot8setFlagsEj' function";
-
-	Node0x160468c0 [shape=record,label="{Annot.cc:1456:}"];
-}

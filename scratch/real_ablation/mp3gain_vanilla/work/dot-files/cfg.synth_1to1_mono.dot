@@ -1,5 +1,0 @@
-digraph "CFG for 'synth_1to1_mono' function" {
-	label="CFG for 'synth_1to1_mono' function";
-
-	Node0xf69b990 [shape=record,label="{decode_i386.c:61:}"];
-}

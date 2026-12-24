@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev13clearSoftMaskEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev13clearSoftMaskEP8GfxState' function";
-
-	Node0x2fe5c5e0 [shape=record,label="{OutputDev.h:339:}"];
-}

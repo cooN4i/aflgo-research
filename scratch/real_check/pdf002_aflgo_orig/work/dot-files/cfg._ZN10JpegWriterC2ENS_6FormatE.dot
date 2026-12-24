@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10JpegWriterC2ENS_6FormatE' function" {
-	label="CFG for '_ZN10JpegWriterC2ENS_6FormatE' function";
-
-	Node0x322c1e90 [shape=record,label="{JpegWriter.cc:58:}"];
-}

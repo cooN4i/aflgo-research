@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9LZWStream10clearTableEv' function" {
-	label="CFG for '_ZN9LZWStream10clearTableEv' function";
-
-	Node0x26e38c10 [shape=record,label="{Stream.cc:1632:}"];
-}

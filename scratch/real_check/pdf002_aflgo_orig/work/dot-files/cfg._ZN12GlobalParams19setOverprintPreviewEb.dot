@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12GlobalParams19setOverprintPreviewEb' function" {
-	label="CFG for '_ZN12GlobalParams19setOverprintPreviewEb' function";
-
-	Node0x81f9d00 [shape=record,label="{GlobalParams.cc:1252:}"];
-}

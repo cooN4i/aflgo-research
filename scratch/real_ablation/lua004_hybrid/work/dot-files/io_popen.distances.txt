@@ -1,6 +1,0 @@
-liolib.c:291:,100.0
-liolib.c:294:,80.0
-liolib.c:294:,80.0
-liolib.c:295:,92.0
-liolib.c:297:,90.0
-liolib.c:297:,90.0

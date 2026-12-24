@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15BaseCryptStream18getUndecodedStreamEv' function" {
-	label="CFG for '_ZN15BaseCryptStream18getUndecodedStreamEv' function";
-
-	Node0x305953d0 [shape=record,label="{Decrypt.h:103:}"];
-}

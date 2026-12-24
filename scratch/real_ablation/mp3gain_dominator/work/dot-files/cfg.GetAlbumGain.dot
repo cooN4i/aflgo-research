@@ -1,5 +1,0 @@
-digraph "CFG for 'GetAlbumGain' function" {
-	label="CFG for 'GetAlbumGain' function";
-
-	Node0x5d86110 [shape=record,label="{gain_analysis.c:478:}"];
-}

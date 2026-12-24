@@ -1,5 +1,0 @@
-digraph "CFG for 'luaL_pushresultsize' function" {
-	label="CFG for 'luaL_pushresultsize' function";
-
-	Node0x10099120 [shape=record,label="{lauxlib.c:604:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'luaK_exp2nextreg' function" {
-	label="CFG for 'luaK_exp2nextreg' function";
-
-	Node0x1c273390 [shape=record,label="{lcode.c:943:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14DeviceNRecoder11getPSFilterEiPKc' function" {
-	label="CFG for '_ZN14DeviceNRecoder11getPSFilterEiPKc' function";
-
-	Node0x2fe0e8c0 [shape=record,label="{PSOutputDev.cc:1005:}"];
-}

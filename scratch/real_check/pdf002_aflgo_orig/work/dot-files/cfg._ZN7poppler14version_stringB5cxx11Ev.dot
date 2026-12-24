@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler14version_stringB5cxx11Ev' function" {
-	label="CFG for '_ZN7poppler14version_stringB5cxx11Ev' function";
-
-	Node0x1a501880 [shape=record,label="{poppler-version.cpp:55:}"];
-}

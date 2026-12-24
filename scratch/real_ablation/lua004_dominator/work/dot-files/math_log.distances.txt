@@ -1,2 +1,0 @@
-lmathlib.c:170:,110.0
-lmathlib.c:175:,110.0

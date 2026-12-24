@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc11writeObjectEP6ObjectP9OutStreamP4XRefjPh14CryptAlgorithmiiiPSt3setIP4DictSt4lessISA_ESaISA_EE' function" {
-	label="CFG for '_ZN6PDFDoc11writeObjectEP6ObjectP9OutStreamP4XRefjPh14CryptAlgorithmiiiPSt3setIP4DictSt4lessISA_ESaISA_EE' function";
-
-	Node0x9b7f740 [shape=record,label="{PDFDoc.cc:1348:}"];
-}

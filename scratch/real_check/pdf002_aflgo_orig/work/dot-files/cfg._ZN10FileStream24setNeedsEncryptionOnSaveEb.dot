@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10FileStream24setNeedsEncryptionOnSaveEb' function" {
-	label="CFG for '_ZN10FileStream24setNeedsEncryptionOnSaveEb' function";
-
-	Node0x30215340 [shape=record,label="{Stream.h:540:}"];
-}

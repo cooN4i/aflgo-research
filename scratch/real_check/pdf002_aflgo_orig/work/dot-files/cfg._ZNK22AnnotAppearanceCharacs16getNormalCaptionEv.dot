@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK22AnnotAppearanceCharacs16getNormalCaptionEv' function" {
-	label="CFG for '_ZNK22AnnotAppearanceCharacs16getNormalCaptionEv' function";
-
-	Node0x1799e340 [shape=record,label="{Annot.h:504:}"];
-}

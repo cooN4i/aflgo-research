@@ -1,6 +1,0 @@
-ltable.c:335:,65
-ltable.c:336:,63
-ltable.c:336:,63
-ltable.c:336:,63
-ltable.c:340:,62
-ltable.c:342:,60

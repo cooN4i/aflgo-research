@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7Outline11insertChildERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEij' function" {
-	label="CFG for '_ZN7Outline11insertChildERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEij' function";
-
-	Node0xae295f0 [shape=record,label="{Outline.cc:153:}"];
-}

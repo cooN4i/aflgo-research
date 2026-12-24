@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11SysFontListC2Ev' function" {
-	label="CFG for '_ZN11SysFontListC2Ev' function";
-
-	Node0x7e42350 [shape=record,label="{GlobalParams.cc:245:}"];
-}

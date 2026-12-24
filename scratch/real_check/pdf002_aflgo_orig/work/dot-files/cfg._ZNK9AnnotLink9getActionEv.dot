@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9AnnotLink9getActionEv' function" {
-	label="CFG for '_ZNK9AnnotLink9getActionEv' function";
-
-	Node0x1e22f110 [shape=record,label="{Annot.h:998:}"];
-}

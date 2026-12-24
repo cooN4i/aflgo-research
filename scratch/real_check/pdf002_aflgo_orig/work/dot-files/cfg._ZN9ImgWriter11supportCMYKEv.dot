@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9ImgWriter11supportCMYKEv' function" {
-	label="CFG for '_ZN9ImgWriter11supportCMYKEv' function";
-
-	Node0x3e9159c0 [shape=record,label="{ImgWriter.h:36:}"];
-}

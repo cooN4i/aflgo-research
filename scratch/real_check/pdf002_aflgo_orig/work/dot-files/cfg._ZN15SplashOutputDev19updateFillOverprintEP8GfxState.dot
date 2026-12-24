@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15SplashOutputDev19updateFillOverprintEP8GfxState' function" {
-	label="CFG for '_ZN15SplashOutputDev19updateFillOverprintEP8GfxState' function";
-
-	Node0x1753c0b0 [shape=record,label="{SplashOutputDev.cc:1769:}"];
-}

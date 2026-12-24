@@ -1,6 +1,0 @@
-ldblib.c:204:,100.0
-ldblib.c:208:,100.0
-ldblib.c:213:,100.0
-ldblib.c:217:,80.0
-ldblib.c:218:,80.0
-ldblib.c:221:,100.0

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK21GfxICCBasedColorSpace17useGetDeviceNLineEv' function" {
-	label="CFG for '_ZNK21GfxICCBasedColorSpace17useGetDeviceNLineEv' function";
-
-	Node0x3a50eaf0 [shape=record,label="{GfxState.cc:2229:}"];
-}

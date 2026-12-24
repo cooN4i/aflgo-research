@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6PDFDoc13removeDocInfoEv' function" {
-	label="CFG for '_ZN6PDFDoc13removeDocInfoEv' function";
-
-	Node0x3f006140 [shape=record,label="{PDFDoc.h:244:}"];
-}

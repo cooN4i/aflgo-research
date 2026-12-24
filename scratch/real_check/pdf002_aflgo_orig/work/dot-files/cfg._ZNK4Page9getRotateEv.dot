@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4Page9getRotateEv' function" {
-	label="CFG for '_ZNK4Page9getRotateEv' function";
-
-	Node0x18169e60 [shape=record,label="{Page.h:166:}"];
-}

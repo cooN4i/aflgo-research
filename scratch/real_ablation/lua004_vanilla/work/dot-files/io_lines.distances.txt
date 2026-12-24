@@ -1,5 +1,0 @@
-liolib.c:388:,83
-liolib.c:388:,83
-liolib.c:389:,82
-liolib.c:390:,80
-liolib.c:396:,80

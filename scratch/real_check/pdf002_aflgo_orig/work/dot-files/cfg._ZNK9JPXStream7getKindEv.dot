@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9JPXStream7getKindEv' function" {
-	label="CFG for '_ZNK9JPXStream7getKindEv' function";
-
-	Node0x29cd4690 [shape=record,label="{JPEG2000Stream.h:34:}"];
-}

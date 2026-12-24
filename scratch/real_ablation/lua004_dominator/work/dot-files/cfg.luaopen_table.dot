@@ -1,5 +1,0 @@
-digraph "CFG for 'luaopen_table' function" {
-	label="CFG for 'luaopen_table' function";
-
-	Node0x3b12f030 [shape=record,label="{ltablib.c:426:}"];
-}

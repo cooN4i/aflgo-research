@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15StreamBitReaderC2EP6Stream' function" {
-	label="CFG for '_ZN15StreamBitReaderC2EP6Stream' function";
-
-	Node0x1d1e4e10 [shape=record,label="{Hints.cc:35:}"];
-}

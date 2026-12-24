@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10LZWEncoder9isEncoderEv' function" {
-	label="CFG for '_ZNK10LZWEncoder9isEncoderEv' function";
-
-	Node0x275ba3b0 [shape=record,label="{Stream.h:1373:}"];
-}

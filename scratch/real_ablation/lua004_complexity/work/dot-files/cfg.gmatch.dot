@@ -1,5 +1,0 @@
-digraph "CFG for 'gmatch' function" {
-	label="CFG for 'gmatch' function";
-
-	Node0xb5a9dd0 [shape=record,label="{lstrlib.c:855:}"];
-}

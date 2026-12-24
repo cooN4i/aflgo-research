@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12GlobalParams15getTextEncodingEv' function" {
-	label="CFG for '_ZN12GlobalParams15getTextEncodingEv' function";
-
-	Node0x8104d20 [shape=record,label="{GlobalParams.cc:1206:}"];
-}

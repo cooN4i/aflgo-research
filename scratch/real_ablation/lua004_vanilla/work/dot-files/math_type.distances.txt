@@ -1,3 +1,0 @@
-lmathlib.c:235:,96.742268041237111
-lmathlib.c:236:,100
-lmathlib.c:238:,90

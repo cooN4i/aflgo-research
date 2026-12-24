@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8GfxState7isCurPtEv' function" {
-	label="CFG for '_ZNK8GfxState7isCurPtEv' function";
-
-	Node0x3e2701b0 [shape=record,label="{GfxState.h:1533:}"];
-}

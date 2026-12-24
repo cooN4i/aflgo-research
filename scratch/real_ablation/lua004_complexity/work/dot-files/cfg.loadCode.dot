@@ -1,5 +1,0 @@
-digraph "CFG for 'loadCode' function" {
-	label="CFG for 'loadCode' function";
-
-	Node0x272f60b0 [shape=record,label="{lundump.c:145:}"];
-}

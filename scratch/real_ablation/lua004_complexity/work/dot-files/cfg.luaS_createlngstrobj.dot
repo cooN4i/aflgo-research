@@ -1,5 +1,0 @@
-digraph "CFG for 'luaS_createlngstrobj' function" {
-	label="CFG for 'luaS_createlngstrobj' function";
-
-	Node0x37953660 [shape=record,label="{lstring.c:158:}"];
-}

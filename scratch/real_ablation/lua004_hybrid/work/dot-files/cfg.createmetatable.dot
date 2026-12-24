@@ -1,5 +1,0 @@
-digraph "CFG for 'createmetatable' function" {
-	label="CFG for 'createmetatable' function";
-
-	Node0x1f6bc1c0 [shape=record,label="{lstrlib.c:1794:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState15setAlphaIsShapeEb' function" {
-	label="CFG for '_ZN8GfxState15setAlphaIsShapeEb' function";
-
-	Node0x405a5860 [shape=record,label="{GfxState.h:1586:}"];
-}

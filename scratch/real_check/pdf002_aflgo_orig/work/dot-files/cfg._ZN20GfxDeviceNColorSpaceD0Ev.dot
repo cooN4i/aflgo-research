@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20GfxDeviceNColorSpaceD0Ev' function" {
-	label="CFG for '_ZN20GfxDeviceNColorSpaceD0Ev' function";
-
-	Node0x3a732d10 [shape=record,label="{GfxState.cc:2858:}"];
-}

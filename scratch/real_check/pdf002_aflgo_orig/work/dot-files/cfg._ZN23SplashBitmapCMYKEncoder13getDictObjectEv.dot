@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN23SplashBitmapCMYKEncoder13getDictObjectEv' function" {
-	label="CFG for '_ZN23SplashBitmapCMYKEncoder13getDictObjectEv' function";
-
-	Node0x275d0a20 [shape=record,label="{Stream.h:1470:}"];
-}

@@ -1,2 +1,0 @@
-lparser.c:699:,71.2
-lparser.c:704:,70.0

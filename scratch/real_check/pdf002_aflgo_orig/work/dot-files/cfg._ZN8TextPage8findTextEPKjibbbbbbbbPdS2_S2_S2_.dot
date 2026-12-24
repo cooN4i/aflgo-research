@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8TextPage8findTextEPKjibbbbbbbbPdS2_S2_S2_' function" {
-	label="CFG for '_ZN8TextPage8findTextEPKjibbbbbbbbPdS2_S2_S2_' function";
-
-	Node0x12446e10 [shape=record,label="{TextOutputDev.cc:3839:}"];
-}

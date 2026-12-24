@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8GfxState16getStrokeOpacityEv' function" {
-	label="CFG for '_ZNK8GfxState16getStrokeOpacityEv' function";
-
-	Node0x17cea800 [shape=record,label="{GfxState.h:1488:}"];
-}

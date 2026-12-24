@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev7type3D1EP8GfxStatedddddd' function" {
-	label="CFG for '_ZN9OutputDev7type3D1EP8GfxStatedddddd' function";
-
-	Node0x1270e220 [shape=record,label="{OutputDev.h:320:}"];
-}

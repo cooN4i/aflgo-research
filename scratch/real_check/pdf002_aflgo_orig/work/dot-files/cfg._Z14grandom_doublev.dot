@@ -1,5 +1,0 @@
-digraph "CFG for '_Z14grandom_doublev' function" {
-	label="CFG for '_Z14grandom_doublev' function";
-
-	Node0x1dca4420 [shape=record,label="{grandom.cc:37:}"];
-}

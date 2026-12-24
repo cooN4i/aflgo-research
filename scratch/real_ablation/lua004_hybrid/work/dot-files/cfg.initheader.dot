@@ -1,5 +1,0 @@
-digraph "CFG for 'initheader' function" {
-	label="CFG for 'initheader' function";
-
-	Node0x1f67c6a0 [shape=record,label="{lstrlib.c:1419:}"];
-}

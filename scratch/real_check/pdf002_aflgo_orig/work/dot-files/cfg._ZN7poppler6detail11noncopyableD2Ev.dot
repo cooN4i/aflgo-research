@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler6detail11noncopyableD2Ev' function" {
-	label="CFG for '_ZN7poppler6detail11noncopyableD2Ev' function";
-
-	Node0x14217750 [shape=record,label="{poppler-global.cpp:206:}"];
-}

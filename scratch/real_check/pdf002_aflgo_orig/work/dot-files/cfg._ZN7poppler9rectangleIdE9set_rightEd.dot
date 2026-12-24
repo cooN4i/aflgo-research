@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler9rectangleIdE9set_rightEd' function" {
-	label="CFG for '_ZN7poppler9rectangleIdE9set_rightEd' function";
-
-	Node0x17f5e1a0 [shape=record,label="{poppler-rectangle.h:51:}"];
-}

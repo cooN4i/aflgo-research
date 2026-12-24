@@ -1,5 +1,0 @@
-digraph "CFG for 'noenv' function" {
-	label="CFG for 'noenv' function";
-
-	Node0xf138730 [shape=record,label="{loadlib.c:287:}"];
-}

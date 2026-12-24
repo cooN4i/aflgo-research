@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7popplerlsERSoRKNS_9rectangleIdEE' function" {
-	label="CFG for '_ZN7popplerlsERSoRKNS_9rectangleIdEE' function";
-
-	Node0xc0a89e0 [shape=record,label="{poppler-rectangle.cpp:54:}"];
-}

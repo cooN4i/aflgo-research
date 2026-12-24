@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler15page_transitionC2EP6Object' function" {
-	label="CFG for '_ZN7poppler15page_transitionC2EP6Object' function";
-
-	Node0x6553fe0 [shape=record,label="{poppler-page-transition.cpp:63:}"];
-}

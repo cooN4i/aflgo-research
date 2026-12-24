@@ -1,5 +1,0 @@
-digraph "CFG for 'luaC_newobj' function" {
-	label="CFG for 'luaC_newobj' function";
-
-	Node0x1e4a1350 [shape=record,label="{lgc.c:259:}"];
-}

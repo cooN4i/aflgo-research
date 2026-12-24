@@ -1,5 +1,0 @@
-digraph "CFG for '_Z10copyStringPKcm' function" {
-	label="CFG for '_Z10copyStringPKcm' function";
-
-	Node0x3be3a440 [shape=record,label="{gmem.h:189:}"];
-}

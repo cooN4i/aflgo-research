@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_getfield' function" {
-	label="CFG for 'lua_getfield' function";
-
-	Node0xdf76e90 [shape=record,label="{lapi.c:693:}"];
-}

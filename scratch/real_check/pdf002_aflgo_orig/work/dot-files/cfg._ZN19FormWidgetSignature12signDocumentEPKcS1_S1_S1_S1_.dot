@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19FormWidgetSignature12signDocumentEPKcS1_S1_S1_S1_' function" {
-	label="CFG for '_ZN19FormWidgetSignature12signDocumentEPKcS1_S1_S1_S1_' function";
-
-	Node0x269cfd60 [shape=record,label="{Form.cc:656:}"];
-}

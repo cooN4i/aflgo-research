@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev6opiEndEP8GfxStateP4Dict' function" {
-	label="CFG for '_ZN9OutputDev6opiEndEP8GfxStateP4Dict' function";
-
-	Node0x2f753650 [shape=record,label="{OutputDev.cc:164:}"];
-}

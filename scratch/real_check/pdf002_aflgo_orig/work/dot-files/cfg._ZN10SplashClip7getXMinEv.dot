@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10SplashClip7getXMinEv' function" {
-	label="CFG for '_ZN10SplashClip7getXMinEv' function";
-
-	Node0xc5ec200 [shape=record,label="{SplashClip.h:101:}"];
-}

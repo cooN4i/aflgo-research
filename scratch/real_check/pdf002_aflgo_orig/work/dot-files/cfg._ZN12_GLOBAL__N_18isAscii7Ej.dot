@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12_GLOBAL__N_18isAscii7Ej' function" {
-	label="CFG for '_ZN12_GLOBAL__N_18isAscii7Ej' function";
-
-	Node0x12e22c50 [shape=record,label="{TextOutputDev.cc:194:}"];
-}

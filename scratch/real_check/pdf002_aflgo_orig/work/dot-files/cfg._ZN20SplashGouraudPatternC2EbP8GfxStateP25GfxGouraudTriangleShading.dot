@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20SplashGouraudPatternC2EbP8GfxStateP25GfxGouraudTriangleShading' function" {
-	label="CFG for '_ZN20SplashGouraudPatternC2EbP8GfxStateP25GfxGouraudTriangleShading' function";
-
-	Node0x170763d0 [shape=record,label="{SplashOutputDev.cc:176:}"];
-}

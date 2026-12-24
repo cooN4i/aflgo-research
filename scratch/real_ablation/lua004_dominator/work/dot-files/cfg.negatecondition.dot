@@ -1,5 +1,0 @@
-digraph "CFG for 'negatecondition' function" {
-	label="CFG for 'negatecondition' function";
-
-	Node0xdd20030 [shape=record,label="{lcode.c:1102:}"];
-}

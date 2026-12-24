@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK16GfxImageColorMap4isOkEv' function" {
-	label="CFG for '_ZNK16GfxImageColorMap4isOkEv' function";
-
-	Node0x406f4f20 [shape=record,label="{GfxState.h:1207:}"];
-}

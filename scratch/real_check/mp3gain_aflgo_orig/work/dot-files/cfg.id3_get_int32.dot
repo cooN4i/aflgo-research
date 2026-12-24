@@ -1,5 +1,0 @@
-digraph "CFG for 'id3_get_int32' function" {
-	label="CFG for 'id3_get_int32' function";
-
-	Node0x3b280d20 [shape=record,label="{id3tag.c:136:}"];
-}

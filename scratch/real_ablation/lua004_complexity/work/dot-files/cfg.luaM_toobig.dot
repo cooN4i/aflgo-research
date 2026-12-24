@@ -1,5 +1,0 @@
-digraph "CFG for 'luaM_toobig' function" {
-	label="CFG for 'luaM_toobig' function";
-
-	Node0x2c8706c0 [shape=record,label="{lmem.c:125:}"];
-}

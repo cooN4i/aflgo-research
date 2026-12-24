@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20SplashGouraudPattern13getNTrianglesEv' function" {
-	label="CFG for '_ZN20SplashGouraudPattern13getNTrianglesEv' function";
-
-	Node0x17e20160 [shape=record,label="{SplashOutputDev.h:150:}"];
-}

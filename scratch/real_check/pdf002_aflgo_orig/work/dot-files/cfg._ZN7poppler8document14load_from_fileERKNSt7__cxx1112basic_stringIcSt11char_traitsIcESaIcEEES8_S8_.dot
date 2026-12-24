@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler8document14load_from_fileERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_S8_' function" {
-	label="CFG for '_ZN7poppler8document14load_from_fileERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_S8_' function";
-
-	Node0x3f0d2d30 [shape=record,label="{poppler-document.cpp:1055:}"];
-}

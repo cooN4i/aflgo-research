@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN6Splash13setMiterLimitEd' function" {
-	label="CFG for '_ZN6Splash13setMiterLimitEd' function";
-
-	Node0xbcacb40 [shape=record,label="{Splash.cc:1663:}"];
-}

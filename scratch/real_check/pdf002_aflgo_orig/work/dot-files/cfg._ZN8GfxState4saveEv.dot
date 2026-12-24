@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState4saveEv' function" {
-	label="CFG for '_ZN8GfxState4saveEv' function";
-
-	Node0x3a850180 [shape=record,label="{GfxState.cc:7125:}"];
-}

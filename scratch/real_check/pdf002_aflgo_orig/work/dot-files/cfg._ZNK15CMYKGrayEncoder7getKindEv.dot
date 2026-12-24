@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK15CMYKGrayEncoder7getKindEv' function" {
-	label="CFG for '_ZNK15CMYKGrayEncoder7getKindEv' function";
-
-	Node0x275bb920 [shape=record,label="{Stream.h:1397:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN19SplashRadialPatternD0Ev' function" {
-	label="CFG for '_ZN19SplashRadialPatternD0Ev' function";
-
-	Node0x1732f290 [shape=record,label="{SplashOutputDev.cc:339:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'luaL_openlibs' function" {
-	label="CFG for 'luaL_openlibs' function";
-
-	Node0x1cf0b110 [shape=record,label="{linit.c:61:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN14ASCII85Encoder11getPSFilterEiPKc' function" {
-	label="CFG for '_ZN14ASCII85Encoder11getPSFilterEiPKc' function";
-
-	Node0x275af1d0 [shape=record,label="{Stream.h:1310:}"];
-}

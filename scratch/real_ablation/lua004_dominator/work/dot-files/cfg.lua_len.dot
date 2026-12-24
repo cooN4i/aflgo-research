@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_len' function" {
-	label="CFG for 'lua_len' function";
-
-	Node0xe038e20 [shape=record,label="{lapi.c:1302:}"];
-}

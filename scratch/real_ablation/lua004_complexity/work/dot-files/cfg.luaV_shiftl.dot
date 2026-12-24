@@ -1,9 +1,0 @@
-digraph "CFG for 'luaV_shiftl' function" {
-	label="CFG for 'luaV_shiftl' function";
-
-	Node0x35a64e20 [shape=record,label="{lvm.c:772:}"];
-	Node0x35a64e20 -> Node0x35a66b80;
-	Node0x35a64e20 -> Node0x3596e4e0;
-	Node0x35a66b80 [shape=record,label="{lvm.c:773:}"];
-	Node0x3596e4e0 [shape=record,label="{lvm.c:777:}"];
-}

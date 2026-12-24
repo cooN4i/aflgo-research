@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11PSTokenizer11consumeCharEv' function" {
-	label="CFG for '_ZN11PSTokenizer11consumeCharEv' function";
-
-	Node0x12bef530 [shape=record,label="{PSTokenizer.cc:147:}"];
-}

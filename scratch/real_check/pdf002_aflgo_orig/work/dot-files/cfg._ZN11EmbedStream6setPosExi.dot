@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11EmbedStream6setPosExi' function" {
-	label="CFG for '_ZN11EmbedStream6setPosExi' function";
-
-	Node0x26dacc30 [shape=record,label="{Stream.cc:1259:}"];
-}

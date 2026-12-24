@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK19X509CertificateInfo17getCertificateDEREv' function" {
-	label="CFG for '_ZNK19X509CertificateInfo17getCertificateDEREv' function";
-
-	Node0x1efca280 [shape=record,label="{CertificateInfo.cc:99:}"];
-}

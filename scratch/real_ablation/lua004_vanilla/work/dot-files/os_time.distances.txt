@@ -1,5 +1,0 @@
-loslib.c:348:,77.794871794871796
-loslib.c:349:,73
-loslib.c:351:,80
-loslib.c:364:,72
-loslib.c:365:,70

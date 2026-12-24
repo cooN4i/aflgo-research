@@ -1,3 +1,0 @@
-lstate.c:360:,143
-lstate.c:362:,142
-lstate.c:405:,140

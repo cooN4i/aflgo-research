@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK5Annot7getTypeEv' function" {
-	label="CFG for '_ZNK5Annot7getTypeEv' function";
-
-	Node0x266d9db0 [shape=record,label="{Annot.h:726:}"];
-}

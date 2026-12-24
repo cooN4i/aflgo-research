@@ -1,5 +1,0 @@
-digraph "CFG for 'dct36' function" {
-	label="CFG for 'dct36' function";
-
-	Node0x2322eae0 [shape=record,label="{layer3.c:1227:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13SignatureInfo9setReasonEPKc' function" {
-	label="CFG for '_ZN13SignatureInfo9setReasonEPKc' function";
-
-	Node0x282051a0 [shape=record,label="{SignatureInfo.cc:147:}"];
-}

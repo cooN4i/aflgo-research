@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8LinkDest7getZoomEv' function" {
-	label="CFG for '_ZNK8LinkDest7getZoomEv' function";
-
-	Node0x3dac2000 [shape=record,label="{Link.h:137:}"];
-}

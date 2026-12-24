@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9EOFStream8lookCharEv' function" {
-	label="CFG for '_ZN9EOFStream8lookCharEv' function";
-
-	Node0x275997c0 [shape=record,label="{Stream.h:1220:}"];
-}

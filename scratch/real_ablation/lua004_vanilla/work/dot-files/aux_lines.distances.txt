@@ -1,3 +1,0 @@
-liolib.c:364:,160
-liolib.c:365:,80
-liolib.c:364:,160

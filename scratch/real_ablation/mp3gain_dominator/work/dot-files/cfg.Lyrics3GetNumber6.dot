@@ -1,5 +1,0 @@
-digraph "CFG for 'Lyrics3GetNumber6' function" {
-	label="CFG for 'Lyrics3GetNumber6' function";
-
-	Node0x5ea43b0 [shape=record,label="{apetag.c:52:}"];
-}

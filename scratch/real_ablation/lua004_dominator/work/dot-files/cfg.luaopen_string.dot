@@ -1,5 +1,0 @@
-digraph "CFG for 'luaopen_string' function" {
-	label="CFG for 'luaopen_string' function";
-
-	Node0x21c8b5e0 [shape=record,label="{lstrlib.c:1810:}"];
-}

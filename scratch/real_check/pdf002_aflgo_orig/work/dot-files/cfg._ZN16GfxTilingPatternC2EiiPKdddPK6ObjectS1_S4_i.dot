@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16GfxTilingPatternC2EiiPKdddPK6ObjectS1_S4_i' function" {
-	label="CFG for '_ZN16GfxTilingPatternC2EiiPKdddPK6ObjectS1_S4_i' function";
-
-	Node0x3a82c080 [shape=record,label="{GfxState.cc:3313:}"];
-}

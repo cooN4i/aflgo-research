@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11PSOutputDev14updateFlatnessEP8GfxState' function" {
-	label="CFG for '_ZN11PSOutputDev14updateFlatnessEP8GfxState' function";
-
-	Node0x2eb79000 [shape=record,label="{PSOutputDev.cc:3926:}"];
-}

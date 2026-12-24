@@ -1,5 +1,0 @@
-digraph "CFG for 'io_flush' function" {
-	label="CFG for 'io_flush' function";
-
-	Node0x2cead420 [shape=record,label="{liolib.c:729:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10ActualTextC2EP8TextPage' function" {
-	label="CFG for '_ZN10ActualTextC2EP8TextPage' function";
-
-	Node0x12798030 [shape=record,label="{TextOutputDev.cc:5461:}"];
-}

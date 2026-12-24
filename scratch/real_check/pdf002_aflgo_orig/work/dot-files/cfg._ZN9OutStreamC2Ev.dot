@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutStreamC2Ev' function" {
-	label="CFG for '_ZN9OutStreamC2Ev' function";
-
-	Node0x26c1e590 [shape=record,label="{Stream.cc:403:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'reportPercentWritten' function" {
-	label="CFG for 'reportPercentWritten' function";
-
-	Node0x2cd1ba30 [shape=record,label="{mp3gain.c:586:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'math_sqrt' function" {
-	label="CFG for 'math_sqrt' function";
-
-	Node0xc8f03c0 [shape=record,label="{lmathlib.c:157:}"];
-}

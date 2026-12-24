@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13TextOutputDev16getSelectionTextEPK12PDFRectangle14SelectionStyle' function" {
-	label="CFG for '_ZN13TextOutputDev16getSelectionTextEPK12PDFRectangle14SelectionStyle' function";
-
-	Node0x1287b9b0 [shape=record,label="{TextOutputDev.cc:5812:}"];
-}

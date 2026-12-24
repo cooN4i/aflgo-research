@@ -1,6 +1,0 @@
-lparser.c:904:,111.27991376212721
-lparser.c:906:,110.0
-lparser.c:907:,110.0
-lparser.c:909:,110.0
-lparser.c:913:,110.0
-lparser.c:917:,110.0

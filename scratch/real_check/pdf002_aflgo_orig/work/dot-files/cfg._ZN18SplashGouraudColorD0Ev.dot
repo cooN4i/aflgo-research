@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18SplashGouraudColorD0Ev' function" {
-	label="CFG for '_ZN18SplashGouraudColorD0Ev' function";
-
-	Node0x19baedb0 [shape=record,label="{SplashPattern.cc:57:}"];
-}

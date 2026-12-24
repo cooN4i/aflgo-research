@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7Catalog19getOptContentConfigEv' function" {
-	label="CFG for '_ZN7Catalog19getOptContentConfigEv' function";
-
-	Node0x406f0d10 [shape=record,label="{Catalog.h:215:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK12GfxResources7getNextEv' function" {
-	label="CFG for '_ZNK12GfxResources7getNextEv' function";
-
-	Node0x3f9dae30 [shape=record,label="{Gfx.h:131:}"];
-}

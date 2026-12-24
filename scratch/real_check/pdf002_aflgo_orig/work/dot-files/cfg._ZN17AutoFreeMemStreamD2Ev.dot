@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN17AutoFreeMemStreamD2Ev' function" {
-	label="CFG for '_ZN17AutoFreeMemStreamD2Ev' function";
-
-	Node0x26d53620 [shape=record,label="{Stream.cc:1102:}"];
-}

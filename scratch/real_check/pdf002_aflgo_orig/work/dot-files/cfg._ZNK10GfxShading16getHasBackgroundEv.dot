@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10GfxShading16getHasBackgroundEv' function" {
-	label="CFG for '_ZNK10GfxShading16getHasBackgroundEv' function";
-
-	Node0x406031c0 [shape=record,label="{GfxState.h:871:}"];
-}

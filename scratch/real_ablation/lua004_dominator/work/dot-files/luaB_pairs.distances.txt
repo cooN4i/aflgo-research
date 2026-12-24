@@ -1,3 +1,0 @@
-lbaselib.c:270:,90.0
-lbaselib.c:272:,160.0
-lbaselib.c:277:,50.0

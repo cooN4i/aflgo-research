@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16PreScanOutputDev14useShadedFillsEi' function" {
-	label="CFG for '_ZN16PreScanOutputDev14useShadedFillsEi' function";
-
-	Node0x210eb0e0 [shape=record,label="{PreScanOutputDev.h:65:}"];
-}

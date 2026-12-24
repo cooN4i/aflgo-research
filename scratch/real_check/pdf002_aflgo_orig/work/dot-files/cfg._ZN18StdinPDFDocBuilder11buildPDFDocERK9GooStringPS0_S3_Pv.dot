@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18StdinPDFDocBuilder11buildPDFDocERK9GooStringPS0_S3_Pv' function" {
-	label="CFG for '_ZN18StdinPDFDocBuilder11buildPDFDocERK9GooStringPS0_S3_Pv' function";
-
-	Node0x1c769d40 [shape=record,label="{StdinPDFDocBuilder.cc:25:}"];
-}

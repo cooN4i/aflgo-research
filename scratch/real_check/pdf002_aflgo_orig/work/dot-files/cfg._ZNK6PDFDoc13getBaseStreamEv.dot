@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK6PDFDoc13getBaseStreamEv' function" {
-	label="CFG for '_ZNK6PDFDoc13getBaseStreamEv' function";
-
-	Node0x26d9b1f0 [shape=record,label="{PDFDoc.h:169:}"];
-}

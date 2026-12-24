@@ -1,9 +1,0 @@
-ldebug.c:392:,92.3
-ldebug.c:394:,91.8
-ldebug.c:400:,91.8
-ldebug.c:404:,91.4
-ldebug.c:404:,91.4
-ldebug.c:404:,91.4
-ldebug.c:407:,91.4
-ldebug.c:410:,91.2
-ldebug.c:411:,90.0

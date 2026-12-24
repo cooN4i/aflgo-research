@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4Page11getMediaBoxEv' function" {
-	label="CFG for '_ZNK4Page11getMediaBoxEv' function";
-
-	Node0x183dbd10 [shape=record,label="{Page.h:156:}"];
-}

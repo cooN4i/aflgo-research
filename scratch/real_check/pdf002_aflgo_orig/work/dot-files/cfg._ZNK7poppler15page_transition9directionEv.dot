@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7poppler15page_transition9directionEv' function" {
-	label="CFG for '_ZNK7poppler15page_transition9directionEv' function";
-
-	Node0x66a56e0 [shape=record,label="{poppler-page-transition.cpp:95:}"];
-}

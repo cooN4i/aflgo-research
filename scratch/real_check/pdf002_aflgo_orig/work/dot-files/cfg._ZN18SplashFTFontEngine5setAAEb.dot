@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18SplashFTFontEngine5setAAEb' function" {
-	label="CFG for '_ZN18SplashFTFontEngine5setAAEb' function";
-
-	Node0x2d354c20 [shape=record,label="{SplashFTFontEngine.h:58:}"];
-}

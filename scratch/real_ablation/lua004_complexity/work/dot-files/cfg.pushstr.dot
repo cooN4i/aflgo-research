@@ -1,5 +1,0 @@
-digraph "CFG for 'pushstr' function" {
-	label="CFG for 'pushstr' function";
-
-	Node0x2a0f0cd0 [shape=record,label="{lobject.c:406:}"];
-}

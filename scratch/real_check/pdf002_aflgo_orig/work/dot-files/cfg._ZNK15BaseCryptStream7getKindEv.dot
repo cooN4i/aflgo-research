@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK15BaseCryptStream7getKindEv' function" {
-	label="CFG for '_ZNK15BaseCryptStream7getKindEv' function";
-
-	Node0x30582a00 [shape=record,label="{Decrypt.h:97:}"];
-}

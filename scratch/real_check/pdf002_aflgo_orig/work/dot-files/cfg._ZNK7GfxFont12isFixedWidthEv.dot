@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK7GfxFont12isFixedWidthEv' function" {
-	label="CFG for '_ZNK7GfxFont12isFixedWidthEv' function";
-
-	Node0x3be36440 [shape=record,label="{GfxFont.h:250:}"];
-}

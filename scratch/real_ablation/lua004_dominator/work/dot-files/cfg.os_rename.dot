@@ -1,5 +1,0 @@
-digraph "CFG for 'os_rename' function" {
-	label="CFG for 'os_rename' function";
-
-	Node0x33640210 [shape=record,label="{loslib.c:163:}"];
-}

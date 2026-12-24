@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8TextPage17getSelectionWordsEPK12PDFRectangle14SelectionStylePi' function" {
-	label="CFG for '_ZN8TextPage17getSelectionWordsEPK12PDFRectangle14SelectionStylePi' function";
-
-	Node0x1272dfa0 [shape=record,label="{TextOutputDev.cc:5093:}"];
-}

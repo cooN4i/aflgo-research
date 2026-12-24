@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK4Page10getTrimBoxEv' function" {
-	label="CFG for '_ZNK4Page10getTrimBoxEv' function";
-
-	Node0x17eb66b0 [shape=record,label="{Page.h:164:}"];
-}

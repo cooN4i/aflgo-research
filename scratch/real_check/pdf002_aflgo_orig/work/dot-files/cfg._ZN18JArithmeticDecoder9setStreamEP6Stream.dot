@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18JArithmeticDecoder9setStreamEP6Stream' function" {
-	label="CFG for '_ZN18JArithmeticDecoder9setStreamEP6Stream' function";
-
-	Node0x27bdb030 [shape=record,label="{JArithmeticDecoder.h:71:}"];
-}

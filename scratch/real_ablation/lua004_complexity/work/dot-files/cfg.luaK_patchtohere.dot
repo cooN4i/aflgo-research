@@ -1,5 +1,0 @@
-digraph "CFG for 'luaK_patchtohere' function" {
-	label="CFG for 'luaK_patchtohere' function";
-
-	Node0x38c5b070 [shape=record,label="{lcode.c:313:}"];
-}

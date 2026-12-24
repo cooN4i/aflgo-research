@@ -1,5 +1,0 @@
-digraph "CFG for 'setseed' function" {
-	label="CFG for 'setseed' function";
-
-	Node0xc59ef00 [shape=record,label="{lmathlib.c:595:}"];
-}

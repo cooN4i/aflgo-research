@@ -1,5 +1,0 @@
-digraph "CFG for 'swapexps' function" {
-	label="CFG for 'swapexps' function";
-
-	Node0x1c3bbf90 [shape=record,label="{lcode.c:1436:}"];
-}

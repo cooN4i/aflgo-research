@@ -1,9 +1,0 @@
-digraph "CFG for 'luaT_callorderTM' function" {
-	label="CFG for 'luaT_callorderTM' function";
-
-	Node0x39f4b470 [shape=record,label="{ltm.c:203:}"];
-	Node0x39f4b470 -> Node0x39f4eff0;
-	Node0x39f4b470 -> Node0x39f4efa0;
-	Node0x39f4efa0 [shape=record,label="{ltm.c:204:}"];
-	Node0x39f4eff0 [shape=record,label="{ltm.c:216:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12GlobalParams16getPrintCommandsEv' function" {
-	label="CFG for '_ZN12GlobalParams16getPrintCommandsEv' function";
-
-	Node0x81bcbc0 [shape=record,label="{GlobalParams.cc:1152:}"];
-}

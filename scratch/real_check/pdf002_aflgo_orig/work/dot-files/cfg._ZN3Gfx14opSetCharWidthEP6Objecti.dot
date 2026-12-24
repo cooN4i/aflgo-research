@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN3Gfx14opSetCharWidthEP6Objecti' function" {
-	label="CFG for '_ZN3Gfx14opSetCharWidthEP6Objecti' function";
-
-	Node0x3fbc5620 [shape=record,label="{Gfx.cc:4916:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7Annot3DC2EP6PDFDocP12PDFRectangle' function" {
-	label="CFG for '_ZN7Annot3DC2EP6PDFDocP12PDFRectangle' function";
-
-	Node0x16ab6e30 [shape=record,label="{Annot.cc:6436:}"];
-}

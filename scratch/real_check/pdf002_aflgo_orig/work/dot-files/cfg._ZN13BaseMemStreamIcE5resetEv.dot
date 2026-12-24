@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13BaseMemStreamIcE5resetEv' function" {
-	label="CFG for '_ZN13BaseMemStreamIcE5resetEv' function";
-
-	Node0x17b2f260 [shape=record,label="{Stream.h:656:}"];
-}

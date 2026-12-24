@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN11SplashXPathC2EPS_' function" {
-	label="CFG for '_ZN11SplashXPathC2EPS_' function";
-
-	Node0x356ab440 [shape=record,label="{SplashXPath.cc:247:}"];
-}

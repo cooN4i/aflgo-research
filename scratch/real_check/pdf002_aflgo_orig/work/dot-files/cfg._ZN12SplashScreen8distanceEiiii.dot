@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN12SplashScreen8distanceEiiii' function" {
-	label="CFG for '_ZN12SplashScreen8distanceEiiii' function";
-
-	Node0x3307e8a0 [shape=record,label="{SplashScreen.cc:231:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'closepaux' function" {
-	label="CFG for 'closepaux' function";
-
-	Node0x358bb9d0 [shape=record,label="{ldo.c:870:}"];
-}

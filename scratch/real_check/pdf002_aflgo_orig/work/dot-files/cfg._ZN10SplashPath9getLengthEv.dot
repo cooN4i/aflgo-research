@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN10SplashPath9getLengthEv' function" {
-	label="CFG for '_ZN10SplashPath9getLengthEv' function";
-
-	Node0xc5ea8a0 [shape=record,label="{SplashPath.h:110:}"];
-}

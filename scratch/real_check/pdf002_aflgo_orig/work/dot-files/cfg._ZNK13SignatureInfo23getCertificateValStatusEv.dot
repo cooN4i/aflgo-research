@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13SignatureInfo23getCertificateValStatusEv' function" {
-	label="CFG for '_ZNK13SignatureInfo23getCertificateValStatusEv' function";
-
-	Node0x281f7190 [shape=record,label="{SignatureInfo.cc:77:}"];
-}

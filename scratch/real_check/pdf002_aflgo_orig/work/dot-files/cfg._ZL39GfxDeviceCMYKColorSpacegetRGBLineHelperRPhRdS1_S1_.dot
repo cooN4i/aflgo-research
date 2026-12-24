@@ -1,5 +1,0 @@
-digraph "CFG for '_ZL39GfxDeviceCMYKColorSpacegetRGBLineHelperRPhRdS1_S1_' function" {
-	label="CFG for '_ZL39GfxDeviceCMYKColorSpacegetRGBLineHelperRPhRdS1_S1_' function";
-
-	Node0x3b30e120 [shape=record,label="{GfxState.cc:1279:}"];
-}

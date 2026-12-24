@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16GfxLabColorSpaceC2Ev' function" {
-	label="CFG for '_ZN16GfxLabColorSpaceC2Ev' function";
-
-	Node0x3a47e360 [shape=record,label="{GfxState.cc:1377:}"];
-}

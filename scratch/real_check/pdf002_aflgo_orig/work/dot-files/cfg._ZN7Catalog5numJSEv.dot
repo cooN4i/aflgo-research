@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7Catalog5numJSEv' function" {
-	label="CFG for '_ZN7Catalog5numJSEv' function";
-
-	Node0x1e216c80 [shape=record,label="{Catalog.h:197:}"];
-}

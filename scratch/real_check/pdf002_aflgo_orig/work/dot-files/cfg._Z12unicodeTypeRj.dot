@@ -1,5 +1,0 @@
-digraph "CFG for '_Z12unicodeTypeRj' function" {
-	label="CFG for '_Z12unicodeTypeRj' function";
-
-	Node0x69a8ec0 [shape=record,label="{UnicodeTypeTable.cc:607:}"];
-}

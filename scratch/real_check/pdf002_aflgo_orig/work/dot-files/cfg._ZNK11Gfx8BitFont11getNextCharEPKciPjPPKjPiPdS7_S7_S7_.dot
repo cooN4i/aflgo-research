@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK11Gfx8BitFont11getNextCharEPKciPjPPKjPiPdS7_S7_S7_' function" {
-	label="CFG for '_ZNK11Gfx8BitFont11getNextCharEPKciPjPPKjPiPdS7_S7_S7_' function";
-
-	Node0x3b9c8890 [shape=record,label="{GfxFont.cc:1553:}"];
-}

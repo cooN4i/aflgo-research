@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev18updateHorizScalingEP8GfxState' function" {
-	label="CFG for '_ZN9OutputDev18updateHorizScalingEP8GfxState' function";
-
-	Node0x17e58d40 [shape=record,label="{OutputDev.h:223:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16CachedFileStream5resetEv' function" {
-	label="CFG for '_ZN16CachedFileStream5resetEv' function";
-
-	Node0x26d65310 [shape=record,label="{Stream.cc:1033:}"];
-}

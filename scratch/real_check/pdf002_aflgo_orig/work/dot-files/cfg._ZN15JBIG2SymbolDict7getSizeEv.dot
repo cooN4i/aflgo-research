@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN15JBIG2SymbolDict7getSizeEv' function" {
-	label="CFG for '_ZN15JBIG2SymbolDict7getSizeEv' function";
-
-	Node0x27bf2e00 [shape=record,label="{JBIG2Stream.cc:967:}"];
-}

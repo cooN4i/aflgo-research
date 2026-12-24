@@ -1,5 +1,0 @@
-digraph "CFG for 'luaB_cowrap' function" {
-	label="CFG for 'luaB_cowrap' function";
-
-	Node0x30496ab0 [shape=record,label="{lcorolib.c:106:}"];
-}

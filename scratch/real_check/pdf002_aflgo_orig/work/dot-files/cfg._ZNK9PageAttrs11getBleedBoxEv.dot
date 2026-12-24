@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK9PageAttrs11getBleedBoxEv' function" {
-	label="CFG for '_ZNK9PageAttrs11getBleedBoxEv' function";
-
-	Node0x1722f930 [shape=record,label="{Page.h:99:}"];
-}

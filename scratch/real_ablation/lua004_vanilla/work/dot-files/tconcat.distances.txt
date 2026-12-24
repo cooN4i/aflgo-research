@@ -1,5 +1,0 @@
-ltablib.c:156:,80
-ltablib.c:164:,80
-ltablib.c:167:,90.913043478260875
-ltablib.c:168:,80
-ltablib.c:169:,100

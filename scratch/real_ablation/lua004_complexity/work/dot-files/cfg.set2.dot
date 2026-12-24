@@ -1,5 +1,0 @@
-digraph "CFG for 'set2' function" {
-	label="CFG for 'set2' function";
-
-	Node0x2d070810 [shape=record,label="{ltablib.c:265:}"];
-}

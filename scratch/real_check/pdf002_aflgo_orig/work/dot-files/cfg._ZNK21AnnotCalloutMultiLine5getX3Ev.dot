@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK21AnnotCalloutMultiLine5getX3Ev' function" {
-	label="CFG for '_ZNK21AnnotCalloutMultiLine5getX3Ev' function";
-
-	Node0x163e2cb0 [shape=record,label="{Annot.h:174:}"];
-}

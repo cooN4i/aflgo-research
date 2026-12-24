@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN18TextSelectionSizerD0Ev' function" {
-	label="CFG for '_ZN18TextSelectionSizerD0Ev' function";
-
-	Node0x12eb53b0 [shape=record,label="{TextOutputDev.cc:4571:}"];
-}

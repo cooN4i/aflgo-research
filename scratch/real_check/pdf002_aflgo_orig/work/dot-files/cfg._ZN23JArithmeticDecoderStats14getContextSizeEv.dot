@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN23JArithmeticDecoderStats14getContextSizeEv' function" {
-	label="CFG for '_ZN23JArithmeticDecoderStats14getContextSizeEv' function";
-
-	Node0x27caf7f0 [shape=record,label="{JArithmeticDecoder.h:45:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState12setWordSpaceEd' function" {
-	label="CFG for '_ZN8GfxState12setWordSpaceEd' function";
-
-	Node0x406c10c0 [shape=record,label="{GfxState.h:1599:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'luaopen_coroutine' function" {
-	label="CFG for 'luaopen_coroutine' function";
-
-	Node0x1833ef60 [shape=record,label="{lcorolib.c:207:}"];
-}

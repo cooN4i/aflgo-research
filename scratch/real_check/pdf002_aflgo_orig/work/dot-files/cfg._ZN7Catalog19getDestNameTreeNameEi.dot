@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7Catalog19getDestNameTreeNameEi' function" {
-	label="CFG for '_ZN7Catalog19getDestNameTreeNameEi' function";
-
-	Node0x3f2f0b10 [shape=record,label="{Catalog.h:177:}"];
-}

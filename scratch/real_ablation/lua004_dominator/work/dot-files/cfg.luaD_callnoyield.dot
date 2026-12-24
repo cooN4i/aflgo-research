@@ -1,5 +1,0 @@
-digraph "CFG for 'luaD_callnoyield' function" {
-	label="CFG for 'luaD_callnoyield' function";
-
-	Node0x344419a0 [shape=record,label="{ldo.c:610:}"];
-}

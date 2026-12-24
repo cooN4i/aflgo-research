@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN20GfxPatternColorSpaceC2EP13GfxColorSpace' function" {
-	label="CFG for '_ZN20GfxPatternColorSpaceC2EP13GfxColorSpace' function";
-
-	Node0x3a7bef50 [shape=record,label="{GfxState.cc:3134:}"];
-}

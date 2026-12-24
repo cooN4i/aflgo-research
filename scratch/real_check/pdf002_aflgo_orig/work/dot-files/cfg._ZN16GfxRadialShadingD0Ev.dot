@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16GfxRadialShadingD0Ev' function" {
-	label="CFG for '_ZN16GfxRadialShadingD0Ev' function";
-
-	Node0x3a51c690 [shape=record,label="{GfxState.cc:4138:}"];
-}

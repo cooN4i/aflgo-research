@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN21GfxICCBasedColorSpace10getRGBLineEPhS0_i' function" {
-	label="CFG for '_ZN21GfxICCBasedColorSpace10getRGBLineEPhS0_i' function";
-
-	Node0x3a4fc790 [shape=record,label="{GfxState.cc:2027:}"];
-}

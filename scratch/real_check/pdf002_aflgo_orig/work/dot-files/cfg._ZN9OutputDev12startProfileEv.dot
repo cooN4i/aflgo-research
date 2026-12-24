@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev12startProfileEv' function" {
-	label="CFG for '_ZN9OutputDev12startProfileEv' function";
-
-	Node0x2f7559c0 [shape=record,label="{OutputDev.cc:169:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9OutputDev19patchMeshShadedFillEP8GfxStateP19GfxPatchMeshShading' function" {
-	label="CFG for '_ZN9OutputDev19patchMeshShadedFillEP8GfxStateP19GfxPatchMeshShading' function";
-
-	Node0x17e626a0 [shape=record,label="{OutputDev.h:243:}"];
-}

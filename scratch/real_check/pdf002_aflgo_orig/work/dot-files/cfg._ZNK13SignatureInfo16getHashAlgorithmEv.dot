@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK13SignatureInfo16getHashAlgorithmEv' function" {
-	label="CFG for '_ZNK13SignatureInfo16getHashAlgorithmEv' function";
-
-	Node0x281fa490 [shape=record,label="{SignatureInfo.cc:102:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'os_getenv' function" {
-	label="CFG for 'os_getenv' function";
-
-	Node0x1675d0a0 [shape=record,label="{loslib.c:181:}"];
-}

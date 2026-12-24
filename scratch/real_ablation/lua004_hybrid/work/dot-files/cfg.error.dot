@@ -1,5 +1,0 @@
-digraph "CFG for 'error' function" {
-	label="CFG for 'error' function";
-
-	Node0x36221860 [shape=record,label="{lundump.c:41:}"];
-}

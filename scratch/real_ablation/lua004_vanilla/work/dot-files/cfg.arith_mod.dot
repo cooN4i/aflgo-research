@@ -1,5 +1,0 @@
-digraph "CFG for 'arith_mod' function" {
-	label="CFG for 'arith_mod' function";
-
-	Node0x9aa6ab0 [shape=record,label="{lstrlib.c:310:}"];
-}

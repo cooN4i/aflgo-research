@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN13BaseMemStreamIcE9moveStartEx' function" {
-	label="CFG for '_ZN13BaseMemStreamIcE9moveStartEx' function";
-
-	Node0x17d8fd40 [shape=record,label="{Stream.h:687:}"];
-}

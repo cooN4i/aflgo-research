@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN16CachedFileStream8getStartEv' function" {
-	label="CFG for '_ZN16CachedFileStream8getStartEv' function";
-
-	Node0x2757c630 [shape=record,label="{Stream.h:603:}"];
-}

@@ -1,5 +1,0 @@
-digraph "CFG for 'fullgen' function" {
-	label="CFG for 'fullgen' function";
-
-	Node0xee15ba0 [shape=record,label="{lgc.c:1339:}"];
-}

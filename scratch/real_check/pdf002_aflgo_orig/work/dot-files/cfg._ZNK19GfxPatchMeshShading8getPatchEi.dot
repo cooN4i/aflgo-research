@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK19GfxPatchMeshShading8getPatchEi' function" {
-	label="CFG for '_ZNK19GfxPatchMeshShading8getPatchEi' function";
-
-	Node0x2fd17240 [shape=record,label="{GfxState.h:1154:}"];
-}

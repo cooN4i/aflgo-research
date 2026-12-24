@@ -1,5 +1,0 @@
-digraph "CFG for '_Z11safeAverageIiET_S0_S0_' function" {
-	label="CFG for '_Z11safeAverageIiET_S0_S0_' function";
-
-	Node0x402b4fb0 [shape=record,label="{GooCheckedOps.h:96:}"];
-}

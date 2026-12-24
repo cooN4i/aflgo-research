@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK14DeviceNRecoder7getKindEv' function" {
-	label="CFG for '_ZNK14DeviceNRecoder7getKindEv' function";
-
-	Node0x2e8f1b60 [shape=record,label="{PSOutputDev.cc:1001:}"];
-}

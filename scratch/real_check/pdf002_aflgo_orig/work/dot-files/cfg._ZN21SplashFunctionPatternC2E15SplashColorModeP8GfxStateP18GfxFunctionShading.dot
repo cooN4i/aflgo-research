@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN21SplashFunctionPatternC2E15SplashColorModeP8GfxStateP18GfxFunctionShading' function" {
-	label="CFG for '_ZN21SplashFunctionPatternC2E15SplashColorModeP8GfxStateP18GfxFunctionShading' function";
-
-	Node0x16838a10 [shape=record,label="{SplashOutputDev.cc:216:}"];
-}

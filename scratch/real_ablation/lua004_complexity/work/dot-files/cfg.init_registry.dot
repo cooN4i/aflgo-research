@@ -1,5 +1,0 @@
-digraph "CFG for 'init_registry' function" {
-	label="CFG for 'init_registry' function";
-
-	Node0x236acb20 [shape=record,label="{lstate.c:218:}"];
-}

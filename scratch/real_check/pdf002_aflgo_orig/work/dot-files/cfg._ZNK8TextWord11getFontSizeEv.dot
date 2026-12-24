@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK8TextWord11getFontSizeEv' function" {
-	label="CFG for '_ZNK8TextWord11getFontSizeEv' function";
-
-	Node0x184c5c70 [shape=record,label="{TextOutputDev.h:198:}"];
-}

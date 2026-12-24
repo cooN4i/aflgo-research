@@ -1,5 +1,0 @@
-digraph "CFG for 'localfunc' function" {
-	label="CFG for 'localfunc' function";
-
-	Node0x2bc5e2d0 [shape=record,label="{lparser.c:1689:}"];
-}

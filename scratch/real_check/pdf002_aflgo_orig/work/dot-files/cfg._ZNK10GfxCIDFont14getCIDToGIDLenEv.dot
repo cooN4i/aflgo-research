@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK10GfxCIDFont14getCIDToGIDLenEv' function" {
-	label="CFG for '_ZNK10GfxCIDFont14getCIDToGIDLenEv' function";
-
-	Node0x17d06020 [shape=record,label="{GfxFont.h:417:}"];
-}

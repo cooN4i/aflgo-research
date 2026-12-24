@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState15shiftCTMAndClipEdd' function" {
-	label="CFG for '_ZN8GfxState15shiftCTMAndClipEdd' function";
-
-	Node0x3aee4d70 [shape=record,label="{GfxState.cc:6869:}"];
-}

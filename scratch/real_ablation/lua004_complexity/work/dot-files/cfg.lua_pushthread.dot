@@ -1,5 +1,0 @@
-digraph "CFG for 'lua_pushthread' function" {
-	label="CFG for 'lua_pushthread' function";
-
-	Node0x22c6740 [shape=record,label="{lapi.c:628:}"];
-}

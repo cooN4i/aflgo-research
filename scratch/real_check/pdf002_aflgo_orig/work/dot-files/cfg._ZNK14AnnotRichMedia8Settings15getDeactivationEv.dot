@@ -1,5 +1,0 @@
-digraph "CFG for '_ZNK14AnnotRichMedia8Settings15getDeactivationEv' function" {
-	label="CFG for '_ZNK14AnnotRichMedia8Settings15getDeactivationEv' function";
-
-	Node0x16b4e060 [shape=record,label="{Annot.cc:6600:}"];
-}

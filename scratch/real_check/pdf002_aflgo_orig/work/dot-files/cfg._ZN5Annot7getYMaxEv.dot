@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN5Annot7getYMaxEv' function" {
-	label="CFG for '_ZN5Annot7getYMaxEv' function";
-
-	Node0x16087810 [shape=record,label="{Annot.cc:1564:}"];
-}

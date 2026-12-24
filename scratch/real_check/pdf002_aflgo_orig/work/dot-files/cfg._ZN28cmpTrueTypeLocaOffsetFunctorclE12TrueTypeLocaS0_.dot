@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN28cmpTrueTypeLocaOffsetFunctorclE12TrueTypeLocaS0_' function" {
-	label="CFG for '_ZN28cmpTrueTypeLocaOffsetFunctorclE12TrueTypeLocaS0_' function";
-
-	Node0x3a9eb160 [shape=record,label="{FoFiTrueType.cc:150:}"];
-}

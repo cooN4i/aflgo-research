@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN7poppler13version_majorEv' function" {
-	label="CFG for '_ZN7poppler13version_majorEv' function";
-
-	Node0x1a5270c0 [shape=record,label="{poppler-version.cpp:63:}"];
-}

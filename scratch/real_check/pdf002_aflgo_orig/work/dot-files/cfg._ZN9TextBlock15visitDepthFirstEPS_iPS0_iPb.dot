@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN9TextBlock15visitDepthFirstEPS_iPS0_iPb' function" {
-	label="CFG for '_ZN9TextBlock15visitDepthFirstEPS_iPS0_iPb' function";
-
-	Node0x1218f680 [shape=record,label="{TextOutputDev.cc:2232:}"];
-}

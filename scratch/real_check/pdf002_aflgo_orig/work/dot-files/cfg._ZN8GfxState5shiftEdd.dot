@@ -1,5 +1,0 @@
-digraph "CFG for '_ZN8GfxState5shiftEdd' function" {
-	label="CFG for '_ZN8GfxState5shiftEdd' function";
-
-	Node0x3af27080 [shape=record,label="{GfxState.cc:7117:}"];
-}
