@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_callmeta' function" {
+	label="CFG for 'luaL_callmeta' function";
+
+	Node0x101bf670 [shape=record,label="{lauxlib.c:862:}"];
+	Node0x101bf670 -> Node0x101c11d0;
+	Node0x101bf670 -> Node0x101c2af0;
+	Node0x101c2af0 [shape=record,label="{lauxlib.c:865:}"];
+	Node0x101c2af0 -> Node0x101c11d0;
+	Node0x101c11d0 [shape=record,label="{lauxlib.c:868:}"];
+}

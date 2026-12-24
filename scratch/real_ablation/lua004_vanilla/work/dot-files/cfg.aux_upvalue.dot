@@ -1,0 +1,27 @@
+digraph "CFG for 'aux_upvalue' function" {
+	label="CFG for 'aux_upvalue' function";
+
+	Node0x4791fd0 [shape=record,label="{lapi.c:1359:}"];
+	Node0x4791fd0 -> Node0x4792150;
+	Node0x4791fd0 -> Node0x4794870;
+	Node0x4791fd0 -> Node0x4796c60;
+	Node0x4794870 [shape=record,label="{lapi.c:1361:}"];
+	Node0x4794870 -> Node0x4795280;
+	Node0x4794870 -> Node0x4792150;
+	Node0x4795280 [shape=record,label="{lapi.c:1364:}"];
+	Node0x4795280 -> Node0x4792150;
+	Node0x4795280 -> Node0x4796270;
+	Node0x4796270 [shape=record,label="{lapi.c:1365:}"];
+	Node0x4796270 -> Node0x4792150;
+	Node0x4796c60 [shape=record,label="{lapi.c:1369:}"];
+	Node0x4796c60 -> Node0x4798240;
+	Node0x4796c60 -> Node0x4792150;
+	Node0x4798240 [shape=record,label="{lapi.c:1374:}"];
+	Node0x4798240 -> Node0x479b740;
+	Node0x4798240 -> Node0x479b6f0;
+	Node0x479b6f0 [shape=record,label="{lapi.c:1375:}"];
+	Node0x479b6f0 -> Node0x479b740;
+	Node0x479b740 [shape=record,label="{lapi.c:1376:}"];
+	Node0x479b740 -> Node0x4792150;
+	Node0x4792150 [shape=record,label="{lapi.c:1381:}"];
+}

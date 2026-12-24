@@ -1,0 +1,12 @@
+digraph "CFG for 'luaT_trybinassocTM' function" {
+	label="CFG for 'luaT_trybinassocTM' function";
+
+	Node0x36148000 [shape=record,label="{ltm.c:177:}"];
+	Node0x36148000 -> Node0x36149990;
+	Node0x36148000 -> Node0x361498f0;
+	Node0x361498f0 [shape=record,label="{ltm.c:178:}"];
+	Node0x361498f0 -> Node0x36149940;
+	Node0x36149990 [shape=record,label="{ltm.c:180:}"];
+	Node0x36149990 -> Node0x36149940;
+	Node0x36149940 [shape=record,label="{ltm.c:181:}"];
+}

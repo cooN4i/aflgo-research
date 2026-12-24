@@ -1,0 +1,12 @@
+digraph "CFG for 'luaC_fullgc' function" {
+	label="CFG for 'luaC_fullgc' function";
+
+	Node0xecc9380 [shape=record,label="{lgc.c:1716:}"];
+	Node0xecc9380 -> Node0xecaf2f0;
+	Node0xecc9380 -> Node0xecaf390;
+	Node0xecaf2f0 [shape=record,label="{lgc.c:1720:}"];
+	Node0xecaf2f0 -> Node0xecaf340;
+	Node0xecaf390 [shape=record,label="{lgc.c:1722:}"];
+	Node0xecaf390 -> Node0xecaf340;
+	Node0xecaf340 [shape=record,label="{lgc.c:1723:}"];
+}

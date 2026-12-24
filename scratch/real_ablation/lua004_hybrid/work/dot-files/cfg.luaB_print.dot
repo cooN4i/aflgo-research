@@ -1,0 +1,14 @@
+digraph "CFG for 'luaB_print' function" {
+	label="CFG for 'luaB_print' function";
+
+	Node0x2096bf40 [shape=record,label="{lbaselib.c:25:}"];
+	Node0x2096bf40 -> Node0x2096f870;
+	Node0x2096bf40 -> Node0x20922ba0;
+	Node0x20922ba0 [shape=record,label="{lbaselib.c:28:}"];
+	Node0x20922ba0 -> Node0x2096f870 [weight=4.75];
+	Node0x20922ba0 -> Node0x2096fc40 [weight=4.75];
+	Node0x2096fc40 [shape=record,label="{lbaselib.c:28:}"];
+	Node0x2096fc40 -> Node0x2096f870 [weight=4.75];
+	Node0x2096fc40 -> Node0x2096fc40 [weight=4.75];
+	Node0x2096f870 [shape=record,label="{lbaselib.c:35:}"];
+}

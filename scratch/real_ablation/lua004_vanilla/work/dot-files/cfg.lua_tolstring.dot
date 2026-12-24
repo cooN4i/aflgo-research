@@ -1,0 +1,35 @@
+digraph "CFG for 'lua_tolstring' function" {
+	label="CFG for 'lua_tolstring' function";
+
+	Node0x4391c30 [shape=record,label="{lapi.c:410:}"];
+	Node0x4391c30 -> Node0x45fad40;
+	Node0x4391c30 -> Node0x45fa760;
+	Node0x4391c30 -> Node0x45fad90;
+	Node0x45fad40 [shape=record,label="{lapi.c:413:}"];
+	Node0x45fad40 -> Node0x45fba60;
+	Node0x45fad40 -> Node0x45fb300;
+	Node0x45fb300 [shape=record,label="{lapi.c:413:}"];
+	Node0x45fb300 -> Node0x45fba60;
+	Node0x45fad90 [shape=record,label="{lapi.c:417:}"];
+	Node0x45fad90 -> Node0x45fc8b0;
+	Node0x45fad90 -> Node0x45fcd90;
+	Node0x45fc8b0 [shape=record,label="{lapi.c:418:}"];
+	Node0x45fc8b0 -> Node0x45fcd90;
+	Node0x45fcd90 [shape=record,label="{lapi.c:419:}"];
+	Node0x45fcd90 -> Node0x45fa760;
+	Node0x45fa760 [shape=record,label="{lapi.c:421:}"];
+	Node0x45fa760 -> Node0x45fe770;
+	Node0x45fa760 -> Node0x45fe2c0;
+	Node0x45fe2c0 [shape=record,label="{lapi.c:422:}"];
+	Node0x45fe2c0 -> Node0x45fea20;
+	Node0x45fe2c0 -> Node0x45fea70;
+	Node0x45fea20 [shape=record,label="{lapi.c:422:}"];
+	Node0x45fea20 -> Node0x45feac0;
+	Node0x45fea70 [shape=record,label="{lapi.c:422:}"];
+	Node0x45fea70 -> Node0x45feac0;
+	Node0x45feac0 [shape=record,label="{lapi.c:422:}"];
+	Node0x45feac0 -> Node0x45fe770;
+	Node0x45fe770 [shape=record,label="{lapi.c:424:}"];
+	Node0x45fe770 -> Node0x45fba60;
+	Node0x45fba60 [shape=record,label="{lapi.c:425:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash9getScreenEv' function" {
+	label="CFG for '_ZN6Splash9getScreenEv' function";
+
+	Node0xbc8c280 [shape=record,label="{Splash.cc:1500:}"];
+}

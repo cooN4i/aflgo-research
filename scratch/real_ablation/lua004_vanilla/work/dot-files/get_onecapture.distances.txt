@@ -1,0 +1,5 @@
+lstrlib.c:704:,73
+lstrlib.c:705:,72
+lstrlib.c:706:,70
+lstrlib.c:711:,72
+lstrlib.c:714:,70

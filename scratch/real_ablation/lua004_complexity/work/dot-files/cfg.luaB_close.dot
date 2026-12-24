@@ -1,0 +1,17 @@
+digraph "CFG for 'luaB_close' function" {
+	label="CFG for 'luaB_close' function";
+
+	Node0x304ac510 [shape=record,label="{lcorolib.c:171:}"];
+	Node0x304ac510 -> Node0x304b2d10;
+	Node0x304ac510 -> Node0x304b2930;
+	Node0x304b2d10 [shape=record,label="{lcorolib.c:175:}"];
+	Node0x304b2d10 -> Node0x304b30d0;
+	Node0x304b2d10 -> Node0x304b3170;
+	Node0x304b30d0 [shape=record,label="{lcorolib.c:177:}"];
+	Node0x304b30d0 -> Node0x304b3890;
+	Node0x304b3170 [shape=record,label="{lcorolib.c:181:}"];
+	Node0x304b3170 -> Node0x304b3890;
+	Node0x304b2930 [shape=record,label="{lcorolib.c:187:}"];
+	Node0x304b2930 -> Node0x304b3890;
+	Node0x304b3890 [shape=record,label="{lcorolib.c:189:}"];
+}

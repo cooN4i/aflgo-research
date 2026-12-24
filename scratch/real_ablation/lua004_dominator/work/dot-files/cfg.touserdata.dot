@@ -1,0 +1,13 @@
+digraph "CFG for 'touserdata' function" {
+	label="CFG for 'touserdata' function";
+
+	Node0xdf94250 [shape=record,label="{lapi.c:450:}"];
+	Node0xdf94250 -> Node0xe081850;
+	Node0xdf94250 -> Node0xdf93eb0;
+	Node0xdf94250 -> Node0xe0878c0;
+	Node0xdf93eb0 [shape=record,label="{lapi.c:451:}"];
+	Node0xdf93eb0 -> Node0xe081850;
+	Node0xe0878c0 [shape=record,label="{lapi.c:452:}"];
+	Node0xe0878c0 -> Node0xe081850;
+	Node0xe081850 [shape=record,label="{lapi.c:455:}"];
+}

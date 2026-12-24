@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN23SplashBitmapCMYKEncoderC2EP12SplashBitmap' function" {
+	label="CFG for '_ZN23SplashBitmapCMYKEncoderC2EP12SplashBitmap' function";
+
+	Node0x2711e9c0 [shape=record,label="{Stream.cc:5182:}"];
+}

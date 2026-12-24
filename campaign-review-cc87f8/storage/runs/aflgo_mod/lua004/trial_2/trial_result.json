@@ -1,0 +1,14 @@
+{
+  "fuzzer": "aflgo_mod",
+  "target": "lua004",
+  "trial": 2,
+  "status": "SUCCESS",
+  "reached": true,
+  "ttt": 8728.74,
+  "ett": 1170698,
+  "triggered": true,
+  "tte": 8728.74,
+  "ete": 1170698,
+  "total_execs": 1172963,
+  "wall_time": 43200
+}

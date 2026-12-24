@@ -1,0 +1,17 @@
+digraph "CFG for 'generic_reader' function" {
+	label="CFG for 'generic_reader' function";
+
+	Node0x13050cd0 [shape=record,label="{lbaselib.c:356:}"];
+	Node0x13050cd0 -> Node0x1305eab0;
+	Node0x13050cd0 -> Node0x1305f540 [weight=0.2];
+	Node0x1305eab0 [shape=record,label="{lbaselib.c:360:}"];
+	Node0x1305eab0 -> Node0x130596c0;
+	Node0x1305f540 [shape=record,label="{lbaselib.c:364:}"];
+	Node0x1305f540 -> Node0x1305fc60 [weight=0.2];
+	Node0x1305f540 -> Node0x1305bba0;
+	Node0x1305fc60 [shape=record,label="{lbaselib.c:365:}"];
+	Node0x1305fc60 -> Node0x1305bba0;
+	Node0x1305bba0 [shape=record,label="{lbaselib.c:366:}"];
+	Node0x1305bba0 -> Node0x130596c0;
+	Node0x130596c0 [shape=record,label="{lbaselib.c:368:}"];
+}

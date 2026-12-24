@@ -1,0 +1,28 @@
+digraph "CFG for 'lua_pcallk' function" {
+	label="CFG for 'lua_pcallk' function";
+
+	Node0xe002e00 [shape=record,label="{lapi.c:1046:}"];
+	Node0xe002e00 -> Node0xe007ce0 [weight=0.2];
+	Node0xe002e00 -> Node0xe007d30;
+	Node0xe007d30 [shape=record,label="{lapi.c:1058:}"];
+	Node0xe007d30 -> Node0xe007ce0 [weight=0.2];
+	Node0xe007ce0 [shape=record,label="{lapi.c:1062:}"];
+	Node0xe007ce0 -> Node0xe0096e0;
+	Node0xe007ce0 -> Node0xe009a50 [weight=0.2];
+	Node0xe009a50 [shape=record,label="{lapi.c:1063:}"];
+	Node0xe009a50 -> Node0xe009a00 [weight=0.2];
+	Node0xe009a50 -> Node0xe0096e0;
+	Node0xe0096e0 [shape=record,label="{lapi.c:1064:}"];
+	Node0xe0096e0 -> Node0xe0099b0;
+	Node0xe009a00 [shape=record,label="{lapi.c:1068:}"];
+	Node0xe009a00 -> Node0xe0099b0;
+	Node0xe0099b0 [shape=record,label="{lapi.c:1082:}"];
+	Node0xe0099b0 -> Node0xe00fa00;
+	Node0xe0099b0 -> Node0xe00f9b0;
+	Node0xe00fa00 [shape=record,label="{lapi.c:1082:}"];
+	Node0xe00fa00 -> Node0xe00f960;
+	Node0xe00fa00 -> Node0xe00f9b0;
+	Node0xe00f960 [shape=record,label="{lapi.c:1082:}"];
+	Node0xe00f960 -> Node0xe00f9b0;
+	Node0xe00f9b0 [shape=record,label="{lapi.c:1085:}"];
+}

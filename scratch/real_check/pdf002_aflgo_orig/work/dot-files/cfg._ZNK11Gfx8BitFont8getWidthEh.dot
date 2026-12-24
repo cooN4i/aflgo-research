@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK11Gfx8BitFont8getWidthEh' function" {
+	label="CFG for '_ZNK11Gfx8BitFont8getWidthEh' function";
+
+	Node0x17d0bbb0 [shape=record,label="{GfxFont.h:359:}"];
+}

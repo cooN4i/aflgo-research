@@ -1,0 +1,10 @@
+digraph "CFG for 'getiofile' function" {
+	label="CFG for 'getiofile' function";
+
+	Node0x14eb95b0 [shape=record,label="{liolib.c:310:}"];
+	Node0x14eb95b0 -> Node0x14ebdda0;
+	Node0x14eb95b0 -> Node0x14ebe370;
+	Node0x14ebdda0 [shape=record,label="{liolib.c:313:}"];
+	Node0x14ebdda0 -> Node0x14ebe370;
+	Node0x14ebe370 [shape=record,label="{liolib.c:314:}"];
+}

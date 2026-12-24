@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15SplashOutputDev8getColorEP7GfxCMYK' function" {
+	label="CFG for '_ZN15SplashOutputDev8getColorEP7GfxCMYK' function";
+
+	Node0x174f9510 [shape=record,label="{SplashOutputDev.cc:1622:}"];
+}

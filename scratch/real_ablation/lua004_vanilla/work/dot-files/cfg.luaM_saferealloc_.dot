@@ -1,0 +1,9 @@
+digraph "CFG for 'luaM_saferealloc_' function" {
+	label="CFG for 'luaM_saferealloc_' function";
+
+	Node0x294957d0 [shape=record,label="{lmem.c:180:}"];
+	Node0x294957d0 -> Node0x294addd0;
+	Node0x294957d0 -> Node0x294ade20;
+	Node0x294addd0 [shape=record,label="{lmem.c:182:}"];
+	Node0x294ade20 [shape=record,label="{lmem.c:183:}"];
+}

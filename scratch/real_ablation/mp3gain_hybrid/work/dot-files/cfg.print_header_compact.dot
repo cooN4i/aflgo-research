@@ -1,0 +1,5 @@
+digraph "CFG for 'print_header_compact' function" {
+	label="CFG for 'print_header_compact' function";
+
+	Node0x3dbb8a30 [shape=record,label="{common.c:261:}"];
+}

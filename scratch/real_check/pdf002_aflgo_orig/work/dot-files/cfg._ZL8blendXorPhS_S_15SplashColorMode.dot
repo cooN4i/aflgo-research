@@ -1,0 +1,11 @@
+digraph "CFG for '_ZL8blendXorPhS_S_15SplashColorMode' function" {
+	label="CFG for '_ZL8blendXorPhS_S_15SplashColorMode' function";
+
+	Node0xc5fa570 [shape=record,label="{Splash.cc:196:}"];
+	Node0xc5fa570 -> Node0xc6085b0;
+	Node0xc5fa570 -> Node0xc6081e0;
+	Node0xc6085b0 [shape=record,label="{Splash.cc:197:}"];
+	Node0xc6085b0 -> Node0xc6085b0;
+	Node0xc6085b0 -> Node0xc6081e0;
+	Node0xc6081e0 [shape=record,label="{Splash.cc:199:}"];
+}

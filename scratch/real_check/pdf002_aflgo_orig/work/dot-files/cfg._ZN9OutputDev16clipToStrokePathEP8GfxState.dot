@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9OutputDev16clipToStrokePathEP8GfxState' function" {
+	label="CFG for '_ZN9OutputDev16clipToStrokePathEP8GfxState' function";
+
+	Node0x12701da0 [shape=record,label="{OutputDev.h:264:}"];
+}

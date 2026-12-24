@@ -1,0 +1,9 @@
+digraph "CFG for 'checkliteral' function" {
+	label="CFG for 'checkliteral' function";
+
+	Node0x24c009a0 [shape=record,label="{lundump.c:274:}"];
+	Node0x24c009a0 -> Node0x24c07700;
+	Node0x24c009a0 -> Node0x24a03b90;
+	Node0x24a03b90 [shape=record,label="{lundump.c:278:}"];
+	Node0x24c07700 [shape=record,label="{lundump.c:279:}"];
+}

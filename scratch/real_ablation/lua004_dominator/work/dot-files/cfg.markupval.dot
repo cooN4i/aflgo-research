@@ -1,0 +1,10 @@
+digraph "CFG for 'markupval' function" {
+	label="CFG for 'markupval' function";
+
+	Node0x2bbebe00 [shape=record,label="{lparser.c:411:}"];
+	Node0x2bbebe00 -> Node0x2bbee910;
+	Node0x2bbee910 [shape=record,label="{lparser.c:412:}"];
+	Node0x2bbee910 -> Node0x2bbee910;
+	Node0x2bbee910 -> Node0x2bbeea70;
+	Node0x2bbeea70 [shape=record,label="{lparser.c:414:}"];
+}

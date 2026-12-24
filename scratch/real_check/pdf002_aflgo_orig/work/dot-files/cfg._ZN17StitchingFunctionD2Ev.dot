@@ -1,0 +1,19 @@
+digraph "CFG for '_ZN17StitchingFunctionD2Ev' function" {
+	label="CFG for '_ZN17StitchingFunctionD2Ev' function";
+
+	Node0x3ca9d490 [shape=record,label="{Function.cc:787:}"];
+	Node0x3ca9d490 -> Node0x3caa37c0;
+	Node0x3ca9d490 -> Node0x3c9e7e70;
+	Node0x3c9e7e70 [shape=record,label="{Function.cc:791:}"];
+	Node0x3c9e7e70 -> Node0x3c9ca650;
+	Node0x3c9e7e70 -> Node0x3caa37c0;
+	Node0x3c9ca650 [shape=record,label="{Function.cc:792:}"];
+	Node0x3c9ca650 -> Node0x3c9ca5c0;
+	Node0x3c9ca650 -> Node0x3c9cb360;
+	Node0x3c9cb360 [shape=record,label="{Function.cc:793:}"];
+	Node0x3c9cb360 -> Node0x3c9ca5c0;
+	Node0x3c9ca5c0 [shape=record,label="{Function.cc:791:}"];
+	Node0x3c9ca5c0 -> Node0x3c9ca650;
+	Node0x3c9ca5c0 -> Node0x3caa37c0;
+	Node0x3caa37c0 [shape=record,label="{Function.cc:797:}"];
+}

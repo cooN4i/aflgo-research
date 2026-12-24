@@ -1,0 +1,16 @@
+digraph "CFG for 'settraps' function" {
+	label="CFG for 'settraps' function";
+
+	Node0x1c5b5d10 [shape=record,label="{ldebug.c:115:}"];
+	Node0x1c5b5d10 -> Node0x1c5b9da0;
+	Node0x1c5b5d10 -> Node0x1c5b5910;
+	Node0x1c5b5910 [shape=record,label="{ldebug.c:116:}"];
+	Node0x1c5b5910 -> Node0x1c5b5bd0;
+	Node0x1c5b5910 -> Node0x1c5ba080;
+	Node0x1c5b5bd0 [shape=record,label="{ldebug.c:117:}"];
+	Node0x1c5b5bd0 -> Node0x1c5ba080;
+	Node0x1c5ba080 [shape=record,label="{ldebug.c:115:}"];
+	Node0x1c5ba080 -> Node0x1c5b9da0;
+	Node0x1c5ba080 -> Node0x1c5b5910;
+	Node0x1c5b9da0 [shape=record,label="{ldebug.c:118:}"];
+}

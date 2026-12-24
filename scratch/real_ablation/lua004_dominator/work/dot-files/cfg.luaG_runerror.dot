@@ -1,0 +1,15 @@
+digraph "CFG for 'luaG_runerror' function" {
+	label="CFG for 'luaG_runerror' function";
+
+	Node0x1c54c9e0 [shape=record,label="{ldebug.c:809:}"];
+	Node0x1c54c9e0 -> Node0x1c520db0;
+	Node0x1c54c9e0 -> Node0x1c520e00 [weight=0.2];
+	Node0x1c520db0 [shape=record,label="{ldebug.c:812:}"];
+	Node0x1c520db0 -> Node0x1c520e00 [weight=0.2];
+	Node0x1c520e00 [shape=record,label="{ldebug.c:813:}"];
+	Node0x1c520e00 -> Node0x1c520f60;
+	Node0x1c520e00 -> Node0x1c590ec0 [weight=0.2];
+	Node0x1c520f60 [shape=record,label="{ldebug.c:817:}"];
+	Node0x1c520f60 -> Node0x1c590ec0 [weight=0.2];
+	Node0x1c590ec0 [shape=record,label="{ldebug.c:818:}"];
+}

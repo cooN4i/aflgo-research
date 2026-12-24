@@ -1,0 +1,11 @@
+digraph "CFG for 'deletelist' function" {
+	label="CFG for 'deletelist' function";
+
+	Node0x1e5b9620 [shape=record,label="{lgc.c:1491:}"];
+	Node0x1e5b9620 -> Node0x1e5ba650;
+	Node0x1e5b9620 -> Node0x1e5ba7c0;
+	Node0x1e5ba7c0 [shape=record,label="{lgc.c:1492:}"];
+	Node0x1e5ba7c0 -> Node0x1e5ba650;
+	Node0x1e5ba7c0 -> Node0x1e5ba7c0;
+	Node0x1e5ba650 [shape=record,label="{lgc.c:1496:}"];
+}

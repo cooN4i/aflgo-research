@@ -1,0 +1,4 @@
+lstrlib.c:289:,110
+lstrlib.c:289:,110
+lstrlib.c:290:,90
+lstrlib.c:292:,60

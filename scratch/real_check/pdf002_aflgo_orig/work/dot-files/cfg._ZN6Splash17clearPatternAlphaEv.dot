@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash17clearPatternAlphaEv' function" {
+	label="CFG for '_ZN6Splash17clearPatternAlphaEv' function";
+
+	Node0xbca55f0 [shape=record,label="{Splash.cc:1626:}"];
+}

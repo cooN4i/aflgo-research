@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN8GooTimer5startEv' function" {
+	label="CFG for '_ZN8GooTimer5startEv' function";
+
+	Node0x21c3ef90 [shape=record,label="{GooTimer.cc:33:}"];
+}

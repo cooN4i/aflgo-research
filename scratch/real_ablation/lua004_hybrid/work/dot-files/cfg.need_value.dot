@@ -1,0 +1,14 @@
+digraph "CFG for 'need_value' function" {
+	label="CFG for 'need_value' function";
+
+	Node0x1b165df0 [shape=record,label="{lcode.c:899:}"];
+	Node0x1b165df0 -> Node0x1b168ad0;
+	Node0x1b165df0 -> Node0x1b1679e0;
+	Node0x1b1679e0 [shape=record,label="{lcode.c:900:}"];
+	Node0x1b1679e0 -> Node0x1b16e560 [weight=2.009];
+	Node0x1b1679e0 -> Node0x1b168ad0 [weight=2.009];
+	Node0x1b16e560 [shape=record,label="{lcode.c:899:}"];
+	Node0x1b16e560 -> Node0x1b168ad0;
+	Node0x1b16e560 -> Node0x1b1679e0;
+	Node0x1b168ad0 [shape=record,label="{lcode.c:904:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'f_setvbuf' function" {
+	label="CFG for 'f_setvbuf' function";
+
+	Node0x38e506d0 [shape=record,label="{liolib.c:719:}"];
+}

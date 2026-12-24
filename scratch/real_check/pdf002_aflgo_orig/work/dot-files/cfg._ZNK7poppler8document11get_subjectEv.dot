@@ -1,0 +1,19 @@
+digraph "CFG for '_ZNK7poppler8document11get_subjectEv' function" {
+	label="CFG for '_ZNK7poppler8document11get_subjectEv' function";
+
+	Node0x3ef90ba0 [shape=record,label="{poppler-document.cpp:478:}"];
+	Node0x3ef90ba0 -> Node0x3ef748d0;
+	Node0x3ef90ba0 -> Node0x3ef74dc0;
+	Node0x3ef74dc0 [shape=record,label="{poppler-document.cpp:479:}"];
+	Node0x3ef74dc0 -> Node0x3e8dee90;
+	Node0x3ef748d0 [shape=record,label="{poppler-document.cpp:482:}"];
+	Node0x3ef748d0 -> Node0x3e936220;
+	Node0x3ef748d0 -> Node0x3ef764b0;
+	Node0x3e936220 [shape=record,label="{poppler-document.cpp:484:}"];
+	Node0x3e936220 -> Node0x3ef95000;
+	Node0x3ef764b0 [shape=record,label="{poppler-document.cpp:487:}"];
+	Node0x3ef764b0 -> Node0x3ef95000;
+	Node0x3ef95000 [shape=record,label="{poppler-document.cpp:488:}"];
+	Node0x3ef95000 -> Node0x3e8dee90;
+	Node0x3e8dee90 [shape=record,label="{poppler-document.cpp:488:}"];
+}

@@ -1,0 +1,12 @@
+digraph "CFG for 'math_type' function" {
+	label="CFG for 'math_type' function";
+
+	Node0xc8f34b0 [shape=record,label="{lmathlib.c:235:}"];
+	Node0xc8f34b0 -> Node0xc8f3ce0;
+	Node0xc8f34b0 -> Node0xc8f3d80;
+	Node0xc8f3ce0 [shape=record,label="{lmathlib.c:236:}"];
+	Node0xc8f3ce0 -> Node0xc8f3d30;
+	Node0xc8f3d80 [shape=record,label="{lmathlib.c:238:}"];
+	Node0xc8f3d80 -> Node0xc8f3d30;
+	Node0xc8f3d30 [shape=record,label="{lmathlib.c:241:}"];
+}

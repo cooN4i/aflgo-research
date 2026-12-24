@@ -1,0 +1,22 @@
+digraph "CFG for '_ZN7Catalog17getStructTreeRootEv' function" {
+	label="CFG for '_ZN7Catalog17getStructTreeRootEv' function";
+
+	Node0x2ee49980 [shape=record,label="{Catalog.cc:888:}"];
+	Node0x2ee49980 -> Node0x2ee49b90;
+	Node0x2ee49980 -> Node0x2ee3cc70;
+	Node0x2ee49b90 [shape=record,label="{Catalog.cc:890:}"];
+	Node0x2ee49b90 -> Node0x2ee4b160;
+	Node0x2ee49b90 -> Node0x2ee4b110;
+	Node0x2ee4b110 [shape=record,label="{Catalog.cc:892:}"];
+	Node0x2ee4b110 -> Node0x2ee4d730;
+	Node0x2ee4b160 [shape=record,label="{Catalog.cc:896:}"];
+	Node0x2ee4b160 -> Node0x2ee4c330;
+	Node0x2ee4b160 -> Node0x2ee4c380;
+	Node0x2ee4c330 [shape=record,label="{Catalog.cc:898:}"];
+	Node0x2ee4c330 -> Node0x2ee4c380;
+	Node0x2ee4c380 [shape=record,label="{Catalog.cc:900:}"];
+	Node0x2ee4c380 -> Node0x2ee3cc70;
+	Node0x2ee3cc70 [shape=record,label="{Catalog.cc:901:}"];
+	Node0x2ee3cc70 -> Node0x2ee4d730;
+	Node0x2ee4d730 [shape=record,label="{Catalog.cc:902:}"];
+}

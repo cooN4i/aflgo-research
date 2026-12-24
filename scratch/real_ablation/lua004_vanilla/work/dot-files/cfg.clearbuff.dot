@@ -1,0 +1,5 @@
+digraph "CFG for 'clearbuff' function" {
+	label="CFG for 'clearbuff' function";
+
+	Node0x29d6fdf0 [shape=record,label="{lobject.c:419:}"];
+}

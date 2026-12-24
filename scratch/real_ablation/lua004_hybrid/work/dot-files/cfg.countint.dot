@@ -1,0 +1,10 @@
+digraph "CFG for 'countint' function" {
+	label="CFG for 'countint' function";
+
+	Node0x1d5b26f0 [shape=record,label="{ltable.c:415:}"];
+	Node0x1d5b26f0 -> Node0x1d620990;
+	Node0x1d5b26f0 -> Node0x1d61f7c0;
+	Node0x1d61f7c0 [shape=record,label="{ltable.c:417:}"];
+	Node0x1d61f7c0 -> Node0x1d620990;
+	Node0x1d620990 [shape=record,label="{ltable.c:422:}"];
+}

@@ -1,0 +1,17 @@
+digraph "CFG for 'luaB_warn' function" {
+	label="CFG for 'luaB_warn' function";
+
+	Node0x20976f00 [shape=record,label="{lbaselib.c:46:}"];
+	Node0x20976f00 -> Node0x20979660;
+	Node0x20976f00 -> Node0x20979090;
+	Node0x209638a0 [shape=record,label="{lbaselib.c:51:}"];
+	Node0x209638a0 -> Node0x20979950;
+	Node0x209638a0 -> Node0x20979660;
+	Node0x20979090 [shape=record,label="{lbaselib.c:50:}"];
+	Node0x20979090 -> Node0x209638a0;
+	Node0x20979090 -> Node0x20979090 [weight=4.75];
+	Node0x20979950 [shape=record,label="{lbaselib.c:52:}"];
+	Node0x20979950 -> Node0x20979660;
+	Node0x20979950 -> Node0x20979950;
+	Node0x20979660 [shape=record,label="{lbaselib.c:53:}"];
+}

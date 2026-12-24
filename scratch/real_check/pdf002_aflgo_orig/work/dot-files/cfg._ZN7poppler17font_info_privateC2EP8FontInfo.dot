@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN7poppler17font_info_privateC2EP8FontInfo' function" {
+	label="CFG for '_ZN7poppler17font_info_privateC2EP8FontInfo' function";
+
+	Node0x1d2c99a0 [shape=record,label="{poppler-font-private.h:35:}"];
+	Node0x1d2c99a0 -> Node0x1d2ad530;
+	Node0x1d2c99a0 -> Node0x1d2b3c20;
+	Node0x1d2b3c20 [shape=record,label="{poppler-font-private.h:38:}"];
+	Node0x1d2b3c20 -> Node0x1d2ad530;
+	Node0x1d2ad530 [shape=record,label="{poppler-font-private.h:40:}"];
+	Node0x1d2ad530 -> Node0x1d768b50;
+	Node0x1d2ad530 -> Node0x1d1560a0;
+	Node0x1d1560a0 [shape=record,label="{poppler-font-private.h:41:}"];
+	Node0x1d1560a0 -> Node0x1d768b50;
+	Node0x1d768b50 [shape=record,label="{poppler-font-private.h:44:}"];
+}

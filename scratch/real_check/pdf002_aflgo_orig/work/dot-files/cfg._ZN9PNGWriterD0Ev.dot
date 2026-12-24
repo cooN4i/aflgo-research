@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9PNGWriterD0Ev' function" {
+	label="CFG for '_ZN9PNGWriterD0Ev' function";
+
+	Node0x3e7e9bc0 [shape=record,label="{PNGWriter.cc:52:}"];
+}

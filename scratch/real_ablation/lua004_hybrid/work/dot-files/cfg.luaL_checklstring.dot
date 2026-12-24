@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_checklstring' function" {
+	label="CFG for 'luaL_checklstring' function";
+
+	Node0x37bdf460 [shape=record,label="{lauxlib.c:403:}"];
+	Node0x37bdf460 -> Node0x37be2a30;
+	Node0x37bdf460 -> Node0x37be2a80;
+	Node0x37be2a30 [shape=record,label="{lauxlib.c:404:}"];
+	Node0x37be2a30 -> Node0x37be2a80;
+	Node0x37be2a80 [shape=record,label="{lauxlib.c:405:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK10FoFiType1C11getEncodingEv' function" {
+	label="CFG for '_ZNK10FoFiType1C11getEncodingEv' function";
+
+	Node0x30be4280 [shape=record,label="{FoFiType1C.cc:118:}"];
+}

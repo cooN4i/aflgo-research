@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN18SplashFTFontEngineD2Ev' function" {
+	label="CFG for '_ZN18SplashFTFontEngineD2Ev' function";
+
+	Node0x357f630 [shape=record,label="{SplashFTFontEngine.cc:70:}"];
+}

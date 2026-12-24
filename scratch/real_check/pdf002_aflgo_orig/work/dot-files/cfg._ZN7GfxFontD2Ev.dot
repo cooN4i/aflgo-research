@@ -1,0 +1,30 @@
+digraph "CFG for '_ZN7GfxFontD2Ev' function" {
+	label="CFG for '_ZN7GfxFontD2Ev' function";
+
+	Node0x3b723b10 [shape=record,label="{GfxFont.cc:240:}"];
+	Node0x3b723b10 -> Node0x3b67da40;
+	Node0x3b723b10 -> Node0x3b682ec0;
+	Node0x3b682ec0 [shape=record,label="{GfxFont.cc:241:}"];
+	Node0x3b682ec0 -> Node0x3b67da40;
+	Node0x3b67da40 [shape=record,label="{GfxFont.cc:242:}"];
+	Node0x3b67da40 -> Node0x3b683130;
+	Node0x3b67da40 -> Node0x3b6830e0;
+	Node0x3b6830e0 [shape=record,label="{GfxFont.cc:242:}"];
+	Node0x3b6830e0 -> Node0x3b683130;
+	Node0x3b683130 [shape=record,label="{GfxFont.cc:243:}"];
+	Node0x3b683130 -> Node0x3b683490;
+	Node0x3b683130 -> Node0x3b683980;
+	Node0x3b683980 [shape=record,label="{GfxFont.cc:244:}"];
+	Node0x3b683980 -> Node0x3b683490;
+	Node0x3b683490 [shape=record,label="{GfxFont.cc:246:}"];
+	Node0x3b683490 -> Node0x3b683f40;
+	Node0x3b683490 -> Node0x3b717190;
+	Node0x3b717190 [shape=record,label="{GfxFont.cc:247:}"];
+	Node0x3b717190 -> Node0x3b683f40;
+	Node0x3b683f40 [shape=record,label="{GfxFont.cc:249:}"];
+	Node0x3b683f40 -> Node0x3b717750;
+	Node0x3b683f40 -> Node0x3b6856a0;
+	Node0x3b6856a0 [shape=record,label="{GfxFont.cc:250:}"];
+	Node0x3b6856a0 -> Node0x3b717750;
+	Node0x3b717750 [shape=record,label="{GfxFont.cc:252:}"];
+}

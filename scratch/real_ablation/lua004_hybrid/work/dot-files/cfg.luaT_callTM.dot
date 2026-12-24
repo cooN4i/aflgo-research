@@ -1,0 +1,12 @@
+digraph "CFG for 'luaT_callTM' function" {
+	label="CFG for 'luaT_callTM' function";
+
+	Node0x30ff71b0 [shape=record,label="{ltm.c:105:}"];
+	Node0x30ff71b0 -> Node0x312871d0;
+	Node0x30ff71b0 -> Node0x31287270;
+	Node0x312871d0 [shape=record,label="{ltm.c:113:}"];
+	Node0x312871d0 -> Node0x31287220;
+	Node0x31287270 [shape=record,label="{ltm.c:115:}"];
+	Node0x31287270 -> Node0x31287220;
+	Node0x31287220 [shape=record,label="{ltm.c:116:}"];
+}

@@ -1,0 +1,19 @@
+digraph "CFG for 'traverseCclosure' function" {
+	label="CFG for 'traverseCclosure' function";
+
+	Node0x1e5beb50 [shape=record,label="{lgc.c:589:}"];
+	Node0x1e5beb50 -> Node0x1e5c7170;
+	Node0x1e5beb50 -> Node0x1e5c7d90;
+	Node0x1e5c7d90 [shape=record,label="{lgc.c:590:}"];
+	Node0x1e5c7d90 -> Node0x1e5c7d00;
+	Node0x1e5c7d90 -> Node0x1e5c8580;
+	Node0x1e5c8580 [shape=record,label="{lgc.c:590:}"];
+	Node0x1e5c8580 -> Node0x1e5c7d00;
+	Node0x1e5c8580 -> Node0x1e5c84e0;
+	Node0x1e5c84e0 [shape=record,label="{lgc.c:590:}"];
+	Node0x1e5c84e0 -> Node0x1e5c7d00;
+	Node0x1e5c7d00 [shape=record,label="{lgc.c:589:}"];
+	Node0x1e5c7d00 -> Node0x1e5c7d90;
+	Node0x1e5c7d00 -> Node0x1e5c7170;
+	Node0x1e5c7170 [shape=record,label="{lgc.c:589:}"];
+}

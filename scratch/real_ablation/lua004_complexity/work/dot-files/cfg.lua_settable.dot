@@ -1,0 +1,24 @@
+digraph "CFG for 'lua_settable' function" {
+	label="CFG for 'lua_settable' function";
+
+	Node0x2274010 [shape=record,label="{lapi.c:862:}"];
+	Node0x2274010 -> Node0x2329540 [weight=2.009];
+	Node0x2274010 -> Node0x23294a0 [weight=2.009];
+	Node0x2329540 [shape=record,label="{lapi.c:863:}"];
+	Node0x2329540 -> Node0x23294a0;
+	Node0x2329540 -> Node0x2329400;
+	Node0x2329400 [shape=record,label="{lapi.c:864:}"];
+	Node0x2329400 -> Node0x2329450;
+	Node0x2329400 -> Node0x232bf70;
+	Node0x232bf70 [shape=record,label="{lapi.c:864:}"];
+	Node0x232bf70 -> Node0x2329450;
+	Node0x232bf70 -> Node0x232bf20;
+	Node0x232bf20 [shape=record,label="{lapi.c:864:}"];
+	Node0x232bf20 -> Node0x2329450;
+	Node0x232bf20 -> Node0x232be30;
+	Node0x232be30 [shape=record,label="{lapi.c:864:}"];
+	Node0x232be30 -> Node0x2329450;
+	Node0x23294a0 [shape=record,label="{lapi.c:863:}"];
+	Node0x23294a0 -> Node0x2329450;
+	Node0x2329450 [shape=record,label="{lapi.c:868:}"];
+}

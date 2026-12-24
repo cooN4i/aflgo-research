@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN15CMYKGrayEncoderD2Ev' function" {
+	label="CFG for '_ZN15CMYKGrayEncoderD2Ev' function";
+
+	Node0x270d1800 [shape=record,label="{Stream.cc:5095:}"];
+	Node0x270d1800 -> Node0x27101020;
+	Node0x270d1800 -> Node0x27101120;
+	Node0x27101020 [shape=record,label="{Stream.cc:5097:}"];
+	Node0x27101020 -> Node0x27101120;
+	Node0x27101020 -> Node0x27101290;
+	Node0x27101290 [shape=record,label="{Stream.cc:5097:}"];
+	Node0x27101290 -> Node0x27101120;
+	Node0x27101120 [shape=record,label="{Stream.cc:5098:}"];
+}

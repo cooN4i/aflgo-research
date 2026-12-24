@@ -1,0 +1,12 @@
+digraph "CFG for 'sort_comp' function" {
+	label="CFG for 'sort_comp' function";
+
+	Node0x3b360260 [shape=record,label="{ltablib.c:275:}"];
+	Node0x3b360260 -> Node0x3b33f7c0 [weight=0.2];
+	Node0x3b360260 -> Node0x3b33f860;
+	Node0x3b33f7c0 [shape=record,label="{ltablib.c:276:}"];
+	Node0x3b33f7c0 -> Node0x3b3603e0;
+	Node0x3b33f860 [shape=record,label="{ltablib.c:279:}"];
+	Node0x3b33f860 -> Node0x3b3603e0;
+	Node0x3b3603e0 [shape=record,label="{ltablib.c:287:}"];
+}

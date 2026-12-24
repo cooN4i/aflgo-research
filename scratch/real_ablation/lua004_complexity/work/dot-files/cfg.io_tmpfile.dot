@@ -1,0 +1,10 @@
+digraph "CFG for 'io_tmpfile' function" {
+	label="CFG for 'io_tmpfile' function";
+
+	Node0x38e29890 [shape=record,label="{liolib.c:302:}"];
+	Node0x38e29890 -> Node0x38e2c360;
+	Node0x38e29890 -> Node0x38e2c880;
+	Node0x38e2c360 [shape=record,label="{liolib.c:304:}"];
+	Node0x38e2c360 -> Node0x38e2c880;
+	Node0x38e2c880 [shape=record,label="{liolib.c:304:}"];
+}

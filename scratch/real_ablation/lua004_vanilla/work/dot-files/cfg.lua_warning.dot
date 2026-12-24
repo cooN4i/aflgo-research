@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_warning' function" {
+	label="CFG for 'lua_warning' function";
+
+	Node0x4563480 [shape=record,label="{lapi.c:1337:}"];
+}

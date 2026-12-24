@@ -1,0 +1,37 @@
+digraph "CFG for '_ZN11JBIG2Stream18readPatternDictSegEjj' function" {
+	label="CFG for '_ZN11JBIG2Stream18readPatternDictSegEjj' function";
+
+	Node0x270345e0 [shape=record,label="{JBIG2Stream.cc:2454:}"];
+	Node0x270345e0 -> Node0x274e32f0;
+	Node0x270345e0 -> Node0x274e4370;
+	Node0x274e32f0 [shape=record,label="{JBIG2Stream.cc:2461:}"];
+	Node0x274e32f0 -> Node0x274e3270;
+	Node0x274e32f0 -> Node0x274e4370;
+	Node0x274e3270 [shape=record,label="{JBIG2Stream.cc:2461:}"];
+	Node0x274e3270 -> Node0x274e31f0;
+	Node0x274e3270 -> Node0x274e4370;
+	Node0x274e31f0 [shape=record,label="{JBIG2Stream.cc:2461:}"];
+	Node0x274e31f0 -> Node0x274e31a0;
+	Node0x274e31f0 -> Node0x274e4370;
+	Node0x274e31a0 [shape=record,label="{JBIG2Stream.cc:2464:}"];
+	Node0x274e31a0 -> Node0x274e4c00;
+	Node0x274e31a0 -> Node0x274e4bb0;
+	Node0x274e4bb0 [shape=record,label="{JBIG2Stream.cc:2469:}"];
+	Node0x274e4bb0 -> Node0x274e4c00;
+	Node0x274e4c00 [shape=record,label="{JBIG2Stream.cc:2474:}"];
+	Node0x274e4c00 -> Node0x274e7270;
+	Node0x274e4c00 -> Node0x274e74b0;
+	Node0x274e7270 [shape=record,label="{JBIG2Stream.cc:2488:}"];
+	Node0x274e7270 -> Node0x274e9b90;
+	Node0x274e9b90 [shape=record,label="{JBIG2Stream.cc:2492:}"];
+	Node0x274e9b90 -> Node0x274e9ac0;
+	Node0x274e9b90 -> Node0x274e8e00;
+	Node0x274e9ac0 [shape=record,label="{JBIG2Stream.cc:2493:}"];
+	Node0x274e9ac0 -> Node0x274e8e00;
+	Node0x274e9ac0 -> Node0x274e9b90;
+	Node0x274e8e00 [shape=record,label="{JBIG2Stream.cc:2498:}"];
+	Node0x274e8e00 -> Node0x274e74b0;
+	Node0x274e4370 [shape=record,label="{JBIG2Stream.cc:2502:}"];
+	Node0x274e4370 -> Node0x274e74b0;
+	Node0x274e74b0 [shape=record,label="{JBIG2Stream.cc:2504:}"];
+}

@@ -1,0 +1,19 @@
+digraph "CFG for 'prepbuffsize' function" {
+	label="CFG for 'prepbuffsize' function";
+
+	Node0x37c1daf0 [shape=record,label="{lauxlib.c:548:}"];
+	Node0x37c1daf0 -> Node0x37c1f2e0;
+	Node0x37c1daf0 -> Node0x37c1f240;
+	Node0x37c1f240 [shape=record,label="{lauxlib.c:549:}"];
+	Node0x37c1f240 -> Node0x37c1c9d0;
+	Node0x37c1f2e0 [shape=record,label="{lauxlib.c:551:}"];
+	Node0x37c1f2e0 -> Node0x37c224b0 [weight=2.25];
+	Node0x37c1f2e0 -> Node0x37bf4910 [weight=2.25];
+	Node0x37bf4910 [shape=record,label="{lauxlib.c:556:}"];
+	Node0x37bf4910 -> Node0x37c22230;
+	Node0x37c224b0 [shape=record,label="{lauxlib.c:558:}"];
+	Node0x37c224b0 -> Node0x37c22230;
+	Node0x37c22230 [shape=record,label="{lauxlib.c:565:}"];
+	Node0x37c22230 -> Node0x37c1c9d0;
+	Node0x37c1c9d0 [shape=record,label="{lauxlib.c:569:}"];
+}

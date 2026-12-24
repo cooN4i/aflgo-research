@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13BaseMemStreamIKcE5resetEv' function" {
+	label="CFG for '_ZN13BaseMemStreamIKcE5resetEv' function";
+
+	Node0x3ed65e50 [shape=record,label="{Stream.h:656:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'luaopen_utf8' function" {
+	label="CFG for 'luaopen_utf8' function";
+
+	Node0x119cfd0 [shape=record,label="{lutf8lib.c:284:}"];
+}

@@ -1,0 +1,21 @@
+digraph "CFG for '_ZNK20GfxDeviceNColorSpace10getDeviceNEPK8GfxColorPS0_' function" {
+	label="CFG for '_ZNK20GfxDeviceNColorSpace10getDeviceNEPK8GfxColorPS0_' function";
+
+	Node0x3a793870 [shape=record,label="{GfxState.cc:3018:}"];
+	Node0x3a793870 -> Node0x3a797050;
+	Node0x3a793870 -> Node0x3a735b90;
+	Node0x3a735b90 [shape=record,label="{GfxState.cc:3028:}"];
+	Node0x3a735b90 -> Node0x3a799ab0;
+	Node0x3a735b90 -> Node0x3a7970a0;
+	Node0x3a797050 [shape=record,label="{GfxState.cc:3020:}"];
+	Node0x3a797050 -> Node0x3a7970a0;
+	Node0x3a799ab0 [shape=record,label="{GfxState.cc:3029:}"];
+	Node0x3a799ab0 -> Node0x3a7999d0;
+	Node0x3a799ab0 -> Node0x3a79a170;
+	Node0x3a79a170 [shape=record,label="{GfxState.cc:3030:}"];
+	Node0x3a79a170 -> Node0x3a7999d0;
+	Node0x3a7999d0 [shape=record,label="{GfxState.cc:3028:}"];
+	Node0x3a7999d0 -> Node0x3a799ab0;
+	Node0x3a7999d0 -> Node0x3a7970a0;
+	Node0x3a7970a0 [shape=record,label="{GfxState.cc:3032:}"];
+}

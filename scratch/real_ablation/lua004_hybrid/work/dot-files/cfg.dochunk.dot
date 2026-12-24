@@ -1,0 +1,10 @@
+digraph "CFG for 'dochunk' function" {
+	label="CFG for 'dochunk' function";
+
+	Node0x122d4040 [shape=record,label="{lua.c:194:}"];
+	Node0x122d4040 -> Node0x122d7350;
+	Node0x122d4040 -> Node0x122d84d0;
+	Node0x122d7350 [shape=record,label="{lua.c:194:}"];
+	Node0x122d7350 -> Node0x122d84d0;
+	Node0x122d84d0 [shape=record,label="{lua.c:195:}"];
+}

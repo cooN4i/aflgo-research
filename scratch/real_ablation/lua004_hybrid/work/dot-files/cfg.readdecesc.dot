@@ -1,0 +1,37 @@
+digraph "CFG for 'readdecesc' function" {
+	label="CFG for 'readdecesc' function";
+
+	Node0x5cd9b50 [shape=record,label="{llex.c:372:}"];
+	Node0x5cd9b50 -> Node0x5cdab50;
+	Node0x5cd9b50 -> Node0x5cdaf20;
+	Node0x5cdaf20 [shape=record,label="{llex.c:373:}"];
+	Node0x5cdaf20 -> Node0x5cdc400;
+	Node0x5cdaf20 -> Node0x5cdc3b0;
+	Node0x5cdc3b0 [shape=record,label="{llex.c:374:}"];
+	Node0x5cdc3b0 -> Node0x5cdc450;
+	Node0x5cdc400 [shape=record,label="{llex.c:374:}"];
+	Node0x5cdc400 -> Node0x5cdc450;
+	Node0x5cdc450 [shape=record,label="{llex.c:374:}"];
+	Node0x5cdc450 -> Node0x5cdab50;
+	Node0x5cdc450 -> Node0x5c480d0;
+	Node0x5cdab50 [shape=record,label="{llex.c:376:}"];
+	Node0x5c480d0 [shape=record,label="{llex.c:373:}"];
+	Node0x5c480d0 -> Node0x5c5e410;
+	Node0x5c480d0 -> Node0x5cdafa0;
+	Node0x5cdafa0 [shape=record,label="{llex.c:374:}"];
+	Node0x5cdafa0 -> Node0x5c87390;
+	Node0x5c5e410 [shape=record,label="{llex.c:374:}"];
+	Node0x5c5e410 -> Node0x5c87390;
+	Node0x5c87390 [shape=record,label="{llex.c:374:}"];
+	Node0x5c87390 -> Node0x5cdab50;
+	Node0x5c87390 -> Node0x5c88dc0;
+	Node0x5c88dc0 [shape=record,label="{llex.c:373:}"];
+	Node0x5c88dc0 -> Node0x5caa310;
+	Node0x5c88dc0 -> Node0x5cd0c40;
+	Node0x5cd0c40 [shape=record,label="{llex.c:374:}"];
+	Node0x5cd0c40 -> Node0x5c7d450;
+	Node0x5caa310 [shape=record,label="{llex.c:374:}"];
+	Node0x5caa310 -> Node0x5c7d450;
+	Node0x5c7d450 [shape=record,label="{llex.c:374:}"];
+	Node0x5c7d450 -> Node0x5cdab50;
+}

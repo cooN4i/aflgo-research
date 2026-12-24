@@ -1,0 +1,10 @@
+digraph "CFG for 'sweeptolive' function" {
+	label="CFG for 'sweeptolive' function";
+
+	Node0xecb6c90 [shape=record,label="{lgc.c:845:}"];
+	Node0xecb6c90 -> Node0xecf9c50;
+	Node0xecf9c50 [shape=record,label="{lgc.c:846:}"];
+	Node0xecf9c50 -> Node0xecf9c50 [weight=2.25];
+	Node0xecf9c50 -> Node0xecf9bb0 [weight=2.25];
+	Node0xecf9bb0 [shape=record,label="{lgc.c:848:}"];
+}

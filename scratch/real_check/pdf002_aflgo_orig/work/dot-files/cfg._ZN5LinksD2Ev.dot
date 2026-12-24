@@ -1,0 +1,11 @@
+digraph "CFG for '_ZN5LinksD2Ev' function" {
+	label="CFG for '_ZN5LinksD2Ev' function";
+
+	Node0x289b11b0 [shape=record,label="{Link.cc:917:}"];
+	Node0x289b11b0 -> Node0x289bb4f0;
+	Node0x289b11b0 -> Node0x289bb4a0;
+	Node0x289bb4a0 [shape=record,label="{Link.cc:917:}"];
+	Node0x289bb4f0 [shape=record,label="{Link.cc:917:}"];
+	Node0x289bb4f0 -> Node0x289bb4f0;
+	Node0x289bb4f0 -> Node0x289bb4a0;
+}

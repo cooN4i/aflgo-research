@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13BBoxOutputDevD0Ev' function" {
+	label="CFG for '_ZN13BBoxOutputDevD0Ev' function";
+
+	Node0x40fc8100 [shape=record,label="{BBoxOutputDev.h:15:}"];
+}

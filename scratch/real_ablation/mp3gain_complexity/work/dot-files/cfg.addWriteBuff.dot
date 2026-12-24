@@ -1,0 +1,10 @@
+digraph "CFG for 'addWriteBuff' function" {
+	label="CFG for 'addWriteBuff' function";
+
+	Node0x2cee0dd0 [shape=record,label="{mp3gain.c:196:}"];
+	Node0x2cee0dd0 -> Node0x2ce59160 [weight=1.402];
+	Node0x2cee0dd0 -> Node0x2ce59830 [weight=1.402];
+	Node0x2ce59160 [shape=record,label="{mp3gain.c:197:}"];
+	Node0x2ce59160 -> Node0x2ce59830;
+	Node0x2ce59830 [shape=record,label="{mp3gain.c:200:}"];
+}

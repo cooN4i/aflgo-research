@@ -1,0 +1,27 @@
+digraph "CFG for 'luaB_collectgarbage' function" {
+	label="CFG for 'luaB_collectgarbage' function";
+
+	Node0x1470f300 [shape=record,label="{lbaselib.c:198:}"];
+	Node0x1470f300 -> Node0x14731280;
+	Node0x1470f300 -> Node0x14731390;
+	Node0x1470f300 -> Node0x14733bb0;
+	Node0x1470f300 -> Node0x14736670;
+	Node0x1470f300 -> Node0x14738100;
+	Node0x1470f300 -> Node0x147341b0;
+	Node0x1470f300 -> Node0x1473b480;
+	Node0x14731390 [shape=record,label="{lbaselib.c:201:}"];
+	Node0x14731390 -> Node0x147328a0;
+	Node0x14733bb0 [shape=record,label="{lbaselib.c:207:}"];
+	Node0x14733bb0 -> Node0x147328a0;
+	Node0x14736670 [shape=record,label="{lbaselib.c:214:}"];
+	Node0x14736670 -> Node0x147328a0;
+	Node0x14738100 [shape=record,label="{lbaselib.c:220:}"];
+	Node0x14738100 -> Node0x147328a0;
+	Node0x147341b0 [shape=record,label="{lbaselib.c:225:}"];
+	Node0x147341b0 -> Node0x147328a0;
+	Node0x1473b480 [shape=record,label="{lbaselib.c:230:}"];
+	Node0x1473b480 -> Node0x147328a0;
+	Node0x14731280 [shape=record,label="{lbaselib.c:236:}"];
+	Node0x14731280 -> Node0x147328a0;
+	Node0x147328a0 [shape=record,label="{lbaselib.c:241:}"];
+}

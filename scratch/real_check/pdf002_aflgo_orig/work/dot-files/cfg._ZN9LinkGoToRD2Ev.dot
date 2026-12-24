@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9LinkGoToRD2Ev' function" {
+	label="CFG for '_ZN9LinkGoToRD2Ev' function";
+
+	Node0x28814bc0 [shape=record,label="{Link.cc:488:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN8FoFiBaseD0Ev' function" {
+	label="CFG for '_ZN8FoFiBaseD0Ev' function";
+
+	Node0x2fbe5980 [shape=record,label="{FoFiBase.cc:48:}"];
+}

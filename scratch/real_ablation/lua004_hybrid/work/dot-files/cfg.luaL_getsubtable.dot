@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_getsubtable' function" {
+	label="CFG for 'luaL_getsubtable' function";
+
+	Node0x37c661f0 [shape=record,label="{lauxlib.c:948:}"];
+	Node0x37c661f0 -> Node0x37c675e0;
+	Node0x37c661f0 -> Node0x37c693b0;
+	Node0x37c693b0 [shape=record,label="{lauxlib.c:951:}"];
+	Node0x37c693b0 -> Node0x37c675e0;
+	Node0x37c675e0 [shape=record,label="{lauxlib.c:958:}"];
+}

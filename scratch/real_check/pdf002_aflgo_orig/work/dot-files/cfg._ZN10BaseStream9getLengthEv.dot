@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10BaseStream9getLengthEv' function" {
+	label="CFG for '_ZN10BaseStream9getLengthEv' function";
+
+	Node0x3ef08a10 [shape=record,label="{Stream.h:337:}"];
+}

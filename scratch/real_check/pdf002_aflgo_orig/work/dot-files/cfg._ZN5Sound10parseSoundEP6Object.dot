@@ -1,0 +1,24 @@
+digraph "CFG for '_ZN5Sound10parseSoundEP6Object' function" {
+	label="CFG for '_ZN5Sound10parseSoundEP6Object' function";
+
+	Node0x31216e50 [shape=record,label="{Sound.cc:32:}"];
+	Node0x31216e50 -> Node0x3133a030;
+	Node0x31216e50 -> Node0x3133a0d0;
+	Node0x3133a030 [shape=record,label="{Sound.cc:33:}"];
+	Node0x3133a030 -> Node0x3133a9b0;
+	Node0x3133a030 -> Node0x3133dd60;
+	Node0x3133a0d0 [shape=record,label="{Sound.cc:35:}"];
+	Node0x3133a0d0 -> Node0x30c0f250;
+	Node0x3133a9b0 [shape=record,label="{Sound.cc:40:}"];
+	Node0x3133a9b0 -> Node0x30c0f250;
+	Node0x3133dd60 [shape=record,label="{Sound.cc:42:}"];
+	Node0x3133dd60 -> Node0x31340130;
+	Node0x3133dd60 -> Node0x31340420;
+	Node0x31340130 [shape=record,label="{Sound.cc:44:}"];
+	Node0x31340130 -> Node0x31342b40;
+	Node0x31340420 [shape=record,label="{Sound.cc:46:}"];
+	Node0x31340420 -> Node0x31342b40;
+	Node0x31342b40 [shape=record,label="{Sound.cc:48:}"];
+	Node0x31342b40 -> Node0x30c0f250;
+	Node0x30c0f250 [shape=record,label="{Sound.cc:48:}"];
+}

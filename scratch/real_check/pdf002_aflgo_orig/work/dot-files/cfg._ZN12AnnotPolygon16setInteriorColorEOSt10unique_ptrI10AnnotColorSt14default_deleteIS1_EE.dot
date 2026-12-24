@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN12AnnotPolygon16setInteriorColorEOSt10unique_ptrI10AnnotColorSt14default_deleteIS1_EE' function" {
+	label="CFG for '_ZN12AnnotPolygon16setInteriorColorEOSt10unique_ptrI10AnnotColorSt14default_deleteIS1_EE' function";
+
+	Node0x16984830 [shape=record,label="{Annot.cc:5703:}"];
+	Node0x16984830 -> Node0x16980ce0;
+	Node0x16984830 -> Node0x16984720;
+	Node0x16980ce0 [shape=record,label="{Annot.cc:5704:}"];
+	Node0x16980ce0 -> Node0x16984720;
+	Node0x16984720 [shape=record,label="{Annot.cc:5708:}"];
+}

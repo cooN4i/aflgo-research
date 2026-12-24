@@ -1,0 +1,25 @@
+digraph "CFG for 'pushfuncname' function" {
+	label="CFG for 'pushfuncname' function";
+
+	Node0x102069f0 [shape=record,label="{lauxlib.c:101:}"];
+	Node0x102069f0 -> Node0x10208140;
+	Node0x102069f0 -> Node0x10207370;
+	Node0x10207370 [shape=record,label="{lauxlib.c:102:}"];
+	Node0x10207370 -> Node0x10207480;
+	Node0x10208140 [shape=record,label="{lauxlib.c:105:}"];
+	Node0x10208140 -> Node0x10208db0;
+	Node0x10208140 -> Node0x10208d10;
+	Node0x10208d10 [shape=record,label="{lauxlib.c:106:}"];
+	Node0x10208d10 -> Node0x10207480;
+	Node0x10208db0 [shape=record,label="{lauxlib.c:107:}"];
+	Node0x10208db0 -> Node0x1020ab30 [weight=2.25];
+	Node0x10208db0 -> Node0x1020a140;
+	Node0x10208db0 -> Node0x1020abd0;
+	Node0x1020a140 [shape=record,label="{lauxlib.c:108:}"];
+	Node0x1020a140 -> Node0x10207480;
+	Node0x1020ab30 [shape=record,label="{lauxlib.c:110:}"];
+	Node0x1020ab30 -> Node0x10207480;
+	Node0x1020abd0 [shape=record,label="{lauxlib.c:112:}"];
+	Node0x1020abd0 -> Node0x10207480;
+	Node0x10207480 [shape=record,label="{lauxlib.c:113:}"];
+}

@@ -1,0 +1,40 @@
+digraph "CFG for '_ZN18GfxFunctionShading4initEP12GfxResourcesP4DictP9OutputDevP8GfxState' function" {
+	label="CFG for '_ZN18GfxFunctionShading4initEP12GfxResourcesP4DictP9OutputDevP8GfxState' function";
+
+	Node0x3a94acd0 [shape=record,label="{GfxState.cc:3671:}"];
+	Node0x3a94acd0 -> Node0x3a9525e0;
+	Node0x3a94acd0 -> Node0x3a9529d0;
+	Node0x3a9525e0 [shape=record,label="{GfxState.cc:3679:}"];
+	Node0x3a9525e0 -> Node0x3a9543e0;
+	Node0x3a9525e0 -> Node0x3a9545c0;
+	Node0x3a9543e0 [shape=record,label="{GfxState.cc:3682:}"];
+	Node0x3a9543e0 -> Node0x3a954910;
+	Node0x3a9543e0 -> Node0x3a9548c0;
+	Node0x3a9548c0 [shape=record,label="{GfxState.cc:3683:}"];
+	Node0x3a9548c0 -> Node0x3a9529d0;
+	Node0x3a954910 [shape=record,label="{GfxState.cc:3686:}"];
+	Node0x3a954910 -> Node0x3a9529d0;
+	Node0x3a954910 -> Node0x3a9557c0;
+	Node0x3a9557c0 [shape=record,label="{GfxState.cc:3687:}"];
+	Node0x3a9557c0 -> Node0x3a9529d0;
+	Node0x3a9545c0 [shape=record,label="{GfxState.cc:3690:}"];
+	Node0x3a9545c0 -> Node0x3a956460;
+	Node0x3a9545c0 -> Node0x3a9529d0;
+	Node0x3a956460 [shape=record,label="{GfxState.cc:3691:}"];
+	Node0x3a956460 -> Node0x3a9581b0;
+	Node0x3a956460 -> Node0x3a9599a0;
+	Node0x3a9581b0 [shape=record,label="{GfxState.cc:3691:}"];
+	Node0x3a9581b0 -> Node0x3a959250;
+	Node0x3a9581b0 -> Node0x3a958560;
+	Node0x3a959250 [shape=record,label="{GfxState.cc:3696:}"];
+	Node0x3a959250 -> Node0x3a958970;
+	Node0x3a959250 -> Node0x3a958560;
+	Node0x3a958970 [shape=record,label="{GfxState.cc:3691:}"];
+	Node0x3a958970 -> Node0x3a9581b0;
+	Node0x3a958970 -> Node0x3a9599a0;
+	Node0x3a958560 [shape=record,label="{GfxState.cc:3691:}"];
+	Node0x3a958560 -> Node0x3a9529d0;
+	Node0x3a9599a0 [shape=record,label="{GfxState.cc:3691:}"];
+	Node0x3a9599a0 -> Node0x3a9529d0;
+	Node0x3a9529d0 [shape=record,label="{GfxState.cc:3706:}"];
+}

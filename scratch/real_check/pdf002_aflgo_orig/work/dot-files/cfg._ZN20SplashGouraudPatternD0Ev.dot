@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN20SplashGouraudPatternD0Ev' function" {
+	label="CFG for '_ZN20SplashGouraudPatternD0Ev' function";
+
+	Node0x172bf900 [shape=record,label="{SplashOutputDev.cc:183:}"];
+}

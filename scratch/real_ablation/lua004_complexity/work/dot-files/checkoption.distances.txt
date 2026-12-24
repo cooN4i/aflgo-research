@@ -1,0 +1,6 @@
+loslib.c:278:,82.0
+loslib.c:279:,85.009
+loslib.c:280:,83.0
+loslib.c:281:,83.0
+loslib.c:278:,82.0
+loslib.c:288:,80.0

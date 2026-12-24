@@ -1,0 +1,19 @@
+digraph "CFG for 'III_antialias' function" {
+	label="CFG for 'III_antialias' function";
+
+	Node0x349ddc40 [shape=record,label="{layer3.c:1179:}"];
+	Node0x349ddc40 -> Node0x34a064d0;
+	Node0x349ddc40 -> Node0x34a067a0;
+	Node0x34a064d0 [shape=record,label="{layer3.c:1181:}"];
+	Node0x34a064d0 -> Node0x34a07130;
+	Node0x34a064d0 -> Node0x3491b040;
+	Node0x34a067a0 [shape=record,label="{layer3.c:1186:}"];
+	Node0x34a067a0 -> Node0x34a07130;
+	Node0x34a067a0 -> Node0x3491b040;
+	Node0x3491b040 [shape=record,label="{layer3.c:1194:}"];
+	Node0x3491b040 -> Node0x34882360;
+	Node0x34882360 [shape=record,label="{layer3.c:1204:}"];
+	Node0x34882360 -> Node0x34a07130;
+	Node0x34882360 -> Node0x34882360;
+	Node0x34a07130 [shape=record,label="{layer3.c:1210:}"];
+}

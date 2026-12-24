@@ -1,0 +1,21 @@
+digraph "CFG for 'luaB_auxwrap' function" {
+	label="CFG for 'luaB_auxwrap' function";
+
+	Node0x11fb3c60 [shape=record,label="{lcorolib.c:74:}"];
+	Node0x11fb3c60 -> Node0x11fc4c50;
+	Node0x11fb3c60 -> Node0x11fbeef0;
+	Node0x11fbeef0 [shape=record,label="{lcorolib.c:77:}"];
+	Node0x11fbeef0 -> Node0x11fc0f60;
+	Node0x11fbeef0 -> Node0x11fbfc20;
+	Node0x11fbfc20 [shape=record,label="{lcorolib.c:79:}"];
+	Node0x11fbfc20 -> Node0x11fc0f10;
+	Node0x11fbfc20 -> Node0x11fc0f60;
+	Node0x11fc0f60 [shape=record,label="{lcorolib.c:84:}"];
+	Node0x11fc0f60 -> Node0x11fc0900;
+	Node0x11fc0f60 -> Node0x11fc0f10;
+	Node0x11fc0900 [shape=record,label="{lcorolib.c:85:}"];
+	Node0x11fc0900 -> Node0x11fc0f10;
+	Node0x11fc0f10 [shape=record,label="{lcorolib.c:89:}"];
+	Node0x11fc0f10 -> Node0x11fc4c50;
+	Node0x11fc4c50 [shape=record,label="{lcorolib.c:92:}"];
+}

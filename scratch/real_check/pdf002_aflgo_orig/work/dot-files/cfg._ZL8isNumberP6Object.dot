@@ -1,0 +1,5 @@
+digraph "CFG for '_ZL8isNumberP6Object' function" {
+	label="CFG for '_ZL8isNumberP6Object' function";
+
+	Node0x238d6890 [shape=record,label="{StructElement.cc:61:}"];
+}

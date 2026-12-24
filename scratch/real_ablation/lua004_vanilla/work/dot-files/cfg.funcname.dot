@@ -1,0 +1,15 @@
+digraph "CFG for 'funcname' function" {
+	label="CFG for 'funcname' function";
+
+	Node0x2510a6d0 [shape=record,label="{lparser.c:1770:}"];
+	Node0x2510a6d0 -> Node0x252b9f70;
+	Node0x252b9f70 [shape=record,label="{lparser.c:1771:}"];
+	Node0x252b9f70 -> Node0x252baad0;
+	Node0x252b9f70 -> Node0x252ba570;
+	Node0x252b9f70 -> Node0x252baa80;
+	Node0x252ba570 [shape=record,label="{lparser.c:1772:}"];
+	Node0x252ba570 -> Node0x252b9f70;
+	Node0x252baa80 [shape=record,label="{lparser.c:1775:}"];
+	Node0x252baa80 -> Node0x252baad0;
+	Node0x252baad0 [shape=record,label="{lparser.c:1777:}"];
+}

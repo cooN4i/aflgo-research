@@ -1,0 +1,5 @@
+lstring.c:175:,153.66318548986447
+lstring.c:176:,160.0
+lstring.c:178:,110.0
+lstring.c:180:,192.0
+lstring.c:181:,190.0

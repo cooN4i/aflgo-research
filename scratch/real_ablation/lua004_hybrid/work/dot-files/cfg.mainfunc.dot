@@ -1,0 +1,13 @@
+digraph "CFG for 'mainfunc' function" {
+	label="CFG for 'mainfunc' function";
+
+	Node0x3719d010 [shape=record,label="{lparser.c:1924:}"];
+	Node0x3719d010 -> Node0x371a56d0;
+	Node0x3719d010 -> Node0x371a6d40;
+	Node0x371a6d40 [shape=record,label="{lparser.c:1933:}"];
+	Node0x371a6d40 -> Node0x371a56d0;
+	Node0x371a6d40 -> Node0x3710d920;
+	Node0x3710d920 [shape=record,label="{lparser.c:1933:}"];
+	Node0x3710d920 -> Node0x371a56d0;
+	Node0x371a56d0 [shape=record,label="{lparser.c:1934:}"];
+}

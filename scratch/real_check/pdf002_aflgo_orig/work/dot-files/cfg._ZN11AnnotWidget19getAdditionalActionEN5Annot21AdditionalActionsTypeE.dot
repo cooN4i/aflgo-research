@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11AnnotWidget19getAdditionalActionEN5Annot21AdditionalActionsTypeE' function" {
+	label="CFG for '_ZN11AnnotWidget19getAdditionalActionEN5Annot21AdditionalActionsTypeE' function";
+
+	Node0x166898a0 [shape=record,label="{Annot.cc:3844:}"];
+}

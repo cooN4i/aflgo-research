@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10JpegWriter10setQualityEi' function" {
+	label="CFG for '_ZN10JpegWriter10setQualityEi' function";
+
+	Node0x322cefd0 [shape=record,label="{JpegWriter.cc:69:}"];
+}

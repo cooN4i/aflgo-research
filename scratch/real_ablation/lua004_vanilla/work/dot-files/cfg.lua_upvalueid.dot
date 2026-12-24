@@ -1,0 +1,19 @@
+digraph "CFG for 'lua_upvalueid' function" {
+	label="CFG for 'lua_upvalueid' function";
+
+	Node0x466b4e0 [shape=record,label="{lapi.c:1432:}"];
+	Node0x466b4e0 -> Node0x469ae90;
+	Node0x466b4e0 -> Node0x47577e0;
+	Node0x466b4e0 -> Node0x4758090;
+	Node0x47577e0 [shape=record,label="{lapi.c:1435:}"];
+	Node0x47577e0 -> Node0x469ae90;
+	Node0x4758090 [shape=record,label="{lapi.c:1438:}"];
+	Node0x4758090 -> Node0x4758b70;
+	Node0x4758090 -> Node0x469ae90;
+	Node0x4758b70 [shape=record,label="{lapi.c:1439:}"];
+	Node0x4758b70 -> Node0x469ae90;
+	Node0x4758b70 -> Node0x47599a0;
+	Node0x47599a0 [shape=record,label="{lapi.c:1440:}"];
+	Node0x47599a0 -> Node0x469ae90;
+	Node0x469ae90 [shape=record,label="{lapi.c:1450:}"];
+}

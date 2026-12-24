@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN8GfxState15setStrokeAdjustEb' function" {
+	label="CFG for '_ZN8GfxState15setStrokeAdjustEb' function";
+
+	Node0x405a2060 [shape=record,label="{GfxState.h:1585:}"];
+}

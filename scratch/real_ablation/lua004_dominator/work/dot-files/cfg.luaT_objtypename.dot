@@ -1,0 +1,24 @@
+digraph "CFG for 'luaT_objtypename' function" {
+	label="CFG for 'luaT_objtypename' function";
+
+	Node0x39cb42a0 [shape=record,label="{ltm.c:93:}"];
+	Node0x39cb42a0 -> Node0x39f11850;
+	Node0x39cb42a0 -> Node0x39f11920;
+	Node0x39cb42a0 -> Node0x39f12760;
+	Node0x39f11920 [shape=record,label="{ltm.c:93:}"];
+	Node0x39f11920 -> Node0x39f11850;
+	Node0x39f11920 -> Node0x39f11800;
+	Node0x39f12760 [shape=record,label="{ltm.c:94:}"];
+	Node0x39f12760 -> Node0x39f11850;
+	Node0x39f12760 -> Node0x39f11800;
+	Node0x39f11800 [shape=record,label="{ltm.c:95:}"];
+	Node0x39f11800 -> Node0x39f121a0;
+	Node0x39f11800 -> Node0x39f151a0;
+	Node0x39f151a0 [shape=record,label="{ltm.c:99:}"];
+	Node0x39f151a0 -> Node0x39f11850;
+	Node0x39f121a0 [shape=record,label="{ltm.c:97:}"];
+	Node0x39f121a0 -> Node0x39f150e0;
+	Node0x39f11850 [shape=record,label="{ltm.c:99:}"];
+	Node0x39f11850 -> Node0x39f150e0;
+	Node0x39f150e0 [shape=record,label="{ltm.c:100:}"];
+}

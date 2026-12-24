@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK15RunLengthStream8isBinaryEb' function" {
+	label="CFG for '_ZNK15RunLengthStream8isBinaryEb' function";
+
+	Node0x26e57af0 [shape=record,label="{Stream.cc:1738:}"];
+}

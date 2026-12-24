@@ -1,0 +1,13 @@
+digraph "CFG for 'tpack' function" {
+	label="CFG for 'tpack' function";
+
+	Node0x3b330800 [shape=record,label="{ltablib.c:182:}"];
+	Node0x3b330800 -> Node0x3b3469b0 [weight=0.2];
+	Node0x3b330800 -> Node0x3b3407e0;
+	Node0x3b3469b0 [shape=record,label="{ltablib.c:185:}"];
+	Node0x3b3469b0 -> Node0x3b340d40 [weight=0.2];
+	Node0x3b340d40 [shape=record,label="{ltablib.c:186:}"];
+	Node0x3b340d40 -> Node0x3b340d40 [weight=0.2];
+	Node0x3b340d40 -> Node0x3b3407e0;
+	Node0x3b3407e0 [shape=record,label="{ltablib.c:187:}"];
+}

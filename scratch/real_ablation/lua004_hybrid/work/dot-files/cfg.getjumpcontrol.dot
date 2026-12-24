@@ -1,0 +1,13 @@
+digraph "CFG for 'getjumpcontrol' function" {
+	label="CFG for 'getjumpcontrol' function";
+
+	Node0x1b1231a0 [shape=record,label="{lcode.c:244:}"];
+	Node0x1b1231a0 -> Node0x1b12b8d0;
+	Node0x1b1231a0 -> Node0x1b12b880;
+	Node0x1b12b8d0 [shape=record,label="{lcode.c:245:}"];
+	Node0x1b12b8d0 -> Node0x1b12b880;
+	Node0x1b12b8d0 -> Node0x1b12c6f0;
+	Node0x1b12b880 [shape=record,label="{lcode.c:248:}"];
+	Node0x1b12b880 -> Node0x1b12c6f0;
+	Node0x1b12c6f0 [shape=record,label="{lcode.c:249:}"];
+}

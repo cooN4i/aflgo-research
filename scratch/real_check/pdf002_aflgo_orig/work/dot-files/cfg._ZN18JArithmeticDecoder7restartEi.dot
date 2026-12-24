@@ -1,0 +1,32 @@
+digraph "CFG for '_ZN18JArithmeticDecoder7restartEi' function" {
+	label="CFG for '_ZN18JArithmeticDecoder7restartEi' function";
+
+	Node0x7f12d30 [shape=record,label="{JArithmeticDecoder.cc:131:}"];
+	Node0x7f12d30 -> Node0x7f49090;
+	Node0x7f12d30 -> Node0x7f49130;
+	Node0x7f49090 [shape=record,label="{JArithmeticDecoder.cc:132:}"];
+	Node0x7f49090 -> Node0x7f490e0;
+	Node0x7f49130 [shape=record,label="{JArithmeticDecoder.cc:133:}"];
+	Node0x7f49130 -> Node0x7f49790;
+	Node0x7f49130 -> Node0x7f49830;
+	Node0x7f49790 [shape=record,label="{JArithmeticDecoder.cc:134:}"];
+	Node0x7f49790 -> Node0x7f490e0;
+	Node0x7f49830 [shape=record,label="{JArithmeticDecoder.cc:137:}"];
+	Node0x7f49830 -> Node0x7f6ec00;
+	Node0x7f49830 -> Node0x7f4c050;
+	Node0x7f6ec00 [shape=record,label="{JArithmeticDecoder.cc:141:}"];
+	Node0x7f6ec00 -> Node0x7f4c230;
+	Node0x7f4c230 [shape=record,label="{JArithmeticDecoder.cc:142:}"];
+	Node0x7f4c230 -> Node0x7f4e760;
+	Node0x7f4c230 -> Node0x7f4e800;
+	Node0x7f4e760 [shape=record,label="{JArithmeticDecoder.cc:153:}"];
+	Node0x7f4e760 -> Node0x7f4e7b0;
+	Node0x7f4e800 [shape=record,label="{JArithmeticDecoder.cc:156:}"];
+	Node0x7f4e800 -> Node0x7f4e7b0;
+	Node0x7f4e7b0 [shape=record,label="{JArithmeticDecoder.cc:141:}"];
+	Node0x7f4e7b0 -> Node0x7f4c230;
+	Node0x7f4e7b0 -> Node0x7f4c050;
+	Node0x7f4c050 [shape=record,label="{JArithmeticDecoder.cc:160:}"];
+	Node0x7f4c050 -> Node0x7f490e0;
+	Node0x7f490e0 [shape=record,label="{JArithmeticDecoder.cc:163:}"];
+}

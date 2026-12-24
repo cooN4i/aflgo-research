@@ -1,0 +1,12 @@
+digraph "CFG for 'luaE_resetthread' function" {
+	label="CFG for 'luaE_resetthread' function";
+
+	Node0x16f871a0 [shape=record,label="{lstate.c:329:}"];
+	Node0x16f871a0 -> Node0x16f824d0;
+	Node0x16f871a0 -> Node0x16f82010 [weight=0.2];
+	Node0x16f82010 [shape=record,label="{lstate.c:337:}"];
+	Node0x16f82010 -> Node0x16f82480;
+	Node0x16f824d0 [shape=record,label="{lstate.c:336:}"];
+	Node0x16f824d0 -> Node0x16f82480;
+	Node0x16f82480 [shape=record,label="{lstate.c:342:}"];
+}

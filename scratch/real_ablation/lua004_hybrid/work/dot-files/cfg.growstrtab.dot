@@ -1,0 +1,17 @@
+digraph "CFG for 'growstrtab' function" {
+	label="CFG for 'growstrtab' function";
+
+	Node0x165d45f0 [shape=record,label="{lstring.c:175:}"];
+	Node0x165d45f0 -> Node0x165b5a10 [weight=4.693];
+	Node0x165d45f0 -> Node0x165b5830;
+	Node0x165b5a10 [shape=record,label="{lstring.c:176:}"];
+	Node0x165b5a10 -> Node0x165b75b0 [weight=4.693];
+	Node0x165b5a10 -> Node0x165b5830;
+	Node0x165b75b0 [shape=record,label="{lstring.c:178:}"];
+	Node0x165b5830 [shape=record,label="{lstring.c:180:}"];
+	Node0x165b5830 -> Node0x165b8150;
+	Node0x165b5830 -> Node0x165b82c0;
+	Node0x165b8150 [shape=record,label="{lstring.c:181:}"];
+	Node0x165b8150 -> Node0x165b82c0;
+	Node0x165b82c0 [shape=record,label="{lstring.c:182:}"];
+}

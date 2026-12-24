@@ -1,0 +1,12 @@
+digraph "CFG for 'getthread' function" {
+	label="CFG for 'getthread' function";
+
+	Node0x34e73f10 [shape=record,label="{ldblib.c:95:}"];
+	Node0x34e73f10 -> Node0x34f022f0;
+	Node0x34e73f10 -> Node0x34f02390;
+	Node0x34f022f0 [shape=record,label="{ldblib.c:96:}"];
+	Node0x34f022f0 -> Node0x34ec9a80;
+	Node0x34f02390 [shape=record,label="{ldblib.c:100:}"];
+	Node0x34f02390 -> Node0x34ec9a80;
+	Node0x34ec9a80 [shape=record,label="{ldblib.c:103:}"];
+}

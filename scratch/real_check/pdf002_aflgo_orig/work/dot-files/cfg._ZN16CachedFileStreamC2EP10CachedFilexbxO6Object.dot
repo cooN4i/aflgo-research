@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN16CachedFileStreamC2EP10CachedFilexbxO6Object' function" {
+	label="CFG for '_ZN16CachedFileStreamC2EP10CachedFilexbxO6Object' function";
+
+	Node0x26c10340 [shape=record,label="{Stream.cc:1002:}"];
+}

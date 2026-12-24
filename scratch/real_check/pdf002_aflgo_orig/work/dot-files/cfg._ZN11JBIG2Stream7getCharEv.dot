@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN11JBIG2Stream7getCharEv' function" {
+	label="CFG for '_ZN11JBIG2Stream7getCharEv' function";
+
+	Node0x27144720 [shape=record,label="{JBIG2Stream.cc:1201:}"];
+	Node0x27144720 -> Node0x27143be0;
+	Node0x27144720 -> Node0x27147720;
+	Node0x27147720 [shape=record,label="{JBIG2Stream.cc:1201:}"];
+	Node0x27147720 -> Node0x27143b70;
+	Node0x27147720 -> Node0x27143be0;
+	Node0x27143b70 [shape=record,label="{JBIG2Stream.cc:1202:}"];
+	Node0x27143b70 -> Node0x27143be0;
+	Node0x27143be0 [shape=record,label="{JBIG2Stream.cc:1205:}"];
+}

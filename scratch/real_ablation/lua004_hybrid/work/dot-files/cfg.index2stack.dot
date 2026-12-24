@@ -1,0 +1,12 @@
+digraph "CFG for 'index2stack' function" {
+	label="CFG for 'index2stack' function";
+
+	Node0x38dfc0d0 [shape=record,label="{lapi.c:94:}"];
+	Node0x38dfc0d0 -> Node0x38e008c0;
+	Node0x38dfc0d0 -> Node0x38e00960;
+	Node0x38e008c0 [shape=record,label="{lapi.c:93:}"];
+	Node0x38e008c0 -> Node0x38e01870;
+	Node0x38e00960 [shape=record,label="{lapi.c:102:}"];
+	Node0x38e00960 -> Node0x38e01870;
+	Node0x38e01870 [shape=record,label="{lapi.c:104:}"];
+}

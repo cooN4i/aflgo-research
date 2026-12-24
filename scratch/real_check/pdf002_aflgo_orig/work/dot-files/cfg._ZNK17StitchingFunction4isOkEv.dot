@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK17StitchingFunction4isOkEv' function" {
+	label="CFG for '_ZNK17StitchingFunction4isOkEv' function";
+
+	Node0x3cecd120 [shape=record,label="{Function.h:201:}"];
+}

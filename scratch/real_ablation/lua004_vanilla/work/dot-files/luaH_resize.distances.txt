@@ -1,0 +1,16 @@
+ltable.c:557:,70
+ltable.c:574:,180
+ltable.c:563:,113.30074477069384
+ltable.c:567:,80
+ltable.c:566:,111.47688664434578
+ltable.c:567:,80
+ltable.c:566:,111.47688664434578
+ltable.c:570:,125.21156773211567
+ltable.c:574:,180
+ltable.c:576:,110
+ltable.c:580:,102
+ltable.c:583:,102
+ltable.c:584:,102
+ltable.c:583:,102
+ltable.c:584:,102
+ltable.c:586:,100

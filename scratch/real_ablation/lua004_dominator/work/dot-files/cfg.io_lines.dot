@@ -1,0 +1,17 @@
+digraph "CFG for 'io_lines' function" {
+	label="CFG for 'io_lines' function";
+
+	Node0x36ea73b0 [shape=record,label="{liolib.c:388:}"];
+	Node0x36ea73b0 -> Node0x36e97890;
+	Node0x36ea73b0 -> Node0x36e978e0 [weight=0.2];
+	Node0x36e97890 [shape=record,label="{liolib.c:388:}"];
+	Node0x36e97890 -> Node0x36e978e0 [weight=0.2];
+	Node0x36e978e0 [shape=record,label="{liolib.c:389:}"];
+	Node0x36e978e0 -> Node0x36eae7f0 [weight=0.2];
+	Node0x36e978e0 -> Node0x36eaece0;
+	Node0x36eae7f0 [shape=record,label="{liolib.c:390:}"];
+	Node0x36eae7f0 -> Node0x36eb2940;
+	Node0x36eaece0 [shape=record,label="{liolib.c:396:}"];
+	Node0x36eaece0 -> Node0x36eb2940;
+	Node0x36eb2940 [shape=record,label="{liolib.c:410:}"];
+}

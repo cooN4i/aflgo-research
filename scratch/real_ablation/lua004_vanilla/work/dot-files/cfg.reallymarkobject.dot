@@ -1,0 +1,36 @@
+digraph "CFG for 'reallymarkobject' function" {
+	label="CFG for 'reallymarkobject' function";
+
+	Node0x1e6319b0 [shape=record,label="{lgc.c:304:}"];
+	Node0x1e6319b0 -> Node0x1e53a250;
+	Node0x1e53a250 [shape=record,label="{lgc.c:292:}"];
+	Node0x1e53a250 -> Node0x1e506390;
+	Node0x1e53a250 -> Node0x1e505780;
+	Node0x1e53a250 -> Node0x1e541840;
+	Node0x1e53a250 -> Node0x1e544800;
+	Node0x1e53a250 -> Node0x1e547470;
+	Node0x1e505780 [shape=record,label="{lgc.c:295:}"];
+	Node0x1e505780 -> Node0x1e506390;
+	Node0x1e541840 [shape=record,label="{lgc.c:300:}"];
+	Node0x1e541840 -> Node0x1e506390;
+	Node0x1e541840 -> Node0x1e5434c0;
+	Node0x1e5434c0 [shape=record,label="{lgc.c:304:}"];
+	Node0x1e5434c0 -> Node0x1e506390;
+	Node0x1e5434c0 -> Node0x1e53a250;
+	Node0x1e544800 [shape=record,label="{lgc.c:308:}"];
+	Node0x1e544800 -> Node0x1e544f40;
+	Node0x1e544800 -> Node0x1e547470;
+	Node0x1e544f40 [shape=record,label="{lgc.c:310:}"];
+	Node0x1e544f40 -> Node0x1e545640;
+	Node0x1e544f40 -> Node0x1e5455f0;
+	Node0x1e5455f0 [shape=record,label="{lgc.c:310:}"];
+	Node0x1e5455f0 -> Node0x1e545640;
+	Node0x1e5455f0 -> Node0x1e46c070;
+	Node0x1e46c070 [shape=record,label="{lgc.c:310:}"];
+	Node0x1e46c070 -> Node0x1e545640;
+	Node0x1e545640 [shape=record,label="{lgc.c:311:}"];
+	Node0x1e545640 -> Node0x1e506390;
+	Node0x1e547470 [shape=record,label="{lgc.c:318:}"];
+	Node0x1e547470 -> Node0x1e506390;
+	Node0x1e506390 [shape=record,label="{lgc.c:323:}"];
+}

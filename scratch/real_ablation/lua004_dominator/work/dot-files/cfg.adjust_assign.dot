@@ -1,0 +1,23 @@
+digraph "CFG for 'adjust_assign' function" {
+	label="CFG for 'adjust_assign' function";
+
+	Node0x2ba83650 [shape=record,label="{lparser.c:482:}"];
+	Node0x2ba83650 -> Node0x2bc4eb30;
+	Node0x2ba83650 -> Node0x2bc4d260;
+	Node0x2ba83650 -> Node0x2bc4eb80 [weight=0.2];
+	Node0x2bc4eb30 [shape=record,label="{lparser.c:492:}"];
+	Node0x2bc4eb30 -> Node0x2bc4eb80 [weight=0.2];
+	Node0x2bc4eb80 [shape=record,label="{lparser.c:493:}"];
+	Node0x2bc4eb80 -> Node0x2bbe6020 [weight=0.2];
+	Node0x2bc4eb80 -> Node0x2bc50220;
+	Node0x2bbe6020 [shape=record,label="{lparser.c:494:}"];
+	Node0x2bbe6020 -> Node0x2bc4fc80;
+	Node0x2bc4d260 [shape=record,label="{lparser.c:485:}"];
+	Node0x2bc4d260 -> Node0x2bc4fc80;
+	Node0x2bc4d260 -> Node0x2bc50220;
+	Node0x2bc4fc80 [shape=record,label="{lparser.c:497:}"];
+	Node0x2bc4fc80 -> Node0x2bc501d0;
+	Node0x2bc50220 [shape=record,label="{lparser.c:499:}"];
+	Node0x2bc50220 -> Node0x2bc501d0;
+	Node0x2bc501d0 [shape=record,label="{lparser.c:500:}"];
+}

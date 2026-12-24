@@ -1,0 +1,5 @@
+digraph "CFG for 'math_exp' function" {
+	label="CFG for 'math_exp' function";
+
+	Node0xc8cbea0 [shape=record,label="{lmathlib.c:191:}"];
+}

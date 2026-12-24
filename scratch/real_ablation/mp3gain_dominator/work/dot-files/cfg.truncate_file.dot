@@ -1,0 +1,13 @@
+digraph "CFG for 'truncate_file' function" {
+	label="CFG for 'truncate_file' function";
+
+	Node0x5e0dce0 [shape=record,label="{apetag.c:332:}"];
+	Node0x5e0dce0 -> Node0x5e4a600;
+	Node0x5e0dce0 -> Node0x5e49ca0;
+	Node0x5e49ca0 [shape=record,label="{apetag.c:335:}"];
+	Node0x5e49ca0 -> Node0x5e4a600;
+	Node0x5e49ca0 -> Node0x5e4a720;
+	Node0x5e4a720 [shape=record,label="{apetag.c:337:}"];
+	Node0x5e4a720 -> Node0x5e4a600;
+	Node0x5e4a600 [shape=record,label="{apetag.c:346:}"];
+}

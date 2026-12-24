@@ -1,0 +1,10 @@
+lcode.c:1593:,100
+lcode.c:1596:,110
+lcode.c:1600:,110
+lcode.c:1604:,110
+lcode.c:1612:,112
+lcode.c:1613:,110
+lcode.c:1618:,102
+lcode.c:1619:,100
+lcode.c:1625:,112
+lcode.c:1627:,110

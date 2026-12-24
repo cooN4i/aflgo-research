@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler9font_infoC2Ev' function" {
+	label="CFG for '_ZN7poppler9font_infoC2Ev' function";
+
+	Node0x1d2ca860 [shape=record,label="{poppler-font.cpp:53:}"];
+}

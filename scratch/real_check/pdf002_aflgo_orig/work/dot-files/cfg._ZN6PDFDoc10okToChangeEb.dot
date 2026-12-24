@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6PDFDoc10okToChangeEb' function" {
+	label="CFG for '_ZN6PDFDoc10okToChangeEb' function";
+
+	Node0x3f200310 [shape=record,label="{PDFDoc.h:229:}"];
+}

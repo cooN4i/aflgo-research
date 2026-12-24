@@ -1,0 +1,5 @@
+digraph "CFG for 'luaB_rawget' function" {
+	label="CFG for 'luaB_rawget' function";
+
+	Node0x209496a0 [shape=record,label="{lbaselib.c:167:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_checkany' function" {
+	label="CFG for 'luaL_checkany' function";
+
+	Node0x10079e20 [shape=record,label="{lauxlib.c:397:}"];
+	Node0x10079e20 -> Node0x10150290;
+	Node0x10079e20 -> Node0x10150450;
+	Node0x10150290 [shape=record,label="{lauxlib.c:398:}"];
+	Node0x10150290 -> Node0x10150450;
+	Node0x10150450 [shape=record,label="{lauxlib.c:399:}"];
+}

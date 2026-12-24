@@ -1,0 +1,5 @@
+digraph "CFG for 'f_call' function" {
+	label="CFG for 'f_call' function";
+
+	Node0x240e470 [shape=record,label="{lapi.c:1039:}"];
+}

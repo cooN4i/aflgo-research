@@ -1,0 +1,15 @@
+digraph "CFG for 'lua_sethook' function" {
+	label="CFG for 'lua_sethook' function";
+
+	Node0xa344100 [shape=record,label="{ldebug.c:132:}"];
+	Node0xa344100 -> Node0xa34ae20;
+	Node0xa344100 -> Node0xa34ae70;
+	Node0xa34ae20 [shape=record,label="{ldebug.c:138:}"];
+	Node0xa34ae20 -> Node0xa34ae70;
+	Node0xa34ae70 [shape=record,label="{ldebug.c:140:}"];
+	Node0xa34ae70 -> Node0xa3514f0;
+	Node0xa34ae70 -> Node0xa3514a0;
+	Node0xa3514a0 [shape=record,label="{ldebug.c:145:}"];
+	Node0xa3514a0 -> Node0xa3514f0;
+	Node0xa3514f0 [shape=record,label="{ldebug.c:146:}"];
+}

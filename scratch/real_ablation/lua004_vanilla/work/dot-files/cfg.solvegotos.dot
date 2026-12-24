@@ -1,0 +1,20 @@
+digraph "CFG for 'solvegotos' function" {
+	label="CFG for 'solvegotos' function";
+
+	Node0x25273890 [shape=record,label="{lparser.c:585:}"];
+	Node0x25273890 -> Node0x25292ce0;
+	Node0x25273890 -> Node0x25282be0;
+	Node0x25292ce0 [shape=record,label="{lparser.c:588:}"];
+	Node0x25292ce0 -> Node0x25283000;
+	Node0x25283000 [shape=record,label="{lparser.c:589:}"];
+	Node0x25283000 -> Node0x25283210;
+	Node0x25283000 -> Node0x252832b0;
+	Node0x25283210 [shape=record,label="{lparser.c:590:}"];
+	Node0x25283210 -> Node0x25283260;
+	Node0x252832b0 [shape=record,label="{lparser.c:594:}"];
+	Node0x252832b0 -> Node0x25283260;
+	Node0x25283260 [shape=record,label="{lparser.c:588:}"];
+	Node0x25283260 -> Node0x25283000;
+	Node0x25283260 -> Node0x25282be0;
+	Node0x25282be0 [shape=record,label="{lparser.c:596:}"];
+}

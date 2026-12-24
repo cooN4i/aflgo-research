@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN7Catalog8numDestsEv' function" {
+	label="CFG for '_ZN7Catalog8numDestsEv' function";
+
+	Node0x2ed33320 [shape=record,label="{Catalog.cc:386:}"];
+	Node0x2ed33320 -> Node0x2ed04480;
+	Node0x2ed33320 -> Node0x2ed04870;
+	Node0x2ed04480 [shape=record,label="{Catalog.cc:390:}"];
+	Node0x2ed04480 -> Node0x2ed04870;
+	Node0x2ed04870 [shape=record,label="{Catalog.cc:391:}"];
+}

@@ -1,0 +1,12 @@
+digraph "CFG for 'prepcallclosemth' function" {
+	label="CFG for 'prepcallclosemth' function";
+
+	Node0x6ff3770 [shape=record,label="{lfunc.c:147:}"];
+	Node0x6ff3770 -> Node0x6fce6f0;
+	Node0x6ff3770 -> Node0x6fce790 [weight=0.2];
+	Node0x6fce6f0 [shape=record,label="{lfunc.c:148:}"];
+	Node0x6fce6f0 -> Node0x6fce740;
+	Node0x6fce790 [shape=record,label="{lfunc.c:150:}"];
+	Node0x6fce790 -> Node0x6fce740;
+	Node0x6fce740 [shape=record,label="{lfunc.c:145:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for 'open_func' function" {
+	label="CFG for 'open_func' function";
+
+	Node0x37115680 [shape=record,label="{lparser.c:729:}"];
+	Node0x37115680 -> Node0x371a0220;
+	Node0x37115680 -> Node0x371a0270;
+	Node0x371a0270 [shape=record,label="{lparser.c:749:}"];
+	Node0x371a0270 -> Node0x371a0220;
+	Node0x371a0270 -> Node0x371a0180;
+	Node0x371a0180 [shape=record,label="{lparser.c:749:}"];
+	Node0x371a0180 -> Node0x371a0220;
+	Node0x371a0220 [shape=record,label="{lparser.c:750:}"];
+}

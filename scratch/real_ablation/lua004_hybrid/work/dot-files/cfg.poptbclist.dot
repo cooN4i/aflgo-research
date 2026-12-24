@@ -1,0 +1,14 @@
+digraph "CFG for 'poptbclist' function" {
+	label="CFG for 'poptbclist' function";
+
+	Node0x4b884b0 [shape=record,label="{lfunc.c:215:}"];
+	Node0x4b884b0 -> Node0x4b8f640 [weight=2.25];
+	Node0x4b884b0 -> Node0x4b8f570 [weight=2.25];
+	Node0x4b8f640 [shape=record,label="{lfunc.c:218:}"];
+	Node0x4b8f640 -> Node0x4b90060;
+	Node0x4b8f640 -> Node0x4b8f570;
+	Node0x4b90060 [shape=record,label="{lfunc.c:219:}"];
+	Node0x4b90060 -> Node0x4b8f640 [weight=2.25];
+	Node0x4b90060 -> Node0x4b8f570 [weight=2.25];
+	Node0x4b8f570 [shape=record,label="{lfunc.c:220:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'close_state' function" {
+	label="CFG for 'close_state' function";
+
+	Node0x16ffa7d0 [shape=record,label="{lstate.c:272:}"];
+	Node0x16ffa7d0 -> Node0x17000c60;
+	Node0x16ffa7d0 -> Node0x17000350;
+	Node0x17000c60 [shape=record,label="{lstate.c:276:}"];
+	Node0x17000c60 -> Node0x17000350;
+	Node0x17000350 [shape=record,label="{lstate.c:280:}"];
+}

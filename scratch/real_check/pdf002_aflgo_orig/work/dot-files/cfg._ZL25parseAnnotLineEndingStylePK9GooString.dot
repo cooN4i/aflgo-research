@@ -1,0 +1,34 @@
+digraph "CFG for '_ZL25parseAnnotLineEndingStylePK9GooString' function" {
+	label="CFG for '_ZL25parseAnnotLineEndingStylePK9GooString' function";
+
+	Node0x163da3c0 [shape=record,label="{Annot.cc:123:}"];
+	Node0x163da3c0 -> Node0x163da540;
+	Node0x163da3c0 -> Node0x163dae00;
+	Node0x163dae00 [shape=record,label="{Annot.cc:124:}"];
+	Node0x163dae00 -> Node0x163da540;
+	Node0x163dae00 -> Node0x163db7f0;
+	Node0x163db7f0 [shape=record,label="{Annot.cc:126:}"];
+	Node0x163db7f0 -> Node0x163da540;
+	Node0x163db7f0 -> Node0x163dbdd0;
+	Node0x163dbdd0 [shape=record,label="{Annot.cc:128:}"];
+	Node0x163dbdd0 -> Node0x163da540;
+	Node0x163dbdd0 -> Node0x163dc420;
+	Node0x163dc420 [shape=record,label="{Annot.cc:130:}"];
+	Node0x163dc420 -> Node0x163da540;
+	Node0x163dc420 -> Node0x163dcc80;
+	Node0x163dcc80 [shape=record,label="{Annot.cc:132:}"];
+	Node0x163dcc80 -> Node0x163da540;
+	Node0x163dcc80 -> Node0x163dd4e0;
+	Node0x163dd4e0 [shape=record,label="{Annot.cc:134:}"];
+	Node0x163dd4e0 -> Node0x163da540;
+	Node0x163dd4e0 -> Node0x163ddd40;
+	Node0x163ddd40 [shape=record,label="{Annot.cc:136:}"];
+	Node0x163ddd40 -> Node0x163da540;
+	Node0x163ddd40 -> Node0x163de570;
+	Node0x163de570 [shape=record,label="{Annot.cc:138:}"];
+	Node0x163de570 -> Node0x163da540;
+	Node0x163de570 -> Node0x163dedd0;
+	Node0x163dedd0 [shape=record,label="{Annot.cc:140:}"];
+	Node0x163dedd0 -> Node0x163da540;
+	Node0x163da540 [shape=record,label="{Annot.cc:148:}"];
+}

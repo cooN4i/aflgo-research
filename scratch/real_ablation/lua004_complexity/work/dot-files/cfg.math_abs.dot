@@ -1,0 +1,12 @@
+digraph "CFG for 'math_abs' function" {
+	label="CFG for 'math_abs' function";
+
+	Node0xc8852e0 [shape=record,label="{lmathlib.c:30:}"];
+	Node0xc8852e0 -> Node0xc8ab160;
+	Node0xc8852e0 -> Node0xc59f040;
+	Node0xc59f040 [shape=record,label="{lmathlib.c:31:}"];
+	Node0xc59f040 -> Node0xc895170;
+	Node0xc8ab160 [shape=record,label="{lmathlib.c:36:}"];
+	Node0xc8ab160 -> Node0xc895170;
+	Node0xc895170 [shape=record,label="{lmathlib.c:37:}"];
+}

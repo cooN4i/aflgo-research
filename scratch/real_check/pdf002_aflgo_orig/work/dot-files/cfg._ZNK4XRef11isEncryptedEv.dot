@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK4XRef11isEncryptedEv' function" {
+	label="CFG for '_ZNK4XRef11isEncryptedEv' function";
+
+	Node0x3e0d3a30 [shape=record,label="{XRef.h:135:}"];
+}

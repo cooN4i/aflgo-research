@@ -1,0 +1,37 @@
+digraph "CFG for 'g_write' function" {
+	label="CFG for 'g_write' function";
+
+	Node0x2cf7ee50 [shape=record,label="{liolib.c:661:}"];
+	Node0x2cf7ee50 -> Node0x2cf878c0;
+	Node0x2cf7ee50 -> Node0x2cf2d9e0;
+	Node0x2cf2d9e0 [shape=record,label="{liolib.c:663:}"];
+	Node0x2cf2d9e0 -> Node0x2cf82140;
+	Node0x2cf82140 [shape=record,label="{liolib.c:663:}"];
+	Node0x2cf82140 -> Node0x2cf825d0;
+	Node0x2cf82140 -> Node0x2cf82670;
+	Node0x2cf825d0 [shape=record,label="{liolib.c:666:}"];
+	Node0x2cf825d0 -> Node0x2cf82fa0;
+	Node0x2cf825d0 -> Node0x2cf82f50;
+	Node0x2cf82f50 [shape=record,label="{liolib.c:668:}"];
+	Node0x2cf82f50 -> Node0x2cf82ff0;
+	Node0x2cf82fa0 [shape=record,label="{liolib.c:670:}"];
+	Node0x2cf82fa0 -> Node0x2cf82ff0;
+	Node0x2cf82ff0 [shape=record,label="{liolib.c:666:}"];
+	Node0x2cf82ff0 -> Node0x2cf820b0;
+	Node0x2cf82670 [shape=record,label="{liolib.c:674:}"];
+	Node0x2cf82670 -> Node0x2cf85e90;
+	Node0x2cf82670 -> Node0x2cf85ee0;
+	Node0x2cf85ee0 [shape=record,label="{liolib.c:676:}"];
+	Node0x2cf85ee0 -> Node0x2cf85e90 [weight=6.0];
+	Node0x2cf85e90 [shape=record,label="{liolib.c:677:}"];
+	Node0x2cf85e90 -> Node0x2cf820b0;
+	Node0x2cf820b0 [shape=record,label="{liolib.c:663:}"];
+	Node0x2cf820b0 -> Node0x2cf81e90;
+	Node0x2cf820b0 -> Node0x2cf82140;
+	Node0x2cf81e90 [shape=record,label="{liolib.c:679:}"];
+	Node0x2cf81e90 -> Node0x2cf878c0;
+	Node0x2cf81e90 -> Node0x2cf872e0;
+	Node0x2cf872e0 [shape=record,label="{liolib.c:681:}"];
+	Node0x2cf872e0 -> Node0x2cf878c0;
+	Node0x2cf878c0 [shape=record,label="{liolib.c:682:}"];
+}

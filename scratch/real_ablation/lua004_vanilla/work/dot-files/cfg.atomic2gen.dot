@@ -1,0 +1,5 @@
+digraph "CFG for 'atomic2gen' function" {
+	label="CFG for 'atomic2gen' function";
+
+	Node0x1e5fe780 [shape=record,label="{lgc.c:1266:}"];
+}

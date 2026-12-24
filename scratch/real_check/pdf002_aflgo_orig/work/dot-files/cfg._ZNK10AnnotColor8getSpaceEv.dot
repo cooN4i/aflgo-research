@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK10AnnotColor8getSpaceEv' function" {
+	label="CFG for '_ZNK10AnnotColor8getSpaceEv' function";
+
+	Node0x4071e9d0 [shape=record,label="{Annot.h:361:}"];
+}

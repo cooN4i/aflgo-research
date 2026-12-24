@@ -1,0 +1,15 @@
+digraph "CFG for 'luaV_lessthan' function" {
+	label="CFG for 'luaV_lessthan' function";
+
+	Node0x40937fe0 [shape=record,label="{lvm.c:533:}"];
+	Node0x40937fe0 -> Node0x409059a0;
+	Node0x40937fe0 -> Node0x40905950 [weight=0.2];
+	Node0x409059a0 [shape=record,label="{lvm.c:533:}"];
+	Node0x409059a0 -> Node0x409058b0;
+	Node0x409059a0 -> Node0x40905950 [weight=0.2];
+	Node0x409058b0 [shape=record,label="{lvm.c:534:}"];
+	Node0x409058b0 -> Node0x40938280;
+	Node0x40905950 [shape=record,label="{lvm.c:535:}"];
+	Node0x40905950 -> Node0x40938280;
+	Node0x40938280 [shape=record,label="{lvm.c:536:}"];
+}

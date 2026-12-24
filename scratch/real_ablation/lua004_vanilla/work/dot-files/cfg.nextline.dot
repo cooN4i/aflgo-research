@@ -1,0 +1,12 @@
+digraph "CFG for 'nextline' function" {
+	label="CFG for 'nextline' function";
+
+	Node0x23b7f820 [shape=record,label="{ldebug.c:287:}"];
+	Node0x23b7f820 -> Node0x23b22640;
+	Node0x23b7f820 -> Node0x23b79ba0;
+	Node0x23b79ba0 [shape=record,label="{ldebug.c:287:}"];
+	Node0x23b79ba0 -> Node0x23b79710;
+	Node0x23b22640 [shape=record,label="{ldebug.c:290:}"];
+	Node0x23b22640 -> Node0x23b79710;
+	Node0x23b79710 [shape=record,label="{ldebug.c:291:}"];
+}

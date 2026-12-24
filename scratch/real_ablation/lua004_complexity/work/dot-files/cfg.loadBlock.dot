@@ -1,0 +1,9 @@
+digraph "CFG for 'loadBlock' function" {
+	label="CFG for 'loadBlock' function";
+
+	Node0x272cb110 [shape=record,label="{lundump.c:53:}"];
+	Node0x272cb110 -> Node0x272d0180;
+	Node0x272cb110 -> Node0x272d0130;
+	Node0x272d0130 [shape=record,label="{lundump.c:54:}"];
+	Node0x272d0180 [shape=record,label="{lundump.c:55:}"];
+}

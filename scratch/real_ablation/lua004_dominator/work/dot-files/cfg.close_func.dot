@@ -1,0 +1,10 @@
+digraph "CFG for 'close_func' function" {
+	label="CFG for 'close_func' function";
+
+	Node0x2bcaec20 [shape=record,label="{lparser.c:756:}"];
+	Node0x2bcaec20 -> Node0x2bcb2d90;
+	Node0x2bcaec20 -> Node0x2bcb7450;
+	Node0x2bcb2d90 [shape=record,label="{lparser.c:772:}"];
+	Node0x2bcb2d90 -> Node0x2bcb7450;
+	Node0x2bcb7450 [shape=record,label="{lparser.c:773:}"];
+}

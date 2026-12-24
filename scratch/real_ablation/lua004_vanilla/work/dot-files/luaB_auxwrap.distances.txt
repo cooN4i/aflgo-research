@@ -1,0 +1,6 @@
+lcorolib.c:74:,90
+lcorolib.c:77:,81.411612066169312
+lcorolib.c:79:,110
+lcorolib.c:84:,70.611111111111114
+lcorolib.c:85:,80
+lcorolib.c:89:,60

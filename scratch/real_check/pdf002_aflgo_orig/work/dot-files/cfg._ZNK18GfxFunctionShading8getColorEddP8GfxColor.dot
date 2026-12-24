@@ -1,0 +1,18 @@
+digraph "CFG for '_ZNK18GfxFunctionShading8getColorEddP8GfxColor' function" {
+	label="CFG for '_ZNK18GfxFunctionShading8getColorEddP8GfxColor' function";
+
+	Node0x3a95e210 [shape=record,label="{GfxState.cc:3715:}"];
+	Node0x3a95e210 -> Node0x3a8912d0;
+	Node0x3a95e210 -> Node0x3a228050;
+	Node0x3a228050 [shape=record,label="{GfxState.cc:3727:}"];
+	Node0x3a228050 -> Node0x3a966650;
+	Node0x3a8912d0 [shape=record,label="{GfxState.cc:3724:}"];
+	Node0x3a8912d0 -> Node0x3a964b10;
+	Node0x3a964b10 [shape=record,label="{GfxState.cc:3725:}"];
+	Node0x3a964b10 -> Node0x3a964b10;
+	Node0x3a964b10 -> Node0x3a228050;
+	Node0x3a966600 [shape=record,label="{GfxState.cc:3730:}"];
+	Node0x3a966650 [shape=record,label="{GfxState.cc:3728:}"];
+	Node0x3a966650 -> Node0x3a966600;
+	Node0x3a966650 -> Node0x3a966650;
+}

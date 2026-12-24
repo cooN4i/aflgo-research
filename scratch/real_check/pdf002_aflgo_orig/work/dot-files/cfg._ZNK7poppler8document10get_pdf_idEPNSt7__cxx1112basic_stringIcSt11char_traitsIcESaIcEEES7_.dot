@@ -1,0 +1,18 @@
+digraph "CFG for '_ZNK7poppler8document10get_pdf_idEPNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_' function" {
+	label="CFG for '_ZNK7poppler8document10get_pdf_idEPNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_' function";
+
+	Node0x3efc20e0 [shape=record,label="{poppler-document.cpp:821:}"];
+	Node0x3efc20e0 -> Node0x3efc5940;
+	Node0x3efc20e0 -> Node0x3efc69a0;
+	Node0x3efc5940 [shape=record,label="{poppler-document.cpp:828:}"];
+	Node0x3efc5940 -> Node0x3efc6e20;
+	Node0x3efc5940 -> Node0x3efc6dd0;
+	Node0x3efc6dd0 [shape=record,label="{poppler-document.cpp:829:}"];
+	Node0x3efc6dd0 -> Node0x3efc6e20;
+	Node0x3efc6e20 [shape=record,label="{poppler-document.cpp:831:}"];
+	Node0x3efc6e20 -> Node0x3efc69a0;
+	Node0x3efc6e20 -> Node0x3efc7270;
+	Node0x3efc7270 [shape=record,label="{poppler-document.cpp:832:}"];
+	Node0x3efc7270 -> Node0x3efc69a0;
+	Node0x3efc69a0 [shape=record,label="{poppler-document.cpp:836:}"];
+}

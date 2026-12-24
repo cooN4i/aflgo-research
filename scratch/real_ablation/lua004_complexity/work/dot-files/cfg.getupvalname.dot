@@ -1,0 +1,18 @@
+digraph "CFG for 'getupvalname' function" {
+	label="CFG for 'getupvalname' function";
+
+	Node0xa3923d0 [shape=record,label="{ldebug.c:670:}"];
+	Node0xa3923d0 -> Node0xa360520;
+	Node0xa3923d0 -> Node0xa42a5d0;
+	Node0xa42a5d0 [shape=record,label="{ldebug.c:672:}"];
+	Node0xa42a5d0 -> Node0xa408190;
+	Node0xa408190 [shape=record,label="{ldebug.c:673:}"];
+	Node0xa408190 -> Node0xa409990 [weight=2.25];
+	Node0xa408190 -> Node0xa408100 [weight=2.25];
+	Node0xa409990 [shape=record,label="{ldebug.c:674:}"];
+	Node0xa409990 -> Node0xa360520;
+	Node0xa408100 [shape=record,label="{ldebug.c:672:}"];
+	Node0xa408100 -> Node0xa408190;
+	Node0xa408100 -> Node0xa360520;
+	Node0xa360520 [shape=record,label="{ldebug.c:679:}"];
+}

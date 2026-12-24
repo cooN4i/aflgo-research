@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7GfxFontC2EPKc3RefPK9GooString11GfxFontTypeS2_' function" {
+	label="CFG for '_ZN7GfxFontC2EPKc3RefPK9GooString11GfxFontTypeS2_' function";
+
+	Node0x3b6d2550 [shape=record,label="{GfxFont.cc:223:}"];
+}

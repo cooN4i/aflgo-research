@@ -1,0 +1,10 @@
+digraph "CFG for 'luaD_hookcall' function" {
+	label="CFG for 'luaD_hookcall' function";
+
+	Node0x3550e290 [shape=record,label="{ldo.c:348:}"];
+	Node0x3550e290 -> Node0x357d6920;
+	Node0x3550e290 -> Node0x357d4530;
+	Node0x357d4530 [shape=record,label="{ldo.c:350:}"];
+	Node0x357d4530 -> Node0x357d6920;
+	Node0x357d6920 [shape=record,label="{ldo.c:357:}"];
+}

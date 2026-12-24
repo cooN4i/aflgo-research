@@ -1,0 +1,20 @@
+digraph "CFG for 'luaS_clearcache' function" {
+	label="CFG for 'luaS_clearcache' function";
+
+	Node0x16c4b640 [shape=record,label="{lstring.c:112:}"];
+	Node0x16c4b640 -> Node0x16c4e950;
+	Node0x16c4e950 [shape=record,label="{lstring.c:114:}"];
+	Node0x16c4e950 -> Node0x16c4da50;
+	Node0x16c4e950 -> Node0x16c1f920;
+	Node0x16c1f920 [shape=record,label="{lstring.c:115:}"];
+	Node0x16c1f920 -> Node0x16c4da50;
+	Node0x16c4da50 [shape=record,label="{lstring.c:114:}"];
+	Node0x16c4da50 -> Node0x16c15760;
+	Node0x16c4da50 -> Node0x16c9a3f0;
+	Node0x16c4b690 [shape=record,label="{lstring.c:117:}"];
+	Node0x16c9a3f0 [shape=record,label="{lstring.c:115:}"];
+	Node0x16c9a3f0 -> Node0x16c15760;
+	Node0x16c15760 [shape=record,label="{lstring.c:112:}"];
+	Node0x16c15760 -> Node0x16c4b690;
+	Node0x16c15760 -> Node0x16c4e950;
+}

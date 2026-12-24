@@ -1,0 +1,10 @@
+digraph "CFG for 'createstdfile' function" {
+	label="CFG for 'createstdfile' function";
+
+	Node0x14f719c0 [shape=record,label="{liolib.c:808:}"];
+	Node0x14f719c0 -> Node0x14f741c0;
+	Node0x14f719c0 -> Node0x14d49080;
+	Node0x14d49080 [shape=record,label="{liolib.c:812:}"];
+	Node0x14d49080 -> Node0x14f741c0;
+	Node0x14f741c0 [shape=record,label="{liolib.c:815:}"];
+}

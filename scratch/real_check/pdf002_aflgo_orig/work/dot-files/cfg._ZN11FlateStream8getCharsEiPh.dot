@@ -1,0 +1,25 @@
+digraph "CFG for '_ZN11FlateStream8getCharsEiPh' function" {
+	label="CFG for '_ZN11FlateStream8getCharsEiPh' function";
+
+	Node0x26fb4e30 [shape=record,label="{Stream.cc:4186:}"];
+	Node0x26fb4e30 -> Node0x26eb6000;
+	Node0x26fb4e30 -> Node0x26fb3ea0;
+	Node0x26eb6000 [shape=record,label="{Stream.cc:4189:}"];
+	Node0x26eb6000 -> Node0x26fba1b0;
+	Node0x26eb6000 -> Node0x26fb84e0;
+	Node0x26fba1b0 [shape=record,label="{Stream.cc:4189:}"];
+	Node0x26fba1b0 -> Node0x26fb8070;
+	Node0x26fb3ea0 [shape=record,label="{Stream.cc:4187:}"];
+	Node0x26fb7e00 [shape=record,label="{Stream.cc:4189:}"];
+	Node0x26fb7e00 -> Node0x26fb84e0;
+	Node0x26fb7e00 -> Node0x26fb8070;
+	Node0x26fb8070 [shape=record,label="{Stream.cc:4190:}"];
+	Node0x26fb8070 -> Node0x26fb9760;
+	Node0x26fb8070 -> Node0x26fb8be0;
+	Node0x26fb8be0 [shape=record,label="{Stream.cc:4192:}"];
+	Node0x26fb8be0 -> Node0x26fb9760;
+	Node0x26fb9760 [shape=record,label="{Stream.cc:4189:}"];
+	Node0x26fb9760 -> Node0x26fb7e00;
+	Node0x26fb9760 -> Node0x26fb84e0;
+	Node0x26fb84e0 [shape=record,label="{%20}"];
+}

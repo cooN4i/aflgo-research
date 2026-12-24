@@ -1,0 +1,7 @@
+lparser.c:1943:,80.0
+lparser.c:1952:,92.4972972972973
+lparser.c:1952:,92.4972972972973
+lparser.c:1953:,90.0
+lparser.c:1954:,92.0
+lparser.c:1954:,92.0
+lparser.c:1958:,90.0

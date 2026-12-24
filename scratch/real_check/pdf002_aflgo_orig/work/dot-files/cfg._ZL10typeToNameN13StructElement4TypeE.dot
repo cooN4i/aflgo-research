@@ -1,0 +1,16 @@
+digraph "CFG for '_ZL10typeToNameN13StructElement4TypeE' function" {
+	label="CFG for '_ZL10typeToNameN13StructElement4TypeE' function";
+
+	Node0x23f7f0f0 [shape=record,label="{StructElement.cc:520:}"];
+	Node0x23f7f0f0 -> Node0x23f80590;
+	Node0x23f7f0f0 -> Node0x23f7e990;
+	Node0x23f7f0f0 -> Node0x23f80540;
+	Node0x23f80540 [shape=record,label="{StructElement.cc:523:}"];
+	Node0x23f80540 -> Node0x23f7e990;
+	Node0x23f80590 [shape=record,label="{StructElement.cc:525:}"];
+	Node0x23f80590 -> Node0x23f7e990;
+	Node0x23f80590 -> Node0x241bc050;
+	Node0x241bc050 [shape=record,label="{StructElement.cc:526:}"];
+	Node0x241bc050 -> Node0x23f7e990;
+	Node0x23f7e990 [shape=record,label="{StructElement.cc:527:}"];
+}

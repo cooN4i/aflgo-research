@@ -1,0 +1,23 @@
+digraph "CFG for 'luaS_resize' function" {
+	label="CFG for 'luaS_resize' function";
+
+	Node0x3790dfe0 [shape=record,label="{lstring.c:86:}"];
+	Node0x3790dfe0 -> Node0x37934520;
+	Node0x3790dfe0 -> Node0x37934570;
+	Node0x37934520 [shape=record,label="{lstring.c:90:}"];
+	Node0x37934520 -> Node0x37934570;
+	Node0x37934570 [shape=record,label="{lstring.c:91:}"];
+	Node0x37934570 -> Node0x37935ef0;
+	Node0x37934570 -> Node0x37935f90;
+	Node0x37935ef0 [shape=record,label="{lstring.c:93:}"];
+	Node0x37935ef0 -> Node0x379365c0;
+	Node0x37935ef0 -> Node0x37935f40;
+	Node0x379365c0 [shape=record,label="{lstring.c:94:}"];
+	Node0x379365c0 -> Node0x37935f40;
+	Node0x37935f90 [shape=record,label="{lstring.c:98:}"];
+	Node0x37935f90 -> Node0x379374e0;
+	Node0x37935f90 -> Node0x37935f40;
+	Node0x379374e0 [shape=record,label="{lstring.c:101:}"];
+	Node0x379374e0 -> Node0x37935f40;
+	Node0x37935f40 [shape=record,label="{lstring.c:103:}"];
+}

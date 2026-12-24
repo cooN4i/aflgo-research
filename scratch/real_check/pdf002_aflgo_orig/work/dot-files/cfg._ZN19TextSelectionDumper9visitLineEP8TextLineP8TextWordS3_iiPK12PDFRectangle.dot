@@ -1,0 +1,35 @@
+digraph "CFG for '_ZN19TextSelectionDumper9visitLineEP8TextLineP8TextWordS3_iiPK12PDFRectangle' function" {
+	label="CFG for '_ZN19TextSelectionDumper9visitLineEP8TextLineP8TextWordS3_iiPK12PDFRectangle' function";
+
+	Node0x125ce980 [shape=record,label="{TextOutputDev.cc:4481:}"];
+	Node0x125ce980 -> Node0x125d24b0;
+	Node0x125ce980 -> Node0x125d2460;
+	Node0x125d24b0 [shape=record,label="{TextOutputDev.cc:4485:}"];
+	Node0x125d24b0 -> Node0x125d2410;
+	Node0x125d24b0 -> Node0x125d2460;
+	Node0x125d2410 [shape=record,label="{TextOutputDev.cc:4486:}"];
+	Node0x125d2410 -> Node0x125d2460;
+	Node0x125d2460 [shape=record,label="{TextOutputDev.cc:4492:}"];
+	Node0x125d2460 -> Node0x125d3410;
+	Node0x125d2460 -> Node0x125d34b0;
+	Node0x125d3410 [shape=record,label="{TextOutputDev.cc:4493:}"];
+	Node0x125d3410 -> Node0x125d3c00;
+	Node0x125d3410 -> Node0x125d3c50;
+	Node0x125d3c00 [shape=record,label="{TextOutputDev.cc:4494:}"];
+	Node0x125d3c00 -> Node0x125d3c50;
+	Node0x125d3c50 [shape=record,label="{TextOutputDev.cc:4498:}"];
+	Node0x125d3c50 -> Node0x125d4c80;
+	Node0x125d3c50 -> Node0x125d4d20;
+	Node0x125d4c80 [shape=record,label="{TextOutputDev.cc:4499:}"];
+	Node0x125d4c80 -> Node0x125d3460;
+	Node0x125d4d20 [shape=record,label="{TextOutputDev.cc:4501:}"];
+	Node0x125d4d20 -> Node0x125d5600;
+	Node0x125d4d20 -> Node0x125d55b0;
+	Node0x125d55b0 [shape=record,label="{TextOutputDev.cc:4502:}"];
+	Node0x125d55b0 -> Node0x125d5600;
+	Node0x125d5600 [shape=record,label="{TextOutputDev.cc:4504:}"];
+	Node0x125d5600 -> Node0x125d3460;
+	Node0x125d34b0 [shape=record,label="{TextOutputDev.cc:4507:}"];
+	Node0x125d34b0 -> Node0x125d3460;
+	Node0x125d3460 [shape=record,label="{TextOutputDev.cc:4509:}"];
+}

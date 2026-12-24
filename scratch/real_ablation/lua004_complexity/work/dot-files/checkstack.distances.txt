@@ -1,0 +1,3 @@
+ldblib.c:36:,80.0
+ldblib.c:36:,80.0
+ldblib.c:37:,70.0

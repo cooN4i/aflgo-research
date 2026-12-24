@@ -1,0 +1,5 @@
+digraph "CFG for 'luaL_gsub' function" {
+	label="CFG for 'luaL_gsub' function";
+
+	Node0x296352b0 [shape=record,label="{lauxlib.c:1002:}"];
+}

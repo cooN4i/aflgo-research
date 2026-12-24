@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK6PDFDoc4isOkEv' function" {
+	label="CFG for '_ZNK6PDFDoc4isOkEv' function";
+
+	Node0x3eff20e0 [shape=record,label="{PDFDoc.h:140:}"];
+}

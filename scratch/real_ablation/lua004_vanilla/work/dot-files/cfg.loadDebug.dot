@@ -1,0 +1,46 @@
+digraph "CFG for 'loadDebug' function" {
+	label="CFG for 'loadDebug' function";
+
+	Node0x24c434b0 [shape=record,label="{lundump.c:229:}"];
+	Node0x24c434b0 -> Node0x24c1f760;
+	Node0x24c434b0 -> Node0x24c2bb80;
+	Node0x24c1f760 [shape=record,label="{lundump.c:236:}"];
+	Node0x24c1f760 -> Node0x24c542e0;
+	Node0x24c542e0 [shape=record,label="{lundump.c:237:}"];
+	Node0x24c542e0 -> Node0x24c2bb80;
+	Node0x24c542e0 -> Node0x24c542e0;
+	Node0x24c2bb80 [shape=record,label="{lundump.c:241:}"];
+	Node0x24c2bb80 -> Node0x24be8910;
+	Node0x24c2bb80 -> Node0x24c2c450;
+	Node0x24be8910 [shape=record,label="{lundump.c:243:}"];
+	Node0x24be8910 -> Node0x24cd6710;
+	Node0x24be8910 -> Node0x24ce4430;
+	Node0x24ce4430 [shape=record,label="{lundump.c:243:}"];
+	Node0x24ce4430 -> Node0x24c57050;
+	Node0x24cd6710 [shape=record,label="{lundump.c:243:}"];
+	Node0x24cd6710 -> Node0x24bea7c0;
+	Node0x24cd6710 -> Node0x24ce43e0;
+	Node0x24ce43e0 [shape=record,label="{lundump.c:244:}"];
+	Node0x24ce43e0 -> Node0x24bea7c0;
+	Node0x24ce43e0 -> Node0x24ce43e0;
+	Node0x24bea7c0 [shape=record,label="{lundump.c:245:}"];
+	Node0x24bea7c0 -> Node0x24c27fe0;
+	Node0x24bea7c0 -> Node0x24c2c450;
+	Node0x24c27fe0 [shape=record,label="{lundump.c:245:}"];
+	Node0x24c27fe0 -> Node0x24c2d050;
+	Node0x24c57050 [shape=record,label="{lundump.c:244:}"];
+	Node0x24c57050 -> Node0x24cd6710;
+	Node0x24c57050 -> Node0x24c57050;
+	Node0x24c2d050 [shape=record,label="{lundump.c:246:}"];
+	Node0x24c2d050 -> Node0x24c2c450;
+	Node0x24c2d050 -> Node0x24c2d050;
+	Node0x24c2c450 [shape=record,label="{lundump.c:250:}"];
+	Node0x24c2c450 -> Node0x24c15200;
+	Node0x24c2c450 -> Node0x24be2fc0;
+	Node0x24c15200 [shape=record,label="{lundump.c:251:}"];
+	Node0x24c15200 -> Node0x24be3390;
+	Node0x24be3390 [shape=record,label="{lundump.c:252:}"];
+	Node0x24be3390 -> Node0x24be2fc0;
+	Node0x24be3390 -> Node0x24be3390;
+	Node0x24be2fc0 [shape=record,label="{lundump.c:253:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'luaH_resizearray' function" {
+	label="CFG for 'luaH_resizearray' function";
+
+	Node0x1d548b40 [shape=record,label="{ltable.c:592:}"];
+	Node0x1d548b40 -> Node0x1d565a00;
+	Node0x1d548b40 -> Node0x1d5659b0;
+	Node0x1d5659b0 [shape=record,label="{ltable.c:592:}"];
+	Node0x1d5659b0 -> Node0x1d565a00;
+	Node0x1d565a00 [shape=record,label="{ltable.c:592:}"];
+}

@@ -1,0 +1,26 @@
+digraph "CFG for '_ZN11JBIG2BitmapC2Ejii' function" {
+	label="CFG for '_ZN11JBIG2BitmapC2Ejii' function";
+
+	Node0x26f6faa0 [shape=record,label="{JBIG2Stream.cc:609:}"];
+	Node0x26f6faa0 -> Node0x26f87260;
+	Node0x26f6faa0 -> Node0x26f872b0;
+	Node0x26f87260 [shape=record,label="{JBIG2Stream.cc:614:}"];
+	Node0x26f87260 -> Node0x26f87a80;
+	Node0x26f872b0 [shape=record,label="{JBIG2Stream.cc:618:}"];
+	Node0x26f872b0 -> Node0x26f885f0;
+	Node0x26f872b0 -> Node0x26f88dc0;
+	Node0x26f88dc0 [shape=record,label="{JBIG2Stream.cc:620:}"];
+	Node0x26f88dc0 -> Node0x26f885f0;
+	Node0x26f88dc0 -> Node0x26f88690;
+	Node0x26f88690 [shape=record,label="{JBIG2Stream.cc:620:}"];
+	Node0x26f88690 -> Node0x26f88640;
+	Node0x26f88690 -> Node0x26f885f0;
+	Node0x26f885f0 [shape=record,label="{JBIG2Stream.cc:621:}"];
+	Node0x26f885f0 -> Node0x26f87a80;
+	Node0x26f88640 [shape=record,label="{JBIG2Stream.cc:626:}"];
+	Node0x26f88640 -> Node0x26f87a80;
+	Node0x26f88640 -> Node0x263b2c60;
+	Node0x263b2c60 [shape=record,label="{JBIG2Stream.cc:628:}"];
+	Node0x263b2c60 -> Node0x26f87a80;
+	Node0x26f87a80 [shape=record,label="{JBIG2Stream.cc:630:}"];
+}

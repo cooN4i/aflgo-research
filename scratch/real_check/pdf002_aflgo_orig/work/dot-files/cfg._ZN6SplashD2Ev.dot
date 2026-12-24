@@ -1,0 +1,21 @@
+digraph "CFG for '_ZN6SplashD2Ev' function" {
+	label="CFG for '_ZN6SplashD2Ev' function";
+
+	Node0xbc7f850 [shape=record,label="{Splash.cc:1472:}"];
+	Node0xbc7f850 -> Node0xbc7fac0;
+	Node0xbc7f850 -> Node0xbc86db0;
+	Node0xbc86db0 [shape=record,label="{Splash.cc:1473:}"];
+	Node0xbc86db0 -> Node0xbc7fac0;
+	Node0xbc86db0 -> Node0xbc86db0;
+	Node0xbc7fac0 [shape=record,label="{Splash.cc:1472:}"];
+	Node0xbc7fac0 -> Node0xbc87a20;
+	Node0xbc7fac0 -> Node0xbc87630;
+	Node0xbc87630 [shape=record,label="{Splash.cc:1475:}"];
+	Node0xbc87630 -> Node0xbc87a20;
+	Node0xbc87a20 [shape=record,label="{Splash.cc:1476:}"];
+	Node0xbc87a20 -> Node0xbc88910;
+	Node0xbc87a20 -> Node0xbc888c0;
+	Node0xbc888c0 [shape=record,label="{Splash.cc:1476:}"];
+	Node0xbc888c0 -> Node0xbc88910;
+	Node0xbc88910 [shape=record,label="{Splash.cc:1477:}"];
+}

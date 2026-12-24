@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK8TextWord9getLengthEv' function" {
+	label="CFG for '_ZNK8TextWord9getLengthEv' function";
+
+	Node0x17de3760 [shape=record,label="{TextOutputDev.h:180:}"];
+}

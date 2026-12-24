@@ -1,0 +1,10 @@
+digraph "CFG for 'luaK_isKint' function" {
+	label="CFG for 'luaK_isKint' function";
+
+	Node0xdc452a0 [shape=record,label="{lcode.c:1229:}"];
+	Node0xdc452a0 -> Node0xdc45230;
+	Node0xdc452a0 -> Node0xdc42f00;
+	Node0xdc45230 [shape=record,label="{lcode.c:1229:}"];
+	Node0xdc45230 -> Node0xdc42f00;
+	Node0xdc42f00 [shape=record,label="{lcode.c:1229:}"];
+}

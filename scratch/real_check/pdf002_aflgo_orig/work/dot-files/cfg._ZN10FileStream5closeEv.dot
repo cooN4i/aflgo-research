@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN10FileStream5closeEv' function" {
+	label="CFG for '_ZN10FileStream5closeEv' function";
+
+	Node0x26d29190 [shape=record,label="{Stream.cc:942:}"];
+	Node0x26d29190 -> Node0x26d296a0;
+	Node0x26d29190 -> Node0x26d2aaf0;
+	Node0x26d2aaf0 [shape=record,label="{Stream.cc:943:}"];
+	Node0x26d2aaf0 -> Node0x26d296a0;
+	Node0x26d296a0 [shape=record,label="{Stream.cc:946:}"];
+}

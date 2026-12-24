@@ -1,0 +1,23 @@
+digraph "CFG for 'loadStringN' function" {
+	label="CFG for 'loadStringN' function";
+
+	Node0x24ba05d0 [shape=record,label="{lundump.c:111:}"];
+	Node0x24ba05d0 -> Node0x24c20e90;
+	Node0x24ba05d0 -> Node0x24c20af0;
+	Node0x24c20af0 [shape=record,label="{lundump.c:116:}"];
+	Node0x24c20af0 -> Node0x24c21160;
+	Node0x24c20af0 -> Node0x24c21200;
+	Node0x24c21160 [shape=record,label="{lundump.c:117:}"];
+	Node0x24c21160 -> Node0x24c20aa0;
+	Node0x24c21200 [shape=record,label="{lundump.c:122:}"];
+	Node0x24c21200 -> Node0x24c20aa0;
+	Node0x24c20aa0 [shape=record,label="{lundump.c:128:}"];
+	Node0x24c20aa0 -> Node0x24c20e90;
+	Node0x24c20aa0 -> Node0x24c10470;
+	Node0x24c10470 [shape=record,label="{lundump.c:128:}"];
+	Node0x24c10470 -> Node0x24c20e90;
+	Node0x24c10470 -> Node0x24c10380;
+	Node0x24c10380 [shape=record,label="{lundump.c:128:}"];
+	Node0x24c10380 -> Node0x24c20e90;
+	Node0x24c20e90 [shape=record,label="{lundump.c:130:}"];
+}

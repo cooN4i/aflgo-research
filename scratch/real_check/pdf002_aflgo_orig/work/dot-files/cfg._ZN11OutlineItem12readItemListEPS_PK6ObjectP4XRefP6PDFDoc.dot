@@ -1,0 +1,41 @@
+digraph "CFG for '_ZN11OutlineItem12readItemListEPS_PK6ObjectP4XRefP6PDFDoc' function" {
+	label="CFG for '_ZN11OutlineItem12readItemListEPS_PK6ObjectP4XRefP6PDFDoc' function";
+
+	Node0x9c79120 [shape=record,label="{Outline.cc:456:}"];
+	Node0x9c79120 -> Node0xaf2d5f0;
+	Node0x9c79120 -> Node0xb026800;
+	Node0xb026800 [shape=record,label="{Outline.cc:463:}"];
+	Node0xb026800 -> Node0xaf2d700;
+	Node0xaf2d700 [shape=record,label="{Outline.cc:464:}"];
+	Node0xaf2d700 -> Node0xaf2d5f0;
+	Node0xaf2d700 -> Node0xaf2d700;
+	Node0xaf2d5f0 [shape=record,label="{Outline.cc:468:}"];
+	Node0xaf2d5f0 -> Node0xb17b310;
+	Node0xaf2d5f0 -> Node0xa698820;
+	Node0xb17b310 [shape=record,label="{Outline.cc:469:}"];
+	Node0xb17b310 -> Node0xaf30260;
+	Node0xaf30260 [shape=record,label="{Outline.cc:469:}"];
+	Node0xaf30260 -> Node0xae82580;
+	Node0xaf30260 -> Node0xab6d5a0;
+	Node0xae82580 [shape=record,label="{Outline.cc:469:}"];
+	Node0xae82580 -> Node0xae82530;
+	Node0xae82580 -> Node0xb0feac0;
+	Node0xae82530 [shape=record,label="{Outline.cc:469:}"];
+	Node0xae82530 -> Node0xaf32210;
+	Node0xae82530 -> Node0xae82460;
+	Node0xaf32210 [shape=record,label="{Outline.cc:470:}"];
+	Node0xaf32210 -> Node0xaf33360;
+	Node0xaf32210 -> Node0xaf33600;
+	Node0xaf33360 [shape=record,label="{Outline.cc:474:}"];
+	Node0xaf33360 -> Node0xaf30260;
+	Node0xaf33360 -> Node0xa698820;
+	Node0xaf33600 [shape=record,label="{Outline.cc:470:}"];
+	Node0xaf33600 -> Node0xae82460;
+	Node0xb0feac0 [shape=record,label="{Outline.cc:469:}"];
+	Node0xb0feac0 -> Node0xae82460;
+	Node0xab6d5a0 [shape=record,label="{Outline.cc:469:}"];
+	Node0xab6d5a0 -> Node0xae82460;
+	Node0xa698820 [shape=record,label="{Outline.cc:469:}"];
+	Node0xa698820 -> Node0xae82460;
+	Node0xae82460 [shape=record,label="{Outline.cc:480:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'tofile' function" {
+	label="CFG for 'tofile' function";
+
+	Node0x38cb5080 [shape=record,label="{liolib.c:188:}"];
+	Node0x38cb5080 -> Node0x38d98a70;
+	Node0x38cb5080 -> Node0x38d99060;
+	Node0x38d98a70 [shape=record,label="{liolib.c:190:}"];
+	Node0x38d98a70 -> Node0x38d99060;
+	Node0x38d99060 [shape=record,label="{liolib.c:192:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK15SampledFunction4copyEv' function" {
+	label="CFG for '_ZNK15SampledFunction4copyEv' function";
+
+	Node0x3cec5a00 [shape=record,label="{Function.h:127:}"];
+}

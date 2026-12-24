@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN18TextSelectionSizer9visitLineEP8TextLineP8TextWordS3_iiPK12PDFRectangle' function" {
+	label="CFG for '_ZN18TextSelectionSizer9visitLineEP8TextLineP8TextWordS3_iiPK12PDFRectangle' function";
+
+	Node0x1262c9c0 [shape=record,label="{TextOutputDev.cc:4596:}"];
+}

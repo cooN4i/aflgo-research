@@ -1,0 +1,21 @@
+digraph "CFG for 'checkcontrol' function" {
+	label="CFG for 'checkcontrol' function";
+
+	Node0x101edd30 [shape=record,label="{lauxlib.c:1046:}"];
+	Node0x101edd30 -> Node0x10259510 [weight=2.009];
+	Node0x101edd30 -> Node0x10257b30 [weight=2.009];
+	Node0x10259510 [shape=record,label="{lauxlib.c:1046:}"];
+	Node0x10259510 -> Node0x102594c0 [weight=2.009];
+	Node0x10259510 -> Node0x10257b30 [weight=2.009];
+	Node0x102594c0 [shape=record,label="{lauxlib.c:1049:}"];
+	Node0x102594c0 -> Node0x10259ce0 [weight=4.231];
+	Node0x102594c0 -> Node0x10259d80 [weight=4.231];
+	Node0x10259ce0 [shape=record,label="{lauxlib.c:1050:}"];
+	Node0x10259ce0 -> Node0x10257b30;
+	Node0x10259d80 [shape=record,label="{lauxlib.c:1051:}"];
+	Node0x10259d80 -> Node0x1025a670 [weight=3.5];
+	Node0x10259d80 -> Node0x10257b30 [weight=3.5];
+	Node0x1025a670 [shape=record,label="{lauxlib.c:1052:}"];
+	Node0x1025a670 -> Node0x10257b30;
+	Node0x10257b30 [shape=record,label="{lauxlib.c:1055:}"];
+}

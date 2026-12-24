@@ -1,0 +1,22 @@
+digraph "CFG for 'lua_load' function" {
+	label="CFG for 'lua_load' function";
+
+	Node0xdf9a810 [shape=record,label="{lapi.c:1090:}"];
+	Node0xdf9a810 -> Node0xe01c950;
+	Node0xdf9a810 -> Node0xe01c870;
+	Node0xe01c950 [shape=record,label="{lapi.c:1097:}"];
+	Node0xe01c950 -> Node0xe01c870;
+	Node0xe01c950 -> Node0xe01d790;
+	Node0xe01d790 [shape=record,label="{lapi.c:1100:}"];
+	Node0xe01d790 -> Node0xe01c870;
+	Node0xe01d790 -> Node0xe022f10;
+	Node0xe022f10 [shape=record,label="{lapi.c:1103:}"];
+	Node0xe022f10 -> Node0xe01c870;
+	Node0xe022f10 -> Node0xe022ec0;
+	Node0xe022ec0 [shape=record,label="{lapi.c:1103:}"];
+	Node0xe022ec0 -> Node0xe01c870;
+	Node0xe022ec0 -> Node0xe022dd0;
+	Node0xe022dd0 [shape=record,label="{lapi.c:1103:}"];
+	Node0xe022dd0 -> Node0xe01c870;
+	Node0xe01c870 [shape=record,label="{lapi.c:1108:}"];
+}

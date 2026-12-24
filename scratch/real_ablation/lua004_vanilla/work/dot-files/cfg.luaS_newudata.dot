@@ -1,0 +1,26 @@
+digraph "CFG for 'luaS_newudata' function" {
+	label="CFG for 'luaS_newudata' function";
+
+	Node0x16c860e0 [shape=record,label="{lstring.c:262:}"];
+	Node0x16c860e0 -> Node0x16c8bad0;
+	Node0x16c860e0 -> Node0x16c8bb20;
+	Node0x16c8bad0 [shape=record,label="{lstring.c:263:}"];
+	Node0x16c8bb20 [shape=record,label="{lstring.c:264:}"];
+	Node0x16c8bb20 -> Node0x16c84540;
+	Node0x16c8bb20 -> Node0x16c8de60;
+	Node0x16c84540 [shape=record,label="{lstring.c:269:}"];
+	Node0x16c84540 -> Node0x16c1c070;
+	Node0x16c84540 -> Node0x16d4a250;
+	Node0x16d4a250 [shape=record,label="{lstring.c:269:}"];
+	Node0x16d4a250 -> Node0x16c8f5d0;
+	Node0x16c8f5d0 [shape=record,label="{lstring.c:270:}"];
+	Node0x16c8f5d0 -> Node0x16c1c070;
+	Node0x16c8f5d0 -> Node0x16c8f5d0;
+	Node0x16c1c070 [shape=record,label="{lstring.c:269:}"];
+	Node0x16c1c070 -> Node0x16c8de60;
+	Node0x16c1c070 -> Node0x16d51820;
+	Node0x16d51820 [shape=record,label="{lstring.c:270:}"];
+	Node0x16d51820 -> Node0x16c8de60;
+	Node0x16d51820 -> Node0x16d51820;
+	Node0x16c8de60 [shape=record,label="{lstring.c:271:}"];
+}

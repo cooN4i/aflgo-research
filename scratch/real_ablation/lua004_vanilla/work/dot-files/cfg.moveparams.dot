@@ -1,0 +1,13 @@
+digraph "CFG for 'moveparams' function" {
+	label="CFG for 'moveparams' function";
+
+	Node0x28a2990 [shape=record,label="{ldo.c:492:}"];
+	Node0x28a2990 -> Node0x28a3d20;
+	Node0x28a2990 -> Node0x28a39c0;
+	Node0x28a3d20 [shape=record,label="{ldo.c:493:}"];
+	Node0x28a3d20 -> Node0x28a3d20;
+	Node0x28a3d20 -> Node0x28c36b0;
+	Node0x28c36b0 [shape=record,label="{ldo.c:492:}"];
+	Node0x28c36b0 -> Node0x28a39c0;
+	Node0x28a39c0 [shape=record,label="{ldo.c:492:}"];
+}

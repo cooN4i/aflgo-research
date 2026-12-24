@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK15JBIG2SymbolDict4isOkEv' function" {
+	label="CFG for '_ZNK15JBIG2SymbolDict4isOkEv' function";
+
+	Node0x27c0d780 [shape=record,label="{JBIG2Stream.cc:970:}"];
+}

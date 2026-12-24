@@ -1,0 +1,23 @@
+digraph "CFG for 'checkoption' function" {
+	label="CFG for 'checkoption' function";
+
+	Node0x336330e0 [shape=record,label="{loslib.c:278:}"];
+	Node0x336330e0 -> Node0x33638640;
+	Node0x336330e0 -> Node0x33638390 [weight=0.2];
+	Node0x33638640 [shape=record,label="{loslib.c:279:}"];
+	Node0x33638640 -> Node0x336390d0;
+	Node0x33638640 -> Node0x33639170;
+	Node0x336390d0 [shape=record,label="{loslib.c:280:}"];
+	Node0x336390d0 -> Node0x336385b0;
+	Node0x33639170 [shape=record,label="{loslib.c:281:}"];
+	Node0x33639170 -> Node0x336397d0;
+	Node0x33639170 -> Node0x336385b0;
+	Node0x336397d0 [shape=record,label="{loslib.c:282:}"];
+	Node0x336397d0 -> Node0x3363ab90;
+	Node0x336385b0 [shape=record,label="{loslib.c:278:}"];
+	Node0x336385b0 -> Node0x33638640;
+	Node0x336385b0 -> Node0x33638390 [weight=0.2];
+	Node0x33638390 [shape=record,label="{loslib.c:288:}"];
+	Node0x33638390 -> Node0x3363ab90;
+	Node0x3363ab90 [shape=record,label="{loslib.c:290:}"];
+}

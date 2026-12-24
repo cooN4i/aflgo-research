@@ -1,0 +1,22 @@
+digraph "CFG for 'codeeq' function" {
+	label="CFG for 'codeeq' function";
+
+	Node0x1b1bbb30 [shape=record,label="{lcode.c:1542:}"];
+	Node0x1b1bbb30 -> Node0x1b1495f0;
+	Node0x1b1bbb30 -> Node0x1b1bd2c0;
+	Node0x1b1bd2c0 [shape=record,label="{lcode.c:1547:}"];
+	Node0x1b1bd2c0 -> Node0x1b1495f0;
+	Node0x1b1495f0 [shape=record,label="{lcode.c:1549:}"];
+	Node0x1b1495f0 -> Node0x1b14a210;
+	Node0x1b1495f0 -> Node0x1b14a170;
+	Node0x1b14a170 [shape=record,label="{lcode.c:1552:}"];
+	Node0x1b14a170 -> Node0x1b14a1c0;
+	Node0x1b14a210 [shape=record,label="{lcode.c:1554:}"];
+	Node0x1b14a210 -> Node0x1b14ab70;
+	Node0x1b14a210 -> Node0x1b14aad0;
+	Node0x1b14aad0 [shape=record,label="{lcode.c:1556:}"];
+	Node0x1b14aad0 -> Node0x1b14a1c0;
+	Node0x1b14ab70 [shape=record,label="{lcode.c:1560:}"];
+	Node0x1b14ab70 -> Node0x1b14a1c0;
+	Node0x1b14a1c0 [shape=record,label="{lcode.c:1562:}"];
+}

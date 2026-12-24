@@ -1,0 +1,5 @@
+digraph "CFG for 'luaV_tointeger' function" {
+	label="CFG for 'luaV_tointeger' function";
+
+	Node0x35997190 [shape=record,label="{lvm.c:153:}"];
+}

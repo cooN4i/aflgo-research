@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12JBIG2SegmentD0Ev' function" {
+	label="CFG for '_ZN12JBIG2SegmentD0Ev' function";
+
+	Node0x26f6e0a0 [shape=record,label="{JBIG2Stream.cc:565:}"];
+}

@@ -1,0 +1,19 @@
+digraph "CFG for 'lua_getstack' function" {
+	label="CFG for 'lua_getstack' function";
+
+	Node0x1c4eec10 [shape=record,label="{ldebug.c:167:}"];
+	Node0x1c4eec10 -> Node0x1c4f4ab0;
+	Node0x1c4eec10 -> Node0x1c4f3980;
+	Node0x1c4f3980 [shape=record,label="{ldebug.c:169:}"];
+	Node0x1c4f3980 -> Node0x1c4f5270;
+	Node0x1c4f3980 -> Node0x1c4f4cd0;
+	Node0x1c4f5270 [shape=record,label="{ldebug.c:170:}"];
+	Node0x1c4f5270 -> Node0x1c4f5270;
+	Node0x1c4f5270 -> Node0x1c4f4cd0;
+	Node0x1c4f4cd0 [shape=record,label="{ldebug.c:169:}"];
+	Node0x1c4f4cd0 -> Node0x1c4f4ab0;
+	Node0x1c4f4cd0 -> Node0x1c4f6360;
+	Node0x1c4f6360 [shape=record,label="{ldebug.c:173:}"];
+	Node0x1c4f6360 -> Node0x1c4f4ab0;
+	Node0x1c4f4ab0 [shape=record,label="{ldebug.c:178:}"];
+}

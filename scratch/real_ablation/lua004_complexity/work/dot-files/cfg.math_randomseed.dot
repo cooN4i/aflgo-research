@@ -1,0 +1,12 @@
+digraph "CFG for 'math_randomseed' function" {
+	label="CFG for 'math_randomseed' function";
+
+	Node0xc91b000 [shape=record,label="{lmathlib.c:619:}"];
+	Node0xc91b000 -> Node0xc91acc0;
+	Node0xc91b000 -> Node0xc91ad60;
+	Node0xc91acc0 [shape=record,label="{lmathlib.c:619:}"];
+	Node0xc91acc0 -> Node0xc91ad10;
+	Node0xc91ad60 [shape=record,label="{lmathlib.c:624:}"];
+	Node0xc91ad60 -> Node0xc91ad10;
+	Node0xc91ad10 [shape=record,label="{lmathlib.c:628:}"];
+}

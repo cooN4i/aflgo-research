@@ -1,0 +1,39 @@
+digraph "CFG for '_ZL16getCombiningCharj' function" {
+	label="CFG for '_ZL16getCombiningCharj' function";
+
+	Node0x12da5de0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x12da5de0 -> Node0x12db4880;
+	Node0x12da5de0 -> Node0x12db42c0;
+	Node0x12db42c0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x12db42c0 -> Node0x12db4880;
+	Node0x12db42c0 -> Node0x1311dea0;
+	Node0x12db4880 [shape=record,label="{TextOutputDev.cc:630:}"];
+	Node0x1311dea0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x1311dea0 -> Node0x12db4880;
+	Node0x1311dea0 -> Node0x1264fc60;
+	Node0x1264fc60 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x1264fc60 -> Node0x12db4880;
+	Node0x1264fc60 -> Node0x13143bf0;
+	Node0x13143bf0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x13143bf0 -> Node0x12db4880;
+	Node0x13143bf0 -> Node0x13137fb0;
+	Node0x13137fb0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x13137fb0 -> Node0x12db4880;
+	Node0x13137fb0 -> Node0x12028da0;
+	Node0x12028da0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x12028da0 -> Node0x12db4880;
+	Node0x12028da0 -> Node0x126550f0;
+	Node0x126550f0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x126550f0 -> Node0x12db4880;
+	Node0x126550f0 -> Node0x12e81ab0;
+	Node0x12e81ab0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x12e81ab0 -> Node0x12db4880;
+	Node0x12e81ab0 -> Node0x126293f0;
+	Node0x126293f0 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x126293f0 -> Node0x12db4880;
+	Node0x126293f0 -> Node0x12e8ab90;
+	Node0x12e8ab90 [shape=record,label="{TextOutputDev.cc:626:}"];
+	Node0x12e8ab90 -> Node0x12db4880;
+	Node0x12e8ab90 -> Node0x12ea74b0;
+	Node0x12ea74b0 [shape=record,label="{TextOutputDev.cc:626:}"];
+}

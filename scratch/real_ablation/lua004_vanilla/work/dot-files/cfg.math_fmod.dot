@@ -1,0 +1,25 @@
+digraph "CFG for 'math_fmod' function" {
+	label="CFG for 'math_fmod' function";
+
+	Node0x174901d0 [shape=record,label="{lmathlib.c:118:}"];
+	Node0x174901d0 -> Node0x174909a0;
+	Node0x174901d0 -> Node0x174909f0;
+	Node0x174909f0 [shape=record,label="{lmathlib.c:118:}"];
+	Node0x174909f0 -> Node0x174909a0;
+	Node0x174909f0 -> Node0x17490900;
+	Node0x17490900 [shape=record,label="{lmathlib.c:119:}"];
+	Node0x17490900 -> Node0x174939b0;
+	Node0x17490900 -> Node0x17493a50;
+	Node0x174939b0 [shape=record,label="{lmathlib.c:121:}"];
+	Node0x174939b0 -> Node0x17493f80;
+	Node0x174939b0 -> Node0x17493f30;
+	Node0x17493f80 [shape=record,label="{lmathlib.c:121:}"];
+	Node0x17493f80 -> Node0x17493f30;
+	Node0x17493f30 [shape=record,label="{lmathlib.c:122:}"];
+	Node0x17493f30 -> Node0x17490950;
+	Node0x17493a50 [shape=record,label="{lmathlib.c:125:}"];
+	Node0x17493a50 -> Node0x17490950;
+	Node0x174909a0 [shape=record,label="{lmathlib.c:128:}"];
+	Node0x174909a0 -> Node0x17490950;
+	Node0x17490950 [shape=record,label="{lmathlib.c:130:}"];
+}

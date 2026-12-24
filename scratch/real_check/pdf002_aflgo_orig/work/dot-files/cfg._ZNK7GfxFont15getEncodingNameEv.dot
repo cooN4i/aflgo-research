@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxFont15getEncodingNameEv' function" {
+	label="CFG for '_ZNK7GfxFont15getEncodingNameEv' function";
+
+	Node0xd9e4c30 [shape=record,label="{GfxFont.h:294:}"];
+}

@@ -1,0 +1,24 @@
+digraph "CFG for 'resume' function" {
+	label="CFG for 'resume' function";
+
+	Node0x28ac1b0 [shape=record,label="{ldo.c:742:}"];
+	Node0x28ac1b0 -> Node0x28aef40;
+	Node0x28ac1b0 -> Node0x28aefe0;
+	Node0x28aef40 [shape=record,label="{ldo.c:746:}"];
+	Node0x28aef40 -> Node0x28aef90;
+	Node0x28aefe0 [shape=record,label="{ldo.c:749:}"];
+	Node0x28aefe0 -> Node0x28b0260;
+	Node0x28aefe0 -> Node0x28b05e0;
+	Node0x28b0260 [shape=record,label="{ldo.c:752:}"];
+	Node0x28b0260 -> Node0x28b0590;
+	Node0x28b05e0 [shape=record,label="{ldo.c:756:}"];
+	Node0x28b05e0 -> Node0x28b0df0;
+	Node0x28b05e0 -> Node0x28b0da0;
+	Node0x28b0da0 [shape=record,label="{ldo.c:758:}"];
+	Node0x28b0da0 -> Node0x28b0df0;
+	Node0x28b0df0 [shape=record,label="{ldo.c:762:}"];
+	Node0x28b0df0 -> Node0x28b0590;
+	Node0x28b0590 [shape=record,label="{ldo.c:764:}"];
+	Node0x28b0590 -> Node0x28aef90;
+	Node0x28aef90 [shape=record,label="{ldo.c:766:}"];
+}

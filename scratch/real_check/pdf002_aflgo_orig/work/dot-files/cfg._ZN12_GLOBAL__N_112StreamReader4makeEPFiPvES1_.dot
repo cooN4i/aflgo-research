@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12_GLOBAL__N_112StreamReader4makeEPFiPvES1_' function" {
+	label="CFG for '_ZN12_GLOBAL__N_112StreamReader4makeEPFiPvES1_' function";
+
+	Node0x10d6a600 [shape=record,label="{FoFiIdentifier.cc:314:}"];
+}

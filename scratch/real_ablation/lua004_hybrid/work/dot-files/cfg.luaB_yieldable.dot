@@ -1,0 +1,10 @@
+digraph "CFG for 'luaB_yieldable' function" {
+	label="CFG for 'luaB_yieldable' function";
+
+	Node0x18515a90 [shape=record,label="{lcorolib.c:157:}"];
+	Node0x18515a90 -> Node0x185343e0;
+	Node0x18515a90 -> Node0x185203a0;
+	Node0x185203a0 [shape=record,label="{lcorolib.c:157:}"];
+	Node0x185203a0 -> Node0x185343e0;
+	Node0x185343e0 [shape=record,label="{lcorolib.c:157:}"];
+}

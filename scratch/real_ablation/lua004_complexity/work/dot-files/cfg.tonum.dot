@@ -1,0 +1,17 @@
+digraph "CFG for 'tonum' function" {
+	label="CFG for 'tonum' function";
+
+	Node0xb446430 [shape=record,label="{lstrlib.c:265:}"];
+	Node0xb446430 -> Node0xb4c0bd0;
+	Node0xb446430 -> Node0xb67f6e0;
+	Node0xb4c0bd0 [shape=record,label="{lstrlib.c:266:}"];
+	Node0xb4c0bd0 -> Node0xb446fc0;
+	Node0xb67f6e0 [shape=record,label="{lstrlib.c:270:}"];
+	Node0xb67f6e0 -> Node0xb5d2f30;
+	Node0xb67f6e0 -> Node0xb5d2f80;
+	Node0xb5d2f80 [shape=record,label="{lstrlib.c:272:}"];
+	Node0xb5d2f80 -> Node0xb5d2f30;
+	Node0xb5d2f30 [shape=record,label="{lstrlib.c:273:}"];
+	Node0xb5d2f30 -> Node0xb446fc0;
+	Node0xb446fc0 [shape=record,label="{lstrlib.c:274:}"];
+}

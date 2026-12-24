@@ -1,0 +1,47 @@
+digraph "CFG for 'str_gsub' function" {
+	label="CFG for 'str_gsub' function";
+
+	Node0xb5dd340 [shape=record,label="{lstrlib.c:943:}"];
+	Node0xb5dd340 -> Node0xb5ed7c0 [weight=2.25];
+	Node0xb5dd340 -> Node0xb6709f0 [weight=2.25];
+	Node0xb6709f0 [shape=record,label="{lstrlib.c:954:}"];
+	Node0xb6709f0 -> Node0xb5ed7c0;
+	Node0xb5ed7c0 [shape=record,label="{lstrlib.c:957:}"];
+	Node0xb5ed7c0 -> Node0xb5eecc0;
+	Node0xb5ed7c0 -> Node0xb486930;
+	Node0xb486930 [shape=record,label="{lstrlib.c:961:}"];
+	Node0xb486930 -> Node0xb5ef680;
+	Node0xb5eecc0 [shape=record,label="{lstrlib.c:959:}"];
+	Node0xb5eecc0 -> Node0xb5ef680;
+	Node0xb5ef680 [shape=record,label="{lstrlib.c:961:}"];
+	Node0xb5ef680 -> Node0xb5effa0;
+	Node0xb5effa0 [shape=record,label="{lstrlib.c:962:}"];
+	Node0xb5effa0 -> Node0xb5f03f0;
+	Node0xb5effa0 -> Node0xb5f0130;
+	Node0xb5f03f0 [shape=record,label="{lstrlib.c:964:}"];
+	Node0xb5f03f0 -> Node0xb5f0ae0 [weight=2.462];
+	Node0xb5f03f0 -> Node0xb5f0a40 [weight=2.462];
+	Node0xb5f0a40 [shape=record,label="{lstrlib.c:966:}"];
+	Node0xb5f0a40 -> Node0xb5f4330;
+	Node0xb5f0ae0 [shape=record,label="{lstrlib.c:970:}"];
+	Node0xb5f0ae0 -> Node0xb473a40 [weight=2.25];
+	Node0xb5f0ae0 -> Node0xb5f0130;
+	Node0xb473a40 [shape=record,label="{lstrlib.c:971:}"];
+	Node0xb473a40 -> Node0xb5f36b0;
+	Node0xb473a40 -> Node0xb5f3700;
+	Node0xb5f3700 [shape=record,label="{lstrlib.c:971:}"];
+	Node0xb5f3700 -> Node0xb5f36b0;
+	Node0xb5f36b0 [shape=record,label="{lstrlib.c:971:}"];
+	Node0xb5f36b0 -> Node0xb5f4330;
+	Node0xb5f4330 [shape=record,label="{%56}"];
+	Node0xb5f4330 -> Node0xb5f0130;
+	Node0xb5f4330 -> Node0xb5effa0;
+	Node0xb5f0130 [shape=record,label="{lstrlib.c:975:}"];
+	Node0xb5f0130 -> Node0xb552d50;
+	Node0xb5f0130 -> Node0xb552df0;
+	Node0xb552d50 [shape=record,label="{lstrlib.c:976:}"];
+	Node0xb552d50 -> Node0xb552da0;
+	Node0xb552df0 [shape=record,label="{lstrlib.c:978:}"];
+	Node0xb552df0 -> Node0xb552da0;
+	Node0xb552da0 [shape=record,label="{lstrlib.c:981:}"];
+}

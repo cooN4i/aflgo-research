@@ -1,0 +1,5 @@
+digraph "CFG for 'luaD_protectedparser' function" {
+	label="CFG for 'luaD_protectedparser' function";
+
+	Node0x3584db80 [shape=record,label="{ldo.c:961:}"];
+}

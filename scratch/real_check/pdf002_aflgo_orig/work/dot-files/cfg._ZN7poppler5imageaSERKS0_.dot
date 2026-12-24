@@ -1,0 +1,21 @@
+digraph "CFG for '_ZN7poppler5imageaSERKS0_' function" {
+	label="CFG for '_ZN7poppler5imageaSERKS0_' function";
+
+	Node0x414529b0 [shape=record,label="{poppler-image.cpp:486:}"];
+	Node0x414529b0 -> Node0x41452cc0;
+	Node0x414529b0 -> Node0x41453730;
+	Node0x41453730 [shape=record,label="{poppler-image.cpp:489:}"];
+	Node0x41453730 -> Node0x41453ae0;
+	Node0x41453730 -> Node0x41453a90;
+	Node0x41453a90 [shape=record,label="{poppler-image.cpp:490:}"];
+	Node0x41453a90 -> Node0x41453ae0;
+	Node0x41453ae0 [shape=record,label="{poppler-image.cpp:492:}"];
+	Node0x41453ae0 -> Node0x41452cc0;
+	Node0x41453ae0 -> Node0x41454f90;
+	Node0x41454f90 [shape=record,label="{poppler-image.cpp:494:}"];
+	Node0x41454f90 -> Node0x414557c0;
+	Node0x41454f90 -> Node0x41452cc0;
+	Node0x414557c0 [shape=record,label="{poppler-image.cpp:495:}"];
+	Node0x414557c0 -> Node0x41452cc0;
+	Node0x41452cc0 [shape=record,label="{poppler-image.cpp:498:}"];
+}

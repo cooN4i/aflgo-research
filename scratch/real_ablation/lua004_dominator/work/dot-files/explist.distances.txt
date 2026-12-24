@@ -1,0 +1,3 @@
+lparser.c:1014:,100.0
+lparser.c:1015:,101.2
+lparser.c:1016:,100.0

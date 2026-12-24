@@ -1,0 +1,31 @@
+digraph "CFG for '_ZNK7poppler8document14has_permissionENS_15permission_enumE' function" {
+	label="CFG for '_ZNK7poppler8document14has_permissionENS_15permission_enumE' function";
+
+	Node0x3efbcac0 [shape=record,label="{poppler-document.cpp:774:}"];
+	Node0x3efbcac0 -> Node0x3efbbb40;
+	Node0x3efbcac0 -> Node0x3ee33fa0;
+	Node0x3efbcac0 -> Node0x3e97bc70;
+	Node0x3efbcac0 -> Node0x3e97bde0;
+	Node0x3efbcac0 -> Node0x3e97be30;
+	Node0x3efbcac0 -> Node0x3e97bf50;
+	Node0x3efbcac0 -> Node0x3e97bfa0;
+	Node0x3efbcac0 -> Node0x3e97c0c0;
+	Node0x3efbcac0 -> Node0x3e97c110;
+	Node0x3ee33fa0 [shape=record,label="{poppler-document.cpp:776:}"];
+	Node0x3ee33fa0 -> Node0x3efbbb40;
+	Node0x3e97bc70 [shape=record,label="{poppler-document.cpp:778:}"];
+	Node0x3e97bc70 -> Node0x3efbbb40;
+	Node0x3e97bde0 [shape=record,label="{poppler-document.cpp:780:}"];
+	Node0x3e97bde0 -> Node0x3efbbb40;
+	Node0x3e97be30 [shape=record,label="{poppler-document.cpp:782:}"];
+	Node0x3e97be30 -> Node0x3efbbb40;
+	Node0x3e97bf50 [shape=record,label="{poppler-document.cpp:784:}"];
+	Node0x3e97bf50 -> Node0x3efbbb40;
+	Node0x3e97bfa0 [shape=record,label="{poppler-document.cpp:786:}"];
+	Node0x3e97bfa0 -> Node0x3efbbb40;
+	Node0x3e97c0c0 [shape=record,label="{poppler-document.cpp:788:}"];
+	Node0x3e97c0c0 -> Node0x3efbbb40;
+	Node0x3e97c110 [shape=record,label="{poppler-document.cpp:790:}"];
+	Node0x3e97c110 -> Node0x3efbbb40;
+	Node0x3efbbb40 [shape=record,label="{poppler-document.cpp:793:}"];
+}

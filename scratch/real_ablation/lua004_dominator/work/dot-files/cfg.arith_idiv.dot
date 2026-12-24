@@ -1,0 +1,5 @@
+digraph "CFG for 'arith_idiv' function" {
+	label="CFG for 'arith_idiv' function";
+
+	Node0x21e6aaf0 [shape=record,label="{lstrlib.c:322:}"];
+}

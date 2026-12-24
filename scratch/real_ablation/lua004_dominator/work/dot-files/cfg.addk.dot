@@ -1,0 +1,43 @@
+digraph "CFG for 'addk' function" {
+	label="CFG for 'addk' function";
+
+	Node0xdcdd670 [shape=record,label="{lcode.c:544:}"];
+	Node0xdcdd670 -> Node0xdce0f80 [weight=0.2];
+	Node0xdcdd670 -> Node0xdce3a60;
+	Node0xdce0f80 [shape=record,label="{lcode.c:550:}"];
+	Node0xdce0f80 -> Node0xdce4400 [weight=0.2];
+	Node0xdce0f80 -> Node0xdce3a60;
+	Node0xdce4400 [shape=record,label="{lcode.c:552:}"];
+	Node0xdce4400 -> Node0xdce4380 [weight=0.2];
+	Node0xdce4400 -> Node0xdce3a60;
+	Node0xdce4380 [shape=record,label="{lcode.c:552:}"];
+	Node0xdce4380 -> Node0xdce3a60;
+	Node0xdce4380 -> Node0xdce5fe0;
+	Node0xdce3a60 [shape=record,label="{lcode.c:557:}"];
+	Node0xdce3a60 -> Node0xdcb8bb0;
+	Node0xdce3a60 -> Node0xdce8dc0;
+	Node0xdcb8bb0 [shape=record,label="{lcode.c:564:}"];
+	Node0xdcb8bb0 -> Node0xdd6e3c0;
+	Node0xdcb8bb0 -> Node0xdc374d0;
+	Node0xdc374d0 [shape=record,label="{lcode.c:564:}"];
+	Node0xdc374d0 -> Node0xdd6e3c0;
+	Node0xdc374d0 -> Node0xdc374d0;
+	Node0xdd6e3c0 [shape=record,label="{lcode.c:564:}"];
+	Node0xdd6e3c0 -> Node0xdce8dc0;
+	Node0xdd6e3c0 -> Node0xdce91e0;
+	Node0xdce91e0 [shape=record,label="{lcode.c:564:}"];
+	Node0xdce91e0 -> Node0xdce91e0;
+	Node0xdce91e0 -> Node0xdce8dc0;
+	Node0xdce8dc0 [shape=record,label="{lcode.c:565:}"];
+	Node0xdce8dc0 -> Node0xdce5fe0;
+	Node0xdce8dc0 -> Node0xdc67460;
+	Node0xdc67460 [shape=record,label="{lcode.c:567:}"];
+	Node0xdc67460 -> Node0xdce5fe0;
+	Node0xdc67460 -> Node0xdc67410;
+	Node0xdc67410 [shape=record,label="{lcode.c:567:}"];
+	Node0xdc67410 -> Node0xdce5fe0;
+	Node0xdc67410 -> Node0xdc67320;
+	Node0xdc67320 [shape=record,label="{lcode.c:567:}"];
+	Node0xdc67320 -> Node0xdce5fe0;
+	Node0xdce5fe0 [shape=record,label="{lcode.c:569:}"];
+}

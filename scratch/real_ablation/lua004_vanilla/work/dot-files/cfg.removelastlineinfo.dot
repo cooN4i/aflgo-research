@@ -1,0 +1,12 @@
+digraph "CFG for 'removelastlineinfo' function" {
+	label="CFG for 'removelastlineinfo' function";
+
+	Node0x1c3d91c0 [shape=record,label="{lcode.c:354:}"];
+	Node0x1c3d91c0 -> Node0x1c347380;
+	Node0x1c3d91c0 -> Node0x1c3472e0;
+	Node0x1c3472e0 [shape=record,label="{lcode.c:356:}"];
+	Node0x1c3472e0 -> Node0x1c347330;
+	Node0x1c347380 [shape=record,label="{lcode.c:362:}"];
+	Node0x1c347380 -> Node0x1c347330;
+	Node0x1c347330 [shape=record,label="{lcode.c:365:}"];
+}

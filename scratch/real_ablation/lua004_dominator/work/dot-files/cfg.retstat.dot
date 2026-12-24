@@ -1,0 +1,29 @@
+digraph "CFG for 'retstat' function" {
+	label="CFG for 'retstat' function";
+
+	Node0x2bc7ea60 [shape=record,label="{lparser.c:1814:}"];
+	Node0x2bc7ea60 -> Node0x2bc85700 [weight=0.2];
+	Node0x2bc7ea60 -> Node0x2bc85660;
+	Node0x2bc85700 [shape=record,label="{lparser.c:1818:}"];
+	Node0x2bc85700 -> Node0x2bc85660;
+	Node0x2bc85700 -> Node0x2bc856b0 [weight=0.2];
+	Node0x2bc856b0 [shape=record,label="{lparser.c:1821:}"];
+	Node0x2bc856b0 -> Node0x2bc86490;
+	Node0x2bc856b0 -> Node0x2bc86530 [weight=0.2];
+	Node0x2bc86490 [shape=record,label="{lparser.c:1823:}"];
+	Node0x2bc86490 -> Node0x2bc86e10;
+	Node0x2bc86490 -> Node0x2bc85660;
+	Node0x2bc86e10 [shape=record,label="{lparser.c:1824:}"];
+	Node0x2bc86e10 -> Node0x2bc86d70;
+	Node0x2bc86e10 -> Node0x2bc85660;
+	Node0x2bc86d70 [shape=record,label="{lparser.c:1825:}"];
+	Node0x2bc86d70 -> Node0x2bc85660;
+	Node0x2bc86530 [shape=record,label="{lparser.c:1831:}"];
+	Node0x2bc86530 -> Node0x2bc88ad0 [weight=0.2];
+	Node0x2bc86530 -> Node0x2bc88b70 [weight=0.2];
+	Node0x2bc88ad0 [shape=record,label="{lparser.c:1832:}"];
+	Node0x2bc88ad0 -> Node0x2bc85660;
+	Node0x2bc88b70 [shape=record,label="{lparser.c:1834:}"];
+	Node0x2bc88b70 -> Node0x2bc85660;
+	Node0x2bc85660 [shape=record,label="{lparser.c:1839:}"];
+}

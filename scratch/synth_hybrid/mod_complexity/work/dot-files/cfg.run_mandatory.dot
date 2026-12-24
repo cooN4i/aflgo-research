@@ -1,0 +1,18 @@
+digraph "CFG for 'run_mandatory' function" {
+	label="CFG for 'run_mandatory' function";
+
+	Node0x22f40ca0 [shape=record,label="{bench.c:77:}"];
+	Node0x22f40ca0 -> Node0x22f40eb0;
+	Node0x22f40ca0 -> Node0x22f45540;
+	Node0x22f45540 [shape=record,label="{bench.c:79:}"];
+	Node0x22f45540 -> Node0x22f46000;
+	Node0x22f45540 -> Node0x22f40eb0;
+	Node0x22f46000 [shape=record,label="{bench.c:81:}"];
+	Node0x22f46000 -> Node0x22f46530;
+	Node0x22f46000 -> Node0x22f40eb0;
+	Node0x22f46530 [shape=record,label="{bench.c:81:}"];
+	Node0x22f46530 -> Node0x22f46490;
+	Node0x22f46530 -> Node0x22f40eb0;
+	Node0x22f46490 [shape=record,label="{bench.c:82:}"];
+	Node0x22f40eb0 [shape=record,label="{bench.c:85:}"];
+}

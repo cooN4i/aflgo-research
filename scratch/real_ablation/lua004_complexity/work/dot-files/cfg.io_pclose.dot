@@ -1,0 +1,5 @@
+digraph "CFG for 'io_pclose' function" {
+	label="CFG for 'io_pclose' function";
+
+	Node0x38e22af0 [shape=record,label="{liolib.c:284:}"];
+}

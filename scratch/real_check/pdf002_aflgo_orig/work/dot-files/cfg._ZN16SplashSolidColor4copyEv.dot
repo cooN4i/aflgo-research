@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN16SplashSolidColor4copyEv' function" {
+	label="CFG for '_ZN16SplashSolidColor4copyEv' function";
+
+	Node0x19bcbaf0 [shape=record,label="{SplashPattern.h:71:}"];
+}

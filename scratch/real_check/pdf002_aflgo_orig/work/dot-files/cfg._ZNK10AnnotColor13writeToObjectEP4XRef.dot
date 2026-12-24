@@ -1,0 +1,20 @@
+digraph "CFG for '_ZNK10AnnotColor13writeToObjectEP4XRef' function" {
+	label="CFG for '_ZNK10AnnotColor13writeToObjectEP4XRef' function";
+
+	Node0x15c79f50 [shape=record,label="{Annot.cc:765:}"];
+	Node0x15c79f50 -> Node0x15c7a810;
+	Node0x15c79f50 -> Node0x15c7a8b0;
+	Node0x15c7a810 [shape=record,label="{Annot.cc:766:}"];
+	Node0x15c7a810 -> Node0x15c79bf0;
+	Node0x15c7a8b0 [shape=record,label="{Annot.cc:768:}"];
+	Node0x15c7a8b0 -> Node0x15bb8950;
+	Node0x15c7a8b0 -> Node0x15c7bff0;
+	Node0x15bb8950 [shape=record,label="{Annot.cc:769:}"];
+	Node0x15bb8950 -> Node0x15c7c040;
+	Node0x15c7bff0 [shape=record,label="{Annot.cc:771:}"];
+	Node0x15c7bff0 -> Node0x15c79bf0;
+	Node0x15c7c040 [shape=record,label="{Annot.cc:770:}"];
+	Node0x15c7c040 -> Node0x15c7c040;
+	Node0x15c7c040 -> Node0x15c7bff0;
+	Node0x15c79bf0 [shape=record,label="{Annot.cc:773:}"];
+}

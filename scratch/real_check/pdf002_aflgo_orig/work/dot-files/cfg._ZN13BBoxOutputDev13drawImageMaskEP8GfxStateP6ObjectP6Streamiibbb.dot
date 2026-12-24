@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13BBoxOutputDev13drawImageMaskEP8GfxStateP6ObjectP6Streamiibbb' function" {
+	label="CFG for '_ZN13BBoxOutputDev13drawImageMaskEP8GfxStateP6ObjectP6Streamiibbb' function";
+
+	Node0x40f8b5a0 [shape=record,label="{BBoxOutputDev.cc:75:}"];
+}

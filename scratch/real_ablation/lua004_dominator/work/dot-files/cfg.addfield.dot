@@ -1,0 +1,10 @@
+digraph "CFG for 'addfield' function" {
+	label="CFG for 'addfield' function";
+
+	Node0x3b324d90 [shape=record,label="{ltablib.c:147:}"];
+	Node0x3b324d90 -> Node0x3b331d50 [weight=0.2];
+	Node0x3b324d90 -> Node0x3b332340;
+	Node0x3b331d50 [shape=record,label="{ltablib.c:150:}"];
+	Node0x3b331d50 -> Node0x3b332340;
+	Node0x3b332340 [shape=record,label="{ltablib.c:151:}"];
+}

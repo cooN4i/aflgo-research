@@ -1,0 +1,6 @@
+lmathlib.c:118:,95.670668953687823
+lmathlib.c:118:,95.670668953687823
+lmathlib.c:119:,82.4969696969697
+lmathlib.c:121:,80
+lmathlib.c:121:,80
+lmathlib.c:128:,110

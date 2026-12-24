@@ -1,0 +1,10 @@
+digraph "CFG for 'luaB_error' function" {
+	label="CFG for 'luaB_error' function";
+
+	Node0x14744710 [shape=record,label="{lbaselib.c:115:}"];
+	Node0x14744710 -> Node0x147399f0;
+	Node0x14744710 -> Node0x14739a40;
+	Node0x147399f0 [shape=record,label="{lbaselib.c:118:}"];
+	Node0x147399f0 -> Node0x14739a40;
+	Node0x14739a40 [shape=record,label="{lbaselib.c:122:}"];
+}

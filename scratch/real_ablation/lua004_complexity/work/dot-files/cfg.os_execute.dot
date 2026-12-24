@@ -1,0 +1,12 @@
+digraph "CFG for 'os_execute' function" {
+	label="CFG for 'os_execute' function";
+
+	Node0x167562a0 [shape=record,label="{loslib.c:143:}"];
+	Node0x167562a0 -> Node0x1675d0f0;
+	Node0x167562a0 -> Node0x1675ca60;
+	Node0x1675ca60 [shape=record,label="{loslib.c:148:}"];
+	Node0x1675ca60 -> Node0x1673fb50;
+	Node0x1675d0f0 [shape=record,label="{loslib.c:150:}"];
+	Node0x1675d0f0 -> Node0x1673fb50;
+	Node0x1673fb50 [shape=record,label="{loslib.c:153:}"];
+}

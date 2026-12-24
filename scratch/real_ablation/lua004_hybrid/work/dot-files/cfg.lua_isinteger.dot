@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_isinteger' function" {
+	label="CFG for 'lua_isinteger' function";
+
+	Node0x38c2b160 [shape=record,label="{lapi.c:306:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN20GfxIndexedColorSpaceD0Ev' function" {
+	label="CFG for '_ZN20GfxIndexedColorSpaceD0Ev' function";
+
+	Node0x38e60b70 [shape=record,label="{GfxState.cc:2338:}"];
+}

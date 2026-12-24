@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler24set_debug_error_functionEPFvRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPvES8_' function" {
+	label="CFG for '_ZN7poppler24set_debug_error_functionEPFvRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPvES8_' function";
+
+	Node0x14314af0 [shape=record,label="{poppler-global.cpp:388:}"];
+}

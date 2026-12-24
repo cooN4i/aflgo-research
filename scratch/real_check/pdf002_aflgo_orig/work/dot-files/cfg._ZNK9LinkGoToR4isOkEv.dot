@@ -1,0 +1,13 @@
+digraph "CFG for '_ZNK9LinkGoToR4isOkEv' function" {
+	label="CFG for '_ZNK9LinkGoToR4isOkEv' function";
+
+	Node0x28ce06a0 [shape=record,label="{Link.h:202:}"];
+	Node0x28ce06a0 -> Node0x28ce1040;
+	Node0x28ce06a0 -> Node0x28ce0ff0;
+	Node0x28ce1040 [shape=record,label="{Link.h:202:}"];
+	Node0x28ce1040 -> Node0x28ce0ff0;
+	Node0x28ce1040 -> Node0x28ce0be0;
+	Node0x28ce0be0 [shape=record,label="{Link.h:202:}"];
+	Node0x28ce0be0 -> Node0x28ce0ff0;
+	Node0x28ce0ff0 [shape=record,label="{Link.h:202:}"];
+}

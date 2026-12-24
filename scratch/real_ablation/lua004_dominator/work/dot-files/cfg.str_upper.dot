@@ -1,0 +1,13 @@
+digraph "CFG for 'str_upper' function" {
+	label="CFG for 'str_upper' function";
+
+	Node0x21e091a0 [shape=record,label="{lstrlib.c:138:}"];
+	Node0x21e091a0 -> Node0x21e0c410;
+	Node0x21e091a0 -> Node0x21e0e850;
+	Node0x21e0e850 [shape=record,label="{lstrlib.c:143:}"];
+	Node0x21e0e850 -> Node0x21e0c7e0;
+	Node0x21e0c7e0 [shape=record,label="{lstrlib.c:144:}"];
+	Node0x21e0c7e0 -> Node0x21e0c7e0;
+	Node0x21e0c7e0 -> Node0x21e0c410;
+	Node0x21e0c410 [shape=record,label="{lstrlib.c:143:}"];
+}

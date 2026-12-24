@@ -1,0 +1,9 @@
+digraph "CFG for '_ZNK6Object13dictGetLengthEv' function" {
+	label="CFG for '_ZNK6Object13dictGetLengthEv' function";
+
+	Node0x2fb8b6c0 [shape=record,label="{Object.h:586:}"];
+	Node0x2fb8b6c0 -> Node0x2fb8b9b0;
+	Node0x2fb8b6c0 -> Node0x2fb8b960;
+	Node0x2fb8b960 [shape=record,label="{Object.h:586:}"];
+	Node0x2fb8b9b0 [shape=record,label="{Object.h:587:}"];
+}

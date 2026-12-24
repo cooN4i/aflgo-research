@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxFont17getEmbeddedFontIDEP3Ref' function" {
+	label="CFG for '_ZNK7GfxFont17getEmbeddedFontIDEP3Ref' function";
+
+	Node0x3be74d40 [shape=record,label="{GfxFont.h:229:}"];
+}

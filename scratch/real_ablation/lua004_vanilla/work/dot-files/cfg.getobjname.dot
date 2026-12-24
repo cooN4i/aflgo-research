@@ -1,0 +1,48 @@
+digraph "CFG for 'getobjname' function" {
+	label="CFG for 'getobjname' function";
+
+	Node0x23a9abf0 [shape=record,label="{ldebug.c:544:}"];
+	Node0x23a9abf0 -> Node0x23b2bd70;
+	Node0x23b2bd70 [shape=record,label="{ldebug.c:532:}"];
+	Node0x23b2bd70 -> Node0x23ba6860;
+	Node0x23b2bd70 -> Node0x23ba6e50;
+	Node0x23ba6860 [shape=record,label="{ldebug.c:536:}"];
+	Node0x23ba6860 -> Node0x23ba6e50;
+	Node0x23ba6860 -> Node0x23ad9740;
+	Node0x23ad9740 [shape=record,label="{ldebug.c:538:}"];
+	Node0x23ad9740 -> Node0x23ba6e50;
+	Node0x23ad9740 -> Node0x23ba8b80;
+	Node0x23ad9740 -> Node0x23baa630;
+	Node0x23ad9740 -> Node0x23acf650;
+	Node0x23ad9740 -> Node0x23a46640;
+	Node0x23ad9740 -> Node0x23bac830;
+	Node0x23ad9740 -> Node0x23bae2c0;
+	Node0x23ad9740 -> Node0x23bb1ab0;
+	Node0x23ad9740 -> Node0x23baf150;
+	Node0x23ad9740 -> Node0x23baf1a0;
+	Node0x23ba8b80 [shape=record,label="{ldebug.c:542:}"];
+	Node0x23ba8b80 -> Node0x23b2bd70;
+	Node0x23ba8b80 -> Node0x23ba6e50;
+	Node0x23baa630 [shape=record,label="{ldebug.c:548:}"];
+	Node0x23baa630 -> Node0x23ba6e50;
+	Node0x23acf650 [shape=record,label="{ldebug.c:553:}"];
+	Node0x23acf650 -> Node0x23ba6e50;
+	Node0x23a46640 [shape=record,label="{ldebug.c:558:}"];
+	Node0x23a46640 -> Node0x23ba6e50;
+	Node0x23bac830 [shape=record,label="{ldebug.c:562:}"];
+	Node0x23bac830 -> Node0x23ba6e50;
+	Node0x23bae2c0 [shape=record,label="{ldebug.c:567:}"];
+	Node0x23bae2c0 -> Node0x23ba6e50;
+	Node0x23baf150 [shape=record,label="{ldebug.c:572:}"];
+	Node0x23baf150 -> Node0x23baf1f0;
+	Node0x23baf1a0 [shape=record,label="{ldebug.c:573:}"];
+	Node0x23baf1a0 -> Node0x23baf1f0;
+	Node0x23baf1f0 [shape=record,label="{ldebug.c:572:}"];
+	Node0x23baf1f0 -> Node0x23bafec0;
+	Node0x23baf1f0 -> Node0x23ba6e50;
+	Node0x23bafec0 [shape=record,label="{ldebug.c:575:}"];
+	Node0x23bafec0 -> Node0x23ba6e50;
+	Node0x23bb1ab0 [shape=record,label="{ldebug.c:581:}"];
+	Node0x23bb1ab0 -> Node0x23ba6e50;
+	Node0x23ba6e50 [shape=record,label="{ldebug.c:588:}"];
+}

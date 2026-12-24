@@ -1,0 +1,12 @@
+digraph "CFG for 'interror' function" {
+	label="CFG for 'interror' function";
+
+	Node0x1018f210 [shape=record,label="{lauxlib.c:435:}"];
+	Node0x1018f210 -> Node0x101916f0;
+	Node0x1018f210 -> Node0x1018f6a0;
+	Node0x1018f6a0 [shape=record,label="{lauxlib.c:436:}"];
+	Node0x1018f6a0 -> Node0x101916a0;
+	Node0x101916f0 [shape=record,label="{lauxlib.c:438:}"];
+	Node0x101916f0 -> Node0x101916a0;
+	Node0x101916a0 [shape=record,label="{lauxlib.c:439:}"];
+}

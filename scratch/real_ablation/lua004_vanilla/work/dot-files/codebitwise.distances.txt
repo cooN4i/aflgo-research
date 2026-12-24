@@ -1,0 +1,7 @@
+lcode.c:1489:,100
+lcode.c:1489:,100
+lcode.c:1490:,102
+lcode.c:1493:,100
+lcode.c:1493:,100
+lcode.c:1494:,110
+lcode.c:1498:,100

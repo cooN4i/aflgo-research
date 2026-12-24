@@ -1,0 +1,39 @@
+digraph "CFG for 'copywithendian' function" {
+	label="CFG for 'copywithendian' function";
+
+	Node0xb64ba80 [shape=record,label="{lstrlib.c:1531:}"];
+	Node0xb64ba80 -> Node0xb652a50;
+	Node0xb64ba80 -> Node0xb652af0;
+	Node0xb652a50 [shape=record,label="{lstrlib.c:1532:}"];
+	Node0xb652a50 -> Node0xb652aa0;
+	Node0xb652af0 [shape=record,label="{lstrlib.c:1535:}"];
+	Node0xb652af0 -> Node0xb652aa0 [weight=6.0];
+	Node0xb652af0 -> Node0xb59f880 [weight=6.0];
+	Node0xb59f880 [shape=record,label="{lstrlib.c:1534:}"];
+	Node0xb59f880 -> Node0xb5831d0;
+	Node0xb59f880 -> Node0xb56a500;
+	Node0xb56a500 [shape=record,label="{lstrlib.c:1535:}"];
+	Node0xb56a500 -> Node0xb5831d0 [weight=6.0];
+	Node0xb56a500 -> Node0xb65c7c0 [weight=6.0];
+	Node0xb65c7c0 [shape=record,label="{lstrlib.c:1535:}"];
+	Node0xb65c7c0 -> Node0xb5fc160 [weight=6.0];
+	Node0xb5fc160 [shape=record,label="{lstrlib.c:1536:}"];
+	Node0xb5fc160 -> Node0xb63acc0 [weight=6.0];
+	Node0xb5fc160 -> Node0xb5fc160 [weight=6.0];
+	Node0xb63acc0 [shape=record,label="{lstrlib.c:1535:}"];
+	Node0xb63acc0 -> Node0xb652aa0 [weight=6.0];
+	Node0xb63acc0 -> Node0xb5831d0 [weight=6.0];
+	Node0xb5831d0 [shape=record,label="{lstrlib.c:1535:}"];
+	Node0xb5831d0 -> Node0xb530200 [weight=6.0];
+	Node0xb5831d0 -> Node0xb5a8990 [weight=6.0];
+	Node0xb5a8990 [shape=record,label="{lstrlib.c:1535:}"];
+	Node0xb5a8990 -> Node0xb530200 [weight=6.0];
+	Node0xb5a8990 -> Node0xb5a8990 [weight=6.0];
+	Node0xb530200 [shape=record,label="{lstrlib.c:1535:}"];
+	Node0xb530200 -> Node0xb652aa0 [weight=6.0];
+	Node0xb530200 -> Node0xb653b40 [weight=6.0];
+	Node0xb653b40 [shape=record,label="{lstrlib.c:1536:}"];
+	Node0xb653b40 -> Node0xb652aa0 [weight=6.0];
+	Node0xb653b40 -> Node0xb653b40 [weight=6.0];
+	Node0xb652aa0 [shape=record,label="{lstrlib.c:1538:}"];
+}

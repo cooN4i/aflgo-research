@@ -1,0 +1,48 @@
+digraph "CFG for 'getobjname' function" {
+	label="CFG for 'getobjname' function";
+
+	Node0x3b2711e0 [shape=record,label="{ldebug.c:544:}"];
+	Node0x3b2711e0 -> Node0x3b1f2d70;
+	Node0x3b1f2d70 [shape=record,label="{ldebug.c:532:}"];
+	Node0x3b1f2d70 -> Node0x3b26d860;
+	Node0x3b1f2d70 -> Node0x3b26de50;
+	Node0x3b26d860 [shape=record,label="{ldebug.c:536:}"];
+	Node0x3b26d860 -> Node0x3b26de50;
+	Node0x3b26d860 -> Node0x3b1a0740;
+	Node0x3b1a0740 [shape=record,label="{ldebug.c:538:}"];
+	Node0x3b1a0740 -> Node0x3b26de50 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b26fb80 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b271630 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b196650 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b10d640 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b273830 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b2752c0 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b278ab0 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b276150 [weight=4.75];
+	Node0x3b1a0740 -> Node0x3b2761a0 [weight=4.75];
+	Node0x3b26fb80 [shape=record,label="{ldebug.c:542:}"];
+	Node0x3b26fb80 -> Node0x3b1f2d70;
+	Node0x3b26fb80 -> Node0x3b26de50;
+	Node0x3b271630 [shape=record,label="{ldebug.c:548:}"];
+	Node0x3b271630 -> Node0x3b26de50;
+	Node0x3b196650 [shape=record,label="{ldebug.c:553:}"];
+	Node0x3b196650 -> Node0x3b26de50;
+	Node0x3b10d640 [shape=record,label="{ldebug.c:558:}"];
+	Node0x3b10d640 -> Node0x3b26de50;
+	Node0x3b273830 [shape=record,label="{ldebug.c:562:}"];
+	Node0x3b273830 -> Node0x3b26de50;
+	Node0x3b2752c0 [shape=record,label="{ldebug.c:567:}"];
+	Node0x3b2752c0 -> Node0x3b26de50;
+	Node0x3b276150 [shape=record,label="{ldebug.c:572:}"];
+	Node0x3b276150 -> Node0x3b2761f0;
+	Node0x3b2761a0 [shape=record,label="{ldebug.c:573:}"];
+	Node0x3b2761a0 -> Node0x3b2761f0;
+	Node0x3b2761f0 [shape=record,label="{ldebug.c:572:}"];
+	Node0x3b2761f0 -> Node0x3b276ec0;
+	Node0x3b2761f0 -> Node0x3b26de50;
+	Node0x3b276ec0 [shape=record,label="{ldebug.c:575:}"];
+	Node0x3b276ec0 -> Node0x3b26de50;
+	Node0x3b278ab0 [shape=record,label="{ldebug.c:581:}"];
+	Node0x3b278ab0 -> Node0x3b26de50;
+	Node0x3b26de50 [shape=record,label="{ldebug.c:588:}"];
+}

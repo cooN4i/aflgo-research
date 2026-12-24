@@ -1,0 +1,11 @@
+digraph "CFG for 'push_captures' function" {
+	label="CFG for 'push_captures' function";
+
+	Node0x21c91b00 [shape=record,label="{lstrlib.c:737:}"];
+	Node0x21c91b00 -> Node0x21d5d240;
+	Node0x21c91b00 -> Node0x21d5d610;
+	Node0x21d5d610 [shape=record,label="{lstrlib.c:740:}"];
+	Node0x21d5d610 -> Node0x21d5d240;
+	Node0x21d5d610 -> Node0x21d5d610;
+	Node0x21d5d240 [shape=record,label="{lstrlib.c:741:}"];
+}

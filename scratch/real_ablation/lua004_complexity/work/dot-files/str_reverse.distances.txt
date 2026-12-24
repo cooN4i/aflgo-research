@@ -1,0 +1,3 @@
+lstrlib.c:113:,90.0
+lstrlib.c:118:,112.0
+lstrlib.c:117:,110.0

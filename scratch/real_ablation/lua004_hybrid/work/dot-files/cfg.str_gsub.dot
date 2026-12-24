@@ -1,0 +1,47 @@
+digraph "CFG for 'str_gsub' function" {
+	label="CFG for 'str_gsub' function";
+
+	Node0x1f62b340 [shape=record,label="{lstrlib.c:943:}"];
+	Node0x1f62b340 -> Node0x1f63b7c0 [weight=2.25];
+	Node0x1f62b340 -> Node0x1f583040 [weight=2.25];
+	Node0x1f583040 [shape=record,label="{lstrlib.c:954:}"];
+	Node0x1f583040 -> Node0x1f63b7c0;
+	Node0x1f63b7c0 [shape=record,label="{lstrlib.c:957:}"];
+	Node0x1f63b7c0 -> Node0x1f63ccc0;
+	Node0x1f63b7c0 -> Node0x1f616290;
+	Node0x1f616290 [shape=record,label="{lstrlib.c:961:}"];
+	Node0x1f616290 -> Node0x1f63d680;
+	Node0x1f63ccc0 [shape=record,label="{lstrlib.c:959:}"];
+	Node0x1f63ccc0 -> Node0x1f63d680;
+	Node0x1f63d680 [shape=record,label="{lstrlib.c:961:}"];
+	Node0x1f63d680 -> Node0x1f63dfa0;
+	Node0x1f63dfa0 [shape=record,label="{lstrlib.c:962:}"];
+	Node0x1f63dfa0 -> Node0x1f63e3f0;
+	Node0x1f63dfa0 -> Node0x1f63e130;
+	Node0x1f63e3f0 [shape=record,label="{lstrlib.c:964:}"];
+	Node0x1f63e3f0 -> Node0x1f63eae0 [weight=2.462];
+	Node0x1f63e3f0 -> Node0x1f63ea40 [weight=2.462];
+	Node0x1f63ea40 [shape=record,label="{lstrlib.c:966:}"];
+	Node0x1f63ea40 -> Node0x1f642330;
+	Node0x1f63eae0 [shape=record,label="{lstrlib.c:970:}"];
+	Node0x1f63eae0 -> Node0x1f4c1a40 [weight=2.25];
+	Node0x1f63eae0 -> Node0x1f63e130;
+	Node0x1f4c1a40 [shape=record,label="{lstrlib.c:971:}"];
+	Node0x1f4c1a40 -> Node0x1f6416b0;
+	Node0x1f4c1a40 -> Node0x1f641700;
+	Node0x1f641700 [shape=record,label="{lstrlib.c:971:}"];
+	Node0x1f641700 -> Node0x1f6416b0;
+	Node0x1f6416b0 [shape=record,label="{lstrlib.c:971:}"];
+	Node0x1f6416b0 -> Node0x1f642330;
+	Node0x1f642330 [shape=record,label="{%56}"];
+	Node0x1f642330 -> Node0x1f63e130;
+	Node0x1f642330 -> Node0x1f63dfa0;
+	Node0x1f63e130 [shape=record,label="{lstrlib.c:975:}"];
+	Node0x1f63e130 -> Node0x1f5a0d50;
+	Node0x1f63e130 -> Node0x1f5a0df0;
+	Node0x1f5a0d50 [shape=record,label="{lstrlib.c:976:}"];
+	Node0x1f5a0d50 -> Node0x1f5a0da0;
+	Node0x1f5a0df0 [shape=record,label="{lstrlib.c:978:}"];
+	Node0x1f5a0df0 -> Node0x1f5a0da0;
+	Node0x1f5a0da0 [shape=record,label="{lstrlib.c:981:}"];
+}

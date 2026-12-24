@@ -1,0 +1,17 @@
+digraph "CFG for 'luaV_tonumber_' function" {
+	label="CFG for 'luaV_tonumber_' function";
+
+	Node0x356c5f40 [shape=record,label="{lvm.c:104:}"];
+	Node0x356c5f40 -> Node0x35988a80;
+	Node0x356c5f40 -> Node0x35988b20;
+	Node0x35988a80 [shape=record,label="{lvm.c:106:}"];
+	Node0x35988a80 -> Node0x359dcbb0;
+	Node0x35988b20 [shape=record,label="{lvm.c:109:}"];
+	Node0x35988b20 -> Node0x35988fb0;
+	Node0x35988b20 -> Node0x35989ea0;
+	Node0x35989ea0 [shape=record,label="{lvm.c:110:}"];
+	Node0x35989ea0 -> Node0x359dcbb0;
+	Node0x359dcbb0 [shape=record,label="{lvm.c:115:}"];
+	Node0x359dcbb0 -> Node0x35988fb0;
+	Node0x35988fb0 [shape=record,label="{lvm.c:115:}"];
+}

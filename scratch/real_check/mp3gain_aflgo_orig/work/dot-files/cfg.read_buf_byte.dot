@@ -1,0 +1,14 @@
+digraph "CFG for 'read_buf_byte' function" {
+	label="CFG for 'read_buf_byte' function";
+
+	Node0xead2480 [shape=record,label="{interface.c:133:}"];
+	Node0xead2480 -> Node0xead9d60;
+	Node0xead9d60 [shape=record,label="{interface.c:134:}"];
+	Node0xead9d60 -> Node0xead9ec0;
+	Node0xead9d60 -> Node0xeada4b0;
+	Node0xeada4b0 [shape=record,label="{interface.c:135:}"];
+	Node0xeada4b0 -> Node0xeada720;
+	Node0xeada4b0 -> Node0xead9d60;
+	Node0xeada720 [shape=record,label="{interface.c:137:}"];
+	Node0xead9ec0 [shape=record,label="{interface.c:145:}"];
+}

@@ -1,0 +1,40 @@
+digraph "CFG for '_ZN7EmbFileC2EO6Object' function" {
+	label="CFG for '_ZN7EmbFileC2EO6Object' function";
+
+	Node0x2fed5410 [shape=record,label="{FileSpec.cc:35:}"];
+	Node0x2fed5410 -> Node0x2f410970;
+	Node0x2fed5410 -> Node0x2ffa4a50;
+	Node0x2f410970 [shape=record,label="{FileSpec.cc:47:}"];
+	Node0x2f410970 -> Node0x2ffa9220;
+	Node0x2f410970 -> Node0x2ffa9270;
+	Node0x2ffa9220 [shape=record,label="{FileSpec.cc:52:}"];
+	Node0x2ffa9220 -> Node0x2ffa9270;
+	Node0x2ffa9270 [shape=record,label="{FileSpec.cc:56:}"];
+	Node0x2ffa9270 -> Node0x2ffaa9a0;
+	Node0x2ffa9270 -> Node0x2ffa8d40;
+	Node0x2ffaa9a0 [shape=record,label="{FileSpec.cc:58:}"];
+	Node0x2ffaa9a0 -> Node0x2ee247b0;
+	Node0x2ffaa9a0 -> Node0x2ffac380;
+	Node0x2ee247b0 [shape=record,label="{FileSpec.cc:60:}"];
+	Node0x2ee247b0 -> Node0x2ffac380;
+	Node0x2ffac380 [shape=record,label="{FileSpec.cc:62:}"];
+	Node0x2ffac380 -> Node0x2f355660;
+	Node0x2ffac380 -> Node0x2f33ee30;
+	Node0x2f355660 [shape=record,label="{FileSpec.cc:64:}"];
+	Node0x2f355660 -> Node0x2f33ee30;
+	Node0x2f33ee30 [shape=record,label="{FileSpec.cc:66:}"];
+	Node0x2f33ee30 -> Node0x2f0d26c0;
+	Node0x2f33ee30 -> Node0x2f402310;
+	Node0x2f0d26c0 [shape=record,label="{FileSpec.cc:68:}"];
+	Node0x2f0d26c0 -> Node0x2f402310;
+	Node0x2f402310 [shape=record,label="{FileSpec.cc:70:}"];
+	Node0x2f402310 -> Node0x2eb077e0;
+	Node0x2f402310 -> Node0x2f3f9720;
+	Node0x2eb077e0 [shape=record,label="{FileSpec.cc:72:}"];
+	Node0x2eb077e0 -> Node0x2f3f9720;
+	Node0x2f3f9720 [shape=record,label="{FileSpec.cc:73:}"];
+	Node0x2f3f9720 -> Node0x2ffa8d40;
+	Node0x2ffa8d40 [shape=record,label="{FileSpec.cc:74:}"];
+	Node0x2ffa8d40 -> Node0x2ffa4a50;
+	Node0x2ffa4a50 [shape=record,label="{FileSpec.cc:75:}"];
+}

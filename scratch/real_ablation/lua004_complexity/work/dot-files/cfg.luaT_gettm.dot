@@ -1,0 +1,10 @@
+digraph "CFG for 'luaT_gettm' function" {
+	label="CFG for 'luaT_gettm' function";
+
+	Node0x176ecd20 [shape=record,label="{ltm.c:61:}"];
+	Node0x176ecd20 -> Node0x178cfc70;
+	Node0x176ecd20 -> Node0x178d27b0;
+	Node0x178cfc70 [shape=record,label="{ltm.c:64:}"];
+	Node0x178cfc70 -> Node0x178d27b0;
+	Node0x178d27b0 [shape=record,label="{ltm.c:68:}"];
+}

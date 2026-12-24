@@ -1,0 +1,32 @@
+digraph "CFG for '_ZN16SplashFTFontFile13loadType1FontEP18SplashFTFontEngineP16SplashFontFileIDP13SplashFontSrcPPKc' function" {
+	label="CFG for '_ZN16SplashFTFontFile13loadType1FontEP18SplashFTFontEngineP16SplashFontFileIDP13SplashFontSrcPPKc' function";
+
+	Node0xdaae420 [shape=record,label="{SplashFTFontFile.cc:39:}"];
+	Node0xdaae420 -> Node0xcd11440;
+	Node0xdaae420 -> Node0xcd113a0;
+	Node0xcd113a0 [shape=record,label="{SplashFTFontFile.cc:45:}"];
+	Node0xcd113a0 -> Node0xcd113f0;
+	Node0xcd113a0 -> Node0xdbb7880;
+	Node0xcd11440 [shape=record,label="{SplashFTFontFile.cc:48:}"];
+	Node0xcd11440 -> Node0xcd113f0;
+	Node0xcd11440 -> Node0xdbb7880;
+	Node0xcd113f0 [shape=record,label="{SplashFTFontFile.cc:51:}"];
+	Node0xcd113f0 -> Node0xdbbd830;
+	Node0xdbbd830 [shape=record,label="{SplashFTFontFile.cc:53:}"];
+	Node0xdbbd830 -> Node0xdbbd7a0;
+	Node0xdbbd830 -> Node0xdbbdda0;
+	Node0xdbbdda0 [shape=record,label="{SplashFTFontFile.cc:55:}"];
+	Node0xdbbdda0 -> Node0xdbbe8e0;
+	Node0xdbbdda0 -> Node0xdbbd7a0;
+	Node0xdbbe8e0 [shape=record,label="{SplashFTFontFile.cc:57:}"];
+	Node0xdbbe8e0 -> Node0xdbbd7a0;
+	Node0xdbbe8e0 -> Node0xdbbdd50;
+	Node0xdbbdd50 [shape=record,label="{SplashFTFontFile.cc:59:}"];
+	Node0xdbbdd50 -> Node0xdbbd7a0;
+	Node0xdbbd7a0 [shape=record,label="{SplashFTFontFile.cc:52:}"];
+	Node0xdbbd7a0 -> Node0xcab3270;
+	Node0xdbbd7a0 -> Node0xdbbd830;
+	Node0xcab3270 [shape=record,label="{SplashFTFontFile.cc:65:}"];
+	Node0xcab3270 -> Node0xdbb7880;
+	Node0xdbb7880 [shape=record,label="{SplashFTFontFile.cc:66:}"];
+}

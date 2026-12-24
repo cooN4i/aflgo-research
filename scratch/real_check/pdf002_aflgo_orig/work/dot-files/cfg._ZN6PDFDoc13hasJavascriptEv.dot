@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6PDFDoc13hasJavascriptEv' function" {
+	label="CFG for '_ZN6PDFDoc13hasJavascriptEv' function";
+
+	Node0x9cdb520 [shape=record,label="{PDFDoc.cc:2118:}"];
+}

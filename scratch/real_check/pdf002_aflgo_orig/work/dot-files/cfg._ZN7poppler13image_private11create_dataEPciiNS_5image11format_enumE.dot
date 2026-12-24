@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN7poppler13image_private11create_dataEPciiNS_5image11format_enumE' function" {
+	label="CFG for '_ZN7poppler13image_private11create_dataEPciiNS_5image11format_enumE' function";
+
+	Node0x40ed1360 [shape=record,label="{poppler-image.cpp:142:}"];
+	Node0x40ed1360 -> Node0x40ed4650;
+	Node0x40ed1360 -> Node0x40ed13b0;
+	Node0x40ed4650 [shape=record,label="{poppler-image.cpp:146:}"];
+	Node0x40ed4650 -> Node0x40ed13b0;
+	Node0x40ed4650 -> Node0x40ed57e0;
+	Node0x40ed57e0 [shape=record,label="{poppler-image.cpp:151:}"];
+	Node0x40ed57e0 -> Node0x40ed13b0;
+	Node0x40ed13b0 [shape=record,label="{poppler-image.cpp:158:}"];
+}

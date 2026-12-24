@@ -1,0 +1,16 @@
+digraph "CFG for 'math_min' function" {
+	label="CFG for 'math_min' function";
+
+	Node0x2a0a4530 [shape=record,label="{lmathlib.c:207:}"];
+	Node0x2a0a4530 -> Node0x2a0c0290 [weight=0.2];
+	Node0x2a0a4530 -> Node0x2a0c0c80;
+	Node0x2a0c0c80 [shape=record,label="{lmathlib.c:210:}"];
+	Node0x2a0c0c80 -> Node0x2a0c0ad0;
+	Node0x2a0c0290 [shape=record,label="{lmathlib.c:211:}"];
+	Node0x2a0c0290 -> Node0x2a0c0ad0;
+	Node0x2a0c0290 -> Node0x2a0c0ea0 [weight=0.2];
+	Node0x2a0c0ea0 [shape=record,label="{lmathlib.c:212:}"];
+	Node0x2a0c0ea0 -> Node0x2a0c0ad0;
+	Node0x2a0c0ea0 -> Node0x2a0c0ea0 [weight=0.2];
+	Node0x2a0c0ad0 [shape=record,label="{lmathlib.c:215:}"];
+}

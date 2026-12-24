@@ -1,0 +1,21 @@
+digraph "CFG for '_ZNK8TextLine12primaryDeltaEPKS_' function" {
+	label="CFG for '_ZNK8TextLine12primaryDeltaEPKS_' function";
+
+	Node0x1203cd90 [shape=record,label="{TextOutputDev.cc:1096:}"];
+	Node0x1203cd90 -> Node0x120435f0;
+	Node0x1203cd90 -> Node0x12043b80;
+	Node0x1203cd90 -> Node0x12044180;
+	Node0x1203cd90 -> Node0x12044780;
+	Node0x1203cd90 -> Node0x12044d80;
+	Node0x12043b80 [shape=record,label="{TextOutputDev.cc:1098:}"];
+	Node0x12043b80 -> Node0x1203c770;
+	Node0x12044180 [shape=record,label="{TextOutputDev.cc:1101:}"];
+	Node0x12044180 -> Node0x1203c770;
+	Node0x12044780 [shape=record,label="{TextOutputDev.cc:1104:}"];
+	Node0x12044780 -> Node0x1203c770;
+	Node0x12044d80 [shape=record,label="{TextOutputDev.cc:1107:}"];
+	Node0x12044d80 -> Node0x1203c770;
+	Node0x1203c770 [shape=record,label="{TextOutputDev.cc:1110:}"];
+	Node0x1203c770 -> Node0x120435f0;
+	Node0x120435f0 [shape=record,label="{TextOutputDev.cc:1110:}"];
+}

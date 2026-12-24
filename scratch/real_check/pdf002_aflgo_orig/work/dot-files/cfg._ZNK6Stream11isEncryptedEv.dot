@@ -1,0 +1,14 @@
+digraph "CFG for '_ZNK6Stream11isEncryptedEv' function" {
+	label="CFG for '_ZNK6Stream11isEncryptedEv' function";
+
+	Node0x26afcc90 [shape=record,label="{Stream.cc:220:}"];
+	Node0x26afcc90 -> Node0x26a19840;
+	Node0x26afcc90 -> Node0x26a19440;
+	Node0x26a19440 [shape=record,label="{Stream.cc:221:}"];
+	Node0x26a19440 -> Node0x26a19840;
+	Node0x26a19440 -> Node0x26a19360;
+	Node0x26a19360 [shape=record,label="{Stream.cc:220:}"];
+	Node0x26a19360 -> Node0x26a19840;
+	Node0x26a19360 -> Node0x26a19440;
+	Node0x26a19840 [shape=record,label="{Stream.cc:225:}"];
+}

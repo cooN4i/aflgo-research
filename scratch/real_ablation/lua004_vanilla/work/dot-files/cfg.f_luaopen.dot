@@ -1,0 +1,5 @@
+digraph "CFG for 'f_luaopen' function" {
+	label="CFG for 'f_luaopen' function";
+
+	Node0x1b542e60 [shape=record,label="{lstate.c:232:}"];
+}

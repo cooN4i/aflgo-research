@@ -1,0 +1,12 @@
+digraph "CFG for 'f_tostring' function" {
+	label="CFG for 'f_tostring' function";
+
+	Node0x36d3c050 [shape=record,label="{liolib.c:178:}"];
+	Node0x36d3c050 -> Node0x36f33150;
+	Node0x36d3c050 -> Node0x36f34600 [weight=0.2];
+	Node0x36f33150 [shape=record,label="{liolib.c:180:}"];
+	Node0x36f33150 -> Node0x36f33260;
+	Node0x36f34600 [shape=record,label="{liolib.c:182:}"];
+	Node0x36f34600 -> Node0x36f33260;
+	Node0x36f33260 [shape=record,label="{liolib.c:183:}"];
+}

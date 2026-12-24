@@ -1,0 +1,15 @@
+digraph "CFG for 'luaO_str2num' function" {
+	label="CFG for 'luaO_str2num' function";
+
+	Node0x2a0dc6c0 [shape=record,label="{lobject.c:309:}"];
+	Node0x2a0dc6c0 -> Node0x2a0e31c0;
+	Node0x2a0dc6c0 -> Node0x2a0e3170;
+	Node0x2a0e31c0 [shape=record,label="{lobject.c:314:}"];
+	Node0x2a0e31c0 -> Node0x2a0caf70;
+	Node0x2a0e31c0 -> Node0x2a0e45c0;
+	Node0x2a0e45c0 [shape=record,label="{lobject.c:315:}"];
+	Node0x2a0e45c0 -> Node0x2a0e3170;
+	Node0x2a0e3170 [shape=record,label="{lobject.c:319:}"];
+	Node0x2a0e3170 -> Node0x2a0caf70;
+	Node0x2a0caf70 [shape=record,label="{lobject.c:320:}"];
+}

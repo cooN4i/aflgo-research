@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_checkinteger' function" {
+	label="CFG for 'luaL_checkinteger' function";
+
+	Node0x3c644490 [shape=record,label="{lauxlib.c:443:}"];
+	Node0x3c644490 -> Node0x3c648f10 [weight=0.2];
+	Node0x3c644490 -> Node0x3c649570;
+	Node0x3c648f10 [shape=record,label="{lauxlib.c:446:}"];
+	Node0x3c648f10 -> Node0x3c649570;
+	Node0x3c649570 [shape=record,label="{lauxlib.c:449:}"];
+}

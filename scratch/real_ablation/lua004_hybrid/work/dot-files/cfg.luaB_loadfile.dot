@@ -1,0 +1,5 @@
+digraph "CFG for 'luaB_loadfile' function" {
+	label="CFG for 'luaB_loadfile' function";
+
+	Node0x208563a0 [shape=record,label="{lbaselib.c:325:}"];
+}

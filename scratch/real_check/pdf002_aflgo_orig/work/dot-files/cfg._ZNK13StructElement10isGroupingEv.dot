@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK13StructElement10isGroupingEv' function" {
+	label="CFG for '_ZNK13StructElement10isGroupingEv' function";
+
+	Node0x23c59c00 [shape=record,label="{StructElement.cc:740:}"];
+	Node0x23c59c00 -> Node0x23c5ab00;
+	Node0x23c59c00 -> Node0x23c5aa60;
+	Node0x23c5aa60 [shape=record,label="{StructElement.cc:741:}"];
+	Node0x23c5aa60 -> Node0x23c5ab00;
+	Node0x23c5ab00 [shape=record,label="{StructElement.cc:741:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11EmbedStream13makeSubStreamExbxO6Object' function" {
+	label="CFG for '_ZN11EmbedStream13makeSubStreamExbxO6Object' function";
+
+	Node0x26d9a080 [shape=record,label="{Stream.cc:1160:}"];
+}

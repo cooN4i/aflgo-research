@@ -1,0 +1,10 @@
+digraph "CFG for 'print_header' function" {
+	label="CFG for 'print_header' function";
+
+	Node0x2da50730 [shape=record,label="{common.c:244:}"];
+	Node0x2da50730 -> Node0x2da719f0;
+	Node0x2da50730 -> Node0x2da71a40;
+	Node0x2da719f0 [shape=record,label="{common.c:245:}"];
+	Node0x2da719f0 -> Node0x2da71a40;
+	Node0x2da71a40 [shape=record,label="{common.c:245:}"];
+}

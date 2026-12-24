@@ -1,0 +1,10 @@
+digraph "CFG for 'luaO_arith' function" {
+	label="CFG for 'luaO_arith' function";
+
+	Node0x2a0bda00 [shape=record,label="{lobject.c:128:}"];
+	Node0x2a0bda00 -> Node0x2a0d29f0;
+	Node0x2a0bda00 -> Node0x2a0d2a40;
+	Node0x2a0d29f0 [shape=record,label="{lobject.c:130:}"];
+	Node0x2a0d29f0 -> Node0x2a0d2a40;
+	Node0x2a0d2a40 [shape=record,label="{lobject.c:132:}"];
+}

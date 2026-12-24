@@ -1,0 +1,10 @@
+digraph "CFG for 'luaK_exp2RK' function" {
+	label="CFG for 'luaK_exp2RK' function";
+
+	Node0x1b032e10 [shape=record,label="{lcode.c:1029:}"];
+	Node0x1b032e10 -> Node0x1b0332c0;
+	Node0x1b032e10 -> Node0x1b0274f0;
+	Node0x1b0332c0 [shape=record,label="{lcode.c:1032:}"];
+	Node0x1b0332c0 -> Node0x1b0274f0;
+	Node0x1b0274f0 [shape=record,label="{lcode.c:1035:}"];
+}

@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN9PNGWriterD2Ev' function" {
+	label="CFG for '_ZN9PNGWriterD2Ev' function";
+
+	Node0x3e7d2220 [shape=record,label="{PNGWriter.cc:52:}"];
+	Node0x3e7d2220 -> Node0x3e7e7440;
+	Node0x3e7d2220 -> Node0x3e7d2550;
+	Node0x3e7d2550 [shape=record,label="{PNGWriter.cc:56:}"];
+	Node0x3e7d2550 -> Node0x3e7e7440;
+	Node0x3e7e7440 [shape=record,label="{PNGWriter.cc:60:}"];
+	Node0x3e7e7440 -> Node0x3e7e7c90;
+	Node0x3e7e7440 -> Node0x3e24c360;
+	Node0x3e24c360 [shape=record,label="{PNGWriter.cc:60:}"];
+	Node0x3e24c360 -> Node0x3e7e7c90;
+	Node0x3e7e7c90 [shape=record,label="{PNGWriter.cc:61:}"];
+}

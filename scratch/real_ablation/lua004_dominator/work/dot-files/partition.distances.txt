@@ -1,0 +1,12 @@
+ltablib.c:299:,69.7938792367589
+ltablib.c:303:,60.0
+ltablib.c:303:,60.0
+ltablib.c:304:,69.8812956688999
+ltablib.c:305:,70.0
+ltablib.c:306:,60.0
+ltablib.c:311:,70.63992910397805
+ltablib.c:312:,70.0
+ltablib.c:313:,60.0
+ltablib.c:310:,70.316005669546
+ltablib.c:318:,80.0
+ltablib.c:324:,80.0

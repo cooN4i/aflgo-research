@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15CMYKGrayEncoderC2EP6Stream' function" {
+	label="CFG for '_ZN15CMYKGrayEncoderC2EP6Stream' function";
+
+	Node0x270f6fd0 [shape=record,label="{Stream.cc:5089:}"];
+}

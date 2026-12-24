@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN14ASCIIHexStream7getCharEv' function" {
+	label="CFG for '_ZN14ASCIIHexStream7getCharEv' function";
+
+	Node0x27581850 [shape=record,label="{Stream.h:802:}"];
+}

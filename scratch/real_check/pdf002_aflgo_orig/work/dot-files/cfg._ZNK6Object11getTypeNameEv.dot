@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK6Object11getTypeNameEv' function" {
+	label="CFG for '_ZNK6Object11getTypeNameEv' function";
+
+	Node0x187383b0 [shape=record,label="{Object.cc:116:}"];
+}

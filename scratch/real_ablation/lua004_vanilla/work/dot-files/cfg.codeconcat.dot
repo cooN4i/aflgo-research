@@ -1,0 +1,12 @@
+digraph "CFG for 'codeconcat' function" {
+	label="CFG for 'codeconcat' function";
+
+	Node0x1c30ca40 [shape=record,label="{lcode.c:1641:}"];
+	Node0x1c30ca40 -> Node0x1c32cd50;
+	Node0x1c30ca40 -> Node0x1c32cdf0;
+	Node0x1c32cd50 [shape=record,label="{lcode.c:1645:}"];
+	Node0x1c32cd50 -> Node0x1c32cda0;
+	Node0x1c32cdf0 [shape=record,label="{lcode.c:1650:}"];
+	Node0x1c32cdf0 -> Node0x1c32cda0;
+	Node0x1c32cda0 [shape=record,label="{lcode.c:1654:}"];
+}

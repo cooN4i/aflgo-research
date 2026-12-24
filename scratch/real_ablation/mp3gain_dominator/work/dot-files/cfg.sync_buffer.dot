@@ -1,0 +1,47 @@
+digraph "CFG for 'sync_buffer' function" {
+	label="CFG for 'sync_buffer' function";
+
+	Node0x13cb4130 [shape=record,label="{interface.c:390:}"];
+	Node0x13cb4130 -> Node0x13d07960;
+	Node0x13cb4130 -> Node0x13d08ec0;
+	Node0x13d07960 [shape=record,label="{interface.c:392:}"];
+	Node0x13d07960 -> Node0x13cb42d0;
+	Node0x13cb42d0 [shape=record,label="{interface.c:397:}"];
+	Node0x13cb42d0 -> Node0x13d07b60;
+	Node0x13d07b60 [shape=record,label="{interface.c:397:}"];
+	Node0x13d07b60 -> Node0x13d07cc0;
+	Node0x13d07b60 -> Node0x13d08150;
+	Node0x13d08150 [shape=record,label="{interface.c:398:}"];
+	Node0x13d08150 -> Node0x13d08ec0;
+	Node0x13d08150 -> Node0x13d07b60;
+	Node0x13d07cc0 [shape=record,label="{interface.c:405:}"];
+	Node0x13d07cc0 -> Node0x13d09910;
+	Node0x13d07cc0 -> Node0x13d06b80;
+	Node0x13d09910 [shape=record,label="{interface.c:412:}"];
+	Node0x13d09910 -> Node0x13d05830;
+	Node0x13d09910 -> Node0x13d0ecb0;
+	Node0x13d05830 [shape=record,label="{interface.c:425:}"];
+	Node0x13d05830 -> Node0x13d136c0;
+	Node0x13d05830 -> Node0x13d135a0;
+	Node0x13d136c0 [shape=record,label="{interface.c:425:}"];
+	Node0x13d136c0 -> Node0x13d13640;
+	Node0x13d136c0 -> Node0x13d135a0;
+	Node0x13d13640 [shape=record,label="{interface.c:441:}"];
+	Node0x13d13640 -> Node0x13d135f0;
+	Node0x13d13640 -> Node0x13d135a0;
+	Node0x13d135f0 [shape=record,label="{interface.c:442:}"];
+	Node0x13d135f0 -> Node0x13d135a0;
+	Node0x13d135a0 [shape=record,label="{interface.c:441:}"];
+	Node0x13d135a0 -> Node0x13d0ecb0;
+	Node0x13d0ecb0 [shape=record,label="{interface.c:445:}"];
+	Node0x13d0ecb0 -> Node0x13cd2ee0;
+	Node0x13d0ecb0 -> Node0x13d2c860;
+	Node0x13cd2ee0 [shape=record,label="{interface.c:393:}"];
+	Node0x13cd2ee0 -> Node0x13d06b80;
+	Node0x13d06b80 [shape=record,label="{interface.c:393:}"];
+	Node0x13d06b80 -> Node0x13cb42d0;
+	Node0x13d06b80 -> Node0x13d08ec0;
+	Node0x13d2c860 [shape=record,label="{interface.c:445:}"];
+	Node0x13d2c860 -> Node0x13d08ec0;
+	Node0x13d08ec0 [shape=record,label="{interface.c:451:}"];
+}

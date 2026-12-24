@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK14PageTransition8getAngleEv' function" {
+	label="CFG for '_ZNK14PageTransition8getAngleEv' function";
+
+	Node0x63ce280 [shape=record,label="{PageTransition.h:86:}"];
+}

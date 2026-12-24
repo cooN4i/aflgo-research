@@ -1,0 +1,24 @@
+digraph "Call graph: /out/pass1_bin.0.0.preopt.bc" {
+	label="Call graph: /out/pass1_bin.0.0.preopt.bc";
+
+	Node0x18f4b40 [shape=record,label="{bug_sink}"];
+	Node0x18f4b40 -> Node0x18f4bc0;
+	Node0x18f4b40 -> Node0x18f4c40;
+	Node0x18f4b40 -> Node0x18f4d20;
+	Node0x18f4bc0 [shape=record,label="{malloc}"];
+	Node0x18f4c40 [shape=record,label="{free}"];
+	Node0x18f4d20 [shape=record,label="{abort}"];
+	Node0x18f4f30 [shape=record,label="{run_mandatory}"];
+	Node0x18f4f30 -> Node0x18f4b40;
+	Node0x18f5130 [shape=record,label="{main}"];
+	Node0x18f5130 -> Node0x18f51b0;
+	Node0x18f5130 -> Node0x18f5260;
+	Node0x18f5130 -> Node0x18f52e0;
+	Node0x18f5130 -> Node0x18f4f30;
+	Node0x18f5260 [shape=record,label="{fread}"];
+	Node0x18f51b0 [shape=record,label="{fopen}"];
+	Node0x18f5360 [shape=record,label="{llvm.lifetime.start.p0i8}"];
+	Node0x18f53e0 [shape=record,label="{llvm.memset.p0i8.i64}"];
+	Node0x18f52e0 [shape=record,label="{fclose}"];
+	Node0x18f5750 [shape=record,label="{llvm.lifetime.end.p0i8}"];
+}

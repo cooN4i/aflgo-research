@@ -1,0 +1,16 @@
+digraph "CFG for 'luaD_seterrorobj' function" {
+	label="CFG for 'luaD_seterrorobj' function";
+
+	Node0x355623a0 [shape=record,label="{ldo.c:92:}"];
+	Node0x355623a0 -> Node0x3576c120;
+	Node0x355623a0 -> Node0x3576c530;
+	Node0x355623a0 -> Node0x3577ea40 [weight=3.5];
+	Node0x355623a0 -> Node0x3576c030;
+	Node0x3576c530 [shape=record,label="{ldo.c:94:}"];
+	Node0x3576c530 -> Node0x3576c030;
+	Node0x3577ea40 [shape=record,label="{ldo.c:98:}"];
+	Node0x3577ea40 -> Node0x3576c030;
+	Node0x3576c120 [shape=record,label="{ldo.c:107:}"];
+	Node0x3576c120 -> Node0x3576c030;
+	Node0x3576c030 [shape=record,label="{ldo.c:111:}"];
+}

@@ -1,0 +1,21 @@
+digraph "CFG for 'luaY_parser' function" {
+	label="CFG for 'luaY_parser' function";
+
+	Node0x24e411b0 [shape=record,label="{lparser.c:1943:}"];
+	Node0x24e411b0 -> Node0x251610e0;
+	Node0x24e411b0 -> Node0x25161130;
+	Node0x25161130 [shape=record,label="{lparser.c:1952:}"];
+	Node0x25161130 -> Node0x251610e0;
+	Node0x25161130 -> Node0x25160aa0;
+	Node0x25160aa0 [shape=record,label="{lparser.c:1952:}"];
+	Node0x25160aa0 -> Node0x251610e0;
+	Node0x251610e0 [shape=record,label="{lparser.c:1953:}"];
+	Node0x251610e0 -> Node0x25166e90;
+	Node0x251610e0 -> Node0x25166ee0;
+	Node0x25166ee0 [shape=record,label="{lparser.c:1954:}"];
+	Node0x25166ee0 -> Node0x25166e90;
+	Node0x25166ee0 -> Node0x25164d20;
+	Node0x25164d20 [shape=record,label="{lparser.c:1954:}"];
+	Node0x25164d20 -> Node0x25166e90;
+	Node0x25166e90 [shape=record,label="{lparser.c:1958:}"];
+}

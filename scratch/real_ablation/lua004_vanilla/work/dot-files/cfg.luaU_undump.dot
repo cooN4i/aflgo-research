@@ -1,0 +1,21 @@
+digraph "CFG for 'luaU_undump' function" {
+	label="CFG for 'luaU_undump' function";
+
+	Node0x24997150 [shape=record,label="{lundump.c:312:}"];
+	Node0x24997150 -> Node0x24be98a0;
+	Node0x24997150 -> Node0x24be80f0;
+	Node0x24997150 -> Node0x24be8140;
+	Node0x24be80f0 [shape=record,label="{lundump.c:315:}"];
+	Node0x24be80f0 -> Node0x24be8140;
+	Node0x24be98a0 [shape=record,label="{%7}"];
+	Node0x24be98a0 -> Node0x24be8140;
+	Node0x24be8140 [shape=record,label="{lundump.c:320:}"];
+	Node0x24be8140 -> Node0x24bf6180;
+	Node0x24be8140 -> Node0x24bf61d0;
+	Node0x24bf61d0 [shape=record,label="{lundump.c:327:}"];
+	Node0x24bf61d0 -> Node0x24bf6180;
+	Node0x24bf61d0 -> Node0x24bf4100;
+	Node0x24bf4100 [shape=record,label="{lundump.c:327:}"];
+	Node0x24bf4100 -> Node0x24bf6180;
+	Node0x24bf6180 [shape=record,label="{lundump.c:328:}"];
+}

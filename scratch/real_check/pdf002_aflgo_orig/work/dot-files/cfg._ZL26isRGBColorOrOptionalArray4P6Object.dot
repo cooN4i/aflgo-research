@@ -1,0 +1,26 @@
+digraph "CFG for '_ZL26isRGBColorOrOptionalArray4P6Object' function" {
+	label="CFG for '_ZL26isRGBColorOrOptionalArray4P6Object' function";
+
+	Node0x240e1420 [shape=record,label="{StructElement.cc:172:}"];
+	Node0x240e1420 -> Node0x240e1660;
+	Node0x240e1420 -> Node0x240e4120;
+	Node0x240e4120 [shape=record,label="{StructElement.cc:172:}"];
+	Node0x240e4120 -> Node0x240e1470;
+	Node0x240e1660 [shape=record,label="{StructElement.cc:172:}"];
+	Node0x240e1660 -> Node0x23e21890;
+	Node0x240e1660 -> Node0x240e1470;
+	Node0x23e21890 [shape=record,label="{StructElement.cc:172:}"];
+	Node0x23e21890 -> Node0x242566e0;
+	Node0x23e21890 -> Node0x240e1470;
+	Node0x242566e0 [shape=record,label="{StructElement.cc:172:}"];
+	Node0x242566e0 -> Node0x240e5670;
+	Node0x240e5460 [shape=record,label="{StructElement.cc:172:}"];
+	Node0x240e5460 -> Node0x240e5670;
+	Node0x240e5460 -> Node0x23efda50;
+	Node0x240e5670 [shape=record,label="{StructElement.cc:172:}"];
+	Node0x240e5670 -> Node0x240e5460;
+	Node0x240e5670 -> Node0x23efda50;
+	Node0x23efda50 [shape=record,label="{StructElement.cc:172:}"];
+	Node0x23efda50 -> Node0x240e1470;
+	Node0x240e1470 [shape=record,label="{StructElement.cc:172:}"];
+}

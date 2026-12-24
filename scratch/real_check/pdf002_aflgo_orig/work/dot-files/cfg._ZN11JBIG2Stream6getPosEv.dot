@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN11JBIG2Stream6getPosEv' function" {
+	label="CFG for '_ZN11JBIG2Stream6getPosEv' function";
+
+	Node0x271499e0 [shape=record,label="{JBIG2Stream.cc:1217:}"];
+	Node0x271499e0 -> Node0x27149c40;
+	Node0x271499e0 -> Node0x2714cf90;
+	Node0x2714cf90 [shape=record,label="{JBIG2Stream.cc:1220:}"];
+	Node0x2714cf90 -> Node0x27149c40;
+	Node0x27149c40 [shape=record,label="{JBIG2Stream.cc:1221:}"];
+}

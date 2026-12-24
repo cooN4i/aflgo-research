@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN16JBIG2PatternDictC2Ejj' function" {
+	label="CFG for '_ZN16JBIG2PatternDictC2Ejj' function";
+
+	Node0x270034d0 [shape=record,label="{JBIG2Stream.cc:1044:}"];
+	Node0x270034d0 -> Node0x2700ec90;
+	Node0x270034d0 -> Node0x26f99600;
+	Node0x26f99600 [shape=record,label="{JBIG2Stream.cc:1047:}"];
+	Node0x26f99600 -> Node0x26f991d0;
+	Node0x2700ec90 [shape=record,label="{JBIG2Stream.cc:1049:}"];
+	Node0x2700ec90 -> Node0x26f991d0;
+	Node0x26f991d0 [shape=record,label="{JBIG2Stream.cc:1052:}"];
+}

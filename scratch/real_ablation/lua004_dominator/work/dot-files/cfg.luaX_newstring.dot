@@ -1,0 +1,17 @@
+digraph "CFG for 'luaX_newstring' function" {
+	label="CFG for 'luaX_newstring' function";
+
+	Node0x225370a0 [shape=record,label="{llex.c:135:}"];
+	Node0x225370a0 -> Node0x225086c0 [weight=0.2];
+	Node0x225370a0 -> Node0x2250eeb0;
+	Node0x2250eeb0 [shape=record,label="{llex.c:139:}"];
+	Node0x2250eeb0 -> Node0x2250f350;
+	Node0x225086c0 [shape=record,label="{llex.c:141:}"];
+	Node0x225086c0 -> Node0x2254b7d0;
+	Node0x225086c0 -> Node0x2254b820;
+	Node0x2254b7d0 [shape=record,label="{llex.c:145:}"];
+	Node0x2254b7d0 -> Node0x2254b820;
+	Node0x2254b820 [shape=record,label="{llex.c:146:}"];
+	Node0x2254b820 -> Node0x2250f350;
+	Node0x2250f350 [shape=record,label="{llex.c:148:}"];
+}

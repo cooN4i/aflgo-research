@@ -1,0 +1,37 @@
+digraph "CFG for 'localstat' function" {
+	label="CFG for 'localstat' function";
+
+	Node0x252c71a0 [shape=record,label="{lparser.c:1727:}"];
+	Node0x252c71a0 -> Node0x252cc120;
+	Node0x252cc120 [shape=record,label="{lparser.c:1735:}"];
+	Node0x252cc120 -> Node0x2510a5e0;
+	Node0x252cc120 -> Node0x252ccd60;
+	Node0x2510a5e0 [shape=record,label="{lparser.c:1739:}"];
+	Node0x2510a5e0 -> Node0x252cd620;
+	Node0x2510a5e0 -> Node0x252cd5d0;
+	Node0x252cd5d0 [shape=record,label="{lparser.c:1740:}"];
+	Node0x252cd620 [shape=record,label="{lparser.c:1741:}"];
+	Node0x252cd620 -> Node0x252ccd60;
+	Node0x252ccd60 [shape=record,label="{lparser.c:1743:}"];
+	Node0x252ccd60 -> Node0x252cace0;
+	Node0x252ccd60 -> Node0x252cc120;
+	Node0x252cace0 [shape=record,label="{lparser.c:1745:}"];
+	Node0x252cace0 -> Node0x25303a20;
+	Node0x252cace0 -> Node0x252ce860;
+	Node0x25303a20 [shape=record,label="{lparser.c:1748:}"];
+	Node0x25303a20 -> Node0x252cf810;
+	Node0x252ce860 [shape=record,label="{lparser.c:1746:}"];
+	Node0x252ce860 -> Node0x252cf8e0;
+	Node0x252ce860 -> Node0x252cf810;
+	Node0x252cf8e0 [shape=record,label="{lparser.c:1753:}"];
+	Node0x252cf8e0 -> Node0x252cf860;
+	Node0x252cf8e0 -> Node0x252cf810;
+	Node0x252cf860 [shape=record,label="{lparser.c:1754:}"];
+	Node0x252cf860 -> Node0x252cf810;
+	Node0x252cf860 -> Node0x252cf770;
+	Node0x252cf770 [shape=record,label="{lparser.c:1755:}"];
+	Node0x252cf770 -> Node0x252cf7c0;
+	Node0x252cf810 [shape=record,label="{lparser.c:1760:}"];
+	Node0x252cf810 -> Node0x252cf7c0;
+	Node0x252cf7c0 [shape=record,label="{lparser.c:1763:}"];
+}

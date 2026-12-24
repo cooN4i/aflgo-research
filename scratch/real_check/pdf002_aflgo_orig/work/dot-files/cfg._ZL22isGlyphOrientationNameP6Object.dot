@@ -1,0 +1,25 @@
+digraph "CFG for '_ZL22isGlyphOrientationNameP6Object' function" {
+	label="CFG for '_ZL22isGlyphOrientationNameP6Object' function";
+
+	Node0x241143f0 [shape=record,label="{StructElement.cc:86:}"];
+	Node0x241143f0 -> Node0x24116a90;
+	Node0x241143f0 -> Node0x24115a80;
+	Node0x24115a80 [shape=record,label="{StructElement.cc:86:}"];
+	Node0x24115a80 -> Node0x24116a90;
+	Node0x24115a80 -> Node0x24115a00;
+	Node0x24115a00 [shape=record,label="{StructElement.cc:86:}"];
+	Node0x24115a00 -> Node0x24116a90;
+	Node0x24115a00 -> Node0x24115980;
+	Node0x24115980 [shape=record,label="{StructElement.cc:86:}"];
+	Node0x24115980 -> Node0x24116a90;
+	Node0x24115980 -> Node0x24115900;
+	Node0x24115900 [shape=record,label="{StructElement.cc:86:}"];
+	Node0x24115900 -> Node0x24116a90;
+	Node0x24115900 -> Node0x24115880;
+	Node0x24115880 [shape=record,label="{StructElement.cc:86:}"];
+	Node0x24115880 -> Node0x24116a90;
+	Node0x24115880 -> Node0x24115830;
+	Node0x24115830 [shape=record,label="{StructElement.cc:86:}"];
+	Node0x24115830 -> Node0x24116a90;
+	Node0x24116a90 [shape=record,label="{StructElement.cc:86:}"];
+}

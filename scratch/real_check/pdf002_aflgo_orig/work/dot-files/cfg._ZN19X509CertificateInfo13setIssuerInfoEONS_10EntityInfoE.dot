@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN19X509CertificateInfo13setIssuerInfoEONS_10EntityInfoE' function" {
+	label="CFG for '_ZN19X509CertificateInfo13setIssuerInfoEONS_10EntityInfoE' function";
+
+	Node0x1efcf250 [shape=record,label="{CertificateInfo.cc:124:}"];
+}

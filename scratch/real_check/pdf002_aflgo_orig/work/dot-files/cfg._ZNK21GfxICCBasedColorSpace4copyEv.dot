@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK21GfxICCBasedColorSpace4copyEv' function" {
+	label="CFG for '_ZNK21GfxICCBasedColorSpace4copyEv' function";
+
+	Node0x3a4d4e60 [shape=record,label="{GfxState.cc:1670:}"];
+}

@@ -1,0 +1,43 @@
+digraph "CFG for 'luaH_resize' function" {
+	label="CFG for 'luaH_resize' function";
+
+	Node0x3aaa0cb0 [shape=record,label="{ltable.c:557:}"];
+	Node0x3aaa0cb0 -> Node0x3aaa1150;
+	Node0x3aaa0cb0 -> Node0x3aae2b50;
+	Node0x3aae2b50 [shape=record,label="{ltable.c:574:}"];
+	Node0x3aae2b50 -> Node0x3aab38b0;
+	Node0x3aaa1150 [shape=record,label="{ltable.c:563:}"];
+	Node0x3aaa1150 -> Node0x3aab4440;
+	Node0x3aab4440 [shape=record,label="{ltable.c:567:}"];
+	Node0x3aab4440 -> Node0x3aab8940;
+	Node0x3aab4440 -> Node0x3aab4770;
+	Node0x3aab8940 [shape=record,label="{ltable.c:566:}"];
+	Node0x3aab8940 -> Node0x3aab43f0;
+	Node0x3aab4770 [shape=record,label="{ltable.c:567:}"];
+	Node0x3aab4770 -> Node0x3aab43f0;
+	Node0x3aab43f0 [shape=record,label="{ltable.c:566:}"];
+	Node0x3aab43f0 -> Node0x3aaa0b90;
+	Node0x3aab43f0 -> Node0x3aab4440;
+	Node0x3aaa0b90 [shape=record,label="{ltable.c:570:}"];
+	Node0x3aaa0b90 -> Node0x3aab38b0;
+	Node0x3aab38b0 [shape=record,label="{ltable.c:574:}"];
+	Node0x3aab38b0 -> Node0x3aab7820;
+	Node0x3aab38b0 -> Node0x3aab7870;
+	Node0x3aab7820 [shape=record,label="{ltable.c:576:}"];
+	Node0x3aab7870 [shape=record,label="{ltable.c:580:}"];
+	Node0x3aab7870 -> Node0x3ab4f7e0;
+	Node0x3aab7870 -> Node0x3aab2f50;
+	Node0x3ab4f7e0 [shape=record,label="{ltable.c:583:}"];
+	Node0x3ab4f7e0 -> Node0x3aa989d0;
+	Node0x3ab4f7e0 -> Node0x3ab97300;
+	Node0x3ab97300 [shape=record,label="{ltable.c:584:}"];
+	Node0x3ab97300 -> Node0x3aa989d0;
+	Node0x3ab97300 -> Node0x3ab97300;
+	Node0x3aa989d0 [shape=record,label="{ltable.c:583:}"];
+	Node0x3aa989d0 -> Node0x3aab2f50;
+	Node0x3aa989d0 -> Node0x3aab9ea0;
+	Node0x3aab9ea0 [shape=record,label="{ltable.c:584:}"];
+	Node0x3aab9ea0 -> Node0x3aab2f50;
+	Node0x3aab9ea0 -> Node0x3aab9ea0;
+	Node0x3aab2f50 [shape=record,label="{ltable.c:586:}"];
+}

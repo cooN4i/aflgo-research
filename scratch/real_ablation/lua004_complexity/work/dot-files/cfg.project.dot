@@ -1,0 +1,18 @@
+digraph "CFG for 'project' function" {
+	label="CFG for 'project' function";
+
+	Node0xc895a00 [shape=record,label="{lmathlib.c:534:}"];
+	Node0xc895a00 -> Node0xc91afb0;
+	Node0xc895a00 -> Node0xc91b050;
+	Node0xc91afb0 [shape=record,label="{lmathlib.c:535:}"];
+	Node0xc91afb0 -> Node0xc919510;
+	Node0xc91b050 [shape=record,label="{lmathlib.c:539:}"];
+	Node0xc91b050 -> Node0xc8e6f00;
+	Node0xc91b050 -> Node0xc919510;
+	Node0xc8e6f00 [shape=record,label="{lmathlib.c:550:}"];
+	Node0xc8e6f00 -> Node0xc91dac0;
+	Node0xc91dac0 [shape=record,label="{lmathlib.c:551:}"];
+	Node0xc91dac0 -> Node0xc91dac0;
+	Node0xc91dac0 -> Node0xc919510;
+	Node0xc919510 [shape=record,label="{lmathlib.c:554:}"];
+}

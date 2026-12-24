@@ -1,0 +1,21 @@
+digraph "CFG for '_ZN16SplashFontEngineD2Ev' function" {
+	label="CFG for '_ZN16SplashFontEngineD2Ev' function";
+
+	Node0x2d2c5c20 [shape=record,label="{SplashFontEngine.cc:65:}"];
+	Node0x2d2c5c20 -> Node0x2d2cb080;
+	Node0x2d2c5c20 -> Node0x2d2cb0d0;
+	Node0x2d2cb080 [shape=record,label="{SplashFontEngine.cc:69:}"];
+	Node0x2d2cb080 -> Node0x2d2ccbb0;
+	Node0x2d2cb080 -> Node0x2d2cd330;
+	Node0x2d2cb0d0 [shape=record,label="{SplashFontEngine.cc:65:}"];
+	Node0x2d2cb0d0 -> Node0x2d2cc5c0;
+	Node0x2d2cb0d0 -> Node0x2d2cc570;
+	Node0x2d2cc570 [shape=record,label="{SplashFontEngine.cc:66:}"];
+	Node0x2d2cc570 -> Node0x2d2cc5c0;
+	Node0x2d2cc5c0 [shape=record,label="{SplashFontEngine.cc:65:}"];
+	Node0x2d2cc5c0 -> Node0x2d2cb080;
+	Node0x2d2cc5c0 -> Node0x2d2cb0d0;
+	Node0x2d2cd330 [shape=record,label="{SplashFontEngine.cc:70:}"];
+	Node0x2d2cd330 -> Node0x2d2ccbb0;
+	Node0x2d2ccbb0 [shape=record,label="{SplashFontEngine.cc:72:}"];
+}

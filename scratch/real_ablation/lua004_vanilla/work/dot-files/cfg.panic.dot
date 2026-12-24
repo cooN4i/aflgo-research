@@ -1,0 +1,5 @@
+digraph "CFG for 'panic' function" {
+	label="CFG for 'panic' function";
+
+	Node0x29712620 [shape=record,label="{lauxlib.c:1022:}"];
+}

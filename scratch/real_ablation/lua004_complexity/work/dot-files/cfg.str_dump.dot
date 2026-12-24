@@ -1,0 +1,12 @@
+digraph "CFG for 'str_dump' function" {
+	label="CFG for 'str_dump' function";
+
+	Node0xb4e9c80 [shape=record,label="{lstrlib.c:234:}"];
+	Node0xb4e9c80 -> Node0xb473530;
+	Node0xb4e9c80 -> Node0xb4ec3d0;
+	Node0xb4ec3d0 [shape=record,label="{lstrlib.c:240:}"];
+	Node0xb4ec3d0 -> Node0xb4741e0;
+	Node0xb473530 [shape=record,label="{lstrlib.c:241:}"];
+	Node0xb473530 -> Node0xb4741e0;
+	Node0xb4741e0 [shape=record,label="{lstrlib.c:243:}"];
+}

@@ -1,0 +1,22 @@
+digraph "CFG for 'lua_yieldk' function" {
+	label="CFG for 'lua_yieldk' function";
+
+	Node0x344710f0 [shape=record,label="{ldo.c:830:}"];
+	Node0x344710f0 -> Node0x34415fa0 [weight=0.2];
+	Node0x344710f0 -> Node0x34415ff0;
+	Node0x34415fa0 [shape=record,label="{ldo.c:833:}"];
+	Node0x34415fa0 -> Node0x34416950 [weight=0.2];
+	Node0x34415fa0 -> Node0x344168b0 [weight=0.2];
+	Node0x344168b0 [shape=record,label="{ldo.c:834:}"];
+	Node0x34416950 [shape=record,label="{ldo.c:836:}"];
+	Node0x34415ff0 [shape=record,label="{ldo.c:838:}"];
+	Node0x34415ff0 -> Node0x34416900;
+	Node0x34415ff0 -> Node0x34479a90;
+	Node0x34416900 [shape=record,label="{ldo.c:852:}"];
+	Node0x34479a90 [shape=record,label="{ldo.c:846:}"];
+	Node0x34479a90 -> Node0x3447a300;
+	Node0x34479a90 -> Node0x3447a2b0;
+	Node0x3447a2b0 [shape=record,label="{ldo.c:847:}"];
+	Node0x3447a2b0 -> Node0x3447a300;
+	Node0x3447a300 [shape=record,label="{ldo.c:848:}"];
+}

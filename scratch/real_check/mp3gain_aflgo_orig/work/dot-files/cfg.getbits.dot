@@ -1,0 +1,10 @@
+digraph "CFG for 'getbits' function" {
+	label="CFG for 'getbits' function";
+
+	Node0x2ef86c60 [shape=record,label="{common.c:274:}"];
+	Node0x2ef86c60 -> Node0x2ef8a440;
+	Node0x2ef86c60 -> Node0x2ef8a090;
+	Node0x2ef8a090 [shape=record,label="{common.c:278:}"];
+	Node0x2ef8a090 -> Node0x2ef8a440;
+	Node0x2ef8a440 [shape=record,label="{common.c:294:}"];
+}

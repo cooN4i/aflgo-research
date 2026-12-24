@@ -1,0 +1,43 @@
+digraph "CFG for 'ResetSampleFrequency' function" {
+	label="CFG for 'ResetSampleFrequency' function";
+
+	Node0x111dc5c0 [shape=record,label="{gain_analysis.c:246:}"];
+	Node0x111dc5c0 -> Node0x111fb870 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111f8a70 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111f8f70 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111f95c0 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111f9830 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111f9aa0 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111f9d10 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111f9f80 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111fa1f0 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111fa460 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111fa6d0 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111fa940 [weight=4.75];
+	Node0x111dc5c0 -> Node0x111fb3d0 [weight=4.75];
+	Node0x111f8f70 [shape=record,label="{gain_analysis.c:250:}"];
+	Node0x111f8f70 -> Node0x111f8a70;
+	Node0x111f95c0 [shape=record,label="{gain_analysis.c:251:}"];
+	Node0x111f95c0 -> Node0x111f8a70;
+	Node0x111f9830 [shape=record,label="{gain_analysis.c:252:}"];
+	Node0x111f9830 -> Node0x111f8a70;
+	Node0x111f9aa0 [shape=record,label="{gain_analysis.c:253:}"];
+	Node0x111f9aa0 -> Node0x111f8a70;
+	Node0x111f9d10 [shape=record,label="{gain_analysis.c:254:}"];
+	Node0x111f9d10 -> Node0x111f8a70;
+	Node0x111f9f80 [shape=record,label="{gain_analysis.c:255:}"];
+	Node0x111f9f80 -> Node0x111f8a70;
+	Node0x111fa1f0 [shape=record,label="{gain_analysis.c:256:}"];
+	Node0x111fa1f0 -> Node0x111f8a70;
+	Node0x111fa460 [shape=record,label="{gain_analysis.c:257:}"];
+	Node0x111fa460 -> Node0x111f8a70;
+	Node0x111fa6d0 [shape=record,label="{gain_analysis.c:258:}"];
+	Node0x111fa6d0 -> Node0x111f8a70;
+	Node0x111fa940 [shape=record,label="{gain_analysis.c:259:}"];
+	Node0x111fa940 -> Node0x111f8a70;
+	Node0x111fb3d0 [shape=record,label="{gain_analysis.c:260:}"];
+	Node0x111fb3d0 -> Node0x111f8a70;
+	Node0x111f8a70 [shape=record,label="{gain_analysis.c:264:}"];
+	Node0x111f8a70 -> Node0x111fb870;
+	Node0x111fb870 [shape=record,label="{gain_analysis.c:273:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'codestring' function" {
+	label="CFG for 'codestring' function";
+
+	Node0x17c8f6d0 [shape=record,label="{lparser.c:160:}"];
+}

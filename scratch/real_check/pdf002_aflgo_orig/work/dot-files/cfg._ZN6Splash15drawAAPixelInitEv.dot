@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash15drawAAPixelInitEv' function" {
+	label="CFG for '_ZN6Splash15drawAAPixelInitEv' function";
+
+	Node0xbd9deb0 [shape=record,label="{Splash.cc:1278:}"];
+}

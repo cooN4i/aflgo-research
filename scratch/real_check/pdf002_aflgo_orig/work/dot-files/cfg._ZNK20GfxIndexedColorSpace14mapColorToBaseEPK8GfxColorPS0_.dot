@@ -1,0 +1,21 @@
+digraph "CFG for '_ZNK20GfxIndexedColorSpace14mapColorToBaseEPK8GfxColorPS0_' function" {
+	label="CFG for '_ZNK20GfxIndexedColorSpace14mapColorToBaseEPK8GfxColorPS0_' function";
+
+	Node0x3a54b230 [shape=record,label="{GfxState.cc:2426:}"];
+	Node0x3a54b230 -> Node0x3a54cfa0;
+	Node0x3a54b230 -> Node0x3aeb6480;
+	Node0x3aeb6480 [shape=record,label="{GfxState.cc:2438:}"];
+	Node0x3aeb6480 -> Node0x3a3c2de0;
+	Node0x3aeb6480 -> Node0x3a54f4d0;
+	Node0x3a3c2de0 [shape=record,label="{GfxState.cc:2438:}"];
+	Node0x3a3c2de0 -> Node0x3a54f4d0;
+	Node0x3a54cfa0 [shape=record,label="{GfxState.cc:2433:}"];
+	Node0x3a54cfa0 -> Node0x3a550990;
+	Node0x3a54cfa0 -> Node0x3a54f4d0;
+	Node0x3a550990 [shape=record,label="{GfxState.cc:2434:}"];
+	Node0x3a550990 -> Node0x3a3b6a30;
+	Node0x3a3b6a30 [shape=record,label="{GfxState.cc:2435:}"];
+	Node0x3a3b6a30 -> Node0x3a54f4d0;
+	Node0x3a3b6a30 -> Node0x3a3b6a30;
+	Node0x3a54f4d0 [shape=record,label="{GfxState.cc:2443:}"];
+}

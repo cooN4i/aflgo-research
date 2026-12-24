@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK20GfxCalGrayColorSpace9getWhiteXEv' function" {
+	label="CFG for '_ZNK20GfxCalGrayColorSpace9getWhiteXEv' function";
+
+	Node0x2fd277b0 [shape=record,label="{GfxState.h:371:}"];
+}

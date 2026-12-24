@@ -1,0 +1,15 @@
+digraph "CFG for 'ccall' function" {
+	label="CFG for 'ccall' function";
+
+	Node0x344dc0d0 [shape=record,label="{ldo.c:587:}"];
+	Node0x344dc0d0 -> Node0x344e0df0;
+	Node0x344dc0d0 -> Node0x344e0e40 [weight=0.2];
+	Node0x344e0df0 [shape=record,label="{ldo.c:589:}"];
+	Node0x344e0df0 -> Node0x344e0e40 [weight=0.2];
+	Node0x344e0e40 [shape=record,label="{ldo.c:590:}"];
+	Node0x344e0e40 -> Node0x344e1f50;
+	Node0x344e0e40 -> Node0x344e1c20 [weight=0.2];
+	Node0x344e1c20 [shape=record,label="{ldo.c:591:}"];
+	Node0x344e1c20 -> Node0x344e1f50;
+	Node0x344e1f50 [shape=record,label="{ldo.c:594:}"];
+}

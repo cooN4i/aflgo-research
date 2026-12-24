@@ -1,0 +1,20 @@
+digraph "CFG for 'allocupvalue' function" {
+	label="CFG for 'allocupvalue' function";
+
+	Node0x371bcfe0 [shape=record,label="{lparser.c:353:}"];
+	Node0x371bcfe0 -> Node0x3727ede0;
+	Node0x371bcfe0 -> Node0x371c46e0;
+	Node0x3727ede0 [shape=record,label="{lparser.c:358:}"];
+	Node0x3727ede0 -> Node0x372bdb20;
+	Node0x3727ede0 -> Node0x372b86f0;
+	Node0x372b86f0 [shape=record,label="{lparser.c:359:}"];
+	Node0x372b86f0 -> Node0x372bdb20;
+	Node0x372b86f0 -> Node0x372b86f0;
+	Node0x372bdb20 [shape=record,label="{lparser.c:358:}"];
+	Node0x372bdb20 -> Node0x371c46e0;
+	Node0x372bdb20 -> Node0x371ab1f0;
+	Node0x371ab1f0 [shape=record,label="{lparser.c:359:}"];
+	Node0x371ab1f0 -> Node0x371ab1f0;
+	Node0x371ab1f0 -> Node0x371c46e0;
+	Node0x371c46e0 [shape=record,label="{lparser.c:360:}"];
+}

@@ -1,0 +1,19 @@
+digraph "CFG for 'luaM_growaux_' function" {
+	label="CFG for 'luaM_growaux_' function";
+
+	Node0x292ea300 [shape=record,label="{lmem.c:82:}"];
+	Node0x292ea300 -> Node0x294887f0;
+	Node0x292ea300 -> Node0x29488130;
+	Node0x29488130 [shape=record,label="{lmem.c:85:}"];
+	Node0x29488130 -> Node0x29488af0;
+	Node0x29488130 -> Node0x29488a50;
+	Node0x29488a50 [shape=record,label="{lmem.c:86:}"];
+	Node0x29488a50 -> Node0x29488aa0;
+	Node0x29488a50 -> Node0x29489090;
+	Node0x29489090 [shape=record,label="{lmem.c:87:}"];
+	Node0x29488af0 [shape=record,label="{lmem.c:91:}"];
+	Node0x29488af0 -> Node0x29488aa0;
+	Node0x29488aa0 [shape=record,label="{lmem.c:97:}"];
+	Node0x29488aa0 -> Node0x294887f0;
+	Node0x294887f0 [shape=record,label="{lmem.c:101:}"];
+}

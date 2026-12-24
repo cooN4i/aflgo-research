@@ -1,0 +1,13 @@
+digraph "CFG for 'test2' function" {
+	label="CFG for 'test2' function";
+
+	Node0x36ef8c00 [shape=record,label="{liolib.c:455:}"];
+	Node0x36ef8c00 -> Node0x36efbaf0;
+	Node0x36ef8c00 -> Node0x36efc390;
+	Node0x36efc390 [shape=record,label="{liolib.c:455:}"];
+	Node0x36efc390 -> Node0x36efbaf0;
+	Node0x36efc390 -> Node0x36efb2f0;
+	Node0x36efbaf0 [shape=record,label="{liolib.c:456:}"];
+	Node0x36efbaf0 -> Node0x36efb2f0;
+	Node0x36efb2f0 [shape=record,label="{liolib.c:458:}"];
+}

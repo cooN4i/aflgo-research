@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10SplashClip11getNumPathsEv' function" {
+	label="CFG for '_ZN10SplashClip11getNumPathsEv' function";
+
+	Node0xc646700 [shape=record,label="{SplashClip.h:113:}"];
+}

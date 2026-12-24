@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11ImageStream5resetEv' function" {
+	label="CFG for '_ZN11ImageStream5resetEv' function";
+
+	Node0x250bd560 [shape=record,label="{Stream.cc:616:}"];
+}

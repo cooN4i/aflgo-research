@@ -1,0 +1,18 @@
+digraph "CFG for 'luaC_barrier_' function" {
+	label="CFG for 'luaC_barrier_' function";
+
+	Node0x2f149290 [shape=record,label="{lgc.c:209:}"];
+	Node0x2f149290 -> Node0x2f3a9d20;
+	Node0x2f149290 -> Node0x2f3a9dc0;
+	Node0x2f3a9d20 [shape=record,label="{lgc.c:212:}"];
+	Node0x2f3a9d20 -> Node0x2f3a9d70;
+	Node0x2f3a9d20 -> Node0x2f3a9e40;
+	Node0x2f3a9e40 [shape=record,label="{lgc.c:215:}"];
+	Node0x2f3a9e40 -> Node0x2f3a9d70;
+	Node0x2f3a9dc0 [shape=record,label="{lgc.c:220:}"];
+	Node0x2f3a9dc0 -> Node0x2f3ae610;
+	Node0x2f3a9dc0 -> Node0x2f3a9d70;
+	Node0x2f3ae610 [shape=record,label="{lgc.c:221:}"];
+	Node0x2f3ae610 -> Node0x2f3a9d70;
+	Node0x2f3a9d70 [shape=record,label="{lgc.c:223:}"];
+}

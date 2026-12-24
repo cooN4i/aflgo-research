@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK4XRef13getNumObjectsEv' function" {
+	label="CFG for '_ZNK4XRef13getNumObjectsEv' function";
+
+	Node0xb427340 [shape=record,label="{XRef.h:174:}"];
+}

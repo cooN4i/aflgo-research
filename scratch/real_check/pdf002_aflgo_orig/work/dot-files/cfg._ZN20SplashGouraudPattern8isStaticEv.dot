@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN20SplashGouraudPattern8isStaticEv' function" {
+	label="CFG for '_ZN20SplashGouraudPattern8isStaticEv' function";
+
+	Node0x17dbc340 [shape=record,label="{SplashOutputDev.h:145:}"];
+}

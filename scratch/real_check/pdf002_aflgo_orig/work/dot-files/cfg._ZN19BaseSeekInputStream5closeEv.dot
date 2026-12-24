@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN19BaseSeekInputStream5closeEv' function" {
+	label="CFG for '_ZN19BaseSeekInputStream5closeEv' function";
+
+	Node0x26bfc370 [shape=record,label="{Stream.cc:475:}"];
+	Node0x26bfc370 -> Node0x26c4dcd0;
+	Node0x26bfc370 -> Node0x26c4dac0;
+	Node0x26c4dac0 [shape=record,label="{Stream.cc:477:}"];
+	Node0x26c4dac0 -> Node0x26c4dcd0;
+	Node0x26c4dcd0 [shape=record,label="{Stream.cc:479:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'setboolfield' function" {
+	label="CFG for 'setboolfield' function";
+
+	Node0x1674b960 [shape=record,label="{loslib.c:220:}"];
+	Node0x1674b960 -> Node0x1673aa60;
+	Node0x1674b960 -> Node0x1674e940;
+	Node0x1674e940 [shape=record,label="{loslib.c:222:}"];
+	Node0x1674e940 -> Node0x1673aa60;
+	Node0x1673aa60 [shape=record,label="{loslib.c:224:}"];
+}

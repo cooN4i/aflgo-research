@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK9GooString4copyEv' function" {
+	label="CFG for '_ZNK9GooString4copyEv' function";
+
+	Node0x2ed55800 [shape=record,label="{GooString.h:103:}"];
+}

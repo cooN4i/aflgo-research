@@ -1,0 +1,20 @@
+digraph "CFG for 'codearith' function" {
+	label="CFG for 'codearith' function";
+
+	Node0x3909db20 [shape=record,label="{lcode.c:1446:}"];
+	Node0x3909db20 -> Node0x390a2230;
+	Node0x3909db20 -> Node0x390a2280;
+	Node0x390a2280 [shape=record,label="{lcode.c:1447:}"];
+	Node0x390a2280 -> Node0x390a2230;
+	Node0x390a2280 -> Node0x390a2190;
+	Node0x390a2190 [shape=record,label="{lcode.c:1448:}"];
+	Node0x390a2190 -> Node0x390a21e0;
+	Node0x390a2230 [shape=record,label="{lcode.c:1453:}"];
+	Node0x390a2230 -> Node0x39020ba0;
+	Node0x390a2230 -> Node0x39020b50;
+	Node0x39020b50 [shape=record,label="{lcode.c:1455:}"];
+	Node0x39020b50 -> Node0x39020ba0;
+	Node0x39020ba0 [shape=record,label="{lcode.c:1456:}"];
+	Node0x39020ba0 -> Node0x390a21e0;
+	Node0x390a21e0 [shape=record,label="{lcode.c:1458:}"];
+}

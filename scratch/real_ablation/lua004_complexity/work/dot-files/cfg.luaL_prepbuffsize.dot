@@ -1,0 +1,5 @@
+digraph "CFG for 'luaL_prepbuffsize' function" {
+	label="CFG for 'luaL_prepbuffsize' function";
+
+	Node0x1016f4d0 [shape=record,label="{lauxlib.c:575:}"];
+}

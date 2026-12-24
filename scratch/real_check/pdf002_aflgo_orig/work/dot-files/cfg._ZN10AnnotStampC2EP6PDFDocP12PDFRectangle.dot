@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10AnnotStampC2EP6PDFDocP12PDFRectangle' function" {
+	label="CFG for '_ZN10AnnotStampC2EP6PDFDocP12PDFRectangle' function";
+
+	Node0x15a23500 [shape=record,label="{Annot.cc:5349:}"];
+}

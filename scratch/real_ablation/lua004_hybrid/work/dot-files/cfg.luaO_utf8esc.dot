@@ -1,0 +1,13 @@
+digraph "CFG for 'luaO_utf8esc' function" {
+	label="CFG for 'luaO_utf8esc' function";
+
+	Node0x40325190 [shape=record,label="{lobject.c:326:}"];
+	Node0x40325190 -> Node0x403260e0;
+	Node0x40325190 -> Node0x40326e10;
+	Node0x40326e10 [shape=record,label="{lobject.c:331:}"];
+	Node0x40326e10 -> Node0x40326e10;
+	Node0x40326e10 -> Node0x40326d70;
+	Node0x40326d70 [shape=record,label="{lobject.c:335:}"];
+	Node0x40326d70 -> Node0x403260e0;
+	Node0x403260e0 [shape=record,label="{lobject.c:337:}"];
+}

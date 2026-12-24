@@ -1,0 +1,33 @@
+digraph "CFG for 'read_number' function" {
+	label="CFG for 'read_number' function";
+
+	Node0x14f0c020 [shape=record,label="{liolib.c:478:}"];
+	Node0x14f0c020 -> Node0x14ec6870;
+	Node0x14ec6870 [shape=record,label="{liolib.c:486:}"];
+	Node0x14ec6870 -> Node0x14eea660;
+	Node0x14ec6870 -> Node0x14ec6870;
+	Node0x14eea660 [shape=record,label="{liolib.c:486:}"];
+	Node0x14eea660 -> Node0x14f1c0a0;
+	Node0x14eea660 -> Node0x14e73c00;
+	Node0x14e73c00 [shape=record,label="{liolib.c:489:}"];
+	Node0x14e73c00 -> Node0x14f1c0a0;
+	Node0x14f1c0a0 [shape=record,label="{liolib.c:492:}"];
+	Node0x14f1c0a0 -> Node0x14f1e8a0;
+	Node0x14f1c0a0 -> Node0x14e74060;
+	Node0x14e74060 [shape=record,label="{liolib.c:494:}"];
+	Node0x14e74060 -> Node0x14f1e8a0;
+	Node0x14f1e8a0 [shape=record,label="{liolib.c:495:}"];
+	Node0x14f1e8a0 -> Node0x14f1f430;
+	Node0x14f1e8a0 -> Node0x14f1f3e0;
+	Node0x14f1f430 [shape=record,label="{liolib.c:495:}"];
+	Node0x14f1f430 -> Node0x14f1f3e0;
+	Node0x14f1f430 -> Node0x14f1f390;
+	Node0x14f1f390 [shape=record,label="{liolib.c:496:}"];
+	Node0x14f1f390 -> Node0x14f1f3e0;
+	Node0x14f1f3e0 [shape=record,label="{liolib.c:499:}"];
+	Node0x14f1f3e0 -> Node0x14f20c50;
+	Node0x14f1f3e0 -> Node0x14f213f0;
+	Node0x14f20c50 [shape=record,label="{liolib.c:505:}"];
+	Node0x14f20c50 -> Node0x14f213f0;
+	Node0x14f213f0 [shape=record,label="{liolib.c:508:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for 'luaL_testudata' function" {
+	label="CFG for 'luaL_testudata' function";
+
+	Node0x379df400 [shape=record,label="{lauxlib.c:331:}"];
+	Node0x379df400 -> Node0x37bc67b0;
+	Node0x379df400 -> Node0x37bc5270;
+	Node0x37bc5270 [shape=record,label="{lauxlib.c:333:}"];
+	Node0x37bc5270 -> Node0x37bc67b0;
+	Node0x37bc5270 -> Node0x37bc5ac0;
+	Node0x37bc5ac0 [shape=record,label="{lauxlib.c:334:}"];
+	Node0x37bc5ac0 -> Node0x37bc67b0;
+	Node0x37bc67b0 [shape=record,label="{lauxlib.c:342:}"];
+}

@@ -1,0 +1,18 @@
+digraph "CFG for 'io_popen' function" {
+	label="CFG for 'io_popen' function";
+
+	Node0x36f15220 [shape=record,label="{liolib.c:291:}"];
+	Node0x36f15220 -> Node0x36f18240 [weight=0.2];
+	Node0x36f15220 -> Node0x36f182e0 [weight=0.2];
+	Node0x36f182e0 [shape=record,label="{liolib.c:294:}"];
+	Node0x36f182e0 -> Node0x36f181f0;
+	Node0x36f182e0 -> Node0x36f18240 [weight=0.2];
+	Node0x36f18240 [shape=record,label="{liolib.c:294:}"];
+	Node0x36f18240 -> Node0x36f181f0;
+	Node0x36f181f0 [shape=record,label="{liolib.c:295:}"];
+	Node0x36f181f0 -> Node0x36d3c840;
+	Node0x36f181f0 -> Node0x36f1a520;
+	Node0x36d3c840 [shape=record,label="{liolib.c:297:}"];
+	Node0x36d3c840 -> Node0x36f1a520;
+	Node0x36f1a520 [shape=record,label="{liolib.c:297:}"];
+}

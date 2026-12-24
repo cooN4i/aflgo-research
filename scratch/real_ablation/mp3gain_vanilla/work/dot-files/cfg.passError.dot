@@ -1,0 +1,37 @@
+digraph "CFG for 'passError' function" {
+	label="CFG for 'passError' function";
+
+	Node0x3745c670 [shape=record,label="{mp3gain.c:336:}"];
+	Node0x3745c670 -> Node0x37622c30;
+	Node0x3745c670 -> Node0x37463ac0;
+	Node0x37622c30 [shape=record,label="{mp3gain.c:340:}"];
+	Node0x37622c30 -> Node0x37463e80;
+	Node0x37463e80 [shape=record,label="{mp3gain.c:340:}"];
+	Node0x37463e80 -> Node0x37464970;
+	Node0x37463e80 -> Node0x37465300;
+	Node0x37464970 [shape=record,label="{mp3gain.c:340:}"];
+	Node0x37464970 -> Node0x37465350;
+	Node0x37465300 [shape=record,label="{mp3gain.c:340:}"];
+	Node0x37465300 -> Node0x37465350;
+	Node0x37465350 [shape=record,label="{mp3gain.c:340:}"];
+	Node0x37465350 -> Node0x37466250;
+	Node0x37465350 -> Node0x37463e80;
+	Node0x37466250 [shape=record,label="{mp3gain.c:342:}"];
+	Node0x37466250 -> Node0x37463ac0;
+	Node0x37463ac0 [shape=record,label="{mp3gain.c:342:}"];
+	Node0x37463ac0 -> Node0x374b9400;
+	Node0x37463ac0 -> Node0x37466820;
+	Node0x374b9400 [shape=record,label="{mp3gain.c:348:}"];
+	Node0x374b9400 -> Node0x37466430;
+	Node0x37466430 [shape=record,label="{mp3gain.c:349:}"];
+	Node0x37466430 -> Node0x374684a0;
+	Node0x37466430 -> Node0x37468770;
+	Node0x374684a0 [shape=record,label="{mp3gain.c:349:}"];
+	Node0x374684a0 -> Node0x374687c0;
+	Node0x37468770 [shape=record,label="{mp3gain.c:349:}"];
+	Node0x37468770 -> Node0x374687c0;
+	Node0x374687c0 [shape=record,label="{mp3gain.c:349:}"];
+	Node0x374687c0 -> Node0x37466820;
+	Node0x374687c0 -> Node0x37466430;
+	Node0x37466820 [shape=record,label="{mp3gain.c:351:}"];
+}

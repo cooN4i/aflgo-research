@@ -1,0 +1,5 @@
+digraph "CFG for 'os_setlocale' function" {
+	label="CFG for 'os_setlocale' function";
+
+	Node0x3364c420 [shape=record,label="{loslib.c:387:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9BufStreamC2EP6Streami' function" {
+	label="CFG for '_ZN9BufStreamC2EP6Streami' function";
+
+	Node0x26c73730 [shape=record,label="{Stream.cc:4592:}"];
+}

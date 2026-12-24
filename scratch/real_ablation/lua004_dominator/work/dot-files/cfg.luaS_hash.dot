@@ -1,0 +1,19 @@
+digraph "CFG for 'luaS_hash' function" {
+	label="CFG for 'luaS_hash' function";
+
+	Node0x3bc5ea60 [shape=record,label="{lstring.c:44:}"];
+	Node0x3bc5ea60 -> Node0x3be02b10;
+	Node0x3bc5ea60 -> Node0x3be72790;
+	Node0x3be72790 [shape=record,label="{lstring.c:45:}"];
+	Node0x3be72790 -> Node0x3be27360;
+	Node0x3be72790 -> Node0x3befbbf0;
+	Node0x3befbbf0 [shape=record,label="{lstring.c:46:}"];
+	Node0x3befbbf0 -> Node0x3be27360;
+	Node0x3be27360 [shape=record,label="{lstring.c:45:}"];
+	Node0x3be27360 -> Node0x3be02b10;
+	Node0x3be27360 -> Node0x3be02dc0;
+	Node0x3be02dc0 [shape=record,label="{lstring.c:46:}"];
+	Node0x3be02dc0 -> Node0x3be02b10;
+	Node0x3be02dc0 -> Node0x3be02dc0;
+	Node0x3be02b10 [shape=record,label="{lstring.c:47:}"];
+}

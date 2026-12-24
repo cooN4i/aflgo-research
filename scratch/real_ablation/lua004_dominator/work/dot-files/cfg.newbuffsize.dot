@@ -1,0 +1,12 @@
+digraph "CFG for 'newbuffsize' function" {
+	label="CFG for 'newbuffsize' function";
+
+	Node0x3c64c8c0 [shape=record,label="{lauxlib.c:532:}"];
+	Node0x3c64c8c0 -> Node0x3c665880 [weight=0.2];
+	Node0x3c64c8c0 -> Node0x3c6658d0;
+	Node0x3c665880 [shape=record,label="{lauxlib.c:534:}"];
+	Node0x3c665880 -> Node0x3c665f90;
+	Node0x3c6658d0 [shape=record,label="{lauxlib.c:535:}"];
+	Node0x3c6658d0 -> Node0x3c665f90;
+	Node0x3c665f90 [shape=record,label="{lauxlib.c:538:}"];
+}

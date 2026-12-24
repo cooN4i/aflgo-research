@@ -1,0 +1,31 @@
+digraph "CFG for '_ZN12SplashBitmapD2Ev' function" {
+	label="CFG for '_ZN12SplashBitmapD2Ev' function";
+
+	Node0xe7014c0 [shape=record,label="{SplashBitmap.cc:152:}"];
+	Node0xe7014c0 -> Node0xe710bf0;
+	Node0xe7014c0 -> Node0xe70f000;
+	Node0xe70f000 [shape=record,label="{SplashBitmap.cc:153:}"];
+	Node0xe70f000 -> Node0xe62d390;
+	Node0xe70f000 -> Node0xd7e4ff0;
+	Node0xe62d390 [shape=record,label="{SplashBitmap.cc:154:}"];
+	Node0xe62d390 -> Node0xd7e4ff0;
+	Node0xd7e4ff0 [shape=record,label="{SplashBitmap.cc:159:}"];
+	Node0xd7e4ff0 -> Node0xe710bf0;
+	Node0xe710bf0 [shape=record,label="{SplashBitmap.cc:159:}"];
+	Node0xe710bf0 -> Node0xe72fef0;
+	Node0xe710bf0 -> Node0xe72fea0;
+	Node0xe72fea0 [shape=record,label="{SplashBitmap.cc:160:}"];
+	Node0xe72fea0 -> Node0xe7314c0;
+	Node0xe72fea0 -> Node0xe730170;
+	Node0xe72fef0 [shape=record,label="{SplashBitmap.cc:160:}"];
+	Node0xe72fef0 -> Node0xe7311e0;
+	Node0xe72fef0 -> Node0xe731190;
+	Node0xe731190 [shape=record,label="{SplashBitmap.cc:161:}"];
+	Node0xe731190 -> Node0xe7311e0;
+	Node0xe7311e0 [shape=record,label="{SplashBitmap.cc:160:}"];
+	Node0xe7311e0 -> Node0xe72fef0;
+	Node0xe7311e0 -> Node0xe72fea0;
+	Node0xe730170 [shape=record,label="{SplashBitmap.cc:163:}"];
+	Node0xe730170 -> Node0xe7314c0;
+	Node0xe7314c0 [shape=record,label="{SplashBitmap.cc:164:}"];
+}

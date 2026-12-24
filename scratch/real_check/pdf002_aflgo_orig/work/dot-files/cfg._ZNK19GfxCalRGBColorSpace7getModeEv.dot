@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK19GfxCalRGBColorSpace7getModeEv' function" {
+	label="CFG for '_ZNK19GfxCalRGBColorSpace7getModeEv' function";
+
+	Node0x3b4aadc0 [shape=record,label="{GfxState.h:433:}"];
+}

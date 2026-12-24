@@ -1,0 +1,10 @@
+digraph "CFG for 'l_message' function" {
+	label="CFG for 'l_message' function";
+
+	Node0x1f681940 [shape=record,label="{lua.c:110:}"];
+	Node0x1f681940 -> Node0x1f675bd0;
+	Node0x1f681940 -> Node0x1f675b80;
+	Node0x1f675b80 [shape=record,label="{lua.c:110:}"];
+	Node0x1f675b80 -> Node0x1f675bd0;
+	Node0x1f675bd0 [shape=record,label="{lua.c:111:}"];
+}

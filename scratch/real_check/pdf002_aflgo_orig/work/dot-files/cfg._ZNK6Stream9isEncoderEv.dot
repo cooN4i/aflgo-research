@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK6Stream9isEncoderEv' function" {
+	label="CFG for '_ZNK6Stream9isEncoderEv' function";
+
+	Node0x3f23e0a0 [shape=record,label="{Stream.h:234:}"];
+}

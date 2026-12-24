@@ -1,0 +1,20 @@
+digraph "CFG for 'luaT_adjustvarargs' function" {
+	label="CFG for 'luaT_adjustvarargs' function";
+
+	Node0x36159430 [shape=record,label="{ltm.c:241:}"];
+	Node0x36159430 -> Node0x3617a7f0;
+	Node0x36159430 -> Node0x36163820;
+	Node0x3617a7f0 [shape=record,label="{ltm.c:244:}"];
+	Node0x3617a7f0 -> Node0x36163870;
+	Node0x36163820 [shape=record,label="{ltm.c:244:}"];
+	Node0x36163820 -> Node0x36163870;
+	Node0x36163870 [shape=record,label="{ltm.c:246:}"];
+	Node0x36163870 -> Node0x36161ee0;
+	Node0x36163870 -> Node0x361011a0;
+	Node0x361011a0 [shape=record,label="{ltm.c:248:}"];
+	Node0x361011a0 -> Node0x36169bd0;
+	Node0x36169bd0 [shape=record,label="{ltm.c:249:}"];
+	Node0x36169bd0 -> Node0x36161ee0;
+	Node0x36169bd0 -> Node0x36169bd0;
+	Node0x36161ee0 [shape=record,label="{ltm.c:252:}"];
+}

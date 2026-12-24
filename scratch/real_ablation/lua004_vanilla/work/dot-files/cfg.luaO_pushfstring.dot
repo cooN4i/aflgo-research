@@ -1,0 +1,5 @@
+digraph "CFG for 'luaO_pushfstring' function" {
+	label="CFG for 'luaO_pushfstring' function";
+
+	Node0x2990c570 [shape=record,label="{lobject.c:541:}"];
+}

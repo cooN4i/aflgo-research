@@ -1,0 +1,27 @@
+digraph "CFG for 'funcinfo' function" {
+	label="CFG for 'funcinfo' function";
+
+	Node0xa4335b0 [shape=record,label="{ldebug.c:261:}"];
+	Node0xa4335b0 -> Node0xa429390 [weight=1.731];
+	Node0xa4335b0 -> Node0xa433b40 [weight=1.731];
+	Node0xa433b40 [shape=record,label="{ldebug.c:261:}"];
+	Node0xa433b40 -> Node0xa429390 [weight=1.731];
+	Node0xa433b40 -> Node0xa433440 [weight=1.731];
+	Node0xa429390 [shape=record,label="{ldebug.c:262:}"];
+	Node0xa429390 -> Node0xa4293e0;
+	Node0xa433440 [shape=record,label="{ldebug.c:269:}"];
+	Node0xa433440 -> Node0xa436ce0;
+	Node0xa433440 -> Node0xa436c40;
+	Node0xa436c40 [shape=record,label="{ldebug.c:271:}"];
+	Node0xa436c40 -> Node0xa437710;
+	Node0xa436c40 -> Node0xa437760;
+	Node0xa437710 [shape=record,label="{ldebug.c:272:}"];
+	Node0xa437710 -> Node0xa436c90;
+	Node0xa437760 [shape=record,label="{ldebug.c:272:}"];
+	Node0xa437760 -> Node0xa436c90;
+	Node0xa436ce0 [shape=record,label="{ldebug.c:275:}"];
+	Node0xa436ce0 -> Node0xa436c90;
+	Node0xa436c90 [shape=record,label="{ldebug.c:278:}"];
+	Node0xa436c90 -> Node0xa4293e0;
+	Node0xa4293e0 [shape=record,label="{ldebug.c:282:}"];
+}

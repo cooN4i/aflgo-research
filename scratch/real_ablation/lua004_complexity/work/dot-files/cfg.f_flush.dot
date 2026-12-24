@@ -1,0 +1,5 @@
+digraph "CFG for 'f_flush' function" {
+	label="CFG for 'f_flush' function";
+
+	Node0x38e423c0 [shape=record,label="{liolib.c:734:}"];
+}

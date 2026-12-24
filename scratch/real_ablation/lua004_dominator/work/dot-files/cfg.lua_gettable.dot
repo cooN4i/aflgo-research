@@ -1,0 +1,15 @@
+digraph "CFG for 'lua_gettable' function" {
+	label="CFG for 'lua_gettable' function";
+
+	Node0xdf06e10 [shape=record,label="{lapi.c:680:}"];
+	Node0xdf06e10 -> Node0xdefa1f0 [weight=0.2];
+	Node0xdf06e10 -> Node0xdefa150 [weight=0.2];
+	Node0xdefa1f0 [shape=record,label="{lapi.c:681:}"];
+	Node0xdefa1f0 -> Node0xdefa150 [weight=0.2];
+	Node0xdefa1f0 -> Node0xdefa0b0;
+	Node0xdefa0b0 [shape=record,label="{lapi.c:682:}"];
+	Node0xdefa0b0 -> Node0xdefa100;
+	Node0xdefa150 [shape=record,label="{lapi.c:681:}"];
+	Node0xdefa150 -> Node0xdefa100;
+	Node0xdefa100 [shape=record,label="{lapi.c:687:}"];
+}

@@ -1,0 +1,26 @@
+digraph "CFG for '_ZN18SplashXPathScanner13getSpanBoundsEiPiS0_' function" {
+	label="CFG for '_ZN18SplashXPathScanner13getSpanBoundsEiPiS0_' function";
+
+	Node0xb4853f0 [shape=record,label="{SplashXPathScanner.cc:127:}"];
+	Node0xb4853f0 -> Node0xb491d20;
+	Node0xb4853f0 -> Node0xb491dc0;
+	Node0xb491dc0 [shape=record,label="{SplashXPathScanner.cc:127:}"];
+	Node0xb491dc0 -> Node0xb491d20;
+	Node0xb491dc0 -> Node0xb491d70;
+	Node0xb491d20 [shape=record,label="{SplashXPathScanner.cc:128:}"];
+	Node0xb491d20 -> Node0xb485440;
+	Node0xb491d70 [shape=record,label="{SplashXPathScanner.cc:132:}"];
+	Node0xb491d70 -> Node0xb494f90;
+	Node0xb491d70 -> Node0xb494ef0;
+	Node0xb494ef0 [shape=record,label="{SplashXPathScanner.cc:134:}"];
+	Node0xb494ef0 -> Node0xb4988f0;
+	Node0xb494ef0 -> Node0xb498ac0;
+	Node0xb498ac0 [shape=record,label="{SplashXPathScanner.cc:136:}"];
+	Node0xb498ac0 -> Node0xb485440;
+	Node0xb4988f0 [shape=record,label="{SplashXPathScanner.cc:136:}"];
+	Node0xb4988f0 -> Node0xb4988f0;
+	Node0xb4988f0 -> Node0xb498ac0;
+	Node0xb494f90 [shape=record,label="{SplashXPathScanner.cc:143:}"];
+	Node0xb494f90 -> Node0xb485440;
+	Node0xb485440 [shape=record,label="{SplashXPathScanner.cc:146:}"];
+}

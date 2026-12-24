@@ -1,0 +1,12 @@
+digraph "CFG for 'luaK_exp2val' function" {
+	label="CFG for 'luaK_exp2val' function";
+
+	Node0xdbd17c0 [shape=record,label="{lcode.c:987:}"];
+	Node0xdbd17c0 -> Node0xdbd3590 [weight=0.2];
+	Node0xdbd17c0 -> Node0xdb3a670;
+	Node0xdb3a670 [shape=record,label="{lcode.c:988:}"];
+	Node0xdb3a670 -> Node0xdbd1940;
+	Node0xdbd3590 [shape=record,label="{lcode.c:990:}"];
+	Node0xdbd3590 -> Node0xdbd1940;
+	Node0xdbd1940 [shape=record,label="{lcode.c:991:}"];
+}

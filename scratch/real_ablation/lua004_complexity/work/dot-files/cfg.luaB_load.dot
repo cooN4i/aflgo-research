@@ -1,0 +1,12 @@
+digraph "CFG for 'luaB_load' function" {
+	label="CFG for 'luaB_load' function";
+
+	Node0x2e3a38d0 [shape=record,label="{lbaselib.c:373:}"];
+	Node0x2e3a38d0 -> Node0x2e3aa090;
+	Node0x2e3a38d0 -> Node0x2e3a9ff0;
+	Node0x2e3a9ff0 [shape=record,label="{lbaselib.c:378:}"];
+	Node0x2e3a9ff0 -> Node0x2e3aa040;
+	Node0x2e3aa090 [shape=record,label="{lbaselib.c:382:}"];
+	Node0x2e3aa090 -> Node0x2e3aa040;
+	Node0x2e3aa040 [shape=record,label="{lbaselib.c:376:}"];
+}

@@ -1,0 +1,20 @@
+digraph "CFG for '_ZN16SplashFontEngine16loadTrueTypeFontEP16SplashFontFileIDP13SplashFontSrcPiii' function" {
+	label="CFG for '_ZN16SplashFontEngine16loadTrueTypeFontEP16SplashFontFileIDP13SplashFontSrcPiii' function";
+
+	Node0x2d318c40 [shape=record,label="{SplashFontEngine.cc:181:}"];
+	Node0x2d318c40 -> Node0x2d320c10;
+	Node0x2d318c40 -> Node0x2d30bac0;
+	Node0x2d30bac0 [shape=record,label="{SplashFontEngine.cc:182:}"];
+	Node0x2d30bac0 -> Node0x2d320c10;
+	Node0x2d320c10 [shape=record,label="{SplashFontEngine.cc:185:}"];
+	Node0x2d320c10 -> Node0x2d321830;
+	Node0x2d320c10 -> Node0x2d321ae0;
+	Node0x2d321830 [shape=record,label="{SplashFontEngine.cc:186:}"];
+	Node0x2d321830 -> Node0x2d321ae0;
+	Node0x2d321ae0 [shape=record,label="{SplashFontEngine.cc:193:}"];
+	Node0x2d321ae0 -> Node0x2d322320;
+	Node0x2d321ae0 -> Node0x2c9b7330;
+	Node0x2c9b7330 [shape=record,label="{SplashFontEngine.cc:194:}"];
+	Node0x2c9b7330 -> Node0x2d322320;
+	Node0x2d322320 [shape=record,label="{SplashFontEngine.cc:196:}"];
+}

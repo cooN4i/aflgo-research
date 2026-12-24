@@ -1,0 +1,35 @@
+digraph "CFG for '_ZN3Gfx23doGouraudTriangleShFillEP25GfxGouraudTriangleShading' function" {
+	label="CFG for '_ZN3Gfx23doGouraudTriangleShFillEP25GfxGouraudTriangleShading' function";
+
+	Node0x3f9188e0 [shape=record,label="{Gfx.cc:3225:}"];
+	Node0x3f9188e0 -> Node0x3f5d5de0;
+	Node0x3f9188e0 -> Node0x3f919c80;
+	Node0x3f5d5de0 [shape=record,label="{Gfx.cc:3229:}"];
+	Node0x3f5d5de0 -> Node0x3f91a880;
+	Node0x3f5d5de0 -> Node0x3f919c80;
+	Node0x3f919c80 [shape=record,label="{Gfx.cc:3234:}"];
+	Node0x3f919c80 -> Node0x3de89e20;
+	Node0x3f919c80 -> Node0x3f91ca60;
+	Node0x3de89e20 [shape=record,label="{Gfx.cc:3243:}"];
+	Node0x3de89e20 -> Node0x3f91fdc0;
+	Node0x3de89e20 -> Node0x3ef83ce0;
+	Node0x3f91fdc0 [shape=record,label="{Gfx.cc:3247:}"];
+	Node0x3f91fdc0 -> Node0x3f91fdc0;
+	Node0x3f91fdc0 -> Node0x3ef83ce0;
+	Node0x3ef83ce0 [shape=record,label="{Gfx.cc:3251:}"];
+	Node0x3ef83ce0 -> Node0x3f91c830;
+	Node0x3f91ca60 [shape=record,label="{Gfx.cc:3258:}"];
+	Node0x3f91ca60 -> Node0x3f9228d0;
+	Node0x3f91ca60 -> Node0x3f922500;
+	Node0x3f9228d0 [shape=record,label="{Gfx.cc:3260:}"];
+	Node0x3f9228d0 -> Node0x3f9228d0;
+	Node0x3f9228d0 -> Node0x3f922500;
+	Node0x3f922500 [shape=record,label="{Gfx.cc:3263:}"];
+	Node0x3f922500 -> Node0x3f91c830;
+	Node0x3f91c830 [shape=record,label="{Gfx.cc:3265:}"];
+	Node0x3f91c830 -> Node0x3f91a880;
+	Node0x3f91c830 -> Node0x3f9238b0;
+	Node0x3f9238b0 [shape=record,label="{Gfx.cc:3265:}"];
+	Node0x3f9238b0 -> Node0x3f91a880;
+	Node0x3f91a880 [shape=record,label="{Gfx.cc:3266:}"];
+}

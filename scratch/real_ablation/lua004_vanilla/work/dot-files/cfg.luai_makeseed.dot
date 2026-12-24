@@ -1,0 +1,5 @@
+digraph "CFG for 'luai_makeseed' function" {
+	label="CFG for 'luai_makeseed' function";
+
+	Node0x1b542ce0 [shape=record,label="{lstate.c:72:}"];
+}

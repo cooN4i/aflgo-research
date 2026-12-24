@@ -1,0 +1,5 @@
+digraph "CFG for '_ZL13clearGfxColorP8GfxColor' function" {
+	label="CFG for '_ZL13clearGfxColorP8GfxColor' function";
+
+	Node0x3b2f5840 [shape=record,label="{GfxState.h:166:}"];
+}

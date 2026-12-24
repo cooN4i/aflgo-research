@@ -1,0 +1,22 @@
+digraph "CFG for '_ZN7GfxFont16getAlternateNameEPKc' function" {
+	label="CFG for '_ZN7GfxFont16getAlternateNameEPKc' function";
+
+	Node0x3b8da5f0 [shape=record,label="{GfxFont.cc:885:}"];
+	Node0x3b8da5f0 -> Node0x3b905e70;
+	Node0x3b8da5f0 -> Node0x3b905ec0;
+	Node0x3b905e70 [shape=record,label="{GfxFont.cc:886:}"];
+	Node0x3b905e70 -> Node0x3b906920;
+	Node0x3b905ec0 [shape=record,label="{GfxFont.cc:885:}"];
+	Node0x3b905ec0 -> Node0x3b905e70;
+	Node0x3b905ec0 -> Node0x3be1e850;
+	Node0x3b906920 [shape=record,label="{GfxFont.cc:891:}"];
+	Node0x3be1e850 [shape=record,label="{GfxFont.cc:885:}"];
+	Node0x3be1e850 -> Node0x3b905e70;
+	Node0x3be1e850 -> Node0x3bf8d170;
+	Node0x3bf8d170 [shape=record,label="{GfxFont.cc:885:}"];
+	Node0x3bf8d170 -> Node0x3b905e70;
+	Node0x3bf8d170 -> Node0x3bf0d9d0;
+	Node0x3bf0d9d0 [shape=record,label="{GfxFont.cc:885:}"];
+	Node0x3bf0d9d0 -> Node0x3b905e70;
+	Node0x3bf0d9d0 -> Node0x3b906920;
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK16RunLengthEncoder7getKindEv' function" {
+	label="CFG for '_ZNK16RunLengthEncoder7getKindEv' function";
+
+	Node0x275b2ba0 [shape=record,label="{Stream.h:1333:}"];
+}

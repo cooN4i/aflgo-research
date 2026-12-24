@@ -1,0 +1,15 @@
+digraph "CFG for 'ReadMP3GainAPETag' function" {
+	label="CFG for 'ReadMP3GainAPETag' function";
+
+	Node0x26aa9790 [shape=record,label="{apetag.c:358:}"];
+	Node0x26aa9790 -> Node0x26a7baa0;
+	Node0x26aa9790 -> Node0x26aae280;
+	Node0x26aae280 [shape=record,label="{apetag.c:364:}"];
+	Node0x26aae280 -> Node0x26aadd40;
+	Node0x26aadd40 [shape=record,label="{apetag.c:370:}"];
+	Node0x26aadd40 -> Node0x26aaecc0;
+	Node0x26aadd40 -> Node0x26aadd40;
+	Node0x26aaecc0 [shape=record,label="{apetag.c:376:}"];
+	Node0x26aaecc0 -> Node0x26a7baa0;
+	Node0x26a7baa0 [shape=record,label="{apetag.c:381:}"];
+}

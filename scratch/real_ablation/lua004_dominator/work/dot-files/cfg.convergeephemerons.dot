@@ -1,0 +1,21 @@
+digraph "CFG for 'convergeephemerons' function" {
+	label="CFG for 'convergeephemerons' function";
+
+	Node0x2f50eab0 [shape=record,label="{lgc.c:686:}"];
+	Node0x2f50eab0 -> Node0x2f50fc90 [weight=0.2];
+	Node0x2f50fc90 [shape=record,label="{lgc.c:688:}"];
+	Node0x2f50fc90 -> Node0x2f507ce0;
+	Node0x2f50fc90 -> Node0x2f5110b0 [weight=0.2];
+	Node0x2f5110b0 [shape=record,label="{lgc.c:692:}"];
+	Node0x2f5110b0 -> Node0x2f511fd0;
+	Node0x2f5110b0 -> Node0x2f511f80 [weight=0.2];
+	Node0x2f511f80 [shape=record,label="{lgc.c:696:}"];
+	Node0x2f511f80 -> Node0x2f511fd0;
+	Node0x2f511fd0 [shape=record,label="{lgc.c:691:}"];
+	Node0x2f511fd0 -> Node0x2f510d40;
+	Node0x2f511fd0 -> Node0x2f5110b0 [weight=0.2];
+	Node0x2f510d40 [shape=record,label="{lgc.c:700:}"];
+	Node0x2f510d40 -> Node0x2f507ce0;
+	Node0x2f510d40 -> Node0x2f50fc90 [weight=0.2];
+	Node0x2f507ce0 [shape=record,label="{lgc.c:702:}"];
+}

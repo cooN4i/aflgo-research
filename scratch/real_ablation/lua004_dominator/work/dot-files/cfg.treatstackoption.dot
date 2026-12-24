@@ -1,0 +1,12 @@
+digraph "CFG for 'treatstackoption' function" {
+	label="CFG for 'treatstackoption' function";
+
+	Node0x3043cff0 [shape=record,label="{ldblib.c:135:}"];
+	Node0x3043cff0 -> Node0x30420060 [weight=0.5];
+	Node0x3043cff0 -> Node0x30420100;
+	Node0x30420060 [shape=record,label="{ldblib.c:136:}"];
+	Node0x30420060 -> Node0x304200b0 [weight=0.2];
+	Node0x30420100 [shape=record,label="{ldblib.c:138:}"];
+	Node0x30420100 -> Node0x304200b0 [weight=0.2];
+	Node0x304200b0 [shape=record,label="{ldblib.c:139:}"];
+}

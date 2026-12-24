@@ -1,0 +1,23 @@
+digraph "CFG for 'changedline' function" {
+	label="CFG for 'changedline' function";
+
+	Node0x23bd7800 [shape=record,label="{ldebug.c:831:}"];
+	Node0x23bd7800 -> Node0x23b53de0;
+	Node0x23bd7800 -> Node0x23bdad00;
+	Node0x23bdad00 [shape=record,label="{ldebug.c:833:}"];
+	Node0x23bdad00 -> Node0x23ba9350;
+	Node0x23bdad00 -> Node0x23bdb290;
+	Node0x23ba9350 [shape=record,label="{ldebug.c:838:}"];
+	Node0x23ba9350 -> Node0x23bdc260;
+	Node0x23bdc260 [shape=record,label="{ldebug.c:834:}"];
+	Node0x23bdc260 -> Node0x23bdb290;
+	Node0x23bdc260 -> Node0x23bdcf80;
+	Node0x23bdcf80 [shape=record,label="{ldebug.c:837:}"];
+	Node0x23bdcf80 -> Node0x23bde0d0;
+	Node0x23bdcf80 -> Node0x23bdc260;
+	Node0x23bde0d0 [shape=record,label="{ldebug.c:842:}"];
+	Node0x23bde0d0 -> Node0x23b53de0;
+	Node0x23bdb290 [shape=record,label="{ldebug.c:847:}"];
+	Node0x23bdb290 -> Node0x23b53de0;
+	Node0x23b53de0 [shape=record,label="{ldebug.c:848:}"];
+}

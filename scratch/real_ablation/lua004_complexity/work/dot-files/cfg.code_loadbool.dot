@@ -1,0 +1,5 @@
+digraph "CFG for 'code_loadbool' function" {
+	label="CFG for 'code_loadbool' function";
+
+	Node0x39067710 [shape=record,label="{lcode.c:889:}"];
+}

@@ -1,0 +1,23 @@
+digraph "CFG for 'suffixedexp' function" {
+	label="CFG for 'suffixedexp' function";
+
+	Node0x37261550 [shape=record,label="{lparser.c:1104:}"];
+	Node0x37261550 -> Node0x37265aa0;
+	Node0x37265aa0 [shape=record,label="{lparser.c:1108:}"];
+	Node0x37265aa0 -> Node0x37266090;
+	Node0x37265aa0 -> Node0x372664a0 [weight=4.231];
+	Node0x37265aa0 -> Node0x3713a920 [weight=4.231];
+	Node0x37265aa0 -> Node0x37267150 [weight=4.231];
+	Node0x37265aa0 -> Node0x37112030 [weight=4.231];
+	Node0x372664a0 [shape=record,label="{lparser.c:1110:}"];
+	Node0x372664a0 -> Node0x37265e30;
+	Node0x3713a920 [shape=record,label="{lparser.c:1114:}"];
+	Node0x3713a920 -> Node0x37265e30;
+	Node0x37267150 [shape=record,label="{lparser.c:1121:}"];
+	Node0x37267150 -> Node0x37265e30;
+	Node0x37112030 [shape=record,label="{lparser.c:1129:}"];
+	Node0x37112030 -> Node0x37265e30;
+	Node0x37265e30 [shape=record,label="{lparser.c:1108:}"];
+	Node0x37265e30 -> Node0x37265aa0 [weight=4.231];
+	Node0x37266090 [shape=record,label="{lparser.c:1136:}"];
+}

@@ -1,0 +1,19 @@
+digraph "CFG for 'db_gethook' function" {
+	label="CFG for 'db_gethook' function";
+
+	Node0x303eb0e0 [shape=record,label="{ldblib.c:396:}"];
+	Node0x303eb0e0 -> Node0x30401f50;
+	Node0x303eb0e0 -> Node0x30406ee0 [weight=0.2];
+	Node0x30401f50 [shape=record,label="{ldblib.c:402:}"];
+	Node0x30401f50 -> Node0x30407140;
+	Node0x30406ee0 [shape=record,label="{ldblib.c:405:}"];
+	Node0x30406ee0 -> Node0x30407650;
+	Node0x30406ee0 -> Node0x304075b0 [weight=0.2];
+	Node0x304075b0 [shape=record,label="{ldblib.c:406:}"];
+	Node0x304075b0 -> Node0x30406e90;
+	Node0x30407650 [shape=record,label="{ldblib.c:408:}"];
+	Node0x30407650 -> Node0x30406e90;
+	Node0x30406e90 [shape=record,label="{ldblib.c:414:}"];
+	Node0x30406e90 -> Node0x30407140;
+	Node0x30407140 [shape=record,label="{ldblib.c:417:}"];
+}

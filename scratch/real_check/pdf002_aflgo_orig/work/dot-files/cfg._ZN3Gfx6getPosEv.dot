@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN3Gfx6getPosEv' function" {
+	label="CFG for '_ZN3Gfx6getPosEv' function";
+
+	Node0x3f677840 [shape=record,label="{Gfx.cc:857:}"];
+	Node0x3f677840 -> Node0x3f677a30;
+	Node0x3f677840 -> Node0x3f677990;
+	Node0x3f677990 [shape=record,label="{Gfx.cc:857:}"];
+	Node0x3f677990 -> Node0x3f677a30;
+	Node0x3f677a30 [shape=record,label="{Gfx.cc:857:}"];
+}

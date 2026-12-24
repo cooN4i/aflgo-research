@@ -1,0 +1,28 @@
+digraph "CFG for 'pushline' function" {
+	label="CFG for 'pushline' function";
+
+	Node0xaadfdc0 [shape=record,label="{lua.c:480:}"];
+	Node0xaadfdc0 -> Node0xaa9b4e0;
+	Node0xaadfdc0 -> Node0xaa9b170 [weight=0.2];
+	Node0xaa9b170 [shape=record,label="{lua.c:487:}"];
+	Node0xaa9b170 -> Node0xaa9bd40 [weight=0.2];
+	Node0xaa9b170 -> Node0xaa9bd90;
+	Node0xaa9bd90 [shape=record,label="{lua.c:489:}"];
+	Node0xaa9bd90 -> Node0xaa9bcf0;
+	Node0xaa9bd90 -> Node0xaa9bd40 [weight=0.2];
+	Node0xaa9bcf0 [shape=record,label="{lua.c:490:}"];
+	Node0xaa9bcf0 -> Node0xaa9bd40 [weight=0.2];
+	Node0xaa9bd40 [shape=record,label="{lua.c:491:}"];
+	Node0xaa9bd40 -> Node0xaa9d970;
+	Node0xaa9bd40 -> Node0xaa9d9c0 [weight=0.2];
+	Node0xaa9d9c0 [shape=record,label="{lua.c:491:}"];
+	Node0xaa9d9c0 -> Node0xaa9d8d0 [weight=0.2];
+	Node0xaa9d9c0 -> Node0xaa9d970;
+	Node0xaa9d8d0 [shape=record,label="{lua.c:492:}"];
+	Node0xaa9d8d0 -> Node0xaa9d920;
+	Node0xaa9d970 [shape=record,label="{lua.c:494:}"];
+	Node0xaa9d970 -> Node0xaa9d920;
+	Node0xaa9d920 [shape=record,label="{lua.c:495:}"];
+	Node0xaa9d920 -> Node0xaa9b4e0;
+	Node0xaa9b4e0 [shape=record,label="{lua.c:497:}"];
+}

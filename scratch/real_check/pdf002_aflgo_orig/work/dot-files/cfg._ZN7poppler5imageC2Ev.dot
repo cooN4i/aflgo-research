@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler5imageC2Ev' function" {
+	label="CFG for '_ZN7poppler5imageC2Ev' function";
+
+	Node0x40ed3c80 [shape=record,label="{poppler-image.cpp:184:}"];
+}

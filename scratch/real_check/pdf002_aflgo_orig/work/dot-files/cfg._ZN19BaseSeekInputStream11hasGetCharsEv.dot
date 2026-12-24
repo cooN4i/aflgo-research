@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN19BaseSeekInputStream11hasGetCharsEv' function" {
+	label="CFG for '_ZN19BaseSeekInputStream11hasGetCharsEv' function";
+
+	Node0x27552cc0 [shape=record,label="{Stream.h:386:}"];
+}

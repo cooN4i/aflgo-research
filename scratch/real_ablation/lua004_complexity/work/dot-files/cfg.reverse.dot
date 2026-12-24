@@ -1,0 +1,11 @@
+digraph "CFG for 'reverse' function" {
+	label="CFG for 'reverse' function";
+
+	Node0x23de250 [shape=record,label="{lapi.c:231:}"];
+	Node0x23de250 -> Node0x23e5b20 [weight=2.25];
+	Node0x23de250 -> Node0x23e46f0 [weight=2.25];
+	Node0x23e5b20 [shape=record,label="{lapi.c:232:}"];
+	Node0x23e5b20 -> Node0x23e5b20 [weight=2.25];
+	Node0x23e5b20 -> Node0x23e46f0 [weight=2.25];
+	Node0x23e46f0 [shape=record,label="{lapi.c:236:}"];
+}

@@ -1,0 +1,39 @@
+digraph "CFG for '_ZN11EmbedStream8getCharsEiPh' function" {
+	label="CFG for '_ZN11EmbedStream8getCharsEiPh' function";
+
+	Node0x26da9a00 [shape=record,label="{Stream.cc:1228:}"];
+	Node0x26da9a00 -> Node0x26dafc60;
+	Node0x26da9a00 -> Node0x26daf900;
+	Node0x26daf900 [shape=record,label="{Stream.cc:1231:}"];
+	Node0x26daf900 -> Node0x26dafe80;
+	Node0x26daf900 -> Node0x26dafde0;
+	Node0x26dafde0 [shape=record,label="{Stream.cc:1232:}"];
+	Node0x26dafde0 -> Node0x26db02b0;
+	Node0x26dafde0 -> Node0x26dafc60;
+	Node0x26db02b0 [shape=record,label="{Stream.cc:1234:}"];
+	Node0x26db02b0 -> Node0x26dafc60;
+	Node0x26dafe80 [shape=record,label="{Stream.cc:1240:}"];
+	Node0x26dafe80 -> Node0x26db2060;
+	Node0x26dafe80 -> Node0x26db20b0;
+	Node0x26db20b0 [shape=record,label="{Stream.cc:1240:}"];
+	Node0x26db20b0 -> Node0x26db2060;
+	Node0x26db2060 [shape=record,label="{Stream.cc:1243:}"];
+	Node0x26db2060 -> Node0x26dafc60;
+	Node0x26db2060 -> Node0x26db31e0;
+	Node0x26db31e0 [shape=record,label="{Stream.cc:1245:}"];
+	Node0x26db31e0 -> Node0x26db3660;
+	Node0x26db31e0 -> Node0x26fef170;
+	Node0x26fef170 [shape=record,label="{Stream.cc:1246:}"];
+	Node0x26fef170 -> Node0x26db3eb0;
+	Node0x26fef170 -> Node0x26db4450;
+	Node0x26db4450 [shape=record,label="{Stream.cc:1247:}"];
+	Node0x26db4450 -> Node0x270bab50;
+	Node0x26db4450 -> Node0x26db4450;
+	Node0x270bab50 [shape=record,label="{Stream.cc:1246:}"];
+	Node0x270bab50 -> Node0x26db3eb0;
+	Node0x26db3eb0 [shape=record,label="{Stream.cc:1246:}"];
+	Node0x26db3eb0 -> Node0x26db3660;
+	Node0x26db3660 [shape=record,label="{Stream.cc:1250:}"];
+	Node0x26db3660 -> Node0x26dafc60;
+	Node0x26dafc60 [shape=record,label="{Stream.cc:1255:}"];
+}

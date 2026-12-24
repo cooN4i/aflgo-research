@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN15RunLengthStream11getPSFilterEiPKc' function" {
+	label="CFG for '_ZN15RunLengthStream11getPSFilterEiPKc' function";
+
+	Node0x26e57cb0 [shape=record,label="{Stream.cc:1726:}"];
+	Node0x26e57cb0 -> Node0x26e5a450;
+	Node0x26e57cb0 -> Node0x26e59ef0;
+	Node0x26e59ef0 [shape=record,label="{Stream.cc:1729:}"];
+	Node0x26e59ef0 -> Node0x26e5a450;
+	Node0x26e59ef0 -> Node0x26e5a620;
+	Node0x26e5a620 [shape=record,label="{Stream.cc:1732:}"];
+	Node0x26e5a620 -> Node0x26e5a450;
+	Node0x26e5a450 [shape=record,label="{Stream.cc:1734:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN10TiffWriterD2Ev' function" {
+	label="CFG for '_ZN10TiffWriterD2Ev' function";
+
+	Node0x221c3cc0 [shape=record,label="{TiffWriter.cc:41:}"];
+	Node0x221c3cc0 -> Node0x2208a850;
+	Node0x221c3cc0 -> Node0x2208a800;
+	Node0x2208a800 [shape=record,label="{TiffWriter.cc:42:}"];
+	Node0x2208a800 -> Node0x2208a850;
+	Node0x2208a850 [shape=record,label="{TiffWriter.cc:43:}"];
+}

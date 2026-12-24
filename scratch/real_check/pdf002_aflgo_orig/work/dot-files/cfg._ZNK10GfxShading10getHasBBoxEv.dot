@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK10GfxShading10getHasBBoxEv' function" {
+	label="CFG for '_ZNK10GfxShading10getHasBBoxEv' function";
+
+	Node0x17da2cb0 [shape=record,label="{GfxState.h:879:}"];
+}

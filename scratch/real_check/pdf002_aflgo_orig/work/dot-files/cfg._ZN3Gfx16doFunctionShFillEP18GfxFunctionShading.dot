@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN3Gfx16doFunctionShFillEP18GfxFunctionShading' function" {
+	label="CFG for '_ZN3Gfx16doFunctionShFillEP18GfxFunctionShading' function";
+
+	Node0x3f846760 [shape=record,label="{Gfx.cc:2412:}"];
+	Node0x3f846760 -> Node0x3f854ca0;
+	Node0x3f846760 -> Node0x3f854c50;
+	Node0x3f854ca0 [shape=record,label="{Gfx.cc:2415:}"];
+	Node0x3f854ca0 -> Node0x3f855160;
+	Node0x3f854ca0 -> Node0x3f854c50;
+	Node0x3f854c50 [shape=record,label="{Gfx.cc:2419:}"];
+	Node0x3f854c50 -> Node0x3f855160;
+	Node0x3f855160 [shape=record,label="{Gfx.cc:2425:}"];
+}

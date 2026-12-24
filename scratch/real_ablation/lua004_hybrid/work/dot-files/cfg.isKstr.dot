@@ -1,0 +1,16 @@
+digraph "CFG for 'isKstr' function" {
+	label="CFG for 'isKstr' function";
+
+	Node0x1b0ee810 [shape=record,label="{lcode.c:1221:}"];
+	Node0x1b0ee810 -> Node0x1b0eed80 [weight=4.75];
+	Node0x1b0ee810 -> Node0x1b0eec60 [weight=4.75];
+	Node0x1b0eed80 [shape=record,label="{lcode.c:1221:}"];
+	Node0x1b0eed80 -> Node0x1b0eed00 [weight=4.75];
+	Node0x1b0eed80 -> Node0x1b0eec60 [weight=4.75];
+	Node0x1b0eed00 [shape=record,label="{lcode.c:1221:}"];
+	Node0x1b0eed00 -> Node0x1b0eecb0 [weight=4.75];
+	Node0x1b0eed00 -> Node0x1b0eec60 [weight=4.75];
+	Node0x1b0eecb0 [shape=record,label="{lcode.c:1222:}"];
+	Node0x1b0eecb0 -> Node0x1b0eec60 [weight=2.009];
+	Node0x1b0eec60 [shape=record,label="{lcode.c:1221:}"];
+}

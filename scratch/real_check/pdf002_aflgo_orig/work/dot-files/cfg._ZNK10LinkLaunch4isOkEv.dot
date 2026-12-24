@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK10LinkLaunch4isOkEv' function" {
+	label="CFG for '_ZNK10LinkLaunch4isOkEv' function";
+
+	Node0x28ce1410 [shape=record,label="{Link.h:230:}"];
+}

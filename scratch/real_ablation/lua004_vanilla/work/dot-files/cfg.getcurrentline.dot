@@ -1,0 +1,5 @@
+digraph "CFG for 'getcurrentline' function" {
+	label="CFG for 'getcurrentline' function";
+
+	Node0x23bd7cf0 [shape=record,label="{ldebug.c:99:}"];
+}

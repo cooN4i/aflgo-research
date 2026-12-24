@@ -1,0 +1,18 @@
+digraph "CFG for 'iscleared' function" {
+	label="CFG for 'iscleared' function";
+
+	Node0xed3eae0 [shape=record,label="{lgc.c:186:}"];
+	Node0xed3eae0 -> Node0xed3ec60;
+	Node0xed3eae0 -> Node0xed3f090;
+	Node0xed3f090 [shape=record,label="{lgc.c:187:}"];
+	Node0xed3f090 -> Node0xec1c560;
+	Node0xed3f090 -> Node0xec1c600;
+	Node0xec1c560 [shape=record,label="{lgc.c:188:}"];
+	Node0xec1c560 -> Node0xed3ec60;
+	Node0xec1c560 -> Node0xecfc520;
+	Node0xecfc520 [shape=record,label="{lgc.c:188:}"];
+	Node0xecfc520 -> Node0xed3ec60;
+	Node0xec1c600 [shape=record,label="{lgc.c:191:}"];
+	Node0xec1c600 -> Node0xed3ec60;
+	Node0xed3ec60 [shape=record,label="{lgc.c:192:}"];
+}

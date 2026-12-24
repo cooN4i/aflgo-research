@@ -1,0 +1,22 @@
+digraph "CFG for '_ZN3Gfx9opSetFontEP6Objecti' function" {
+	label="CFG for '_ZN3Gfx9opSetFontEP6Objecti' function";
+
+	Node0x3f98def0 [shape=record,label="{Gfx.cc:3598:}"];
+	Node0x3f98def0 -> Node0x3f98fc00;
+	Node0x3f98def0 -> Node0x3f98fc50;
+	Node0x3f98fc00 [shape=record,label="{Gfx.cc:3601:}"];
+	Node0x3f98fc00 -> Node0x3f990950;
+	Node0x3f98fc50 [shape=record,label="{Gfx.cc:3605:}"];
+	Node0x3f98fc50 -> Node0x3f990bf0;
+	Node0x3f98fc50 -> Node0x3f990ba0;
+	Node0x3f990ba0 [shape=record,label="{Gfx.cc:3606:}"];
+	Node0x3f990ba0 -> Node0x3f992d30;
+	Node0x3f990ba0 -> Node0x3ef81e50;
+	Node0x3ef81e50 [shape=record,label="{Gfx.cc:3606:}"];
+	Node0x3ef81e50 -> Node0x3f992d30;
+	Node0x3f992d30 [shape=record,label="{Gfx.cc:3606:}"];
+	Node0x3f992d30 -> Node0x3f990bf0;
+	Node0x3f990bf0 [shape=record,label="{Gfx.cc:3610:}"];
+	Node0x3f990bf0 -> Node0x3f990950;
+	Node0x3f990950 [shape=record,label="{Gfx.cc:3613:}"];
+}

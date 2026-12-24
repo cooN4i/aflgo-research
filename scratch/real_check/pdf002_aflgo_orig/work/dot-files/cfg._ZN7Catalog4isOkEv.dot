@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7Catalog4isOkEv' function" {
+	label="CFG for '_ZN7Catalog4isOkEv' function";
+
+	Node0xa1887f0 [shape=record,label="{Catalog.h:123:}"];
+}

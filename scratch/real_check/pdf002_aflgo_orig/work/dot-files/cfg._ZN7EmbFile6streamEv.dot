@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN7EmbFile6streamEv' function" {
+	label="CFG for '_ZN7EmbFile6streamEv' function";
+
+	Node0x2357bf70 [shape=record,label="{FileSpec.h:37:}"];
+	Node0x2357bf70 -> Node0x2357c290;
+	Node0x2357bf70 -> Node0x2357c330;
+	Node0x2357c290 [shape=record,label="{FileSpec.h:37:}"];
+	Node0x2357c290 -> Node0x2357c330;
+	Node0x2357c330 [shape=record,label="{FileSpec.h:37:}"];
+}

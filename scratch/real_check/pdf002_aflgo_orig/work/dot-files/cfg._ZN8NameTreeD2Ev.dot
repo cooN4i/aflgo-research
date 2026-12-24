@@ -1,0 +1,16 @@
+digraph "CFG for '_ZN8NameTreeD2Ev' function" {
+	label="CFG for '_ZN8NameTreeD2Ev' function";
+
+	Node0x2ed8aa50 [shape=record,label="{Catalog.cc:635:}"];
+	Node0x2ed8aa50 -> Node0x2ed8d310;
+	Node0x2ed8aa50 -> Node0x2ed8d020;
+	Node0x2ed8d310 [shape=record,label="{Catalog.cc:636:}"];
+	Node0x2ed8d310 -> Node0x2ed8d280;
+	Node0x2ed8d310 -> Node0x2ed8d9e0;
+	Node0x2ed8d9e0 [shape=record,label="{Catalog.cc:636:}"];
+	Node0x2ed8d9e0 -> Node0x2ed8d280;
+	Node0x2ed8d280 [shape=record,label="{Catalog.cc:635:}"];
+	Node0x2ed8d280 -> Node0x2ed8d310;
+	Node0x2ed8d280 -> Node0x2ed8d020;
+	Node0x2ed8d020 [shape=record,label="{Catalog.cc:638:}"];
+}

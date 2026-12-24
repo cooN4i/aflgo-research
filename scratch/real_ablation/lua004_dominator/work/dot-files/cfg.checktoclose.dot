@@ -1,0 +1,10 @@
+digraph "CFG for 'checktoclose' function" {
+	label="CFG for 'checktoclose' function";
+
+	Node0x2bc75c90 [shape=record,label="{lparser.c:1718:}"];
+	Node0x2bc75c90 -> Node0x2bc78270;
+	Node0x2bc75c90 -> Node0x2bc74de0 [weight=0.2];
+	Node0x2bc74de0 [shape=record,label="{lparser.c:1719:}"];
+	Node0x2bc74de0 -> Node0x2bc78270;
+	Node0x2bc78270 [shape=record,label="{lparser.c:1722:}"];
+}

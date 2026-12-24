@@ -1,0 +1,24 @@
+digraph "CFG for 'tablerehash' function" {
+	label="CFG for 'tablerehash' function";
+
+	Node0x37980360 [shape=record,label="{lstring.c:64:}"];
+	Node0x37980360 -> Node0x37982d20;
+	Node0x37980360 -> Node0x3797ec50;
+	Node0x37982d20 [shape=record,label="{lstring.c:64:}"];
+	Node0x37982d20 -> Node0x3797ec50;
+	Node0x3797ec50 [shape=record,label="{lstring.c:66:}"];
+	Node0x3797ec50 -> Node0x37936610 [weight=6.0];
+	Node0x3797ec50 -> Node0x37982b70 [weight=6.0];
+	Node0x37936610 [shape=record,label="{lstring.c:66:}"];
+	Node0x37936610 -> Node0x37982ed0 [weight=6.0];
+	Node0x37982ed0 [shape=record,label="{lstring.c:67:}"];
+	Node0x37982ed0 -> Node0x37983d60;
+	Node0x37982ed0 -> Node0x37983ee0;
+	Node0x37983ee0 [shape=record,label="{lstring.c:70:}"];
+	Node0x37983ee0 -> Node0x37983d60;
+	Node0x37983ee0 -> Node0x37983ee0;
+	Node0x37983d60 [shape=record,label="{lstring.c:66:}"];
+	Node0x37983d60 -> Node0x37982b70 [weight=6.0];
+	Node0x37983d60 -> Node0x37982ed0 [weight=6.0];
+	Node0x37982b70 [shape=record,label="{lstring.c:77:}"];
+}

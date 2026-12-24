@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11AnnotWidgetD2Ev' function" {
+	label="CFG for '_ZN11AnnotWidgetD2Ev' function";
+
+	Node0x16681eb0 [shape=record,label="{Annot.cc:3790:}"];
+}

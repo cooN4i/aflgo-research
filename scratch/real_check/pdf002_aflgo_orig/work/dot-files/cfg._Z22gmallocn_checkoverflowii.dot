@@ -1,0 +1,5 @@
+digraph "CFG for '_Z22gmallocn_checkoverflowii' function" {
+	label="CFG for '_Z22gmallocn_checkoverflowii' function";
+
+	Node0xc633ad0 [shape=record,label="{gmem.h:124:}"];
+}

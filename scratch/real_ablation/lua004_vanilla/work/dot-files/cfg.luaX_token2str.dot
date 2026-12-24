@@ -1,0 +1,20 @@
+digraph "CFG for 'luaX_token2str' function" {
+	label="CFG for 'luaX_token2str' function";
+
+	Node0x2a1d58f0 [shape=record,label="{llex.c:83:}"];
+	Node0x2a1d58f0 -> Node0x2a1e5ba0;
+	Node0x2a1d58f0 -> Node0x2a1e5c40;
+	Node0x2a1e5ba0 [shape=record,label="{llex.c:84:}"];
+	Node0x2a1e5ba0 -> Node0x2a1e6500;
+	Node0x2a1e5ba0 -> Node0x2a1e6460;
+	Node0x2a1e6460 [shape=record,label="{llex.c:85:}"];
+	Node0x2a1e6460 -> Node0x2a1df700;
+	Node0x2a1e6500 [shape=record,label="{llex.c:87:}"];
+	Node0x2a1e6500 -> Node0x2a1df700;
+	Node0x2a1e5c40 [shape=record,label="{llex.c:90:}"];
+	Node0x2a1e5c40 -> Node0x2a1e7290;
+	Node0x2a1e5c40 -> Node0x2a1df700;
+	Node0x2a1e7290 [shape=record,label="{llex.c:92:}"];
+	Node0x2a1e7290 -> Node0x2a1df700;
+	Node0x2a1df700 [shape=record,label="{llex.c:96:}"];
+}

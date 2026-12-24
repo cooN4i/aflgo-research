@@ -1,0 +1,19 @@
+digraph "CFG for '_ZNK12GfxResources12doLookupFontEPKc' function" {
+	label="CFG for '_ZNK12GfxResources12doLookupFontEPKc' function";
+
+	Node0x3f4ee1e0 [shape=record,label="{Gfx.cc:301:}"];
+	Node0x3f4ee1e0 -> Node0x3f4f1f70;
+	Node0x3f4ee1e0 -> Node0x3f4f2260;
+	Node0x3f4f2260 [shape=record,label="{Gfx.cc:302:}"];
+	Node0x3f4f2260 -> Node0x3f4f21d0;
+	Node0x3f4f2260 -> Node0x3f4f2530;
+	Node0x3f4f2530 [shape=record,label="{Gfx.cc:303:}"];
+	Node0x3f4f2530 -> Node0x3f4f21d0;
+	Node0x3f4f2530 -> Node0x3f4f2ae0;
+	Node0x3f4f21d0 [shape=record,label="{Gfx.cc:301:}"];
+	Node0x3f4f21d0 -> Node0x3f4f1f70;
+	Node0x3f4f21d0 -> Node0x3f4f2260;
+	Node0x3f4f1f70 [shape=record,label="{Gfx.cc:307:}"];
+	Node0x3f4f1f70 -> Node0x3f4f2ae0;
+	Node0x3f4f2ae0 [shape=record,label="{Gfx.cc:309:}"];
+}

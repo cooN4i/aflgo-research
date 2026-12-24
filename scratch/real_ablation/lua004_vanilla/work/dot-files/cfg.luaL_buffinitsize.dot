@@ -1,0 +1,5 @@
+digraph "CFG for 'luaL_buffinitsize' function" {
+	label="CFG for 'luaL_buffinitsize' function";
+
+	Node0x29645420 [shape=record,label="{lauxlib.c:639:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK4Page10getCropBoxEv' function" {
+	label="CFG for '_ZNK4Page10getCropBoxEv' function";
+
+	Node0x183dd1a0 [shape=record,label="{Page.h:157:}"];
+}

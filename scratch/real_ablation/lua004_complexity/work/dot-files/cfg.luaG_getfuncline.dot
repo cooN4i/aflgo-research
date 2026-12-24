@@ -1,0 +1,46 @@
+digraph "CFG for 'luaG_getfuncline' function" {
+	label="CFG for 'luaG_getfuncline' function";
+
+	Node0xa0f1150 [shape=record,label="{ldebug.c:84:}"];
+	Node0xa0f1150 -> Node0xa30bad0;
+	Node0xa0f1150 -> Node0xa33cc70;
+	Node0xa33cc70 [shape=record,label="{ldebug.c:87:}"];
+	Node0xa33cc70 -> Node0xa3d33c0;
+	Node0xa33cc70 -> Node0xa343030;
+	Node0xa3d33c0 [shape=record,label="{ldebug.c:89:}"];
+	Node0xa3d33c0 -> Node0xa408090;
+	Node0xa3d33c0 -> Node0xa394cd0;
+	Node0xa394cd0 [shape=record,label="{ldebug.c:89:}"];
+	Node0xa394cd0 -> Node0xa43a950;
+	Node0xa394cd0 -> Node0xa482590;
+	Node0xa482590 [shape=record,label="{ldebug.c:89:}"];
+	Node0xa482590 -> Node0xa336cf0;
+	Node0xa336cf0 [shape=record,label="{ldebug.c:91:}"];
+	Node0xa336cf0 -> Node0xa43a950 [weight=4.75];
+	Node0xa336cf0 -> Node0xa336cf0 [weight=4.75];
+	Node0xa43a950 [shape=record,label="{%59}"];
+	Node0xa43a950 -> Node0xa3eab70;
+	Node0xa43a950 -> Node0xa486cc0;
+	Node0xa486cc0 [shape=record,label="{ldebug.c:91:}"];
+	Node0xa486cc0 -> Node0xa3eab70 [weight=4.75];
+	Node0xa3eab70 [shape=record,label="{ldebug.c:91:}"];
+	Node0xa3eab70 -> Node0xa3cfb50 [weight=4.75];
+	Node0xa3eab70 -> Node0xa408090 [weight=4.75];
+	Node0xa408090 [shape=record,label="{ldebug.c:89:}"];
+	Node0xa408090 -> Node0xa336970;
+	Node0xa408090 -> Node0xa487820;
+	Node0xa487820 [shape=record,label="{ldebug.c:91:}"];
+	Node0xa487820 -> Node0xa336970 [weight=4.75];
+	Node0xa487820 -> Node0xa487820 [weight=4.75];
+	Node0xa336970 [shape=record,label="{ldebug.c:89:}"];
+	Node0xa336970 -> Node0xa3cfb50;
+	Node0xa336970 -> Node0xa343560;
+	Node0xa343560 [shape=record,label="{ldebug.c:91:}"];
+	Node0xa343560 -> Node0xa3cfb50 [weight=4.75];
+	Node0xa343560 -> Node0xa343560 [weight=4.75];
+	Node0xa3cfb50 [shape=record,label="{ldebug.c:91:}"];
+	Node0xa3cfb50 -> Node0xa343030 [weight=4.75];
+	Node0xa343030 [shape=record,label="{ldebug.c:94:}"];
+	Node0xa343030 -> Node0xa30bad0;
+	Node0xa30bad0 [shape=record,label="{ldebug.c:95:}"];
+}

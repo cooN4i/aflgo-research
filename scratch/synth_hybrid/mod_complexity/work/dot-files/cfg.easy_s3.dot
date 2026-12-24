@@ -1,0 +1,15 @@
+digraph "CFG for 'easy_s3' function" {
+	label="CFG for 'easy_s3' function";
+
+	Node0x22ec11f0 [shape=record,label="{bench.c:17:}"];
+	Node0x22ec11f0 -> Node0x22f2da60;
+	Node0x22ec11f0 -> Node0x22f2d5b0;
+	Node0x22f2d5b0 [shape=record,label="{bench.c:18:}"];
+	Node0x22f2d5b0 -> Node0x22f2dab0 [weight=2.009];
+	Node0x22f2d5b0 -> Node0x22f2da60;
+	Node0x22f2dab0 [shape=record,label="{bench.c:18:}"];
+	Node0x22f2dab0 -> Node0x22f2da10 [weight=2.009];
+	Node0x22f2dab0 -> Node0x22f2da60;
+	Node0x22f2da10 [shape=record,label="{bench.c:19:}"];
+	Node0x22f2da60 [shape=record,label="{bench.c:21:}"];
+}

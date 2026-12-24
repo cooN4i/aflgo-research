@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN19AnnotQuadrilateralsC2EOSt10unique_ptrIA_NS_18AnnotQuadrilateralESt14default_deleteIS2_EEi' function" {
+	label="CFG for '_ZN19AnnotQuadrilateralsC2EOSt10unique_ptrIA_NS_18AnnotQuadrilateralESt14default_deleteIS2_EEi' function";
+
+	Node0x15bc3230 [shape=record,label="{Annot.cc:416:}"];
+}

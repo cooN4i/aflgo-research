@@ -1,0 +1,12 @@
+lcode.c:1806:,114
+lcode.c:1807:,113
+lcode.c:1808:,112
+lcode.c:1812:,114
+lcode.c:1812:,114
+lcode.c:1815:,116
+lcode.c:1818:,115
+lcode.c:1819:,115
+lcode.c:1820:,114
+lcode.c:1821:,114
+lcode.c:1825:,110
+lcode.c:1807:,113

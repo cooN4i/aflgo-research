@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15SplashOutputDev19clearPatternOpacityEP8GfxState' function" {
+	label="CFG for '_ZN15SplashOutputDev19clearPatternOpacityEP8GfxState' function";
+
+	Node0x1753d0f0 [shape=record,label="{SplashOutputDev.cc:1764:}"];
+}

@@ -1,0 +1,45 @@
+digraph "CFG for 'III_get_scale_factors_1' function" {
+	label="CFG for 'III_get_scale_factors_1' function";
+
+	Node0x2c73b100 [shape=record,label="{layer3.c:519:}"];
+	Node0x2c73b100 -> Node0x2c65f6d0;
+	Node0x2c73b100 -> Node0x2c65f770;
+	Node0x2c65f6d0 [shape=record,label="{layer3.c:525:}"];
+	Node0x2c65f6d0 -> Node0x2c755310;
+	Node0x2c65f6d0 -> Node0x2c705630;
+	Node0x2c705630 [shape=record,label="{layer3.c:529:}"];
+	Node0x2c705630 -> Node0x2c755310;
+	Node0x2c755310 [shape=record,label="{layer3.c:534:}"];
+	Node0x2c755310 -> Node0x2c756bf0;
+	Node0x2c756bf0 [shape=record,label="{layer3.c:535:}"];
+	Node0x2c756bf0 -> Node0x2c6424a0;
+	Node0x2c756bf0 -> Node0x2c756bf0;
+	Node0x2c6424a0 [shape=record,label="{layer3.c:537:}"];
+	Node0x2c6424a0 -> Node0x2c65f720;
+	Node0x2c65f770 [shape=record,label="{layer3.c:543:}"];
+	Node0x2c65f770 -> Node0x2c6332f0;
+	Node0x2c65f770 -> Node0x2c759870;
+	Node0x2c6332f0 [shape=record,label="{layer3.c:547:}"];
+	Node0x2c6332f0 -> Node0x2c65f720;
+	Node0x2c759870 [shape=record,label="{layer3.c:554:}"];
+	Node0x2c759870 -> Node0x2c7558f0;
+	Node0x2c759870 -> Node0x2c75bf50;
+	Node0x2c7558f0 [shape=record,label="{layer3.c:556:}"];
+	Node0x2c7558f0 -> Node0x2c75bf50;
+	Node0x2c75bf50 [shape=record,label="{layer3.c:563:}"];
+	Node0x2c75bf50 -> Node0x2c618120;
+	Node0x2c75bf50 -> Node0x2c75d9d0;
+	Node0x2c618120 [shape=record,label="{layer3.c:565:}"];
+	Node0x2c618120 -> Node0x2c75d9d0;
+	Node0x2c75d9d0 [shape=record,label="{layer3.c:572:}"];
+	Node0x2c75d9d0 -> Node0x2c6c6700;
+	Node0x2c75d9d0 -> Node0x2c75f480;
+	Node0x2c6c6700 [shape=record,label="{layer3.c:574:}"];
+	Node0x2c6c6700 -> Node0x2c75f480;
+	Node0x2c75f480 [shape=record,label="{layer3.c:581:}"];
+	Node0x2c75f480 -> Node0x2c742c60;
+	Node0x2c75f480 -> Node0x2c65f720;
+	Node0x2c742c60 [shape=record,label="{layer3.c:583:}"];
+	Node0x2c742c60 -> Node0x2c65f720;
+	Node0x2c65f720 [shape=record,label="{layer3.c:593:}"];
+}

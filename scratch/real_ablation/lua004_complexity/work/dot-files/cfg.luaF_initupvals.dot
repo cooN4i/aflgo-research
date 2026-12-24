@@ -1,0 +1,21 @@
+digraph "CFG for 'luaF_initupvals' function" {
+	label="CFG for 'luaF_initupvals' function";
+
+	Node0x203f4790 [shape=record,label="{lfunc.c:50:}"];
+	Node0x203f4790 -> Node0x203f87c0;
+	Node0x203f4790 -> Node0x203d12d0;
+	Node0x203d12d0 [shape=record,label="{lfunc.c:50:}"];
+	Node0x203d12d0 -> Node0x203f8ab0;
+	Node0x203f8ab0 [shape=record,label="{lfunc.c:51:}"];
+	Node0x203f8ab0 -> Node0x203df440;
+	Node0x203f8ab0 -> Node0x203df490;
+	Node0x203df490 [shape=record,label="{lfunc.c:56:}"];
+	Node0x203df490 -> Node0x203df440;
+	Node0x203df490 -> Node0x203f0800;
+	Node0x203f0800 [shape=record,label="{lfunc.c:56:}"];
+	Node0x203f0800 -> Node0x203df440;
+	Node0x203df440 [shape=record,label="{lfunc.c:50:}"];
+	Node0x203df440 -> Node0x203f8ab0;
+	Node0x203df440 -> Node0x203f87c0;
+	Node0x203f87c0 [shape=record,label="{lfunc.c:58:}"];
+}

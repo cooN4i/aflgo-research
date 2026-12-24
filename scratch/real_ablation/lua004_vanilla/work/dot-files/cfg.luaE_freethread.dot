@@ -1,0 +1,5 @@
+digraph "CFG for 'luaE_freethread' function" {
+	label="CFG for 'luaE_freethread' function";
+
+	Node0x1b4f9c60 [shape=record,label="{lstate.c:319:}"];
+}

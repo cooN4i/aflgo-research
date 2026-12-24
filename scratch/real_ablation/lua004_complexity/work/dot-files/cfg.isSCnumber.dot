@@ -1,0 +1,24 @@
+digraph "CFG for 'isSCnumber' function" {
+	label="CFG for 'isSCnumber' function";
+
+	Node0x38f73c40 [shape=record,label="{lcode.c:1256:}"];
+	Node0x38f73c40 -> Node0x38ff8800 [weight=2.25];
+	Node0x38f73c40 -> Node0x38ff7100 [weight=2.25];
+	Node0x38f73c40 -> Node0x38ff79d0 [weight=2.25];
+	Node0x38ff7100 [shape=record,label="{lcode.c:1258:}"];
+	Node0x38ff7100 -> Node0x38ff7150;
+	Node0x38ff79d0 [shape=record,label="{lcode.c:1259:}"];
+	Node0x38ff79d0 -> Node0x38ff8800;
+	Node0x38ff79d0 -> Node0x38ff78e0;
+	Node0x38ff78e0 [shape=record,label="{lcode.c:1260:}"];
+	Node0x38ff78e0 -> Node0x38ff7150;
+	Node0x38ff7150 [shape=record,label="{lcode.c:1263:}"];
+	Node0x38ff7150 -> Node0x38ff8ae0 [weight=4.75];
+	Node0x38ff7150 -> Node0x38ff8800 [weight=4.75];
+	Node0x38ff8ae0 [shape=record,label="{lcode.c:1263:}"];
+	Node0x38ff8ae0 -> Node0x38ff8800 [weight=4.75];
+	Node0x38ff8ae0 -> Node0x38ff89f0 [weight=4.75];
+	Node0x38ff89f0 [shape=record,label="{lcode.c:1264:}"];
+	Node0x38ff89f0 -> Node0x38ff8800;
+	Node0x38ff8800 [shape=record,label="{lcode.c:1269:}"];
+}

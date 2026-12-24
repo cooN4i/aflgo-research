@@ -1,0 +1,33 @@
+digraph "CFG for '_ZN6PDFDoc15markPageObjectsEP4DictP4XRefS3_jiiPSt3setIS1_St4lessIS1_ESaIS1_EE' function" {
+	label="CFG for '_ZN6PDFDoc15markPageObjectsEP4DictP4XRefS3_jiiPSt3setIS1_St4lessIS1_ESaIS1_EE' function";
+
+	Node0x9c02ae0 [shape=record,label="{PDFDoc.cc:1767:}"];
+	Node0x9c02ae0 -> Node0xb6137e0;
+	Node0x9c02ae0 -> Node0x9c183b0;
+	Node0xb6137e0 [shape=record,label="{PDFDoc.cc:1771:}"];
+	Node0xb6137e0 -> Node0x9c18400;
+	Node0x9c183b0 [shape=record,label="{PDFDoc.cc:1778:}"];
+	Node0x9c18400 [shape=record,label="{PDFDoc.cc:1772:}"];
+	Node0x9c18400 -> Node0x9c19910;
+	Node0x9c18400 -> Node0x9c19b60;
+	Node0x9c19b60 [shape=record,label="{PDFDoc.cc:1774:}"];
+	Node0x9c19b60 -> Node0x9c19910;
+	Node0x9c19b60 -> Node0x9c19ae0;
+	Node0x9c19ae0 [shape=record,label="{PDFDoc.cc:1774:}"];
+	Node0x9c19ae0 -> Node0x9c19910;
+	Node0x9c19ae0 -> Node0x9c19a60;
+	Node0x9c19a60 [shape=record,label="{PDFDoc.cc:1774:}"];
+	Node0x9c19a60 -> Node0x9c19910;
+	Node0x9c19a60 -> Node0x9c199e0;
+	Node0x9c199e0 [shape=record,label="{PDFDoc.cc:1774:}"];
+	Node0x9c199e0 -> Node0x9c19910;
+	Node0x9c199e0 -> Node0x9c19960;
+	Node0x9c19960 [shape=record,label="{PDFDoc.cc:1774:}"];
+	Node0x9c19960 -> Node0x9c19910;
+	Node0x9c19960 -> Node0x9c198c0;
+	Node0x9c198c0 [shape=record,label="{PDFDoc.cc:1775:}"];
+	Node0x9c198c0 -> Node0x9c19910;
+	Node0x9c19910 [shape=record,label="{PDFDoc.cc:1777:}"];
+	Node0x9c19910 -> Node0x9c18400;
+	Node0x9c19910 -> Node0x9c183b0;
+}

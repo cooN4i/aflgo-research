@@ -1,0 +1,25 @@
+digraph "CFG for 'luaF_closeupval' function" {
+	label="CFG for 'luaF_closeupval' function";
+
+	Node0x4b4f0b0 [shape=record,label="{lfunc.c:197:}"];
+	Node0x4b4f0b0 -> Node0x4b55630 [weight=2.25];
+	Node0x4b4f0b0 -> Node0x4b55700 [weight=2.25];
+	Node0x4b55700 [shape=record,label="{lfunc.c:197:}"];
+	Node0x4b55700 -> Node0x4b55630 [weight=2.25];
+	Node0x4b55700 -> Node0x4b569d0 [weight=2.25];
+	Node0x4b569d0 [shape=record,label="{lfunc.c:198:}"];
+	Node0x4b569d0 -> Node0x4b58410;
+	Node0x4b569d0 -> Node0x4b5a1a0;
+	Node0x4b58410 [shape=record,label="{lfunc.c:204:}"];
+	Node0x4b58410 -> Node0x4b5a1a0;
+	Node0x4b58410 -> Node0x4b5ab60;
+	Node0x4b5ab60 [shape=record,label="{lfunc.c:205:}"];
+	Node0x4b5ab60 -> Node0x4b5a1a0;
+	Node0x4b5ab60 -> Node0x4b5aa70;
+	Node0x4b5aa70 [shape=record,label="{lfunc.c:205:}"];
+	Node0x4b5aa70 -> Node0x4b5a1a0;
+	Node0x4b5a1a0 [shape=record,label="{lfunc.c:197:}"];
+	Node0x4b5a1a0 -> Node0x4b55630 [weight=2.25];
+	Node0x4b5a1a0 -> Node0x4b55700 [weight=2.25];
+	Node0x4b55630 [shape=record,label="{lfunc.c:208:}"];
+}

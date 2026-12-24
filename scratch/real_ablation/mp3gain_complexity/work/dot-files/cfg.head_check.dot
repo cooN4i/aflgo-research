@@ -1,0 +1,13 @@
+digraph "CFG for 'head_check' function" {
+	label="CFG for 'head_check' function";
+
+	Node0x2da3b8f0 [shape=record,label="{common.c:103:}"];
+	Node0x2da3b8f0 -> Node0x2da45030 [weight=4.75];
+	Node0x2da3b8f0 -> Node0x2da44dc0 [weight=4.75];
+	Node0x2da45030 [shape=record,label="{common.c:124:}"];
+	Node0x2da45030 -> Node0x2da44dc0 [weight=3.81];
+	Node0x2da45030 -> Node0x2da465f0 [weight=3.81];
+	Node0x2da465f0 [shape=record,label="{common.c:132:}"];
+	Node0x2da465f0 -> Node0x2da44dc0 [weight=2.981];
+	Node0x2da44dc0 [shape=record,label="{common.c:137:}"];
+}

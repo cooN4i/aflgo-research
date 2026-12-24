@@ -1,0 +1,16 @@
+digraph "CFG for 'precover' function" {
+	label="CFG for 'precover' function";
+
+	Node0x1d2f40d0 [shape=record,label="{ldo.c:779:}"];
+	Node0x1d2f40d0 -> Node0x1d2d5fc0;
+	Node0x1d2f40d0 -> Node0x1d300ed0;
+	Node0x1d2d5fc0 [shape=record,label="{ldo.c:779:}"];
+	Node0x1d2d5fc0 -> Node0x1d300fa0;
+	Node0x1d300fa0 [shape=record,label="{ldo.c:779:}"];
+	Node0x1d300fa0 -> Node0x1d300ed0;
+	Node0x1d300fa0 -> Node0x1d267080;
+	Node0x1d267080 [shape=record,label="{ldo.c:780:}"];
+	Node0x1d267080 -> Node0x1d300fa0;
+	Node0x1d267080 -> Node0x1d300ed0;
+	Node0x1d300ed0 [shape=record,label="{ldo.c:784:}"];
+}

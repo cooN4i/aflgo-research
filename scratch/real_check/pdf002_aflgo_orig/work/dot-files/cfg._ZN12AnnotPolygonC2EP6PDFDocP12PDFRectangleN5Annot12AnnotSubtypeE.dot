@@ -1,0 +1,14 @@
+digraph "CFG for '_ZN12AnnotPolygonC2EP6PDFDocP12PDFRectangleN5Annot12AnnotSubtypeE' function" {
+	label="CFG for '_ZN12AnnotPolygonC2EP6PDFDocP12PDFRectangleN5Annot12AnnotSubtypeE' function";
+
+	Node0x1694b7c0 [shape=record,label="{Annot.cc:5548:}"];
+	Node0x1694b7c0 -> Node0x168c9420;
+	Node0x1694b7c0 -> Node0x169567b0;
+	Node0x1694b7c0 -> Node0x16956da0;
+	Node0x169567b0 [shape=record,label="{Annot.cc:5551:}"];
+	Node0x169567b0 -> Node0x1694bc30;
+	Node0x16956da0 [shape=record,label="{Annot.cc:5554:}"];
+	Node0x16956da0 -> Node0x1694bc30;
+	Node0x168c9420 [shape=record,label="{Annot.cc:5557:}"];
+	Node0x1694bc30 [shape=record,label="{Annot.cc:5561:}"];
+}

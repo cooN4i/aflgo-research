@@ -1,0 +1,48 @@
+digraph "CFG for '_ZL17removeChildHelperjP6PDFDocP4XRefRSt6vectorIP11OutlineItemSaIS5_EE' function" {
+	label="CFG for '_ZL17removeChildHelperjP6PDFDocP4XRefRSt6vectorIP11OutlineItemSaIS5_EE' function";
+
+	Node0xb084200 [shape=record,label="{Outline.cc:196:}"];
+	Node0xb084200 -> Node0xb086440;
+	Node0xb084200 -> Node0xb086a90;
+	Node0xb086440 [shape=record,label="{Outline.cc:201:}"];
+	Node0xb086440 -> Node0xb08af10;
+	Node0xb086440 -> Node0xb08af60;
+	Node0xb08af10 [shape=record,label="{Outline.cc:214:}"];
+	Node0xb08af10 -> Node0xb08af60;
+	Node0xb08af60 [shape=record,label="{Outline.cc:219:}"];
+	Node0xb08af60 -> Node0xb08c380;
+	Node0xb08af60 -> Node0xb08c3d0;
+	Node0xb08c3d0 [shape=record,label="{Outline.cc:219:}"];
+	Node0xb08c3d0 -> Node0xb08c380;
+	Node0xb08c3d0 -> Node0xb08c2e0;
+	Node0xb08c2e0 [shape=record,label="{Outline.cc:221:}"];
+	Node0xb08c2e0 -> Node0xb08c330;
+	Node0xb08c380 [shape=record,label="{Outline.cc:226:}"];
+	Node0xb08c380 -> Node0xb0903b0;
+	Node0xb08c380 -> Node0xb090360;
+	Node0xb0903b0 [shape=record,label="{Outline.cc:226:}"];
+	Node0xb0903b0 -> Node0xaf60ad0;
+	Node0xb0903b0 -> Node0xb090360;
+	Node0xaf60ad0 [shape=record,label="{Outline.cc:228:}"];
+	Node0xaf60ad0 -> Node0xb08c330;
+	Node0xb090360 [shape=record,label="{Outline.cc:231:}"];
+	Node0xb090360 -> Node0xb091290;
+	Node0xb090360 -> Node0xb091330;
+	Node0xb091290 [shape=record,label="{Outline.cc:233:}"];
+	Node0xb091290 -> Node0xb08c330;
+	Node0xb091330 [shape=record,label="{Outline.cc:240:}"];
+	Node0xb091330 -> Node0xb08c330;
+	Node0xb08c330 [shape=record,label="{Outline.cc:247:}"];
+	Node0xb08c330 -> Node0xb096870;
+	Node0xb08c330 -> Node0xb0968c0;
+	Node0xb096870 [shape=record,label="{Outline.cc:249:}"];
+	Node0xb096870 -> Node0xb0968c0;
+	Node0xb0968c0 [shape=record,label="{Outline.cc:253:}"];
+	Node0xb0968c0 -> Node0xb098820;
+	Node0xb0968c0 -> Node0xaf60b70;
+	Node0xaf60b70 [shape=record,label="{Outline.cc:258:}"];
+	Node0xaf60b70 -> Node0xb098820;
+	Node0xb098820 [shape=record,label="{Outline.cc:259:}"];
+	Node0xb098820 -> Node0xb086a90;
+	Node0xb086a90 [shape=record,label="{Outline.cc:259:}"];
+}

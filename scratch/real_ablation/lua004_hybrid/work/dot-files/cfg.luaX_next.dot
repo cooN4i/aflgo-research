@@ -1,0 +1,12 @@
+digraph "CFG for 'luaX_next' function" {
+	label="CFG for 'luaX_next' function";
+
+	Node0x5c53600 [shape=record,label="{llex.c:566:}"];
+	Node0x5c53600 -> Node0x5c51a30 [weight=2.462];
+	Node0x5c53600 -> Node0x5c51990;
+	Node0x5c51990 [shape=record,label="{llex.c:568:}"];
+	Node0x5c51990 -> Node0x5c519e0;
+	Node0x5c51a30 [shape=record,label="{llex.c:572:}"];
+	Node0x5c51a30 -> Node0x5c519e0;
+	Node0x5c519e0 [shape=record,label="{llex.c:573:}"];
+}

@@ -1,0 +1,18 @@
+digraph "CFG for '_ZN6Splash14pipeRunAAXBGR8EP10SplashPipe' function" {
+	label="CFG for '_ZN6Splash14pipeRunAAXBGR8EP10SplashPipe' function";
+
+	Node0xbc191e0 [shape=record,label="{Splash.cc:981:}"];
+	Node0xbc191e0 -> Node0xbba2480;
+	Node0xbc191e0 -> Node0xbba0580;
+	Node0xbc191e0 -> Node0xbba24d0;
+	Node0xbba0580 [shape=record,label="{Splash.cc:992:}"];
+	Node0xbba0580 -> Node0xbf03ba0;
+	Node0xbba24d0 [shape=record,label="{Splash.cc:997:}"];
+	Node0xbba24d0 -> Node0xbba05d0;
+	Node0xbba24d0 -> Node0xbba2480;
+	Node0xbba2480 [shape=record,label="{Splash.cc:1005:}"];
+	Node0xbba2480 -> Node0xbf03ba0;
+	Node0xbf03ba0 [shape=record,label="{Splash.cc:1019:}"];
+	Node0xbf03ba0 -> Node0xbba05d0;
+	Node0xbba05d0 [shape=record,label="{Splash.cc:1019:}"];
+}

@@ -1,0 +1,22 @@
+digraph "CFG for 'math_log' function" {
+	label="CFG for 'math_log' function";
+
+	Node0x2a0adbd0 [shape=record,label="{lmathlib.c:170:}"];
+	Node0x2a0adbd0 -> Node0x2a0b54f0;
+	Node0x2a0adbd0 -> Node0x2a0b5590 [weight=0.2];
+	Node0x2a0b54f0 [shape=record,label="{lmathlib.c:173:}"];
+	Node0x2a0b54f0 -> Node0x2a0b5540;
+	Node0x2a0b5590 [shape=record,label="{lmathlib.c:175:}"];
+	Node0x2a0b5590 -> Node0x2a0b6d40;
+	Node0x2a0b5590 -> Node0x2a0b6de0;
+	Node0x2a0b6d40 [shape=record,label="{lmathlib.c:178:}"];
+	Node0x2a0b6d40 -> Node0x2a0b5540;
+	Node0x2a0b6de0 [shape=record,label="{lmathlib.c:181:}"];
+	Node0x2a0b6de0 -> Node0x2a0b6630;
+	Node0x2a0b6de0 -> Node0x2a06ab20;
+	Node0x2a0b6630 [shape=record,label="{lmathlib.c:182:}"];
+	Node0x2a0b6630 -> Node0x2a0b5540;
+	Node0x2a06ab20 [shape=record,label="{lmathlib.c:184:}"];
+	Node0x2a06ab20 -> Node0x2a0b5540;
+	Node0x2a0b5540 [shape=record,label="{lmathlib.c:186:}"];
+}

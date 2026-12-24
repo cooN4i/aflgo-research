@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN7poppler8document21set_modification_dateEj' function" {
+	label="CFG for '_ZN7poppler8document21set_modification_dateEj' function";
+
+	Node0x3efb5d70 [shape=record,label="{poppler-document.cpp:719:}"];
+	Node0x3efb5d70 -> Node0x3efb5c60;
+	Node0x3efb5d70 -> Node0x3efb22a0;
+	Node0x3efb5c60 [shape=record,label="{poppler-document.cpp:725:}"];
+	Node0x3efb5c60 -> Node0x3efb7730;
+	Node0x3efb5c60 -> Node0x3efb7780;
+	Node0x3efb7780 [shape=record,label="{poppler-document.cpp:728:}"];
+	Node0x3efb7780 -> Node0x3efb7730;
+	Node0x3efb7730 [shape=record,label="{poppler-document.cpp:732:}"];
+	Node0x3efb7730 -> Node0x3efb22a0;
+	Node0x3efb22a0 [shape=record,label="{poppler-document.cpp:734:}"];
+}

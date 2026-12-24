@@ -1,0 +1,13 @@
+digraph "CFG for 'block_follow' function" {
+	label="CFG for 'block_follow' function";
+
+	Node0x37132820 [shape=record,label="{lparser.c:788:}"];
+	Node0x37132820 -> Node0x371abfe0 [weight=4.231];
+	Node0x37132820 -> Node0x371d2e40 [weight=4.231];
+	Node0x37132820 -> Node0x371ac5c0 [weight=4.231];
+	Node0x371ac5c0 [shape=record,label="{lparser.c:792:}"];
+	Node0x371ac5c0 -> Node0x371d2e40;
+	Node0x371abfe0 [shape=record,label="{lparser.c:793:}"];
+	Node0x371abfe0 -> Node0x371d2e40;
+	Node0x371d2e40 [shape=record,label="{lparser.c:795:}"];
+}

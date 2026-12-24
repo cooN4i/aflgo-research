@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN20SplashGouraudPattern23getParametrizedTriangleEiPdS0_S0_S0_S0_S0_S0_S0_S0_' function" {
+	label="CFG for '_ZN20SplashGouraudPattern23getParametrizedTriangleEiPdS0_S0_S0_S0_S0_S0_S0_S0_' function";
+
+	Node0x17e22660 [shape=record,label="{SplashOutputDev.h:153:}"];
+}

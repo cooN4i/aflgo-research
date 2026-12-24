@@ -1,0 +1,9 @@
+digraph "CFG for '_ZN6ObjectC2EP9GooString' function" {
+	label="CFG for '_ZN6ObjectC2EP9GooString' function";
+
+	Node0xb42f110 [shape=record,label="{Object.h:190:}"];
+	Node0xb42f110 -> Node0xb431100;
+	Node0xb42f110 -> Node0xb431150;
+	Node0xb431100 [shape=record,label="{Object.h:190:}"];
+	Node0xb431150 [shape=record,label="{Object.h:191:}"];
+}

@@ -1,0 +1,15 @@
+digraph "CFG for 'loadline' function" {
+	label="CFG for 'loadline' function";
+
+	Node0x1227f060 [shape=record,label="{lua.c:546:}"];
+	Node0x1227f060 -> Node0x122699a0;
+	Node0x1227f060 -> Node0x12312780;
+	Node0x12312780 [shape=record,label="{lua.c:549:}"];
+	Node0x12312780 -> Node0x123174e0;
+	Node0x12312780 -> Node0x12316f00;
+	Node0x12316f00 [shape=record,label="{lua.c:550:}"];
+	Node0x12316f00 -> Node0x123174e0;
+	Node0x123174e0 [shape=record,label="{lua.c:551:}"];
+	Node0x123174e0 -> Node0x122699a0;
+	Node0x122699a0 [shape=record,label="{lua.c:554:}"];
+}

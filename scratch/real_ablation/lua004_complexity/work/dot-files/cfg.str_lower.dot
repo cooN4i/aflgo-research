@@ -1,0 +1,13 @@
+digraph "CFG for 'str_lower' function" {
+	label="CFG for 'str_lower' function";
+
+	Node0xb601c00 [shape=record,label="{lstrlib.c:125:}"];
+	Node0xb601c00 -> Node0xb60e670;
+	Node0xb601c00 -> Node0xb5af700;
+	Node0xb5af700 [shape=record,label="{lstrlib.c:130:}"];
+	Node0xb5af700 -> Node0xb60ea40;
+	Node0xb60ea40 [shape=record,label="{lstrlib.c:131:}"];
+	Node0xb60ea40 -> Node0xb60ea40;
+	Node0xb60ea40 -> Node0xb60e670;
+	Node0xb60e670 [shape=record,label="{lstrlib.c:130:}"];
+}

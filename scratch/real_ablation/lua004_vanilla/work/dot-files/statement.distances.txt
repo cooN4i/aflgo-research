@@ -1,0 +1,16 @@
+lparser.c:1845:,80
+lparser.c:1849:,110
+lparser.c:1853:,100
+lparser.c:1857:,100
+lparser.c:1861:,90
+lparser.c:1867:,100
+lparser.c:1871:,100
+lparser.c:1875:,100
+lparser.c:1879:,110
+lparser.c:1881:,90
+lparser.c:1883:,90
+lparser.c:1887:,100
+lparser.c:1892:,110
+lparser.c:1897:,90
+lparser.c:1901:,100
+lparser.c:1906:,100

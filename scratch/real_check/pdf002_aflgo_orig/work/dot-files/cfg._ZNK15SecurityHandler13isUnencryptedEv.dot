@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK15SecurityHandler13isUnencryptedEv' function" {
+	label="CFG for '_ZNK15SecurityHandler13isUnencryptedEv' function";
+
+	Node0x1223abd0 [shape=record,label="{SecurityHandler.h:49:}"];
+}

@@ -1,0 +1,11 @@
+digraph "CFG for 'flushWriteBuff' function" {
+	label="CFG for 'flushWriteBuff' function";
+
+	Node0xbb44770 [shape=record,label="{mp3gain.c:185:}"];
+	Node0xbb44770 -> Node0xbb459d0;
+	Node0xbb44770 -> Node0xbb43ee0;
+	Node0xbb43ee0 [shape=record,label="{mp3gain.c:186:}"];
+	Node0xbb43ee0 -> Node0xbb43ee0;
+	Node0xbb43ee0 -> Node0xbb459d0;
+	Node0xbb459d0 [shape=record,label="{mp3gain.c:189:}"];
+}

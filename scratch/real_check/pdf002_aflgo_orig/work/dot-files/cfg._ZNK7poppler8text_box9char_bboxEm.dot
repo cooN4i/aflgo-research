@@ -1,0 +1,12 @@
+digraph "CFG for '_ZNK7poppler8text_box9char_bboxEm' function" {
+	label="CFG for '_ZNK7poppler8text_box9char_bboxEm' function";
+
+	Node0x181b3ac0 [shape=record,label="{poppler-page.cpp:335:}"];
+	Node0x181b3ac0 -> Node0x181b3550;
+	Node0x181b3ac0 -> Node0x181b4690;
+	Node0x181b3550 [shape=record,label="{poppler-page.cpp:336:}"];
+	Node0x181b3550 -> Node0x181b35c0;
+	Node0x181b4690 [shape=record,label="{poppler-page.cpp:337:}"];
+	Node0x181b4690 -> Node0x181b35c0;
+	Node0x181b35c0 [shape=record,label="{poppler-page.cpp:338:}"];
+}

@@ -1,0 +1,12 @@
+digraph "CFG for 'luaB_assert' function" {
+	label="CFG for 'luaB_assert' function";
+
+	Node0x12f57ee0 [shape=record,label="{lbaselib.c:410:}"];
+	Node0x12f57ee0 -> Node0x1300de80 [weight=0.2];
+	Node0x12f57ee0 -> Node0x130047f0;
+	Node0x130047f0 [shape=record,label="{lbaselib.c:411:}"];
+	Node0x130047f0 -> Node0x12eeb830;
+	Node0x1300de80 [shape=record,label="{lbaselib.c:413:}"];
+	Node0x1300de80 -> Node0x12eeb830;
+	Node0x12eeb830 [shape=record,label="{lbaselib.c:419:}"];
+}

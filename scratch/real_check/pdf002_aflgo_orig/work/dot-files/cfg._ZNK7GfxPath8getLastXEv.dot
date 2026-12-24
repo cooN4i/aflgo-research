@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxPath8getLastXEv' function" {
+	label="CFG for '_ZNK7GfxPath8getLastXEv' function";
+
+	Node0x151455c0 [shape=record,label="{GfxState.h:1350:}"];
+}

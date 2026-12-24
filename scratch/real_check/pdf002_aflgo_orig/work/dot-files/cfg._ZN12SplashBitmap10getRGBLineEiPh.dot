@@ -1,0 +1,32 @@
+digraph "CFG for '_ZN12SplashBitmap10getRGBLineEiPh' function" {
+	label="CFG for '_ZN12SplashBitmap10getRGBLineEiPh' function";
+
+	Node0xe79c2d0 [shape=record,label="{SplashBitmap.cc:436:}"];
+	Node0xe79c2d0 -> Node0xe7384f0;
+	Node0xe79c2d0 -> Node0xe7b2f60;
+	Node0xe7384f0 [shape=record,label="{SplashBitmap.cc:439:}"];
+	Node0xe7384f0 -> Node0xe7b2fb0;
+	Node0xe7b2f60 [shape=record,label="{SplashBitmap.cc:481:}"];
+	Node0xe7b2fb0 [shape=record,label="{SplashBitmap.cc:440:}"];
+	Node0xe7b2fb0 -> Node0xe7b3fe0;
+	Node0xe7b2fb0 -> Node0xe94ca70;
+	Node0xe94ca70 [shape=record,label="{SplashBitmap.cc:446:}"];
+	Node0xe94ca70 -> Node0xe7b5550;
+	Node0xe94ca70 -> Node0xe7b55a0;
+	Node0xe7b5550 [shape=record,label="{SplashBitmap.cc:463:}"];
+	Node0xe7b5550 -> Node0xe7be260;
+	Node0xe7b5550 -> Node0xe7b3fe0;
+	Node0xe7b55a0 [shape=record,label="{SplashBitmap.cc:447:}"];
+	Node0xe7b55a0 -> Node0xe7b54c0;
+	Node0xe7b55a0 -> Node0xe699a50;
+	Node0xe699a50 [shape=record,label="{SplashBitmap.cc:448:}"];
+	Node0xe699a50 -> Node0xe7b54c0;
+	Node0xe7b54c0 [shape=record,label="{SplashBitmap.cc:446:}"];
+	Node0xe7b54c0 -> Node0xe7b55a0;
+	Node0xe7b54c0 -> Node0xe7b5550;
+	Node0xe7be260 [shape=record,label="{SplashBitmap.cc:470:}"];
+	Node0xe7be260 -> Node0xe7b3fe0;
+	Node0xe7b3fe0 [shape=record,label="{SplashBitmap.cc:472:}"];
+	Node0xe7b3fe0 -> Node0xe7b2fb0;
+	Node0xe7b3fe0 -> Node0xe7b2f60;
+}

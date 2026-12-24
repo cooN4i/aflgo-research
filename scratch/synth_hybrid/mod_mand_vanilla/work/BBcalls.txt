@@ -1,0 +1,17 @@
+bench.c:13,abort
+bench.c:19,bug_sink
+bench.c:26,easy_s3
+bench.c:33,easy_s2
+bench.c:41,strcmp
+bench.c:42,bug_sink
+bench.c:51,hard_s3
+bench.c:57,bcmp
+bench.c:58,hard_s2
+bench.c:65,easy_s1
+bench.c:67,hard_s1
+bench.c:69,bcmp
+bench.c:82,bug_sink
+bench.c:89,fopen
+bench.c:91,fread
+bench.c:91,fclose
+bench.c:91,run_mandatory

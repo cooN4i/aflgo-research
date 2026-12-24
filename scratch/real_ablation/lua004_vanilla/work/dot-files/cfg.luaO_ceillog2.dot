@@ -1,0 +1,11 @@
+digraph "CFG for 'luaO_ceillog2' function" {
+	label="CFG for 'luaO_ceillog2' function";
+
+	Node0x299f3e30 [shape=record,label="{lobject.c:47:}"];
+	Node0x299f3e30 -> Node0x29c842a0;
+	Node0x299f3e30 -> Node0x29c84020;
+	Node0x29c842a0 [shape=record,label="{lobject.c:48:}"];
+	Node0x29c842a0 -> Node0x29c842a0;
+	Node0x29c842a0 -> Node0x29c84020;
+	Node0x29c84020 [shape=record,label="{lobject.c:49:}"];
+}

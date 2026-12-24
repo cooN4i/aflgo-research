@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN18StdinPDFDocBuilderD0Ev' function" {
+	label="CFG for '_ZN18StdinPDFDocBuilderD0Ev' function";
+
+	Node0x1cad2b70 [shape=record,label="{StdinPDFDocBuilder.h:24:}"];
+}

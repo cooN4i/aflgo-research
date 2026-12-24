@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK23GfxDeviceCMYKColorSpace4copyEv' function" {
+	label="CFG for '_ZNK23GfxDeviceCMYKColorSpace4copyEv' function";
+
+	Node0x3a400400 [shape=record,label="{GfxState.cc:1249:}"];
+}

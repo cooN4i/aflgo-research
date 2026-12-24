@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN23StandardSecurityHandler9authorizeEPv' function" {
+	label="CFG for '_ZN23StandardSecurityHandler9authorizeEPv' function";
+
+	Node0x1212caa0 [shape=record,label="{SecurityHandler.cc:308:}"];
+	Node0x1212caa0 -> Node0x120e8b40;
+	Node0x1212caa0 -> Node0x120ec410;
+	Node0x120ec410 [shape=record,label="{SecurityHandler.cc:311:}"];
+	Node0x120ec410 -> Node0x120e8db0;
+	Node0x120ec410 -> Node0x120e8d60;
+	Node0x120e8d60 [shape=record,label="{SecurityHandler.cc:312:}"];
+	Node0x120e8d60 -> Node0x120e8db0;
+	Node0x120e8db0 [shape=record,label="{SecurityHandler.cc:318:}"];
+	Node0x120e8db0 -> Node0x120e8b40;
+	Node0x120e8b40 [shape=record,label="{SecurityHandler.cc:322:}"];
+}

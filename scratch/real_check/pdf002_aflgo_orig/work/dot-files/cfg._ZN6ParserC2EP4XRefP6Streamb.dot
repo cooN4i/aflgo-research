@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6ParserC2EP4XRefP6Streamb' function" {
+	label="CFG for '_ZN6ParserC2EP4XRefP6Streamb' function";
+
+	Node0x37167010 [shape=record,label="{Parser.cc:47:}"];
+}

@@ -1,0 +1,9 @@
+digraph "CFG for 'luaT_tryconcatTM' function" {
+	label="CFG for 'luaT_tryconcatTM' function";
+
+	Node0x361419f0 [shape=record,label="{ltm.c:168:}"];
+	Node0x361419f0 -> Node0x361465a0;
+	Node0x361419f0 -> Node0x361465f0;
+	Node0x361465a0 [shape=record,label="{ltm.c:171:}"];
+	Node0x361465f0 [shape=record,label="{ltm.c:172:}"];
+}

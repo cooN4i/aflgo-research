@@ -1,0 +1,24 @@
+digraph "CFG for 'tinsert' function" {
+	label="CFG for 'tinsert' function";
+
+	Node0x3c2a5270 [shape=record,label="{ltablib.c:62:}"];
+	Node0x3c2a5270 -> Node0x3c2a8670 [weight=2.25];
+	Node0x3c2a5270 -> Node0x3c2a7d20 [weight=2.25];
+	Node0x3c2a5270 -> Node0x3c2a8580 [weight=2.25];
+	Node0x3c2a8580 [shape=record,label="{ltablib.c:71:}"];
+	Node0x3c2a8580 -> Node0x3c2a9fe0;
+	Node0x3c2a8580 -> Node0x3c2a9f10;
+	Node0x3c2a9f10 [shape=record,label="{ltablib.c:73:}"];
+	Node0x3c2a9f10 -> Node0x3c2a9fe0;
+	Node0x3c2a9fe0 [shape=record,label="{ltablib.c:75:}"];
+	Node0x3c2a9fe0 -> Node0x3c2a7d20;
+	Node0x3c2a9fe0 -> Node0x3c2abaf0;
+	Node0x3c2abaf0 [shape=record,label="{ltablib.c:76:}"];
+	Node0x3c2abaf0 -> Node0x3c2abaf0;
+	Node0x3c2abaf0 -> Node0x3c2a7d20;
+	Node0x3c2a8670 [shape=record,label="{ltablib.c:82:}"];
+	Node0x3c2a8670 -> Node0x3c16a7f0;
+	Node0x3c2a7d20 [shape=record,label="{ltablib.c:85:}"];
+	Node0x3c2a7d20 -> Node0x3c16a7f0;
+	Node0x3c16a7f0 [shape=record,label="{ltablib.c:87:}"];
+}

@@ -1,0 +1,48 @@
+digraph "CFG for 'getobjname' function" {
+	label="CFG for 'getobjname' function";
+
+	Node0xa4705e0 [shape=record,label="{ldebug.c:544:}"];
+	Node0xa4705e0 -> Node0xa3f1d70;
+	Node0xa3f1d70 [shape=record,label="{ldebug.c:532:}"];
+	Node0xa3f1d70 -> Node0xa46c860;
+	Node0xa3f1d70 -> Node0xa46ce50;
+	Node0xa46c860 [shape=record,label="{ldebug.c:536:}"];
+	Node0xa46c860 -> Node0xa46ce50;
+	Node0xa46c860 -> Node0xa39f740;
+	Node0xa39f740 [shape=record,label="{ldebug.c:538:}"];
+	Node0xa39f740 -> Node0xa46ce50 [weight=4.75];
+	Node0xa39f740 -> Node0xa46eb80 [weight=4.75];
+	Node0xa39f740 -> Node0xa470630 [weight=4.75];
+	Node0xa39f740 -> Node0xa395650 [weight=4.75];
+	Node0xa39f740 -> Node0xa30c640 [weight=4.75];
+	Node0xa39f740 -> Node0xa472830 [weight=4.75];
+	Node0xa39f740 -> Node0xa4742c0 [weight=4.75];
+	Node0xa39f740 -> Node0xa477ab0 [weight=4.75];
+	Node0xa39f740 -> Node0xa475150 [weight=4.75];
+	Node0xa39f740 -> Node0xa4751a0 [weight=4.75];
+	Node0xa46eb80 [shape=record,label="{ldebug.c:542:}"];
+	Node0xa46eb80 -> Node0xa3f1d70;
+	Node0xa46eb80 -> Node0xa46ce50;
+	Node0xa470630 [shape=record,label="{ldebug.c:548:}"];
+	Node0xa470630 -> Node0xa46ce50;
+	Node0xa395650 [shape=record,label="{ldebug.c:553:}"];
+	Node0xa395650 -> Node0xa46ce50;
+	Node0xa30c640 [shape=record,label="{ldebug.c:558:}"];
+	Node0xa30c640 -> Node0xa46ce50;
+	Node0xa472830 [shape=record,label="{ldebug.c:562:}"];
+	Node0xa472830 -> Node0xa46ce50;
+	Node0xa4742c0 [shape=record,label="{ldebug.c:567:}"];
+	Node0xa4742c0 -> Node0xa46ce50;
+	Node0xa475150 [shape=record,label="{ldebug.c:572:}"];
+	Node0xa475150 -> Node0xa4751f0;
+	Node0xa4751a0 [shape=record,label="{ldebug.c:573:}"];
+	Node0xa4751a0 -> Node0xa4751f0;
+	Node0xa4751f0 [shape=record,label="{ldebug.c:572:}"];
+	Node0xa4751f0 -> Node0xa475ec0;
+	Node0xa4751f0 -> Node0xa46ce50;
+	Node0xa475ec0 [shape=record,label="{ldebug.c:575:}"];
+	Node0xa475ec0 -> Node0xa46ce50;
+	Node0xa477ab0 [shape=record,label="{ldebug.c:581:}"];
+	Node0xa477ab0 -> Node0xa46ce50;
+	Node0xa46ce50 [shape=record,label="{ldebug.c:588:}"];
+}

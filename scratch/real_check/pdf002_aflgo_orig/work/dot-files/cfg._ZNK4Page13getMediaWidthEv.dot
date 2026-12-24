@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK4Page13getMediaWidthEv' function" {
+	label="CFG for '_ZNK4Page13getMediaWidthEv' function";
+
+	Node0x2e7d6550 [shape=record,label="{Page.h:159:}"];
+}

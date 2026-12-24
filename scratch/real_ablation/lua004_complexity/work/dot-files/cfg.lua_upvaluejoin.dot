@@ -1,0 +1,13 @@
+digraph "CFG for 'lua_upvaluejoin' function" {
+	label="CFG for 'lua_upvaluejoin' function";
+
+	Node0x23d83b0 [shape=record,label="{lapi.c:1455:}"];
+	Node0x23d83b0 -> Node0x23e04c0;
+	Node0x23d83b0 -> Node0x23e0510;
+	Node0x23e0510 [shape=record,label="{lapi.c:1460:}"];
+	Node0x23e0510 -> Node0x23e04c0;
+	Node0x23e0510 -> Node0x23e0420;
+	Node0x23e0420 [shape=record,label="{lapi.c:1460:}"];
+	Node0x23e0420 -> Node0x23e04c0;
+	Node0x23e04c0 [shape=record,label="{lapi.c:1461:}"];
+}

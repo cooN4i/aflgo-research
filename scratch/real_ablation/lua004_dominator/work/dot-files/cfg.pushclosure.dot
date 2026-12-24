@@ -1,0 +1,28 @@
+digraph "CFG for 'pushclosure' function" {
+	label="CFG for 'pushclosure' function";
+
+	Node0x40cfc420 [shape=record,label="{lvm.c:789:}"];
+	Node0x40cfc420 -> Node0x4095d440;
+	Node0x40cfc420 -> Node0x40d06c40;
+	Node0x4095d440 [shape=record,label="{lvm.c:795:}"];
+	Node0x4095d440 -> Node0x40d07010;
+	Node0x40d07010 [shape=record,label="{lvm.c:796:}"];
+	Node0x40d07010 -> Node0x40d07530;
+	Node0x40d07010 -> Node0x40d07490;
+	Node0x40d07490 [shape=record,label="{lvm.c:797:}"];
+	Node0x40d07490 -> Node0x40d074e0;
+	Node0x40d07530 [shape=record,label="{lvm.c:799:}"];
+	Node0x40d07530 -> Node0x40d074e0;
+	Node0x40d074e0 [shape=record,label="{lvm.c:800:}"];
+	Node0x40d074e0 -> Node0x40d06f80;
+	Node0x40d074e0 -> Node0x40d09250;
+	Node0x40d09250 [shape=record,label="{lvm.c:800:}"];
+	Node0x40d09250 -> Node0x40d06f80;
+	Node0x40d09250 -> Node0x40d075e0;
+	Node0x40d075e0 [shape=record,label="{lvm.c:800:}"];
+	Node0x40d075e0 -> Node0x40d06f80;
+	Node0x40d06f80 [shape=record,label="{lvm.c:795:}"];
+	Node0x40d06f80 -> Node0x40d06c40;
+	Node0x40d06f80 -> Node0x40d07010;
+	Node0x40d06c40 [shape=record,label="{lvm.c:802:}"];
+}

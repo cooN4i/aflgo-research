@@ -1,0 +1,15 @@
+digraph "CFG for 'luaL_checkstack' function" {
+	label="CFG for 'luaL_checkstack' function";
+
+	Node0x295467b0 [shape=record,label="{lauxlib.c:381:}"];
+	Node0x295467b0 -> Node0x2960be10;
+	Node0x295467b0 -> Node0x2960be60;
+	Node0x2960be10 [shape=record,label="{lauxlib.c:382:}"];
+	Node0x2960be10 -> Node0x2960cba0;
+	Node0x2960be10 -> Node0x2960c420;
+	Node0x2960c420 [shape=record,label="{lauxlib.c:383:}"];
+	Node0x2960c420 -> Node0x2960be60;
+	Node0x2960cba0 [shape=record,label="{lauxlib.c:385:}"];
+	Node0x2960cba0 -> Node0x2960be60;
+	Node0x2960be60 [shape=record,label="{lauxlib.c:387:}"];
+}

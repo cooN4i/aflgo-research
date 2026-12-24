@@ -1,0 +1,10 @@
+digraph "CFG for 'db_setmetatable' function" {
+	label="CFG for 'db_setmetatable' function";
+
+	Node0x30473320 [shape=record,label="{ldblib.c:57:}"];
+	Node0x30473320 -> Node0x30442540 [weight=0.2];
+	Node0x30473320 -> Node0x304424f0;
+	Node0x30442540 [shape=record,label="{ldblib.c:58:}"];
+	Node0x30442540 -> Node0x304424f0;
+	Node0x304424f0 [shape=record,label="{ldblib.c:59:}"];
+}

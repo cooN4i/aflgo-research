@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler13page_renderer10can_renderEv' function" {
+	label="CFG for '_ZN7poppler13page_renderer10can_renderEv' function";
+
+	Node0x274506c0 [shape=record,label="{poppler-page-renderer.cpp:302:}"];
+}

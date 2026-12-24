@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK7poppler8text_box13get_font_sizeEv' function" {
+	label="CFG for '_ZNK7poppler8text_box13get_font_sizeEv' function";
+
+	Node0x18088c10 [shape=record,label="{poppler-page.cpp:360:}"];
+	Node0x18088c10 -> Node0x180889f0;
+	Node0x18088c10 -> Node0x18088340;
+	Node0x180889f0 [shape=record,label="{poppler-page.cpp:361:}"];
+	Node0x180889f0 -> Node0x18088340;
+	Node0x18088340 [shape=record,label="{poppler-page.cpp:364:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_pushresult' function" {
+	label="CFG for 'luaL_pushresult' function";
+
+	Node0x3c658a40 [shape=record,label="{lauxlib.c:594:}"];
+	Node0x3c658a40 -> Node0x3c65e240;
+	Node0x3c658a40 -> Node0x3c60fa00;
+	Node0x3c60fa00 [shape=record,label="{lauxlib.c:598:}"];
+	Node0x3c60fa00 -> Node0x3c65e240;
+	Node0x3c65e240 [shape=record,label="{lauxlib.c:599:}"];
+}

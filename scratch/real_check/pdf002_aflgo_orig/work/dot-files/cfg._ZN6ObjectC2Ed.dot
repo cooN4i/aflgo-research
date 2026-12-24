@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6ObjectC2Ed' function" {
+	label="CFG for '_ZN6ObjectC2Ed' function";
+
+	Node0x885ed10 [shape=record,label="{Object.h:185:}"];
+}

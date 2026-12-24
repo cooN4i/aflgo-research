@@ -1,0 +1,5 @@
+digraph "CFG for 'luaY_nvarstack' function" {
+	label="CFG for 'luaY_nvarstack' function";
+
+	Node0x2ba491e0 [shape=record,label="{lparser.c:244:}"];
+}

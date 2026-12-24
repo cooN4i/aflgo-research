@@ -1,0 +1,13 @@
+digraph "CFG for '_ZNK4XRef12okToAddNotesEb' function" {
+	label="CFG for '_ZNK4XRef12okToAddNotesEb' function";
+
+	Node0x127b55b0 [shape=record,label="{XRef.cc:1105:}"];
+	Node0x127b55b0 -> Node0x127b5600;
+	Node0x127b55b0 -> Node0x127b45a0;
+	Node0x127b45a0 [shape=record,label="{XRef.cc:1105:}"];
+	Node0x127b45a0 -> Node0x127b5600;
+	Node0x127b45a0 -> Node0x127b5540;
+	Node0x127b5600 [shape=record,label="{XRef.cc:1105:}"];
+	Node0x127b5600 -> Node0x127b5540;
+	Node0x127b5540 [shape=record,label="{XRef.cc:1105:}"];
+}

@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN4XRef17setModifiedObjectEPK6Object3Ref' function" {
+	label="CFG for '_ZN4XRef17setModifiedObjectEPK6Object3Ref' function";
+
+	Node0x127fd1e0 [shape=record,label="{XRef.cc:1388:}"];
+	Node0x127fd1e0 -> Node0x12807bf0;
+	Node0x127fd1e0 -> Node0x12807c90;
+	Node0x12807c90 [shape=record,label="{XRef.cc:1389:}"];
+	Node0x12807c90 -> Node0x12807c40;
+	Node0x12807c90 -> Node0x12807bf0;
+	Node0x12807bf0 [shape=record,label="{XRef.cc:1390:}"];
+	Node0x12807bf0 -> Node0x12808be0;
+	Node0x12807c40 [shape=record,label="{XRef.cc:1393:}"];
+	Node0x12807c40 -> Node0x12808be0;
+	Node0x12808be0 [shape=record,label="{XRef.cc:1397:}"];
+}

@@ -1,0 +1,47 @@
+digraph "CFG for 'sync_buffer' function" {
+	label="CFG for 'sync_buffer' function";
+
+	Node0x24013130 [shape=record,label="{interface.c:390:}"];
+	Node0x24013130 -> Node0x240b30b0;
+	Node0x24013130 -> Node0x24067ec0;
+	Node0x240b30b0 [shape=record,label="{interface.c:392:}"];
+	Node0x240b30b0 -> Node0x2405c000;
+	Node0x2405c000 [shape=record,label="{interface.c:397:}"];
+	Node0x2405c000 -> Node0x24066b60;
+	Node0x24066b60 [shape=record,label="{interface.c:397:}"];
+	Node0x24066b60 -> Node0x24066cc0;
+	Node0x24066b60 -> Node0x24067150;
+	Node0x24067150 [shape=record,label="{interface.c:398:}"];
+	Node0x24067150 -> Node0x24067ec0;
+	Node0x24067150 -> Node0x24066b60;
+	Node0x24066cc0 [shape=record,label="{interface.c:405:}"];
+	Node0x24066cc0 -> Node0x24068910;
+	Node0x24066cc0 -> Node0x24065b80;
+	Node0x24068910 [shape=record,label="{interface.c:412:}"];
+	Node0x24068910 -> Node0x24064830;
+	Node0x24068910 -> Node0x2406dcb0;
+	Node0x24064830 [shape=record,label="{interface.c:425:}"];
+	Node0x24064830 -> Node0x240726c0 [weight=4.912];
+	Node0x24064830 -> Node0x240725a0 [weight=4.912];
+	Node0x240726c0 [shape=record,label="{interface.c:425:}"];
+	Node0x240726c0 -> Node0x24072640 [weight=4.912];
+	Node0x240726c0 -> Node0x240725a0 [weight=4.912];
+	Node0x24072640 [shape=record,label="{interface.c:441:}"];
+	Node0x24072640 -> Node0x240725f0 [weight=4.75];
+	Node0x24072640 -> Node0x240725a0 [weight=4.75];
+	Node0x240725f0 [shape=record,label="{interface.c:442:}"];
+	Node0x240725f0 -> Node0x240725a0 [weight=4.75];
+	Node0x240725a0 [shape=record,label="{interface.c:441:}"];
+	Node0x240725a0 -> Node0x2406dcb0 [weight=4.75];
+	Node0x2406dcb0 [shape=record,label="{interface.c:445:}"];
+	Node0x2406dcb0 -> Node0x240aea60;
+	Node0x2406dcb0 -> Node0x240731f0;
+	Node0x240aea60 [shape=record,label="{interface.c:393:}"];
+	Node0x240aea60 -> Node0x24065b80;
+	Node0x24065b80 [shape=record,label="{interface.c:393:}"];
+	Node0x24065b80 -> Node0x2405c000;
+	Node0x24065b80 -> Node0x24067ec0;
+	Node0x240731f0 [shape=record,label="{interface.c:445:}"];
+	Node0x240731f0 -> Node0x24067ec0;
+	Node0x24067ec0 [shape=record,label="{interface.c:451:}"];
+}

@@ -1,0 +1,12 @@
+digraph "CFG for 'callclosemethod' function" {
+	label="CFG for 'callclosemethod' function";
+
+	Node0x6fcf850 [shape=record,label="{lfunc.c:109:}"];
+	Node0x6fcf850 -> Node0x7006890 [weight=0.2];
+	Node0x6fcf850 -> Node0x70067f0 [weight=0.2];
+	Node0x70067f0 [shape=record,label="{lfunc.c:116:}"];
+	Node0x70067f0 -> Node0x7006840;
+	Node0x7006890 [shape=record,label="{lfunc.c:118:}"];
+	Node0x7006890 -> Node0x7006840;
+	Node0x7006840 [shape=record,label="{lfunc.c:119:}"];
+}

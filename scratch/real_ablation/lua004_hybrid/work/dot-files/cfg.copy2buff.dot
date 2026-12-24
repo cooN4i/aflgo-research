@@ -1,0 +1,17 @@
+digraph "CFG for 'copy2buff' function" {
+	label="CFG for 'copy2buff' function";
+
+	Node0x294e7b0 [shape=record,label="{lvm.c:626:}"];
+	Node0x294e7b0 -> Node0x2951280;
+	Node0x2951280 [shape=record,label="{lvm.c:627:}"];
+	Node0x2951280 -> Node0x2951820;
+	Node0x2951280 -> Node0x2951870;
+	Node0x2951820 [shape=record,label="{lvm.c:627:}"];
+	Node0x2951820 -> Node0x29518c0;
+	Node0x2951870 [shape=record,label="{lvm.c:627:}"];
+	Node0x2951870 -> Node0x29518c0;
+	Node0x29518c0 [shape=record,label="{lvm.c:627:}"];
+	Node0x29518c0 -> Node0x2951280;
+	Node0x29518c0 -> Node0x29511e0;
+	Node0x29511e0 [shape=record,label="{lvm.c:631:}"];
+}

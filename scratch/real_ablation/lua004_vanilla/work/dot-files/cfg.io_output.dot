@@ -1,0 +1,5 @@
+digraph "CFG for 'io_output' function" {
+	label="CFG for 'io_output' function";
+
+	Node0x14ef21d0 [shape=record,label="{liolib.c:341:}"];
+}

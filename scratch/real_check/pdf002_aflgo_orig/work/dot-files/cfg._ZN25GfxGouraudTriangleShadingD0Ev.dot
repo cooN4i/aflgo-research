@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN25GfxGouraudTriangleShadingD0Ev' function" {
+	label="CFG for '_ZN25GfxGouraudTriangleShadingD0Ev' function";
+
+	Node0x3aa8b170 [shape=record,label="{GfxState.cc:4614:}"];
+}

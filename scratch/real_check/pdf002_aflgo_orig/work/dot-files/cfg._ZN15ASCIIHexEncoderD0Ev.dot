@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15ASCIIHexEncoderD0Ev' function" {
+	label="CFG for '_ZN15ASCIIHexEncoderD0Ev' function";
+
+	Node0x27058f80 [shape=record,label="{Stream.cc:4694:}"];
+}

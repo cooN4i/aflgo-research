@@ -1,0 +1,9 @@
+loslib.c:252:,80.0
+loslib.c:256:,71.29985974754558
+loslib.c:257:,70.0
+loslib.c:258:,71.2
+loslib.c:259:,70.0
+loslib.c:264:,71.2
+loslib.c:264:,71.2
+loslib.c:265:,71.2
+loslib.c:266:,70.0

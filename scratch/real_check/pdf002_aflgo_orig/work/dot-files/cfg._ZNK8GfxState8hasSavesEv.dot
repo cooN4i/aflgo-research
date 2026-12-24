@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK8GfxState8hasSavesEv' function" {
+	label="CFG for '_ZNK8GfxState8hasSavesEv' function";
+
+	Node0x40546290 [shape=record,label="{GfxState.h:1679:}"];
+}

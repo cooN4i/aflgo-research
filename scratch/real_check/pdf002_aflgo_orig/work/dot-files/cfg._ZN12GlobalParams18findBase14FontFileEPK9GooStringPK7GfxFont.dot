@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12GlobalParams18findBase14FontFileEPK9GooStringPK7GfxFont' function" {
+	label="CFG for '_ZN12GlobalParams18findBase14FontFileEPK9GooStringPK7GfxFont' function";
+
+	Node0x819a540 [shape=record,label="{GlobalParams.cc:1036:}"];
+}

@@ -1,0 +1,18 @@
+digraph "CFG for 'handle_luainit' function" {
+	label="CFG for 'handle_luainit' function";
+
+	Node0x1f6afb40 [shape=record,label="{lua.c:350:}"];
+	Node0x1f6afb40 -> Node0x1f6a3fd0;
+	Node0x1f6afb40 -> Node0x1f6be090;
+	Node0x1f6a3fd0 [shape=record,label="{lua.c:353:}"];
+	Node0x1f6a3fd0 -> Node0x1f6be470;
+	Node0x1f6a3fd0 -> Node0x1f6be090;
+	Node0x1f6be090 [shape=record,label="{lua.c:356:}"];
+	Node0x1f6be090 -> Node0x1f6be6a0;
+	Node0x1f6be090 -> Node0x1f6be740;
+	Node0x1f6be6a0 [shape=record,label="{lua.c:357:}"];
+	Node0x1f6be6a0 -> Node0x1f6be470;
+	Node0x1f6be740 [shape=record,label="{lua.c:359:}"];
+	Node0x1f6be740 -> Node0x1f6be470;
+	Node0x1f6be470 [shape=record,label="{lua.c:360:}"];
+}

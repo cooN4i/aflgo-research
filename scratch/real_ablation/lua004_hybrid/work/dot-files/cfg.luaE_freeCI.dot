@@ -1,0 +1,13 @@
+digraph "CFG for 'luaE_freeCI' function" {
+	label="CFG for 'luaE_freeCI' function";
+
+	Node0x1a012790 [shape=record,label="{lstate.c:123:}"];
+	Node0x1a012790 -> Node0x1a007130;
+	Node0x1a012790 -> Node0x1a09cb30;
+	Node0x1a09cb30 [shape=record,label="{lstate.c:126:}"];
+	Node0x1a09cb30 -> Node0x1a00b060;
+	Node0x1a00b060 [shape=record,label="{lstate.c:127:}"];
+	Node0x1a00b060 -> Node0x1a007130;
+	Node0x1a00b060 -> Node0x1a00b060;
+	Node0x1a007130 [shape=record,label="{lstate.c:131:}"];
+}

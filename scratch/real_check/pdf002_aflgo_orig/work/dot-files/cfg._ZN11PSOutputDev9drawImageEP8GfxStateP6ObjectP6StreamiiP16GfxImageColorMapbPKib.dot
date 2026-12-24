@@ -1,0 +1,19 @@
+digraph "CFG for '_ZN11PSOutputDev9drawImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbPKib' function" {
+	label="CFG for '_ZN11PSOutputDev9drawImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbPKib' function";
+
+	Node0x2ed5b610 [shape=record,label="{PSOutputDev.cc:5206:}"];
+	Node0x2ed5b610 -> Node0x2ed61f50;
+	Node0x2ed5b610 -> Node0x2ed624a0;
+	Node0x2ed5b610 -> Node0x2ed62c30;
+	Node0x2ed5b610 -> Node0x2ed63670;
+	Node0x2ed5b610 -> Node0x2ed63f60;
+	Node0x2ed624a0 [shape=record,label="{PSOutputDev.cc:5209:}"];
+	Node0x2ed624a0 -> Node0x2ed61f50;
+	Node0x2ed62c30 [shape=record,label="{PSOutputDev.cc:5213:}"];
+	Node0x2ed62c30 -> Node0x2ed61f50;
+	Node0x2ed63670 [shape=record,label="{PSOutputDev.cc:5217:}"];
+	Node0x2ed63670 -> Node0x2ed61f50;
+	Node0x2ed63f60 [shape=record,label="{PSOutputDev.cc:5221:}"];
+	Node0x2ed63f60 -> Node0x2ed61f50;
+	Node0x2ed61f50 [shape=record,label="{PSOutputDev.cc:5224:}"];
+}

@@ -1,0 +1,9 @@
+digraph "CFG for 'fchecksize' function" {
+	label="CFG for 'fchecksize' function";
+
+	Node0x272d1b00 [shape=record,label="{lundump.c:283:}"];
+	Node0x272d1b00 -> Node0x272d69b0;
+	Node0x272d1b00 -> Node0x272d6960 [weight=6.0];
+	Node0x272d6960 [shape=record,label="{lundump.c:284:}"];
+	Node0x272d69b0 [shape=record,label="{lundump.c:285:}"];
+}

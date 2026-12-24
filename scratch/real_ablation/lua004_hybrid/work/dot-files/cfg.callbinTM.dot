@@ -1,0 +1,13 @@
+digraph "CFG for 'callbinTM' function" {
+	label="CFG for 'callbinTM' function";
+
+	Node0x312d7470 [shape=record,label="{ltm.c:139:}"];
+	Node0x312d7470 -> Node0x312e31e0;
+	Node0x312d7470 -> Node0x312e3b80;
+	Node0x312e31e0 [shape=record,label="{ltm.c:141:}"];
+	Node0x312e31e0 -> Node0x312e4240;
+	Node0x312e31e0 -> Node0x312e3b80;
+	Node0x312e3b80 [shape=record,label="{ltm.c:143:}"];
+	Node0x312e3b80 -> Node0x312e4240;
+	Node0x312e4240 [shape=record,label="{ltm.c:145:}"];
+}

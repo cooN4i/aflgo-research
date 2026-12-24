@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler5image23supported_image_formatsB5cxx11Ev' function" {
+	label="CFG for '_ZN7poppler5image23supported_image_formatsB5cxx11Ev' function";
+
+	Node0x4144e780 [shape=record,label="{poppler-image.cpp:466:}"];
+}

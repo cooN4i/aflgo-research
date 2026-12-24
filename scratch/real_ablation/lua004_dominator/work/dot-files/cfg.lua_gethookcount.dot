@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_gethookcount' function" {
+	label="CFG for 'lua_gethookcount' function";
+
+	Node0x1c4ed490 [shape=record,label="{ldebug.c:160:}"];
+}

@@ -1,0 +1,24 @@
+digraph "CFG for 'constfolding' function" {
+	label="CFG for 'constfolding' function";
+
+	Node0xdc90e80 [shape=record,label="{lcode.c:1335:}"];
+	Node0xdc90e80 -> Node0xd8b8a90;
+	Node0xdc90e80 -> Node0xdc957c0 [weight=0.2];
+	Node0xdc957c0 [shape=record,label="{lcode.c:1336:}"];
+	Node0xdc957c0 -> Node0xd8b8a90;
+	Node0xdc957c0 -> Node0xdc95740 [weight=0.2];
+	Node0xdc95740 [shape=record,label="{lcode.c:1336:}"];
+	Node0xdc95740 -> Node0xd8b8a90;
+	Node0xdc95740 -> Node0xdc956f0 [weight=0.2];
+	Node0xdc956f0 [shape=record,label="{lcode.c:1338:}"];
+	Node0xdc956f0 -> Node0xdc97680;
+	Node0xdc956f0 -> Node0xdc97720;
+	Node0xdc97680 [shape=record,label="{lcode.c:1340:}"];
+	Node0xdc97680 -> Node0xd8b8a90;
+	Node0xdc97720 [shape=record,label="{lcode.c:1344:}"];
+	Node0xdc97720 -> Node0xd8b8a90;
+	Node0xdc97720 -> Node0xdc98660;
+	Node0xdc98660 [shape=record,label="{lcode.c:1347:}"];
+	Node0xdc98660 -> Node0xd8b8a90;
+	Node0xd8b8a90 [shape=record,label="{lcode.c:1351:}"];
+}

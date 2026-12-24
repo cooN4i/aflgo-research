@@ -1,0 +1,10 @@
+digraph "CFG for 'kname' function" {
+	label="CFG for 'kname' function";
+
+	Node0x1c613080 [shape=record,label="{ldebug.c:431:}"];
+	Node0x1c613080 -> Node0x1c61f640;
+	Node0x1c613080 -> Node0x1c61f6e0;
+	Node0x1c61f640 [shape=record,label="{ldebug.c:432:}"];
+	Node0x1c61f640 -> Node0x1c61f6e0;
+	Node0x1c61f6e0 [shape=record,label="{ldebug.c:432:}"];
+}

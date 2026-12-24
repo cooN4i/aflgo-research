@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12SplashBitmap10getDataPtrEv' function" {
+	label="CFG for '_ZN12SplashBitmap10getDataPtrEv' function";
+
+	Node0x27629ec0 [shape=record,label="{SplashBitmap.h:68:}"];
+}

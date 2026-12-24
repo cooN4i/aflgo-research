@@ -1,0 +1,47 @@
+digraph "CFG for 'luaL_loadfilex' function" {
+	label="CFG for 'luaL_loadfilex' function";
+
+	Node0x294a8c50 [shape=record,label="{lauxlib.c:778:}"];
+	Node0x294a8c50 -> Node0x29669870;
+	Node0x294a8c50 -> Node0x2966a050;
+	Node0x29669870 [shape=record,label="{lauxlib.c:783:}"];
+	Node0x29669870 -> Node0x29669320;
+	Node0x2966a050 [shape=record,label="{lauxlib.c:787:}"];
+	Node0x2966a050 -> Node0x2966a8f0;
+	Node0x2966a050 -> Node0x29669320;
+	Node0x2966a8f0 [shape=record,label="{lauxlib.c:789:}"];
+	Node0x2966a8f0 -> Node0x2960b210;
+	Node0x29669320 [shape=record,label="{lauxlib.c:791:}"];
+	Node0x29669320 -> Node0x2966c930;
+	Node0x29669320 -> Node0x2966c0b0;
+	Node0x2966c0b0 [shape=record,label="{lauxlib.c:792:}"];
+	Node0x2966c0b0 -> Node0x2966c930;
+	Node0x2966c930 [shape=record,label="{lauxlib.c:793:}"];
+	Node0x2966c930 -> Node0x2960af20;
+	Node0x2966c930 -> Node0x2966cd50;
+	Node0x2960af20 [shape=record,label="{lauxlib.c:794:}"];
+	Node0x2960af20 -> Node0x295f54d0;
+	Node0x2960af20 -> Node0x2966fdd0;
+	Node0x295f54d0 [shape=record,label="{lauxlib.c:795:}"];
+	Node0x295f54d0 -> Node0x2960b210;
+	Node0x2966fdd0 [shape=record,label="{lauxlib.c:796:}"];
+	Node0x2966fdd0 -> Node0x2966cd50;
+	Node0x2966cd50 [shape=record,label="{lauxlib.c:798:}"];
+	Node0x2966cd50 -> Node0x296707f0;
+	Node0x2966cd50 -> Node0x296707a0;
+	Node0x296707a0 [shape=record,label="{lauxlib.c:799:}"];
+	Node0x296707a0 -> Node0x296707f0;
+	Node0x296707f0 [shape=record,label="{lauxlib.c:800:}"];
+	Node0x296707f0 -> Node0x2953bfa0;
+	Node0x296707f0 -> Node0x296735c0;
+	Node0x2953bfa0 [shape=record,label="{lauxlib.c:802:}"];
+	Node0x2953bfa0 -> Node0x296735c0;
+	Node0x296735c0 [shape=record,label="{lauxlib.c:803:}"];
+	Node0x296735c0 -> Node0x29673ce0;
+	Node0x296735c0 -> Node0x29673940;
+	Node0x29673940 [shape=record,label="{lauxlib.c:804:}"];
+	Node0x29673940 -> Node0x2960b210;
+	Node0x29673ce0 [shape=record,label="{lauxlib.c:807:}"];
+	Node0x29673ce0 -> Node0x2960b210;
+	Node0x2960b210 [shape=record,label="{lauxlib.c:809:}"];
+}

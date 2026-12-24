@@ -1,0 +1,21 @@
+digraph "CFG for 'lua_checkstack' function" {
+	label="CFG for 'lua_checkstack' function";
+
+	Node0x38be1040 [shape=record,label="{lapi.c:111:}"];
+	Node0x38be1040 -> Node0x38c0c320;
+	Node0x38be1040 -> Node0x38c083a0;
+	Node0x38c083a0 [shape=record,label="{lapi.c:116:}"];
+	Node0x38c083a0 -> Node0x38c0c2d0;
+	Node0x38c083a0 -> Node0x38c08350;
+	Node0x38c08350 [shape=record,label="{lapi.c:120:}"];
+	Node0x38c08350 -> Node0x38c0c2d0;
+	Node0x38c08350 -> Node0x38dd2260;
+	Node0x38dd2260 [shape=record,label="{lapi.c:122:}"];
+	Node0x38dd2260 -> Node0x38c0c320;
+	Node0x38c0c320 [shape=record,label="{lapi.c:122:}"];
+	Node0x38c0c320 -> Node0x38c0b9d0;
+	Node0x38c0c320 -> Node0x38c0c2d0;
+	Node0x38c0b9d0 [shape=record,label="{lapi.c:123:}"];
+	Node0x38c0b9d0 -> Node0x38c0c2d0;
+	Node0x38c0c2d0 [shape=record,label="{lapi.c:125:}"];
+}

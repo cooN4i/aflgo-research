@@ -1,0 +1,7 @@
+lauxlib.c:362:,120.0
+lauxlib.c:362:,120.0
+lauxlib.c:363:,110.0
+lauxlib.c:362:,120.0
+lauxlib.c:366:,83.0
+lauxlib.c:365:,82.0
+lauxlib.c:369:,80.0

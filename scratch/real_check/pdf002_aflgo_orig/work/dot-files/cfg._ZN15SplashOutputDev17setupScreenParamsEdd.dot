@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN15SplashOutputDev17setupScreenParamsEdd' function" {
+	label="CFG for '_ZN15SplashOutputDev17setupScreenParamsEdd' function";
+
+	Node0x162f73d0 [shape=record,label="{SplashOutputDev.cc:1261:}"];
+	Node0x162f73d0 -> Node0x17458250;
+	Node0x162f73d0 -> Node0x174582f0;
+	Node0x17458250 [shape=record,label="{SplashOutputDev.cc:1270:}"];
+	Node0x17458250 -> Node0x174582a0;
+	Node0x174582f0 [shape=record,label="{SplashOutputDev.cc:1278:}"];
+	Node0x174582f0 -> Node0x174582a0;
+	Node0x174582a0 [shape=record,label="{SplashOutputDev.cc:1283:}"];
+}

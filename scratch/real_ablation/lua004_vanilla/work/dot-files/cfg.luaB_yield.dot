@@ -1,0 +1,5 @@
+digraph "CFG for 'luaB_yield' function" {
+	label="CFG for 'luaB_yield' function";
+
+	Node0x11f73f80 [shape=record,label="{lcorolib.c:113:}"];
+}

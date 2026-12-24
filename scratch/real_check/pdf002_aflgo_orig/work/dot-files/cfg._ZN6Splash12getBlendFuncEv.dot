@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash12getBlendFuncEv' function" {
+	label="CFG for '_ZN6Splash12getBlendFuncEv' function";
+
+	Node0xbc8cd20 [shape=record,label="{Splash.cc:1505:}"];
+}

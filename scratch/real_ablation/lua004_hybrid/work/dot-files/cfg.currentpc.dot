@@ -1,0 +1,5 @@
+digraph "CFG for 'currentpc' function" {
+	label="CFG for 'currentpc' function";
+
+	Node0x3b224d00 [shape=record,label="{ldebug.c:43:}"];
+}

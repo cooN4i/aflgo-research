@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN6Splash9blitImageEP12SplashBitmapbii' function" {
+	label="CFG for '_ZN6Splash9blitImageEP12SplashBitmapbii' function";
+
+	Node0xc15b960 [shape=record,label="{Splash.cc:4834:}"];
+	Node0xc15b960 -> Node0xc15e0e0;
+	Node0xc15b960 -> Node0xc15dec0;
+	Node0xc15dec0 [shape=record,label="{Splash.cc:4836:}"];
+	Node0xc15dec0 -> Node0xc15e0e0;
+	Node0xc15e0e0 [shape=record,label="{Splash.cc:4838:}"];
+}

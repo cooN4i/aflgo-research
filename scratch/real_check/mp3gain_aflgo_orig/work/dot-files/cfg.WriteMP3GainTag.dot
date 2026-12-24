@@ -1,0 +1,15 @@
+digraph "CFG for 'WriteMP3GainTag' function" {
+	label="CFG for 'WriteMP3GainTag' function";
+
+	Node0x39622740 [shape=record,label="{mp3gain.c:1117:}"];
+	Node0x39622740 -> Node0x395b5c50;
+	Node0x39622740 -> Node0x395b5cf0;
+	Node0x395b5c50 [shape=record,label="{mp3gain.c:1119:}"];
+	Node0x395b5c50 -> Node0x395b5fc0;
+	Node0x395b5c50 -> Node0x395b5ca0;
+	Node0x395b5fc0 [shape=record,label="{mp3gain.c:1120:}"];
+	Node0x395b5fc0 -> Node0x395b5ca0;
+	Node0x395b5cf0 [shape=record,label="{mp3gain.c:1123:}"];
+	Node0x395b5cf0 -> Node0x395b5ca0;
+	Node0x395b5ca0 [shape=record,label="{mp3gain.c:1125:}"];
+}

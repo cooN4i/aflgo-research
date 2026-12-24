@@ -1,0 +1,13 @@
+digraph "CFG for 'loadfunc' function" {
+	label="CFG for 'loadfunc' function";
+
+	Node0x35ba8900 [shape=record,label="{loadlib.c:565:}"];
+	Node0x35ba8900 -> Node0x35c42170;
+	Node0x35ba8900 -> Node0x35c42120;
+	Node0x35c42120 [shape=record,label="{loadlib.c:569:}"];
+	Node0x35c42120 -> Node0x35c42170;
+	Node0x35c42120 -> Node0x35c465e0;
+	Node0x35c42170 [shape=record,label="{loadlib.c:565:}"];
+	Node0x35c42170 -> Node0x35c465e0;
+	Node0x35c465e0 [shape=record,label="{loadlib.c:577:}"];
+}

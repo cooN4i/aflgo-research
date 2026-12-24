@@ -1,0 +1,14 @@
+{
+  "fuzzer": "aflgo_mod",
+  "target": "sql002",
+  "trial": 4,
+  "status": "SUCCESS",
+  "reached": true,
+  "ttt": 30.03,
+  "ett": 96,
+  "triggered": true,
+  "tte": 29071.24,
+  "ete": 3825557,
+  "total_execs": 3832032,
+  "wall_time": 43200
+}

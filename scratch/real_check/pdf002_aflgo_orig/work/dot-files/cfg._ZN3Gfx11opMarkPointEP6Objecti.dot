@@ -1,0 +1,25 @@
+digraph "CFG for '_ZN3Gfx11opMarkPointEP6Objecti' function" {
+	label="CFG for '_ZN3Gfx11opMarkPointEP6Objecti' function";
+
+	Node0x3fbed9a0 [shape=record,label="{Gfx.cc:5057:}"];
+	Node0x3fbed9a0 -> Node0x3fbee430;
+	Node0x3fbed9a0 -> Node0x3fbee3e0;
+	Node0x3fbee3e0 [shape=record,label="{Gfx.cc:5058:}"];
+	Node0x3fbee3e0 -> Node0x3fbeeb90;
+	Node0x3fbee3e0 -> Node0x3fbeebe0;
+	Node0x3fbeeb90 [shape=record,label="{Gfx.cc:5060:}"];
+	Node0x3fbeeb90 -> Node0x3fbeebe0;
+	Node0x3fbeebe0 [shape=record,label="{Gfx.cc:5061:}"];
+	Node0x3fbeebe0 -> Node0x3fbee430;
+	Node0x3fbee430 [shape=record,label="{Gfx.cc:5065:}"];
+	Node0x3fbee430 -> Node0x3fbef6e0;
+	Node0x3fbee430 -> Node0x3fbef690;
+	Node0x3fbef6e0 [shape=record,label="{Gfx.cc:5065:}"];
+	Node0x3fbef6e0 -> Node0x3fbef5f0;
+	Node0x3fbef6e0 -> Node0x3fbef690;
+	Node0x3fbef5f0 [shape=record,label="{Gfx.cc:5066:}"];
+	Node0x3fbef5f0 -> Node0x3fbef640;
+	Node0x3fbef690 [shape=record,label="{Gfx.cc:5068:}"];
+	Node0x3fbef690 -> Node0x3fbef640;
+	Node0x3fbef640 [shape=record,label="{Gfx.cc:5070:}"];
+}

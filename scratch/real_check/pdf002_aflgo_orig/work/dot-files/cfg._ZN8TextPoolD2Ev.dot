@@ -1,0 +1,17 @@
+digraph "CFG for '_ZN8TextPoolD2Ev' function" {
+	label="CFG for '_ZN8TextPoolD2Ev' function";
+
+	Node0x1200bed0 [shape=record,label="{TextOutputDev.cc:922:}"];
+	Node0x1200bed0 -> Node0x1200dd10;
+	Node0x1200bed0 -> Node0x1200e210;
+	Node0x1200e210 [shape=record,label="{TextOutputDev.cc:923:}"];
+	Node0x1200e210 -> Node0x1200e180;
+	Node0x1200e210 -> Node0x1200ef10;
+	Node0x1200ef10 [shape=record,label="{TextOutputDev.cc:924:}"];
+	Node0x1200ef10 -> Node0x1200e180;
+	Node0x1200ef10 -> Node0x1200ef10;
+	Node0x1200e180 [shape=record,label="{TextOutputDev.cc:922:}"];
+	Node0x1200e180 -> Node0x1200e210;
+	Node0x1200e180 -> Node0x1200dd10;
+	Node0x1200dd10 [shape=record,label="{TextOutputDev.cc:928:}"];
+}

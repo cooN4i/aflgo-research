@@ -1,0 +1,16 @@
+digraph "CFG for '_ZN11OutlineItem13setStartsOpenEb' function" {
+	label="CFG for '_ZN11OutlineItem13setStartsOpenEb' function";
+
+	Node0xaf4c1e0 [shape=record,label="{Outline.cc:549:}"];
+	Node0xaf4c1e0 -> Node0xaf4e080;
+	Node0xaf4c1e0 -> Node0xaf4e0d0;
+	Node0xaf4e080 [shape=record,label="{Outline.cc:553:}"];
+	Node0xaf4e080 -> Node0xaf4e9b0;
+	Node0xaf4e080 -> Node0xaf4e910;
+	Node0xaf4e9b0 [shape=record,label="{Outline.cc:554:}"];
+	Node0xaf4e9b0 -> Node0xaf4e0d0;
+	Node0xaf4e9b0 -> Node0xaf4e910;
+	Node0xaf4e910 [shape=record,label="{Outline.cc:556:}"];
+	Node0xaf4e910 -> Node0xaf4e0d0;
+	Node0xaf4e0d0 [shape=record,label="{Outline.cc:560:}"];
+}

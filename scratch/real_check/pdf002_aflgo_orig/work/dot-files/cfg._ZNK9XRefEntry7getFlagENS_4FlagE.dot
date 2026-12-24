@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK9XRefEntry7getFlagENS_4FlagE' function" {
+	label="CFG for '_ZNK9XRefEntry7getFlagENS_4FlagE' function";
+
+	Node0xb459970 [shape=record,label="{XRef.h:84:}"];
+}

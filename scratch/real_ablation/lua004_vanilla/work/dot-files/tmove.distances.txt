@@ -1,0 +1,13 @@
+ltablib.c:115:,100
+ltablib.c:123:,80
+ltablib.c:123:,80
+ltablib.c:125:,76.100412732421859
+ltablib.c:126:,80
+ltablib.c:128:,70
+ltablib.c:128:,70
+ltablib.c:128:,70
+ltablib.c:129:,72
+ltablib.c:129:,72
+ltablib.c:130:,70
+ltablib.c:135:,72
+ltablib.c:136:,70

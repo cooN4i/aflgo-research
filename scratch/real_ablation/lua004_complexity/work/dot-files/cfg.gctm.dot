@@ -1,0 +1,13 @@
+digraph "CFG for 'GCTM' function" {
+	label="CFG for 'GCTM' function";
+
+	Node0x2de8670 [shape=record,label="{lgc.c:900:}"];
+	Node0x2de8670 -> Node0x2e8b8b0;
+	Node0x2de8670 -> Node0x2dc2790;
+	Node0x2dc2790 [shape=record,label="{lgc.c:908:}"];
+	Node0x2dc2790 -> Node0x2e8b8b0;
+	Node0x2dc2790 -> Node0x2eabc70;
+	Node0x2eabc70 [shape=record,label="{lgc.c:920:}"];
+	Node0x2eabc70 -> Node0x2e8b8b0;
+	Node0x2e8b8b0 [shape=record,label="{lgc.c:924:}"];
+}

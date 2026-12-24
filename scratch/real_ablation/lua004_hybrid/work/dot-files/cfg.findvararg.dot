@@ -1,0 +1,13 @@
+digraph "CFG for 'findvararg' function" {
+	label="CFG for 'findvararg' function";
+
+	Node0x3b1349c0 [shape=record,label="{ldebug.c:189:}"];
+	Node0x3b1349c0 -> Node0x3b134b40;
+	Node0x3b1349c0 -> Node0x3b134f80;
+	Node0x3b134f80 [shape=record,label="{ldebug.c:190:}"];
+	Node0x3b134f80 -> Node0x3b134b40;
+	Node0x3b134f80 -> Node0x3b226620;
+	Node0x3b226620 [shape=record,label="{ldebug.c:192:}"];
+	Node0x3b226620 -> Node0x3b134b40;
+	Node0x3b134b40 [shape=record,label="{ldebug.c:197:}"];
+}

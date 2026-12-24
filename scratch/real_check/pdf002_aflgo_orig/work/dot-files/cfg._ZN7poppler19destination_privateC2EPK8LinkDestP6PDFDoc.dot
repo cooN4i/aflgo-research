@@ -1,0 +1,24 @@
+digraph "CFG for '_ZN7poppler19destination_privateC2EPK8LinkDestP6PDFDoc' function" {
+	label="CFG for '_ZN7poppler19destination_privateC2EPK8LinkDestP6PDFDoc' function";
+
+	Node0x3d79a9f0 [shape=record,label="{poppler-destination.cpp:34:}"];
+	Node0x3d79a9f0 -> Node0x3d8be850;
+	Node0x3d79a9f0 -> Node0x3d8be8a0;
+	Node0x3d8be850 [shape=record,label="{poppler-destination.cpp:37:}"];
+	Node0x3d8be850 -> Node0x3d79a500;
+	Node0x3d8be8a0 [shape=record,label="{poppler-destination.cpp:41:}"];
+	Node0x3d8be8a0 -> Node0x3d8c3ad0;
+	Node0x3d8be8a0 -> Node0x3d8c3a30;
+	Node0x3d8c3a30 [shape=record,label="{poppler-destination.cpp:73:}"];
+	Node0x3d8c3a30 -> Node0x3d8c3a80;
+	Node0x3d8c3ad0 [shape=record,label="{poppler-destination.cpp:75:}"];
+	Node0x3d8c3ad0 -> Node0x3d8c4940;
+	Node0x3d8c3ad0 -> Node0x3ce78390;
+	Node0x3ce78390 [shape=record,label="{poppler-destination.cpp:77:}"];
+	Node0x3ce78390 -> Node0x3d8c3a80;
+	Node0x3d8c4940 [shape=record,label="{poppler-destination.cpp:81:}"];
+	Node0x3d8c4940 -> Node0x3d8c3a80;
+	Node0x3d8c3a80 [shape=record,label="{poppler-destination.cpp:85:}"];
+	Node0x3d8c3a80 -> Node0x3d79a500;
+	Node0x3d79a500 [shape=record,label="{poppler-destination.cpp:93:}"];
+}

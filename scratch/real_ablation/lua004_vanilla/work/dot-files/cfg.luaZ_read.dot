@@ -1,0 +1,23 @@
+digraph "CFG for 'luaZ_read' function" {
+	label="CFG for 'luaZ_read' function";
+
+	Node0x39d1c430 [shape=record,label="{lzio.c:49:}"];
+	Node0x39d1c430 -> Node0x39d1c750;
+	Node0x39d1c430 -> Node0x39da3af0;
+	Node0x39da3af0 [shape=record,label="{lzio.c:51:}"];
+	Node0x39da3af0 -> Node0x39d1eaf0;
+	Node0x39d1eaf0 [shape=record,label="{lzio.c:51:}"];
+	Node0x39d1eaf0 -> Node0x39d1f040;
+	Node0x39d1eaf0 -> Node0x39da1180;
+	Node0x39da1180 [shape=record,label="{lzio.c:60:}"];
+	Node0x39da1180 -> Node0x39d1fae0;
+	Node0x39d1f040 [shape=record,label="{lzio.c:52:}"];
+	Node0x39d1f040 -> Node0x39d1c750;
+	Node0x39d1f040 -> Node0x39d1f5c0;
+	Node0x39d1f5c0 [shape=record,label="{lzio.c:55:}"];
+	Node0x39d1f5c0 -> Node0x39d1fae0;
+	Node0x39d1fae0 [shape=record,label="{lzio.c:60:}"];
+	Node0x39d1fae0 -> Node0x39d1c750;
+	Node0x39d1fae0 -> Node0x39d1eaf0;
+	Node0x39d1c750 [shape=record,label="{lzio.c:67:}"];
+}

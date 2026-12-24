@@ -1,0 +1,38 @@
+digraph "CFG for 'luaK_finish' function" {
+	label="CFG for 'luaK_finish' function";
+
+	Node0x1c29b360 [shape=record,label="{lcode.c:1806:}"];
+	Node0x1c29b360 -> Node0x1c2f85e0;
+	Node0x1c29b360 -> Node0x1c31b8e0;
+	Node0x1c2f85e0 [shape=record,label="{lcode.c:1807:}"];
+	Node0x1c2f85e0 -> Node0x1c31bc70;
+	Node0x1c31bc70 [shape=record,label="{lcode.c:1808:}"];
+	Node0x1c31bc70 -> Node0x1c31c980;
+	Node0x1c31bc70 -> Node0x1c31cd10;
+	Node0x1c31bc70 -> Node0x1c31e160;
+	Node0x1c31bc70 -> Node0x1c320510;
+	Node0x1c31cd10 [shape=record,label="{lcode.c:1812:}"];
+	Node0x1c31cd10 -> Node0x1c31cf10;
+	Node0x1c31cd10 -> Node0x1c31cec0;
+	Node0x1c31cf10 [shape=record,label="{lcode.c:1812:}"];
+	Node0x1c31cf10 -> Node0x1c31c980;
+	Node0x1c31cf10 -> Node0x1c31cec0;
+	Node0x1c31cec0 [shape=record,label="{lcode.c:1815:}"];
+	Node0x1c31cec0 -> Node0x1c31e160;
+	Node0x1c31e160 [shape=record,label="{lcode.c:1818:}"];
+	Node0x1c31e160 -> Node0x1c31e3b0;
+	Node0x1c31e160 -> Node0x1c31e360;
+	Node0x1c31e360 [shape=record,label="{lcode.c:1819:}"];
+	Node0x1c31e360 -> Node0x1c31e3b0;
+	Node0x1c31e3b0 [shape=record,label="{lcode.c:1820:}"];
+	Node0x1c31e3b0 -> Node0x1c31c980;
+	Node0x1c31e3b0 -> Node0x1c1f23e0;
+	Node0x1c1f23e0 [shape=record,label="{lcode.c:1821:}"];
+	Node0x1c1f23e0 -> Node0x1c31c980;
+	Node0x1c320510 [shape=record,label="{lcode.c:1825:}"];
+	Node0x1c320510 -> Node0x1c31c980;
+	Node0x1c31c980 [shape=record,label="{lcode.c:1807:}"];
+	Node0x1c31c980 -> Node0x1c31bc70;
+	Node0x1c31c980 -> Node0x1c31b8e0;
+	Node0x1c31b8e0 [shape=record,label="{lcode.c:1832:}"];
+}

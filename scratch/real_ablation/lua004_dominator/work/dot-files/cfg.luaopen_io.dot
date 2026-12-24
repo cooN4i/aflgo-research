@@ -1,0 +1,5 @@
+digraph "CFG for 'luaopen_io' function" {
+	label="CFG for 'luaopen_io' function";
+
+	Node0x36e6a3f0 [shape=record,label="{liolib.c:820:}"];
+}

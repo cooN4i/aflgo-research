@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10TiffWriter11supportCMYKEv' function" {
+	label="CFG for '_ZN10TiffWriter11supportCMYKEv' function";
+
+	Node0x2222ccd0 [shape=record,label="{TiffWriter.h:60:}"];
+}

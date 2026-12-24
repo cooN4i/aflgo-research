@@ -1,0 +1,4 @@
+lparser.c:1796:,110.0
+lparser.c:1800:,90.0
+lparser.c:1805:,100.0
+lparser.c:1805:,100.0

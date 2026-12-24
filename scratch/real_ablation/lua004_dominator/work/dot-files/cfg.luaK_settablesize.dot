@@ -1,0 +1,10 @@
+digraph "CFG for 'luaK_settablesize' function" {
+	label="CFG for 'luaK_settablesize' function";
+
+	Node0xdbbc570 [shape=record,label="{lcode.c:1751:}"];
+	Node0xdbbc570 -> Node0xdc8c630;
+	Node0xdbbc570 -> Node0xdc8c590;
+	Node0xdc8c590 [shape=record,label="{lcode.c:1752:}"];
+	Node0xdc8c590 -> Node0xdc8c630;
+	Node0xdc8c630 [shape=record,label="{lcode.c:1753:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK6Object6isNameEPKc' function" {
+	label="CFG for '_ZNK6Object6isNameEPKc' function";
+
+	Node0x2fc14560 [shape=record,label="{Object.h:371:}"];
+	Node0x2fc14560 -> Node0x2fc178f0;
+	Node0x2fc14560 -> Node0x2fc17570;
+	Node0x2fc178f0 [shape=record,label="{Object.h:371:}"];
+	Node0x2fc178f0 -> Node0x2fc17570;
+	Node0x2fc17570 [shape=record,label="{Object.h:371:}"];
+}

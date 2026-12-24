@@ -1,0 +1,16 @@
+digraph "CFG for '_ZNK8TextWord7getTextEv' function" {
+	label="CFG for '_ZNK8TextWord7getTextEv' function";
+
+	Node0x11fd2540 [shape=record,label="{TextOutputDev.cc:855:}"];
+	Node0x11fd2540 -> Node0x11f16af0;
+	Node0x11fd2540 -> Node0x11f8a680;
+	Node0x11f8a680 [shape=record,label="{TextOutputDev.cc:862:}"];
+	Node0x11f8a680 -> Node0x1314bd50;
+	Node0x11f8a680 -> Node0x11f16af0;
+	Node0x1314bd50 [shape=record,label="{TextOutputDev.cc:862:}"];
+	Node0x1314bd50 -> Node0x11f05f90;
+	Node0x11f05f90 [shape=record,label="{TextOutputDev.cc:863:}"];
+	Node0x11f05f90 -> Node0x11f05f90;
+	Node0x11f05f90 -> Node0x11f16af0;
+	Node0x11f16af0 [shape=record,label="{TextOutputDev.cc:867:}"];
+}

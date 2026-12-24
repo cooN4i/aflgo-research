@@ -1,0 +1,22 @@
+digraph "CFG for '_ZN15StreamBitReader8readBitsEi' function" {
+	label="CFG for '_ZN15StreamBitReader8readBitsEi' function";
+
+	Node0x1d1e79b0 [shape=record,label="{Hints.cc:63:}"];
+	Node0x1d1e79b0 -> Node0x1d1ea380;
+	Node0x1d1e79b0 -> Node0x1d1e9e60;
+	Node0x1d1e9e60 [shape=record,label="{Hints.cc:65:}"];
+	Node0x1d1e9e60 -> Node0x1d1ea380;
+	Node0x1d1e9e60 -> Node0x1d1ea630;
+	Node0x1d1ea630 [shape=record,label="{Hints.cc:68:}"];
+	Node0x1d1ea630 -> Node0x1d1ea380;
+	Node0x1d1ea630 -> Node0x1d1eabd0;
+	Node0x1d1eabd0 [shape=record,label="{Hints.cc:72:}"];
+	Node0x1d1eabd0 -> Node0x1d1ea380;
+	Node0x1d1eabd0 -> Node0x1d1eb5d0;
+	Node0x1d1eb5d0 [shape=record,label="{Hints.cc:75:}"];
+	Node0x1d1eb5d0 -> Node0x1d1ea380;
+	Node0x1d1eb5d0 -> Node0x1d1ec580;
+	Node0x1d1ec580 [shape=record,label="{Hints.cc:75:}"];
+	Node0x1d1ec580 -> Node0x1d1ea380;
+	Node0x1d1ea380 [shape=record,label="{Hints.cc:82:}"];
+}

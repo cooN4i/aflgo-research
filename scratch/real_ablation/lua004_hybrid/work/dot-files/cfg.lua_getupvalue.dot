@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_getupvalue' function" {
+	label="CFG for 'lua_getupvalue' function";
+
+	Node0x38ddc730 [shape=record,label="{lapi.c:1386:}"];
+	Node0x38ddc730 -> Node0x38de80d0;
+	Node0x38ddc730 -> Node0x38de0590;
+	Node0x38de0590 [shape=record,label="{lapi.c:1390:}"];
+	Node0x38de0590 -> Node0x38de80d0;
+	Node0x38de80d0 [shape=record,label="{lapi.c:1395:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'randseed' function" {
+	label="CFG for 'randseed' function";
+
+	Node0xc59eff0 [shape=record,label="{lmathlib.c:612:}"];
+}

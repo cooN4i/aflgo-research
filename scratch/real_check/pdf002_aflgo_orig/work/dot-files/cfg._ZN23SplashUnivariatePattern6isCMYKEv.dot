@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN23SplashUnivariatePattern6isCMYKEv' function" {
+	label="CFG for '_ZN23SplashUnivariatePattern6isCMYKEv' function";
+
+	Node0x17e2c830 [shape=record,label="{SplashOutputDev.h:104:}"];
+}

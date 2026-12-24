@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK13BBoxOutputDev5getY2Ev' function" {
+	label="CFG for '_ZNK13BBoxOutputDev5getY2Ev' function";
+
+	Node0x40dfd020 [shape=record,label="{BBoxOutputDev.cc:48:}"];
+}

@@ -1,0 +1,18 @@
+digraph "CFG for 'luaK_concat' function" {
+	label="CFG for 'luaK_concat' function";
+
+	Node0xdba1c60 [shape=record,label="{lcode.c:182:}"];
+	Node0xdba1c60 -> Node0xdba8960;
+	Node0xdba1c60 -> Node0xdba89b0 [weight=0.2];
+	Node0xdba89b0 [shape=record,label="{lcode.c:183:}"];
+	Node0xdba89b0 -> Node0xdba8c60;
+	Node0xdba89b0 -> Node0xdba9d60 [weight=0.2];
+	Node0xdba8c60 [shape=record,label="{lcode.c:184:}"];
+	Node0xdba8c60 -> Node0xdba8960;
+	Node0xdba9d60 [shape=record,label="{lcode.c:188:}"];
+	Node0xdba9d60 -> Node0xdba9ec0 [weight=0.2];
+	Node0xdba9d60 -> Node0xdba9d60 [weight=0.2];
+	Node0xdba9ec0 [shape=record,label="{lcode.c:190:}"];
+	Node0xdba9ec0 -> Node0xdba8960;
+	Node0xdba8960 [shape=record,label="{lcode.c:192:}"];
+}

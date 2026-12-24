@@ -1,0 +1,18 @@
+digraph "CFG for 'searchupvalue' function" {
+	label="CFG for 'searchupvalue' function";
+
+	Node0x2524c070 [shape=record,label="{lparser.c:344:}"];
+	Node0x2524c070 -> Node0x25250960;
+	Node0x2524c070 -> Node0x252446f0;
+	Node0x252446f0 [shape=record,label="{lparser.c:345:}"];
+	Node0x252446f0 -> Node0x2524fbb0;
+	Node0x2524fbb0 [shape=record,label="{lparser.c:346:}"];
+	Node0x2524fbb0 -> Node0x2520f560;
+	Node0x2524fbb0 -> Node0x2524fb20;
+	Node0x2524fb20 [shape=record,label="{lparser.c:345:}"];
+	Node0x2524fb20 -> Node0x2524fbb0;
+	Node0x2524fb20 -> Node0x25250960;
+	Node0x2520f560 [shape=record,label="{lparser.c:346:}"];
+	Node0x2520f560 -> Node0x25250960;
+	Node0x25250960 [shape=record,label="{lparser.c:349:}"];
+}

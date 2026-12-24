@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxFont8isItalicEv' function" {
+	label="CFG for '_ZNK7GfxFont8isItalicEv' function";
+
+	Node0x3bde6980 [shape=record,label="{GfxFont.h:253:}"];
+}

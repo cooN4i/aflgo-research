@@ -1,0 +1,3 @@
+lstring.c:242:,83.0
+lstring.c:246:,82.0
+lstring.c:251:,80.0

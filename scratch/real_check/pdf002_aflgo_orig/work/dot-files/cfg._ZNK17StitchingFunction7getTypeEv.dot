@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK17StitchingFunction7getTypeEv' function" {
+	label="CFG for '_ZNK17StitchingFunction7getTypeEv' function";
+
+	Node0x3cecd0d0 [shape=record,label="{Function.h:199:}"];
+}

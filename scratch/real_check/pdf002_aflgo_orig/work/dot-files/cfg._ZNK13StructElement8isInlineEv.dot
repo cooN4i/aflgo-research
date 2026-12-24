@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK13StructElement8isInlineEv' function" {
+	label="CFG for '_ZNK13StructElement8isInlineEv' function";
+
+	Node0x23c56680 [shape=record,label="{StructElement.cc:734:}"];
+	Node0x23c56680 -> Node0x23c593b0;
+	Node0x23c56680 -> Node0x23c57180;
+	Node0x23c57180 [shape=record,label="{StructElement.cc:735:}"];
+	Node0x23c57180 -> Node0x23c593b0;
+	Node0x23c593b0 [shape=record,label="{StructElement.cc:735:}"];
+}

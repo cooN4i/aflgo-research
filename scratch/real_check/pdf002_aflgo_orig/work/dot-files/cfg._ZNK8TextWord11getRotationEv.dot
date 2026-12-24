@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK8TextWord11getRotationEv' function" {
+	label="CFG for '_ZNK8TextWord11getRotationEv' function";
+
+	Node0x17fa3130 [shape=record,label="{TextOutputDev.h:199:}"];
+}

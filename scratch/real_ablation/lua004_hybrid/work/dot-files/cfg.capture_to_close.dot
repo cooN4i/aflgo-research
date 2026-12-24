@@ -1,0 +1,17 @@
+digraph "CFG for 'capture_to_close' function" {
+	label="CFG for 'capture_to_close' function";
+
+	Node0x1f560cc0 [shape=record,label="{lstrlib.c:396:}"];
+	Node0x1f560cc0 -> Node0x1f561cf0;
+	Node0x1f561cf0 [shape=record,label="{lstrlib.c:397:}"];
+	Node0x1f561cf0 -> Node0x1f561f10;
+	Node0x1f561cf0 -> Node0x1f561a70;
+	Node0x1f561f10 [shape=record,label="{lstrlib.c:398:}"];
+	Node0x1f561f10 -> Node0x1f5d18d0;
+	Node0x1f561f10 -> Node0x1f561cf0;
+	Node0x1f561a70 [shape=record,label="{lstrlib.c:399:}"];
+	Node0x1f561a70 -> Node0x1f591f00;
+	Node0x1f5d18d0 [shape=record,label="{lstrlib.c:400:}"];
+	Node0x1f5d18d0 -> Node0x1f591f00;
+	Node0x1f591f00 [shape=record,label="{lstrlib.c:400:}"];
+}

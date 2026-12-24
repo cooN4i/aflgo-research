@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK10GfxSubpath4copyEv' function" {
+	label="CFG for '_ZNK10GfxSubpath4copyEv' function";
+
+	Node0x3b47c9e0 [shape=record,label="{GfxState.h:1284:}"];
+}

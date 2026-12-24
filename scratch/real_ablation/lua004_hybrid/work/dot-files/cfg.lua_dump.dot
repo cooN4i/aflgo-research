@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_dump' function" {
+	label="CFG for 'lua_dump' function";
+
+	Node0x38c83340 [shape=record,label="{lapi.c:1116:}"];
+	Node0x38c83340 -> Node0x38db6310 [weight=2.009];
+	Node0x38c83340 -> Node0x38db6360 [weight=2.009];
+	Node0x38db6310 [shape=record,label="{lapi.c:1118:}"];
+	Node0x38db6310 -> Node0x38db6360;
+	Node0x38db6360 [shape=record,label="{lapi.c:1122:}"];
+}

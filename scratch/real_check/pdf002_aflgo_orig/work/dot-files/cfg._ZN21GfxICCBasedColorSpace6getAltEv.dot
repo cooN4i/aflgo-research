@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN21GfxICCBasedColorSpace6getAltEv' function" {
+	label="CFG for '_ZN21GfxICCBasedColorSpace6getAltEv' function";
+
+	Node0x2fd502f0 [shape=record,label="{GfxState.h:582:}"];
+}

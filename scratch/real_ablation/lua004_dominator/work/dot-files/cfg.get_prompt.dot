@@ -1,0 +1,12 @@
+digraph "CFG for 'get_prompt' function" {
+	label="CFG for 'get_prompt' function";
+
+	Node0xaa4b7c0 [shape=record,label="{lua.c:444:}"];
+	Node0xaa4b7c0 -> Node0xaa97a70;
+	Node0xaa4b7c0 -> Node0xaaf2b80;
+	Node0xaa97a70 [shape=record,label="{lua.c:445:}"];
+	Node0xaa97a70 -> Node0xaaf25e0;
+	Node0xaaf2b80 [shape=record,label="{lua.c:447:}"];
+	Node0xaaf2b80 -> Node0xaaf25e0;
+	Node0xaaf25e0 [shape=record,label="{lua.c:451:}"];
+}

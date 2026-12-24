@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12ObjectStream4isOkEv' function" {
+	label="CFG for '_ZN12ObjectStream4isOkEv' function";
+
+	Node0x12debec0 [shape=record,label="{XRef.cc:88:}"];
+}

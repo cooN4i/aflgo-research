@@ -1,0 +1,4 @@
+ltablib.c:182:,90.0
+ltablib.c:185:,76.30560625814863
+ltablib.c:186:,70.0
+ltablib.c:187:,80.0

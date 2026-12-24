@@ -1,0 +1,25 @@
+digraph "CFG for '_ZN8LinkGoToC2EPK6Object' function" {
+	label="CFG for '_ZN8LinkGoToC2EPK6Object' function";
+
+	Node0x287e2880 [shape=record,label="{Link.cc:435:}"];
+	Node0x287e2880 -> Node0x287ed170;
+	Node0x287e2880 -> Node0x287c70a0;
+	Node0x287ed170 [shape=record,label="{Link.cc:438:}"];
+	Node0x287ed170 -> Node0x287c4340;
+	Node0x287c70a0 [shape=record,label="{Link.cc:439:}"];
+	Node0x287c70a0 -> Node0x287eda90;
+	Node0x287c70a0 -> Node0x287ee760;
+	Node0x287eda90 [shape=record,label="{Link.cc:440:}"];
+	Node0x287eda90 -> Node0x287c4340;
+	Node0x287ee760 [shape=record,label="{Link.cc:443:}"];
+	Node0x287ee760 -> Node0x27060b90;
+	Node0x287ee760 -> Node0x26c94140;
+	Node0x27060b90 [shape=record,label="{Link.cc:444:}"];
+	Node0x27060b90 -> Node0x287c4340;
+	Node0x27060b90 -> Node0x2849d1d0;
+	Node0x2849d1d0 [shape=record,label="{Link.cc:446:}"];
+	Node0x2849d1d0 -> Node0x287c4340;
+	Node0x26c94140 [shape=record,label="{Link.cc:451:}"];
+	Node0x26c94140 -> Node0x287c4340;
+	Node0x287c4340 [shape=record,label="{Link.cc:453:}"];
+}

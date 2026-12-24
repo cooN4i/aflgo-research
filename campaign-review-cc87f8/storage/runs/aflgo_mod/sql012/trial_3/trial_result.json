@@ -1,0 +1,14 @@
+{
+  "fuzzer": "aflgo_mod",
+  "target": "sql012",
+  "trial": 3,
+  "status": "TIMEOUT",
+  "reached": false,
+  "ttt": null,
+  "ett": null,
+  "triggered": false,
+  "tte": null,
+  "ete": null,
+  "total_execs": 5462823,
+  "wall_time": 43200
+}

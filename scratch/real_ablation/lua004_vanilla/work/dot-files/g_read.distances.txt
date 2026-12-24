@@ -1,0 +1,16 @@
+liolib.c:567:,99.123156744049282
+liolib.c:571:,100
+liolib.c:576:,80
+liolib.c:579:,99.959636434677137
+liolib.c:580:,100
+liolib.c:581:,100
+liolib.c:581:,100
+liolib.c:584:,110
+liolib.c:588:,101.4127348053772
+liolib.c:591:,100
+liolib.c:594:,100
+liolib.c:597:,100
+liolib.c:601:,80
+liolib.c:578:,100.4050289612792
+liolib.c:606:,92
+liolib.c:607:,90

@@ -1,0 +1,13 @@
+digraph "CFG for 'main' function" {
+	label="CFG for 'main' function";
+
+	Node0xd956e70 [shape=record,label="{bench.c:88:}"];
+	Node0xd956e70 -> Node0xd959970;
+	Node0xd956e70 -> Node0xd95be00;
+	Node0xd95be00 [shape=record,label="{bench.c:89:}"];
+	Node0xd95be00 -> Node0xd959970;
+	Node0xd95be00 -> Node0xd963aa0;
+	Node0xd963aa0 [shape=record,label="{bench.c:91:}"];
+	Node0xd963aa0 -> Node0xd959970;
+	Node0xd959970 [shape=record,label="{bench.c:100:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15JBIG2SymbolDict21getGenericRegionStatsEv' function" {
+	label="CFG for '_ZN15JBIG2SymbolDict21getGenericRegionStatsEv' function";
+
+	Node0x27bfda80 [shape=record,label="{JBIG2Stream.cc:973:}"];
+}

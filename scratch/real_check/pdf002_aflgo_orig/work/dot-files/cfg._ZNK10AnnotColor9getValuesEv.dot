@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK10AnnotColor9getValuesEv' function" {
+	label="CFG for '_ZNK10AnnotColor9getValuesEv' function";
+
+	Node0x4071f850 [shape=record,label="{Annot.h:362:}"];
+}

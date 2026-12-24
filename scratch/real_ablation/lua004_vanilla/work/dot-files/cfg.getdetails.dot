@@ -1,0 +1,31 @@
+digraph "CFG for 'getdetails' function" {
+	label="CFG for 'getdetails' function";
+
+	Node0x98aed10 [shape=record,label="{lstrlib.c:1483:}"];
+	Node0x98aed10 -> Node0x99bce00;
+	Node0x98aed10 -> Node0x99bd4b0;
+	Node0x99bce00 [shape=record,label="{lstrlib.c:1486:}"];
+	Node0x99bce00 -> Node0x99bd7e0;
+	Node0x99bce00 -> Node0x99bd900;
+	Node0x99bd900 [shape=record,label="{lstrlib.c:1486:}"];
+	Node0x99bd900 -> Node0x99bd7e0;
+	Node0x99bd900 -> Node0x99bd4b0;
+	Node0x99bd7e0 [shape=record,label="{lstrlib.c:1487:}"];
+	Node0x99bd7e0 -> Node0x99bd4b0;
+	Node0x99bd4b0 [shape=record,label="{lstrlib.c:1489:}"];
+	Node0x99bd4b0 -> Node0x99be950;
+	Node0x99bd4b0 -> Node0x99be9a0;
+	Node0x99be9a0 [shape=record,label="{lstrlib.c:1492:}"];
+	Node0x99be9a0 -> Node0x99bf230;
+	Node0x99be9a0 -> Node0x99bf280;
+	Node0x99bf230 [shape=record,label="{lstrlib.c:1493:}"];
+	Node0x99bf230 -> Node0x99bf280;
+	Node0x99bf280 [shape=record,label="{lstrlib.c:1494:}"];
+	Node0x99bf280 -> Node0x99bfb10;
+	Node0x99bf280 -> Node0x99bfb60;
+	Node0x99bfb10 [shape=record,label="{lstrlib.c:1495:}"];
+	Node0x99bfb10 -> Node0x99bfb60;
+	Node0x99bfb60 [shape=record,label="{lstrlib.c:1496:}"];
+	Node0x99bfb60 -> Node0x99be950;
+	Node0x99be950 [shape=record,label="{lstrlib.c:1499:}"];
+}

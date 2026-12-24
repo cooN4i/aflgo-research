@@ -1,0 +1,2 @@
+lauxlib.c:580:,82.0
+lauxlib.c:581:,80.0

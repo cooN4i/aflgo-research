@@ -1,0 +1,19 @@
+digraph "CFG for 'id3_write_tag' function" {
+	label="CFG for 'id3_write_tag' function";
+
+	Node0x3af818a0 [shape=record,label="{id3tag.c:768:}"];
+	Node0x3af818a0 -> Node0x3b044b80;
+	Node0x3af818a0 -> Node0x3b0452f0;
+	Node0x3b0452f0 [shape=record,label="{id3tag.c:774:}"];
+	Node0x3b0452f0 -> Node0x3b044d50;
+	Node0x3b0452f0 -> Node0x3b0452f0;
+	Node0x3b044d50 [shape=record,label="{id3tag.c:777:}"];
+	Node0x3b044d50 -> Node0x3aef9450;
+	Node0x3b044d50 -> Node0x3b048a40;
+	Node0x3b048a40 [shape=record,label="{id3tag.c:796:}"];
+	Node0x3b048a40 -> Node0x3aef9450 [weight=6.028];
+	Node0x3b048a40 -> Node0x3b048a40 [weight=6.028];
+	Node0x3aef9450 [shape=record,label="{id3tag.c:808:}"];
+	Node0x3aef9450 -> Node0x3b044b80 [weight=6.0];
+	Node0x3b044b80 [shape=record,label="{id3tag.c:815:}"];
+}

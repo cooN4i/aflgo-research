@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6StreamC2Ev' function" {
+	label="CFG for '_ZN6StreamC2Ev' function";
+
+	Node0x26994140 [shape=record,label="{Stream.cc:98:}"];
+}

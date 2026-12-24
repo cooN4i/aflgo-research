@@ -1,0 +1,9 @@
+digraph "CFG for '_ZN6Object11streamCloseEv' function" {
+	label="CFG for '_ZN6Object11streamCloseEv' function";
+
+	Node0x2fbe73b0 [shape=record,label="{Object.h:663:}"];
+	Node0x2fbe73b0 -> Node0x2fbe7880;
+	Node0x2fbe73b0 -> Node0x2fbe7830;
+	Node0x2fbe7830 [shape=record,label="{Object.h:663:}"];
+	Node0x2fbe7880 [shape=record,label="{Object.h:664:}"];
+}

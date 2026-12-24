@@ -1,0 +1,12 @@
+digraph "CFG for '_ZNK6Object12isIntOrInt64Ev' function" {
+	label="CFG for '_ZNK6Object12isIntOrInt64Ev' function";
+
+	Node0x272b7ac0 [shape=record,label="{Object.h:366:}"];
+	Node0x272b7ac0 -> Node0x26d9a6a0;
+	Node0x272b7ac0 -> Node0x26d990d0;
+	Node0x272b7ac0 -> Node0x26d9a5f0;
+	Node0x26d990d0 [shape=record,label="{Object.h:366:}"];
+	Node0x26d9a6a0 [shape=record,label="{Object.h:367:}"];
+	Node0x26d9a6a0 -> Node0x26d9a5f0;
+	Node0x26d9a5f0 [shape=record,label="{Object.h:367:}"];
+}

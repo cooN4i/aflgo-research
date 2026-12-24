@@ -1,0 +1,16 @@
+digraph "CFG for 'luaS_newlstr' function" {
+	label="CFG for 'luaS_newlstr' function";
+
+	Node0x16c6e750 [shape=record,label="{lstring.c:222:}"];
+	Node0x16c6e750 -> Node0x16c6ff40;
+	Node0x16c6e750 -> Node0x16c6ffe0;
+	Node0x16c6ff40 [shape=record,label="{lstring.c:223:}"];
+	Node0x16c6ff40 -> Node0x16c6e7a0;
+	Node0x16c6ffe0 [shape=record,label="{lstring.c:226:}"];
+	Node0x16c6ffe0 -> Node0x16c76f00;
+	Node0x16c6ffe0 -> Node0x16c76f50;
+	Node0x16c76f00 [shape=record,label="{lstring.c:227:}"];
+	Node0x16c76f50 [shape=record,label="{lstring.c:228:}"];
+	Node0x16c76f50 -> Node0x16c6e7a0;
+	Node0x16c6e7a0 [shape=record,label="{lstring.c:232:}"];
+}

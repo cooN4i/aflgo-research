@@ -1,0 +1,5 @@
+digraph "CFG for 'nilK' function" {
+	label="CFG for 'nilK' function";
+
+	Node0x1b178180 [shape=record,label="{lcode.c:646:}"];
+}

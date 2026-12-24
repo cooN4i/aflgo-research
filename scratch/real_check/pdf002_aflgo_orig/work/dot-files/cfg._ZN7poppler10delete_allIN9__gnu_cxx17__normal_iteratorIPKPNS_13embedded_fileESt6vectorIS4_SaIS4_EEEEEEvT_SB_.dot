@@ -1,0 +1,18 @@
+digraph "CFG for '_ZN7poppler10delete_allIN9__gnu_cxx17__normal_iteratorIPKPNS_13embedded_fileESt6vectorIS4_SaIS4_EEEEEEvT_SB_' function" {
+	label="CFG for '_ZN7poppler10delete_allIN9__gnu_cxx17__normal_iteratorIPKPNS_13embedded_fileESt6vectorIS4_SaIS4_EEEEEEvT_SB_' function";
+
+	Node0x3e369310 [shape=record,label="{poppler-private.h:60:}"];
+	Node0x3e369310 -> Node0x3f07abd0;
+	Node0x3e369310 -> Node0x3f356530;
+	Node0x3f07abd0 [shape=record,label="{poppler-private.h:62:}"];
+	Node0x3f07abd0 -> Node0x3f13d300;
+	Node0x3f13d300 [shape=record,label="{poppler-private.h:63:}"];
+	Node0x3f13d300 -> Node0x3f356bc0;
+	Node0x3f13d300 -> Node0x3f13d3a0;
+	Node0x3f13d3a0 [shape=record,label="{poppler-private.h:63:}"];
+	Node0x3f13d3a0 -> Node0x3f356bc0;
+	Node0x3f356bc0 [shape=record,label="{poppler-private.h:63:}"];
+	Node0x3f356bc0 -> Node0x3f13d300;
+	Node0x3f356bc0 -> Node0x3f356530;
+	Node0x3f356530 [shape=record,label="{poppler-private.h:65:}"];
+}

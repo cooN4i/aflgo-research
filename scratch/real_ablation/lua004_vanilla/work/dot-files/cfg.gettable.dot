@@ -1,0 +1,5 @@
+digraph "CFG for 'gettable' function" {
+	label="CFG for 'gettable' function";
+
+	Node0x47762d0 [shape=record,label="{lapi.c:728:}"];
+}

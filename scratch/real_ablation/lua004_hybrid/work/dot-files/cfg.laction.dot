@@ -1,0 +1,5 @@
+digraph "CFG for 'laction' function" {
+	label="CFG for 'laction' function";
+
+	Node0x122ef9a0 [shape=record,label="{lua.c:78:}"];
+}

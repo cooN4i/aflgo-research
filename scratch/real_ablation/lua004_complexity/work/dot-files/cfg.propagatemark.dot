@@ -1,0 +1,25 @@
+digraph "CFG for 'propagatemark' function" {
+	label="CFG for 'propagatemark' function";
+
+	Node0x2e6ec30 [shape=record,label="{lgc.c:653:}"];
+	Node0x2e6ec30 -> Node0x2ce8fd0;
+	Node0x2e6ec30 -> Node0x2e74340;
+	Node0x2e6ec30 -> Node0x2e74b10;
+	Node0x2e6ec30 -> Node0x2d54b00;
+	Node0x2e6ec30 -> Node0x2dc2740;
+	Node0x2e6ec30 -> Node0x2dc26f0;
+	Node0x2e6ec30 -> Node0x2d54b50 [weight=4.231];
+	Node0x2e74340 [shape=record,label="{lgc.c:657:}"];
+	Node0x2e74340 -> Node0x2ce8fd0;
+	Node0x2e74b10 [shape=record,label="{lgc.c:658:}"];
+	Node0x2e74b10 -> Node0x2ce8fd0;
+	Node0x2d54b00 [shape=record,label="{lgc.c:659:}"];
+	Node0x2d54b00 -> Node0x2ce8fd0;
+	Node0x2dc2740 [shape=record,label="{lgc.c:660:}"];
+	Node0x2dc2740 -> Node0x2ce8fd0;
+	Node0x2dc26f0 [shape=record,label="{lgc.c:661:}"];
+	Node0x2dc26f0 -> Node0x2ce8fd0;
+	Node0x2d54b50 [shape=record,label="{lgc.c:662:}"];
+	Node0x2d54b50 -> Node0x2ce8fd0;
+	Node0x2ce8fd0 [shape=record,label="{lgc.c:665:}"];
+}

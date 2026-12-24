@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6PDFDoc17getDocInfoModDateEv' function" {
+	label="CFG for '_ZN6PDFDoc17getDocInfoModDateEv' function";
+
+	Node0x3f1cce80 [shape=record,label="{PDFDoc.h:274:}"];
+}

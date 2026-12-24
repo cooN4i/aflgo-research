@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK15ASCIIHexEncoder9isEncoderEv' function" {
+	label="CFG for '_ZNK15ASCIIHexEncoder9isEncoderEv' function";
+
+	Node0x275ab800 [shape=record,label="{Stream.h:1285:}"];
+}

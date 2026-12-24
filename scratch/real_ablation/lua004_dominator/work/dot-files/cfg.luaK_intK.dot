@@ -1,0 +1,5 @@
+digraph "CFG for 'luaK_intK' function" {
+	label="CFG for 'luaK_intK' function";
+
+	Node0xdcdc340 [shape=record,label="{lcode.c:586:}"];
+}

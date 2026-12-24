@@ -1,0 +1,40 @@
+digraph "CFG for 'luaL_traceback' function" {
+	label="CFG for 'luaL_traceback' function";
+
+	Node0xfe8cf60 [shape=record,label="{lauxlib.c:133:}"];
+	Node0xfe8cf60 -> Node0x1005b840;
+	Node0xfe8cf60 -> Node0x10059f70;
+	Node0x10059f70 [shape=record,label="{lauxlib.c:139:}"];
+	Node0x10059f70 -> Node0x1005c3d0;
+	Node0x10059f70 -> Node0x1005c7a0;
+	Node0x1005c7a0 [shape=record,label="{lauxlib.c:140:}"];
+	Node0x1005c7a0 -> Node0x1005c3d0;
+	Node0x1005c3d0 [shape=record,label="{lauxlib.c:140:}"];
+	Node0x1005c3d0 -> Node0x1005b840;
+	Node0x1005b840 [shape=record,label="{lauxlib.c:142:}"];
+	Node0x1005b840 -> Node0x1005dce0;
+	Node0x1005b840 -> Node0x102604f0;
+	Node0x102604f0 [shape=record,label="{lauxlib.c:143:}"];
+	Node0x102604f0 -> Node0x1005e8d0;
+	Node0x1005e8d0 [shape=record,label="{lauxlib.c:143:}"];
+	Node0x1005e8d0 -> Node0x100569b0;
+	Node0x1005e8d0 -> Node0x10060c30;
+	Node0x100569b0 [shape=record,label="{lauxlib.c:143:}"];
+	Node0x100569b0 -> Node0x10060be0;
+	Node0x10060c30 [shape=record,label="{lauxlib.c:151:}"];
+	Node0x10060c30 -> Node0x10063b30;
+	Node0x10060c30 -> Node0x10063bd0;
+	Node0x10063b30 [shape=record,label="{lauxlib.c:153:}"];
+	Node0x10063b30 -> Node0x10063b80;
+	Node0x10063bd0 [shape=record,label="{lauxlib.c:155:}"];
+	Node0x10063bd0 -> Node0x10063b80;
+	Node0x10063b80 [shape=record,label="{lauxlib.c:156:}"];
+	Node0x10063b80 -> Node0x10060be0;
+	Node0x10063b80 -> Node0xfffbbd0;
+	Node0xfffbbd0 [shape=record,label="{lauxlib.c:160:}"];
+	Node0xfffbbd0 -> Node0x10060be0;
+	Node0x10060be0 [shape=record,label="{lauxlib.c:143:}"];
+	Node0x10060be0 -> Node0x1005dce0;
+	Node0x10060be0 -> Node0x1005e8d0;
+	Node0x1005dce0 [shape=record,label="{lauxlib.c:163:}"];
+}

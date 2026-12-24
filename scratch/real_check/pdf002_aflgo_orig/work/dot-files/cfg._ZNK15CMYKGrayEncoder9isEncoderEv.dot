@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK15CMYKGrayEncoder9isEncoderEv' function" {
+	label="CFG for '_ZNK15CMYKGrayEncoder9isEncoderEv' function";
+
+	Node0x275c2c00 [shape=record,label="{Stream.h:1403:}"];
+}

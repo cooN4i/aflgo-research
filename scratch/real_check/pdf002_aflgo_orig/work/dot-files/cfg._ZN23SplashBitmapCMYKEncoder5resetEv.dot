@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN23SplashBitmapCMYKEncoder5resetEv' function" {
+	label="CFG for '_ZN23SplashBitmapCMYKEncoder5resetEv' function";
+
+	Node0x271339b0 [shape=record,label="{Stream.cc:5194:}"];
+}

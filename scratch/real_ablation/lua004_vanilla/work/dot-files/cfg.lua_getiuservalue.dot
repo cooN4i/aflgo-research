@@ -1,0 +1,15 @@
+digraph "CFG for 'lua_getiuservalue' function" {
+	label="CFG for 'lua_getiuservalue' function";
+
+	Node0x45e1580 [shape=record,label="{lapi.c:810:}"];
+	Node0x45e1580 -> Node0x4697330;
+	Node0x45e1580 -> Node0x4697420;
+	Node0x4697420 [shape=record,label="{lapi.c:808:}"];
+	Node0x4697420 -> Node0x4697330;
+	Node0x4697420 -> Node0x46973d0;
+	Node0x4697330 [shape=record,label="{lapi.c:811:}"];
+	Node0x4697330 -> Node0x4697380;
+	Node0x46973d0 [shape=record,label="{lapi.c:815:}"];
+	Node0x46973d0 -> Node0x4697380;
+	Node0x4697380 [shape=record,label="{lapi.c:818:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Stream11hasGetCharsEv' function" {
+	label="CFG for '_ZN6Stream11hasGetCharsEv' function";
+
+	Node0x2fe16e10 [shape=record,label="{Stream.h:256:}"];
+}

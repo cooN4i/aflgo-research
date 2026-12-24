@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10SplashClip8getXMinIEv' function" {
+	label="CFG for '_ZN10SplashClip8getXMinIEv' function";
+
+	Node0xc5eb0e0 [shape=record,label="{SplashClip.h:107:}"];
+}

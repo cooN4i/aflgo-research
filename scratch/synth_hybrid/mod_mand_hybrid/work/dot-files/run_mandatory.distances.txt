@@ -1,0 +1,5 @@
+bench.c:77:,15.0
+bench.c:79:,14.0
+bench.c:81:,12.0
+bench.c:81:,12.0
+bench.c:82:,10.0

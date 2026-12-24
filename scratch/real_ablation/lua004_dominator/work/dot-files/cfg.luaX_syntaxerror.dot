@@ -1,0 +1,5 @@
+digraph "CFG for 'luaX_syntaxerror' function" {
+	label="CFG for 'luaX_syntaxerror' function";
+
+	Node0x22535190 [shape=record,label="{llex.c:120:}"];
+}

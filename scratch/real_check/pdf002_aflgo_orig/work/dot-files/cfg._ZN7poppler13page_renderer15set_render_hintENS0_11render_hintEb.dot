@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN7poppler13page_renderer15set_render_hintENS0_11render_hintEb' function" {
+	label="CFG for '_ZN7poppler13page_renderer15set_render_hintENS0_11render_hintEb' function";
+
+	Node0x27057d00 [shape=record,label="{poppler-page-renderer.cpp:167:}"];
+	Node0x27057d00 -> Node0x270591e0;
+	Node0x27057d00 -> Node0x27059280;
+	Node0x270591e0 [shape=record,label="{poppler-page-renderer.cpp:168:}"];
+	Node0x270591e0 -> Node0x27059230;
+	Node0x27059280 [shape=record,label="{poppler-page-renderer.cpp:170:}"];
+	Node0x27059280 -> Node0x27059230;
+	Node0x27059230 [shape=record,label="{poppler-page-renderer.cpp:172:}"];
+}

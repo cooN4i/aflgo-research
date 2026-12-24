@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN3Gfx20opSetStrokeCMYKColorEP6Objecti' function" {
+	label="CFG for '_ZN3Gfx20opSetStrokeCMYKColorEP6Objecti' function";
+
+	Node0x3f728610 [shape=record,label="{Gfx.cc:1368:}"];
+	Node0x3f728610 -> Node0x3f72aeb0;
+	Node0x3f728610 -> Node0x3f72ae60;
+	Node0x3f72ae60 [shape=record,label="{Gfx.cc:1375:}"];
+	Node0x3f72ae60 -> Node0x3f72aeb0;
+	Node0x3f72aeb0 [shape=record,label="{Gfx.cc:1377:}"];
+	Node0x3f72aeb0 -> Node0x3f72b590;
+	Node0x3f72aeb0 -> Node0x3f72b840;
+	Node0x3f72b590 [shape=record,label="{Gfx.cc:1378:}"];
+	Node0x3f72b590 -> Node0x3f72b840;
+	Node0x3f72b840 [shape=record,label="{Gfx.cc:1380:}"];
+}

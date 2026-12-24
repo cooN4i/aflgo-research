@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler9font_infoC2ERNS_17font_info_privateE' function" {
+	label="CFG for '_ZN7poppler9font_infoC2ERNS_17font_info_privateE' function";
+
+	Node0x1d3f3530 [shape=record,label="{poppler-font.cpp:55:}"];
+}

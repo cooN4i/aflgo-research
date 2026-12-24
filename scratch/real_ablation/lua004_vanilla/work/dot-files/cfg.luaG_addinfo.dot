@@ -1,0 +1,19 @@
+digraph "CFG for 'luaG_addinfo' function" {
+	label="CFG for 'luaG_addinfo' function";
+
+	Node0x23b0fdc0 [shape=record,label="{ldebug.c:785:}"];
+	Node0x23b0fdc0 -> Node0x23b15da0;
+	Node0x23b0fdc0 -> Node0x23b15d00;
+	Node0x23b15d00 [shape=record,label="{ldebug.c:787:}"];
+	Node0x23b15d00 -> Node0x23b16810;
+	Node0x23b15d00 -> Node0x23b162c0;
+	Node0x23b16810 [shape=record,label="{ldebug.c:787:}"];
+	Node0x23b16810 -> Node0x23b16310;
+	Node0x23b162c0 [shape=record,label="{ldebug.c:787:}"];
+	Node0x23b162c0 -> Node0x23b16310;
+	Node0x23b16310 [shape=record,label="{ldebug.c:787:}"];
+	Node0x23b16310 -> Node0x23b15d50;
+	Node0x23b15da0 [shape=record,label="{ldebug.c:789:}"];
+	Node0x23b15da0 -> Node0x23b15d50;
+	Node0x23b15d50 [shape=record,label="{ldebug.c:791:}"];
+}

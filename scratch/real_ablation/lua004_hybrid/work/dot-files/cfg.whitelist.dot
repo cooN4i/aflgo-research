@@ -1,0 +1,11 @@
+digraph "CFG for 'whitelist' function" {
+	label="CFG for 'whitelist' function";
+
+	Node0xecb8040 [shape=record,label="{lgc.c:1130:}"];
+	Node0xecb8040 -> Node0xedd09a0;
+	Node0xecb8040 -> Node0xedd0c50;
+	Node0xedd0c50 [shape=record,label="{lgc.c:1132:}"];
+	Node0xedd0c50 -> Node0xedd09a0;
+	Node0xedd0c50 -> Node0xedd0c50;
+	Node0xedd09a0 [shape=record,label="{lgc.c:1133:}"];
+}

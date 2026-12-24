@@ -1,0 +1,11 @@
+digraph "CFG for 'callallpendingfinalizers' function" {
+	label="CFG for 'callallpendingfinalizers' function";
+
+	Node0x2f542480 [shape=record,label="{lgc.c:943:}"];
+	Node0x2f542480 -> Node0x2f4c4960;
+	Node0x2f542480 -> Node0x2f4c4c40 [weight=0.2];
+	Node0x2f4c4c40 [shape=record,label="{lgc.c:945:}"];
+	Node0x2f4c4c40 -> Node0x2f4c4960;
+	Node0x2f4c4c40 -> Node0x2f4c4c40 [weight=0.2];
+	Node0x2f4c4960 [shape=record,label="{lgc.c:946:}"];
+}

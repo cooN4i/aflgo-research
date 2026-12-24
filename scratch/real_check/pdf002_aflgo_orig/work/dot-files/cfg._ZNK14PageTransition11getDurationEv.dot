@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK14PageTransition11getDurationEv' function" {
+	label="CFG for '_ZNK14PageTransition11getDurationEv' function";
+
+	Node0x63cb450 [shape=record,label="{PageTransition.h:77:}"];
+}

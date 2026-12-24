@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6PDFDoc16getDocInfoAuthorEv' function" {
+	label="CFG for '_ZN6PDFDoc16getDocInfoAuthorEv' function";
+
+	Node0x3f2b6a40 [shape=record,label="{PDFDoc.h:268:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13BBoxOutputDev9drawImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbPKib' function" {
+	label="CFG for '_ZN13BBoxOutputDev9drawImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbPKib' function";
+
+	Node0x40f90f80 [shape=record,label="{BBoxOutputDev.cc:80:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK19GfxCalRGBColorSpace10getDeviceNEPK8GfxColorPS0_' function" {
+	label="CFG for '_ZNK19GfxCalRGBColorSpace10getDeviceNEPK8GfxColorPS0_' function";
+
+	Node0x3a360710 [shape=record,label="{GfxState.cc:1223:}"];
+}

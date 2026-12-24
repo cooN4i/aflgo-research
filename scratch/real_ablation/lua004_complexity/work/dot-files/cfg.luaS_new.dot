@@ -1,0 +1,13 @@
+digraph "CFG for 'luaS_new' function" {
+	label="CFG for 'luaS_new' function";
+
+	Node0x3795ff90 [shape=record,label="{lstring.c:242:}"];
+	Node0x3795ff90 -> Node0x37973570;
+	Node0x3795ff90 -> Node0x3793e810;
+	Node0x3793e810 [shape=record,label="{lstring.c:246:}"];
+	Node0x3793e810 -> Node0x37973570;
+	Node0x3793e810 -> Node0x37910800;
+	Node0x37973570 [shape=record,label="{lstring.c:255:}"];
+	Node0x37910800 [shape=record,label="{lstring.c:251:}"];
+	Node0x37910800 -> Node0x37973570;
+}

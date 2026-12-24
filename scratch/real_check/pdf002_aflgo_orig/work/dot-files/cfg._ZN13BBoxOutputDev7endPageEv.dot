@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13BBoxOutputDev7endPageEv' function" {
+	label="CFG for '_ZN13BBoxOutputDev7endPageEv' function";
+
+	Node0x40dffc10 [shape=record,label="{BBoxOutputDev.cc:56:}"];
+}

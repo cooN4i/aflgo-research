@@ -1,0 +1,47 @@
+digraph "CFG for 'traversetable' function" {
+	label="CFG for 'traversetable' function";
+
+	Node0xec87190 [shape=record,label="{lgc.c:538:}"];
+	Node0xec87190 -> Node0xed31730;
+	Node0xec87190 -> Node0xed2f3c0;
+	Node0xed2f3c0 [shape=record,label="{lgc.c:538:}"];
+	Node0xed2f3c0 -> Node0xed2f410;
+	Node0xed2f3c0 -> Node0xed30720;
+	Node0xed2f410 [shape=record,label="{lgc.c:538:}"];
+	Node0xed2f410 -> Node0xed30770;
+	Node0xed2f410 -> Node0xed30720;
+	Node0xed30720 [shape=record,label="{lgc.c:539:}"];
+	Node0xed30720 -> Node0xed30770;
+	Node0xed30720 -> Node0xed30b80;
+	Node0xed30b80 [shape=record,label="{lgc.c:539:}"];
+	Node0xed30b80 -> Node0xed30770;
+	Node0xed30770 [shape=record,label="{lgc.c:540:}"];
+	Node0xed30770 -> Node0xed31730;
+	Node0xed30770 -> Node0xed31800;
+	Node0xed31800 [shape=record,label="{lgc.c:540:}"];
+	Node0xed31800 -> Node0xed31780;
+	Node0xed31800 -> Node0xed31730;
+	Node0xed31780 [shape=record,label="{lgc.c:541:}"];
+	Node0xed31780 -> Node0xed31690;
+	Node0xed31780 -> Node0xed31730;
+	Node0xed31690 [shape=record,label="{lgc.c:544:}"];
+	Node0xed31690 -> Node0xed342c0;
+	Node0xed31690 -> Node0xed34360;
+	Node0xed342c0 [shape=record,label="{lgc.c:545:}"];
+	Node0xed342c0 -> Node0xed316e0;
+	Node0xed34360 [shape=record,label="{lgc.c:546:}"];
+	Node0xed34360 -> Node0xed34ef0;
+	Node0xed34360 -> Node0xec6c850;
+	Node0xec6c850 [shape=record,label="{lgc.c:547:}"];
+	Node0xec6c850 -> Node0xed316e0;
+	Node0xed34ef0 [shape=record,label="{lgc.c:549:}"];
+	Node0xed34ef0 -> Node0xed316e0;
+	Node0xed31730 [shape=record,label="{lgc.c:552:}"];
+	Node0xed31730 -> Node0xed316e0;
+	Node0xed316e0 [shape=record,label="{lgc.c:553:}"];
+	Node0xed316e0 -> Node0xed36310;
+	Node0xed316e0 -> Node0xed353a0;
+	Node0xed353a0 [shape=record,label="{lgc.c:553:}"];
+	Node0xed353a0 -> Node0xed36310;
+	Node0xed36310 [shape=record,label="{lgc.c:553:}"];
+}

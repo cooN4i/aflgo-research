@@ -1,0 +1,18 @@
+digraph "CFG for '_ZN22CharCodeToUnicodeCache3addEP17CharCodeToUnicode' function" {
+	label="CFG for '_ZN22CharCodeToUnicodeCache3addEP17CharCodeToUnicode' function";
+
+	Node0x3ebe3b0 [shape=record,label="{CharCodeToUnicode.cc:788:}"];
+	Node0x3ebe3b0 -> Node0x3ebebd0;
+	Node0x3ebe3b0 -> Node0x3ebeb80;
+	Node0x3ebeb80 [shape=record,label="{CharCodeToUnicode.cc:789:}"];
+	Node0x3ebeb80 -> Node0x3ebebd0;
+	Node0x3ebebd0 [shape=record,label="{CharCodeToUnicode.cc:791:}"];
+	Node0x3ebebd0 -> Node0x3ebbb40;
+	Node0x3ebebd0 -> Node0x3ebf7a0;
+	Node0x3ebbb40 [shape=record,label="{CharCodeToUnicode.cc:791:}"];
+	Node0x3ebbb40 -> Node0x3ebfd90;
+	Node0x3ebfd90 [shape=record,label="{CharCodeToUnicode.cc:792:}"];
+	Node0x3ebfd90 -> Node0x3ebfd90;
+	Node0x3ebfd90 -> Node0x3ebf7a0;
+	Node0x3ebf7a0 [shape=record,label="{CharCodeToUnicode.cc:794:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'luaO_tostring' function" {
+	label="CFG for 'luaO_tostring' function";
+
+	Node0x40310de0 [shape=record,label="{lobject.c:375:}"];
+}

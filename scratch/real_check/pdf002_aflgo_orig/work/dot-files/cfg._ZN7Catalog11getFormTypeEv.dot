@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN7Catalog11getFormTypeEv' function" {
+	label="CFG for '_ZN7Catalog11getFormTypeEv' function";
+
+	Node0x2ee67dc0 [shape=record,label="{Catalog.cc:1016:}"];
+	Node0x2ee67dc0 -> Node0x2ee69460;
+	Node0x2ee67dc0 -> Node0x2ee694b0;
+	Node0x2ee69460 [shape=record,label="{Catalog.cc:1020:}"];
+	Node0x2ee69460 -> Node0x2ee694b0;
+	Node0x2ee69460 -> Node0x2ed779c0;
+	Node0x2ed779c0 [shape=record,label="{Catalog.cc:1021:}"];
+	Node0x2ed779c0 -> Node0x2ee694b0;
+	Node0x2ee694b0 [shape=record,label="{Catalog.cc:1029:}"];
+}

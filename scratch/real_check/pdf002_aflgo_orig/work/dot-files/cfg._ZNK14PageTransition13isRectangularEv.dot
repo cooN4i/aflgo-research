@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK14PageTransition13isRectangularEv' function" {
+	label="CFG for '_ZNK14PageTransition13isRectangularEv' function";
+
+	Node0x63cff40 [shape=record,label="{PageTransition.h:92:}"];
+}

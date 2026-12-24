@@ -1,0 +1,5 @@
+digraph "CFG for 'luaL_addvalue' function" {
+	label="CFG for 'luaL_addvalue' function";
+
+	Node0x37c08210 [shape=record,label="{lauxlib.c:619:}"];
+}

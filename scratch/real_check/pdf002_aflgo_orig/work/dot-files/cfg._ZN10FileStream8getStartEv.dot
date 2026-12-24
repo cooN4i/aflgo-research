@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10FileStream8getStartEv' function" {
+	label="CFG for '_ZN10FileStream8getStartEv' function";
+
+	Node0x2756b070 [shape=record,label="{Stream.h:533:}"];
+}

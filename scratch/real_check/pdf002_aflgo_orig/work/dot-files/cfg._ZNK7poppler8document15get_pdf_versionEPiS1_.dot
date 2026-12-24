@@ -1,0 +1,15 @@
+digraph "CFG for '_ZNK7poppler8document15get_pdf_versionEPiS1_' function" {
+	label="CFG for '_ZNK7poppler8document15get_pdf_versionEPiS1_' function";
+
+	Node0x3ef71250 [shape=record,label="{poppler-document.cpp:259:}"];
+	Node0x3ef71250 -> Node0x3ef73740;
+	Node0x3ef71250 -> Node0x3ef736f0;
+	Node0x3ef736f0 [shape=record,label="{poppler-document.cpp:260:}"];
+	Node0x3ef736f0 -> Node0x3ef73740;
+	Node0x3ef73740 [shape=record,label="{poppler-document.cpp:262:}"];
+	Node0x3ef73740 -> Node0x3ef742f0;
+	Node0x3ef73740 -> Node0x3e93ba70;
+	Node0x3e93ba70 [shape=record,label="{poppler-document.cpp:263:}"];
+	Node0x3e93ba70 -> Node0x3ef742f0;
+	Node0x3ef742f0 [shape=record,label="{poppler-document.cpp:265:}"];
+}

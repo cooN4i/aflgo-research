@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7LinkURI7getKindEv' function" {
+	label="CFG for '_ZNK7LinkURI7getKindEv' function";
+
+	Node0x28ce4020 [shape=record,label="{Link.h:258:}"];
+}

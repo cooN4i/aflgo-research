@@ -1,0 +1,9 @@
+digraph "CFG for 'luaG_ordererror' function" {
+	label="CFG for 'luaG_ordererror' function";
+
+	Node0xa3d3600 [shape=record,label="{ldebug.c:773:}"];
+	Node0xa3d3600 -> Node0xa3d76f0;
+	Node0xa3d3600 -> Node0xa3d7790;
+	Node0xa3d76f0 [shape=record,label="{ldebug.c:776:}"];
+	Node0xa3d7790 [shape=record,label="{ldebug.c:778:}"];
+}

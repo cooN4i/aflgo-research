@@ -1,0 +1,10 @@
+lparser.c:1639:,100.0
+lparser.c:1647:,80.0
+lparser.c:1652:,120.0
+lparser.c:1653:,103.5454296003393
+lparser.c:1658:,100.0
+lparser.c:1654:,90.0
+lparser.c:1661:,110.0
+lparser.c:1665:,90.0
+lparser.c:1669:,100.0
+lparser.c:1670:,140.0

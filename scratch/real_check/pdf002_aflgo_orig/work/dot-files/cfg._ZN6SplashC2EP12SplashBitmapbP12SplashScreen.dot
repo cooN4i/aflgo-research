@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN6SplashC2EP12SplashBitmapbP12SplashScreen' function" {
+	label="CFG for '_ZN6SplashC2EP12SplashBitmapbP12SplashScreen' function";
+
+	Node0xbc74770 [shape=record,label="{Splash.cc:1452:}"];
+	Node0xbc74770 -> Node0xbc82970;
+	Node0xbc74770 -> Node0xbc826d0;
+	Node0xbc826d0 [shape=record,label="{Splash.cc:1457:}"];
+	Node0xbc826d0 -> Node0xbc83500;
+	Node0xbc83500 [shape=record,label="{Splash.cc:1459:}"];
+	Node0xbc83500 -> Node0xbc82920;
+	Node0xbc83500 -> Node0xbc83500;
+	Node0xbc82970 [shape=record,label="{Splash.cc:1462:}"];
+	Node0xbc82970 -> Node0xbc82920;
+	Node0xbc82920 [shape=record,label="{Splash.cc:1464:}"];
+}

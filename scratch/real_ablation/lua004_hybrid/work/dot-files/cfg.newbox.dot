@@ -1,0 +1,10 @@
+digraph "CFG for 'newbox' function" {
+	label="CFG for 'newbox' function";
+
+	Node0x37c0f8b0 [shape=record,label="{lauxlib.c:502:}"];
+	Node0x37c0f8b0 -> Node0x37cc9540;
+	Node0x37c0f8b0 -> Node0x37cc8b40;
+	Node0x37cc8b40 [shape=record,label="{lauxlib.c:506:}"];
+	Node0x37cc8b40 -> Node0x37cc9540;
+	Node0x37cc9540 [shape=record,label="{lauxlib.c:507:}"];
+}

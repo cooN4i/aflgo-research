@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN16SplashSolidColorD0Ev' function" {
+	label="CFG for '_ZN16SplashSolidColorD0Ev' function";
+
+	Node0x19b48c90 [shape=record,label="{SplashPattern.cc:45:}"];
+}

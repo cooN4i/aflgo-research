@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash12setLineWidthEd' function" {
+	label="CFG for '_ZN6Splash12setLineWidthEd' function";
+
+	Node0xbca9f30 [shape=record,label="{Splash.cc:1648:}"];
+}

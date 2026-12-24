@@ -1,0 +1,17 @@
+digraph "CFG for '_ZN15SplashOutputDev8getColorEP6GfxRGB' function" {
+	label="CFG for '_ZN15SplashOutputDev8getColorEP6GfxRGB' function";
+
+	Node0x174f2b80 [shape=record,label="{SplashOutputDev.cc:1601:}"];
+	Node0x174f2b80 -> Node0x174f6560;
+	Node0x174f2b80 -> Node0x174f64c0;
+	Node0x174f64c0 [shape=record,label="{SplashOutputDev.cc:1604:}"];
+	Node0x174f64c0 -> Node0x174f6510;
+	Node0x174f6560 [shape=record,label="{SplashOutputDev.cc:1609:}"];
+	Node0x174f6560 -> Node0x174f6510;
+	Node0x174f6510 [shape=record,label="{SplashOutputDev.cc:1612:}"];
+	Node0x174f6510 -> Node0x174f8880;
+	Node0x174f6510 -> Node0x174f88d0;
+	Node0x174f8880 [shape=record,label="{SplashOutputDev.cc:1616:}"];
+	Node0x174f8880 -> Node0x174f88d0;
+	Node0x174f88d0 [shape=record,label="{SplashOutputDev.cc:1617:}"];
+}

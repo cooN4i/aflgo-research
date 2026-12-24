@@ -1,0 +1,10 @@
+digraph "CFG for 'bug_sink' function" {
+	label="CFG for 'bug_sink' function";
+
+	Node0xf9b51a0 [shape=record,label="{bench.c:8:}"];
+	Node0xf9b51a0 -> Node0xfa1bb50;
+	Node0xf9b51a0 -> Node0xfa1b190;
+	Node0xfa1b190 [shape=record,label="{bench.c:10:}"];
+	Node0xfa1b190 -> Node0xfa1bb50;
+	Node0xfa1bb50 [shape=record,label="{bench.c:13:}"];
+}

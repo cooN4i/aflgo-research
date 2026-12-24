@@ -1,0 +1,10 @@
+digraph "CFG for 'lsys_sym' function" {
+	label="CFG for 'lsys_sym' function";
+
+	Node0x35c02510 [shape=record,label="{loadlib.c:142:}"];
+	Node0x35c02510 -> Node0x35c06330;
+	Node0x35c02510 -> Node0x35c067a0;
+	Node0x35c06330 [shape=record,label="{loadlib.c:144:}"];
+	Node0x35c06330 -> Node0x35c067a0;
+	Node0x35c067a0 [shape=record,label="{loadlib.c:142:}"];
+}

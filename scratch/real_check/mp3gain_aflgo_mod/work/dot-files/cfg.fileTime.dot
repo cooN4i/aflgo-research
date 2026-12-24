@@ -1,0 +1,15 @@
+digraph "CFG for 'fileTime' function" {
+	label="CFG for 'fileTime' function";
+
+	Node0xb83dd10 [shape=record,label="{mp3gain.c:535:}"];
+	Node0xb83dd10 -> Node0xb9f8400;
+	Node0xb83dd10 -> Node0xba00300;
+	Node0xb9f8400 [shape=record,label="{mp3gain.c:551:}"];
+	Node0xb9f8400 -> Node0xba002b0;
+	Node0xba00300 [shape=record,label="{mp3gain.c:555:}"];
+	Node0xba00300 -> Node0xba002b0;
+	Node0xba00300 -> Node0xba02600;
+	Node0xba02600 [shape=record,label="{mp3gain.c:569:}"];
+	Node0xba02600 -> Node0xba002b0;
+	Node0xba002b0 [shape=record,label="{mp3gain.c:579:}"];
+}

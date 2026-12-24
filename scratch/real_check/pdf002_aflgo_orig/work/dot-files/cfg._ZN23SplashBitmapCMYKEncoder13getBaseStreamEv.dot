@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN23SplashBitmapCMYKEncoder13getBaseStreamEv' function" {
+	label="CFG for '_ZN23SplashBitmapCMYKEncoder13getBaseStreamEv' function";
+
+	Node0x275ce2f0 [shape=record,label="{Stream.h:1466:}"];
+}

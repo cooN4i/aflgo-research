@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12SplashBitmap17getSeparationListEv' function" {
+	label="CFG for '_ZN12SplashBitmap17getSeparationListEv' function";
+
+	Node0xc63d5a0 [shape=record,label="{SplashBitmap.h:70:}"];
+}

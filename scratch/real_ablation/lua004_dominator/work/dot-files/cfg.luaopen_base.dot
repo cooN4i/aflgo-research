@@ -1,0 +1,5 @@
+digraph "CFG for 'luaopen_base' function" {
+	label="CFG for 'luaopen_base' function";
+
+	Node0x130038e0 [shape=record,label="{lbaselib.c:523:}"];
+}

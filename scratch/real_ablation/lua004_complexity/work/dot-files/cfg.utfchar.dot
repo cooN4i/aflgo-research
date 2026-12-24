@@ -1,0 +1,18 @@
+digraph "CFG for 'utfchar' function" {
+	label="CFG for 'utfchar' function";
+
+	Node0x125a86f0 [shape=record,label="{lutf8lib.c:162:}"];
+	Node0x125a86f0 -> Node0x125b4a70;
+	Node0x125a86f0 -> Node0x125b4f50;
+	Node0x125b4a70 [shape=record,label="{lutf8lib.c:164:}"];
+	Node0x125b4a70 -> Node0x125b4f00;
+	Node0x125b4f50 [shape=record,label="{lutf8lib.c:167:}"];
+	Node0x125b4f50 -> Node0x125b7480;
+	Node0x125b4f50 -> Node0x125b7ff0;
+	Node0x125b7ff0 [shape=record,label="{lutf8lib.c:170:}"];
+	Node0x125b7ff0 -> Node0x125b7480;
+	Node0x125b7ff0 -> Node0x125b7ff0 [weight=4.75];
+	Node0x125b7480 [shape=record,label="{lutf8lib.c:173:}"];
+	Node0x125b7480 -> Node0x125b4f00;
+	Node0x125b4f00 [shape=record,label="{lutf8lib.c:175:}"];
+}

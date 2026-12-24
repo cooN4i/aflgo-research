@@ -1,0 +1,3 @@
+lstrlib.c:523:,82
+lstrlib.c:524:,80
+lstrlib.c:527:,82

@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_toboolean' function" {
+	label="CFG for 'lua_toboolean' function";
+
+	Node0xdf04b20 [shape=record,label="{lapi.c:402:}"];
+}

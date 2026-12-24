@@ -1,0 +1,13 @@
+digraph "CFG for 'hard_s2' function" {
+	label="CFG for 'hard_s2' function";
+
+	Node0xfa290b0 [shape=record,label="{bench.c:47:}"];
+	Node0xfa290b0 -> Node0xfa293d0;
+	Node0xfa290b0 -> Node0xfa2b000;
+	Node0xfa2b000 [shape=record,label="{bench.c:49:}"];
+	Node0xfa2b000 -> Node0xfa2dc70;
+	Node0xfa2b000 -> Node0xfa293d0;
+	Node0xfa2dc70 [shape=record,label="{bench.c:51:}"];
+	Node0xfa2dc70 -> Node0xfa293d0;
+	Node0xfa293d0 [shape=record,label="{bench.c:53:}"];
+}

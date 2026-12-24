@@ -1,0 +1,18 @@
+digraph "CFG for 'restartcollection' function" {
+	label="CFG for 'restartcollection' function";
+
+	Node0x1e5b9f10 [shape=record,label="{lgc.c:398:}"];
+	Node0x1e5b9f10 -> Node0x1e5bbfc0;
+	Node0x1e5b9f10 -> Node0x1e62b160;
+	Node0x1e62b160 [shape=record,label="{lgc.c:399:}"];
+	Node0x1e62b160 -> Node0x1e5bbfc0;
+	Node0x1e5bbfc0 [shape=record,label="{lgc.c:400:}"];
+	Node0x1e5bbfc0 -> Node0x1e62c130;
+	Node0x1e5bbfc0 -> Node0x1e62c180;
+	Node0x1e62c180 [shape=record,label="{lgc.c:400:}"];
+	Node0x1e62c180 -> Node0x1e62c130;
+	Node0x1e62c180 -> Node0x1e62c0e0;
+	Node0x1e62c0e0 [shape=record,label="{lgc.c:400:}"];
+	Node0x1e62c0e0 -> Node0x1e62c130;
+	Node0x1e62c130 [shape=record,label="{lgc.c:401:}"];
+}

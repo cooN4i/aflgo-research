@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN14StructTreeRoot6ParentD2Ev' function" {
+	label="CFG for '_ZN14StructTreeRoot6ParentD2Ev' function";
+
+	Node0x29ef7060 [shape=record,label="{StructTreeRoot.h:72:}"];
+}

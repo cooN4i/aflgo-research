@@ -1,0 +1,20 @@
+digraph "CFG for '_ZN3Gfx19gouraudFillTriangleEddddddddddiP25GfxGouraudTriangleShadingPN8GfxState20ReusablePathIteratorE' function" {
+	label="CFG for '_ZN3Gfx19gouraudFillTriangleEddddddddddiP25GfxGouraudTriangleShadingPN8GfxState20ReusablePathIteratorE' function";
+
+	Node0x3f939d40 [shape=record,label="{Gfx.cc:3327:}"];
+	Node0x3f939d40 -> Node0x3f93d780;
+	Node0x3f939d40 -> Node0x3f93d6e0;
+	Node0x3f93d780 [shape=record,label="{Gfx.cc:3329:}"];
+	Node0x3f93d780 -> Node0x3f93d730;
+	Node0x3f93d780 -> Node0x3f93d6e0;
+	Node0x3f93d730 [shape=record,label="{Gfx.cc:3329:}"];
+	Node0x3f93d730 -> Node0x3f93d6e0;
+	Node0x3f93d6e0 [shape=record,label="{Gfx.cc:3331:}"];
+	Node0x3f93d6e0 -> Node0x3f93e7f0;
+	Node0x3f93d6e0 -> Node0x3f93e890;
+	Node0x3f93e7f0 [shape=record,label="{Gfx.cc:3332:}"];
+	Node0x3f93e7f0 -> Node0x3f93e840;
+	Node0x3f93e890 [shape=record,label="{Gfx.cc:3355:}"];
+	Node0x3f93e890 -> Node0x3f93e840;
+	Node0x3f93e840 [shape=record,label="{Gfx.cc:3370:}"];
+}

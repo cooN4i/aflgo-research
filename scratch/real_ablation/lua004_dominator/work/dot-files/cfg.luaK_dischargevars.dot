@@ -1,0 +1,31 @@
+digraph "CFG for 'luaK_dischargevars' function" {
+	label="CFG for 'luaK_dischargevars' function";
+
+	Node0xdbff750 [shape=record,label="{lcode.c:773:}"];
+	Node0xdbff750 -> Node0xdbffa90;
+	Node0xdbff750 -> Node0xdc079b0;
+	Node0xdbff750 -> Node0xdbd7eb0;
+	Node0xdbff750 -> Node0xdc080e0 [weight=0.2];
+	Node0xdbff750 -> Node0xdc08eb0 [weight=0.2];
+	Node0xdbff750 -> Node0xdc09d30 [weight=0.2];
+	Node0xdbff750 -> Node0xdbdd120 [weight=0.2];
+	Node0xdbff750 -> Node0xdc0aac0 [weight=0.2];
+	Node0xdbff750 -> Node0xdbddec0;
+	Node0xdc079b0 [shape=record,label="{lcode.c:775:}"];
+	Node0xdc079b0 -> Node0xdbffa90;
+	Node0xdbd7eb0 [shape=record,label="{lcode.c:779:}"];
+	Node0xdbd7eb0 -> Node0xdbffa90;
+	Node0xdc080e0 [shape=record,label="{lcode.c:784:}"];
+	Node0xdc080e0 -> Node0xdbffa90;
+	Node0xdc08eb0 [shape=record,label="{lcode.c:789:}"];
+	Node0xdc08eb0 -> Node0xdbffa90;
+	Node0xdc09d30 [shape=record,label="{lcode.c:794:}"];
+	Node0xdc09d30 -> Node0xdbffa90;
+	Node0xdbdd120 [shape=record,label="{lcode.c:800:}"];
+	Node0xdbdd120 -> Node0xdbffa90;
+	Node0xdc0aac0 [shape=record,label="{lcode.c:806:}"];
+	Node0xdc0aac0 -> Node0xdbffa90;
+	Node0xdbddec0 [shape=record,label="{lcode.c:812:}"];
+	Node0xdbddec0 -> Node0xdbffa90;
+	Node0xdbffa90 [shape=record,label="{lcode.c:817:}"];
+}

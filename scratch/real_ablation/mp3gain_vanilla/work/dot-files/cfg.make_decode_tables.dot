@@ -1,0 +1,28 @@
+digraph "CFG for 'make_decode_tables' function" {
+	label="CFG for 'make_decode_tables' function";
+
+	Node0x124398a0 [shape=record,label="{tabinit.c:96:}"];
+	Node0x124398a0 -> Node0x12438490;
+	Node0x12438490 [shape=record,label="{tabinit.c:98:}"];
+	Node0x12438490 -> Node0x124c9820;
+	Node0x12438490 -> Node0x12438490;
+	Node0x1243c6f0 [shape=record,label="{tabinit.c:105:}"];
+	Node0x1243c6f0 -> Node0x1243d340;
+	Node0x1243c6f0 -> Node0x1243d390;
+	Node0x1243d340 [shape=record,label="{tabinit.c:106:}"];
+	Node0x1243d340 -> Node0x1243d390;
+	Node0x1243d390 [shape=record,label="{tabinit.c:107:}"];
+	Node0x1243d390 -> Node0x124355f0;
+	Node0x1243d390 -> Node0x1243c6f0;
+	Node0x124355f0 [shape=record,label="{tabinit.c:115:}"];
+	Node0x124355f0 -> Node0x12435a00;
+	Node0x124355f0 -> Node0x12435a50;
+	Node0x12435a00 [shape=record,label="{tabinit.c:116:}"];
+	Node0x12435a00 -> Node0x12435a50;
+	Node0x12435a50 [shape=record,label="{tabinit.c:117:}"];
+	Node0x12435a50 -> Node0x124353b0;
+	Node0x12435a50 -> Node0x124355f0;
+	Node0x124353b0 [shape=record,label="{tabinit.c:122:}"];
+	Node0x124c9820 [shape=record,label="{tabinit.c:96:}"];
+	Node0x124c9820 -> Node0x1243c6f0;
+}

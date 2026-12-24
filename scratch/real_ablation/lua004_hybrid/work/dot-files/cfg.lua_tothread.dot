@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_tothread' function" {
+	label="CFG for 'lua_tothread' function";
+
+	Node0x38c60b40 [shape=record,label="{lapi.c:465:}"];
+	Node0x38c60b40 -> Node0x38cb1970 [weight=2.009];
+	Node0x38c60b40 -> Node0x38cb19c0 [weight=2.009];
+	Node0x38cb1970 [shape=record,label="{lapi.c:466:}"];
+	Node0x38cb1970 -> Node0x38cb19c0;
+	Node0x38cb19c0 [shape=record,label="{lapi.c:466:}"];
+}

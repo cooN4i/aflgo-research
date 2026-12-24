@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9PNGWriter13setICCProfileEPKcPhi' function" {
+	label="CFG for '_ZN9PNGWriter13setICCProfileEPKcPhi' function";
+
+	Node0x3e7eb830 [shape=record,label="{PNGWriter.cc:65:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'dumpInteger' function" {
+	label="CFG for 'dumpInteger' function";
+
+	Node0x180b1080 [shape=record,label="{ldump.c:84:}"];
+}

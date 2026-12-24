@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN8GfxState16getStrokeDeviceNEP8GfxColor' function" {
+	label="CFG for '_ZN8GfxState16getStrokeDeviceNEP8GfxColor' function";
+
+	Node0x17be8d30 [shape=record,label="{GfxState.h:1481:}"];
+}

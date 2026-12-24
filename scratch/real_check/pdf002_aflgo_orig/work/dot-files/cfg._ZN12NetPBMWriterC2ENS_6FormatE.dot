@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12NetPBMWriterC2ENS_6FormatE' function" {
+	label="CFG for '_ZN12NetPBMWriterC2ENS_6FormatE' function";
+
+	Node0x16427d30 [shape=record,label="{NetPBMWriter.cc:40:}"];
+}

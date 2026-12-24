@@ -1,0 +1,12 @@
+digraph "CFG for '_ZNK7poppler13embedded_file4nameB5cxx11Ev' function" {
+	label="CFG for '_ZNK7poppler13embedded_file4nameB5cxx11Ev' function";
+
+	Node0x23458ea0 [shape=record,label="{poppler-embedded-file.cpp:78:}"];
+	Node0x23458ea0 -> Node0x2345b960;
+	Node0x23458ea0 -> Node0x232fe070;
+	Node0x232fe070 [shape=record,label="{poppler-embedded-file.cpp:79:}"];
+	Node0x232fe070 -> Node0x2345e340;
+	Node0x2345b960 [shape=record,label="{poppler-embedded-file.cpp:79:}"];
+	Node0x2345b960 -> Node0x2345e340;
+	Node0x2345e340 [shape=record,label="{poppler-embedded-file.cpp:80:}"];
+}

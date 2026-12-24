@@ -1,0 +1,10 @@
+digraph "CFG for 'writer' function" {
+	label="CFG for 'writer' function";
+
+	Node0x9906700 [shape=record,label="{lstrlib.c:224:}"];
+	Node0x9906700 -> Node0x9912340;
+	Node0x9906700 -> Node0x9912390;
+	Node0x9912340 [shape=record,label="{lstrlib.c:225:}"];
+	Node0x9912340 -> Node0x9912390;
+	Node0x9912390 [shape=record,label="{lstrlib.c:228:}"];
+}

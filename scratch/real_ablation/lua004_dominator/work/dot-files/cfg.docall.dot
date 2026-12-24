@@ -1,0 +1,5 @@
+digraph "CFG for 'docall' function" {
+	label="CFG for 'docall' function";
+
+	Node0xaaa10f0 [shape=record,label="{lua.c:154:}"];
+}

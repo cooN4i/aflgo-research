@@ -1,0 +1,15 @@
+digraph "CFG for 'handle_script' function" {
+	label="CFG for 'handle_script' function";
+
+	Node0x122fa0c0 [shape=record,label="{lua.c:242:}"];
+	Node0x122fa0c0 -> Node0x123096b0 [weight=2.25];
+	Node0x122fa0c0 -> Node0x12309660 [weight=2.25];
+	Node0x123096b0 [shape=record,label="{lua.c:243:}"];
+	Node0x123096b0 -> Node0x12309660 [weight=3.5];
+	Node0x12309660 [shape=record,label="{lua.c:245:}"];
+	Node0x12309660 -> Node0x12309e80;
+	Node0x12309660 -> Node0x1230b100;
+	Node0x12309e80 [shape=record,label="{lua.c:247:}"];
+	Node0x12309e80 -> Node0x1230b100;
+	Node0x1230b100 [shape=record,label="{lua.c:250:}"];
+}

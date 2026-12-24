@@ -1,0 +1,10 @@
+digraph "CFG for 'warnfon' function" {
+	label="CFG for 'warnfon' function";
+
+	Node0x37ce5470 [shape=record,label="{lauxlib.c:1080:}"];
+	Node0x37ce5470 -> Node0x37ce4b10;
+	Node0x37ce5470 -> Node0x37c7e5e0;
+	Node0x37ce4b10 [shape=record,label="{lauxlib.c:1082:}"];
+	Node0x37ce4b10 -> Node0x37c7e5e0;
+	Node0x37c7e5e0 [shape=record,label="{lauxlib.c:1084:}"];
+}

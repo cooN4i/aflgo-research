@@ -1,0 +1,44 @@
+digraph "CFG for '_ZN7GfxFont15getExternalFontEP9GooStringb' function" {
+	label="CFG for '_ZN7GfxFont15getExternalFontEP9GooStringb' function";
+
+	Node0x3b8af420 [shape=record,label="{GfxFont.cc:813:}"];
+	Node0x3b8af420 -> Node0x3b8f7130;
+	Node0x3b8af420 -> Node0x3b8f6fb0;
+	Node0x3b8af420 -> Node0x3b8f73e0;
+	Node0x3b8af420 -> Node0x3b8f7580;
+	Node0x3b8af420 -> Node0x3b8f7720;
+	Node0x3b8af420 -> Node0x3b8f7920;
+	Node0x3b8af420 -> Node0x3b8f7ac0;
+	Node0x3b8f73e0 [shape=record,label="{GfxFont.cc:821:}"];
+	Node0x3b8f73e0 -> Node0x3b8f6fb0;
+	Node0x3b8f7580 [shape=record,label="{GfxFont.cc:824:}"];
+	Node0x3b8f7580 -> Node0x3b8f6fb0;
+	Node0x3b8f7720 [shape=record,label="{GfxFont.cc:827:}"];
+	Node0x3b8f7720 -> Node0x3b8f6fb0;
+	Node0x3b8f7920 [shape=record,label="{GfxFont.cc:831:}"];
+	Node0x3b8f7920 -> Node0x3b8f6fb0;
+	Node0x3b8f7ac0 [shape=record,label="{GfxFont.cc:834:}"];
+	Node0x3b8f7ac0 -> Node0x3b8f6fb0;
+	Node0x3b8f7130 [shape=record,label="{GfxFont.cc:839:}"];
+	Node0x3b8f7130 -> Node0x3b8f6fb0;
+	Node0x3b8f6fb0 [shape=record,label="{GfxFont.cc:841:}"];
+	Node0x3b8f6fb0 -> Node0x3b8f7f70;
+	Node0x3b8f6fb0 -> Node0x3b8f8010;
+	Node0x3b8f8010 [shape=record,label="{GfxFont.cc:841:}"];
+	Node0x3b8f8010 -> Node0x3b8f82d0;
+	Node0x3b8f8010 -> Node0x3b8f8320;
+	Node0x3b8f82d0 [shape=record,label="{GfxFont.cc:841:}"];
+	Node0x3b8f82d0 -> Node0x3b8f7f70;
+	Node0x3b8f82d0 -> Node0x3b8f7fc0;
+	Node0x3b8f8320 [shape=record,label="{GfxFont.cc:841:}"];
+	Node0x3b8f8320 -> Node0x3b8f7f70;
+	Node0x3b8f8320 -> Node0x3b8f7fc0;
+	Node0x3b8f7f70 [shape=record,label="{GfxFont.cc:842:}"];
+	Node0x3b8f7f70 -> Node0x3b8f9010;
+	Node0x3b8f7f70 -> Node0x3b8f8af0;
+	Node0x3b8f8af0 [shape=record,label="{GfxFont.cc:842:}"];
+	Node0x3b8f8af0 -> Node0x3b8f9010;
+	Node0x3b8f7fc0 [shape=record,label="{GfxFont.cc:845:}"];
+	Node0x3b8f7fc0 -> Node0x3b8f9010;
+	Node0x3b8f9010 [shape=record,label="{GfxFont.cc:850:}"];
+}

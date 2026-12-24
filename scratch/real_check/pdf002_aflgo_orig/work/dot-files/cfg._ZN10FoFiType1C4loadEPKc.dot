@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN10FoFiType1C4loadEPKc' function" {
+	label="CFG for '_ZN10FoFiType1C4loadEPKc' function";
+
+	Node0x30a7e390 [shape=record,label="{FoFiType1C.cc:64:}"];
+	Node0x30a7e390 -> Node0x30bcb6f0;
+	Node0x30a7e390 -> Node0x30bcaee0;
+	Node0x30bcaee0 [shape=record,label="{FoFiType1C.cc:69:}"];
+	Node0x30bcaee0 -> Node0x30bcb6f0;
+	Node0x30bcaee0 -> Node0x30bcc460;
+	Node0x30bcc460 [shape=record,label="{FoFiType1C.cc:71:}"];
+	Node0x30bcc460 -> Node0x30bcb6f0;
+	Node0x30bcb6f0 [shape=record,label="{FoFiType1C.cc:75:}"];
+}

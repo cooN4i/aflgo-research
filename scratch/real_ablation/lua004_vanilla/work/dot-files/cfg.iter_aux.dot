@@ -1,0 +1,28 @@
+digraph "CFG for 'iter_aux' function" {
+	label="CFG for 'iter_aux' function";
+
+	Node0x21f01810 [shape=record,label="{lutf8lib.c:225:}"];
+	Node0x21f01810 -> Node0x21fc3f30;
+	Node0x21f01810 -> Node0x21f63ca0;
+	Node0x21fc3f30 [shape=record,label="{lutf8lib.c:234:}"];
+	Node0x21fc3f30 -> Node0x21f63c50;
+	Node0x21f63ca0 [shape=record,label="{lutf8lib.c:227:}"];
+	Node0x21f63ca0 -> Node0x21f63c50;
+	Node0x21f63ca0 -> Node0x21f64540;
+	Node0x21f64540 [shape=record,label="{lutf8lib.c:232:}"];
+	Node0x21f64540 -> Node0x21f64540;
+	Node0x21f64540 -> Node0x21f63c50;
+	Node0x21f63c50 [shape=record,label="{lutf8lib.c:234:}"];
+	Node0x21f63c50 -> Node0x21f64dc0;
+	Node0x21f63c50 -> Node0x21f652c0;
+	Node0x21f64dc0 [shape=record,label="{lutf8lib.c:237:}"];
+	Node0x21f64dc0 -> Node0x21f66880;
+	Node0x21f64dc0 -> Node0x21f668d0;
+	Node0x21f66880 [shape=record,label="{lutf8lib.c:240:}"];
+	Node0x21f66880 -> Node0x21f66ee0;
+	Node0x21f668d0 [shape=record,label="{lutf8lib.c:241:}"];
+	Node0x21f668d0 -> Node0x21f66ee0;
+	Node0x21f66ee0 [shape=record,label="{lutf8lib.c:244:}"];
+	Node0x21f66ee0 -> Node0x21f652c0;
+	Node0x21f652c0 [shape=record,label="{lutf8lib.c:245:}"];
+}

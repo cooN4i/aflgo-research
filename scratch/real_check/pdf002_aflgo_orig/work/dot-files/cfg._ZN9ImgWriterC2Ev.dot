@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9ImgWriterC2Ev' function" {
+	label="CFG for '_ZN9ImgWriterC2Ev' function";
+
+	Node0x3dde7730 [shape=record,label="{ImgWriter.h:25:}"];
+}

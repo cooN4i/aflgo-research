@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxFont6isBoldEv' function" {
+	label="CFG for '_ZNK7GfxFont6isBoldEv' function";
+
+	Node0x3bde6220 [shape=record,label="{GfxFont.h:254:}"];
+}

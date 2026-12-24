@@ -1,0 +1,13 @@
+digraph "CFG for 'dumpUpvalues' function" {
+	label="CFG for 'dumpUpvalues' function";
+
+	Node0x2dd8eca0 [shape=record,label="{ldump.c:144:}"];
+	Node0x2dd8eca0 -> Node0x2dd81660;
+	Node0x2dd8eca0 -> Node0x2dd988f0;
+	Node0x2dd81660 [shape=record,label="{ldump.c:146:}"];
+	Node0x2dd81660 -> Node0x2dd98cc0;
+	Node0x2dd98cc0 [shape=record,label="{ldump.c:147:}"];
+	Node0x2dd98cc0 -> Node0x2dd988f0 [weight=6.0];
+	Node0x2dd98cc0 -> Node0x2dd98cc0 [weight=6.0];
+	Node0x2dd988f0 [shape=record,label="{ldump.c:151:}"];
+}

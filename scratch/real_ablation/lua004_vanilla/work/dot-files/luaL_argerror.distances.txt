@@ -1,0 +1,10 @@
+lauxlib.c:176:,81.588055185407512
+lauxlib.c:178:,70
+lauxlib.c:179:,100
+lauxlib.c:181:,78.402784745328901
+lauxlib.c:184:,70
+lauxlib.c:186:,81.035516969218634
+lauxlib.c:187:,90
+lauxlib.c:187:,90
+lauxlib.c:187:,90
+lauxlib.c:189:,70

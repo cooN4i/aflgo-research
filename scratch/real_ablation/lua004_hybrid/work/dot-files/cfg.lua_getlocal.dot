@@ -1,0 +1,20 @@
+digraph "CFG for 'lua_getlocal' function" {
+	label="CFG for 'lua_getlocal' function";
+
+	Node0x3af3ad20 [shape=record,label="{ldebug.c:227:}"];
+	Node0x3af3ad20 -> Node0x3b179240;
+	Node0x3af3ad20 -> Node0x3b1792e0;
+	Node0x3b179240 [shape=record,label="{ldebug.c:228:}"];
+	Node0x3b179240 -> Node0x3b179ed0 [weight=2.009];
+	Node0x3b179240 -> Node0x3b179290 [weight=2.009];
+	Node0x3b179ed0 [shape=record,label="{ldebug.c:231:}"];
+	Node0x3b179ed0 -> Node0x3b179290;
+	Node0x3b1792e0 [shape=record,label="{ldebug.c:234:}"];
+	Node0x3b1792e0 -> Node0x3b17bce0;
+	Node0x3b1792e0 -> Node0x3b17bc90;
+	Node0x3b17bc90 [shape=record,label="{ldebug.c:237:}"];
+	Node0x3b17bc90 -> Node0x3b17bce0;
+	Node0x3b17bce0 [shape=record,label="{ldebug.c:240:}"];
+	Node0x3b17bce0 -> Node0x3b179290;
+	Node0x3b179290 [shape=record,label="{ldebug.c:242:}"];
+}

@@ -1,0 +1,16 @@
+digraph "CFG for 'computesizes' function" {
+	label="CFG for 'computesizes' function";
+
+	Node0x279f3eb0 [shape=record,label="{ltable.c:400:}"];
+	Node0x279f3eb0 -> Node0x279f8510;
+	Node0x279f8510 [shape=record,label="{ltable.c:400:}"];
+	Node0x279f8510 -> Node0x279f8440;
+	Node0x279f8510 -> Node0x279f7f20;
+	Node0x279f8440 [shape=record,label="{ltable.c:402:}"];
+	Node0x279f8440 -> Node0x27a16630;
+	Node0x279f8440 -> Node0x279f7f20;
+	Node0x279f7f20 [shape=record,label="{ltable.c:409:}"];
+	Node0x27a16630 [shape=record,label="{ltable.c:401:}"];
+	Node0x27a16630 -> Node0x279f7f20;
+	Node0x27a16630 -> Node0x279f8510;
+}

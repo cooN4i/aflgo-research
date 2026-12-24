@@ -1,0 +1,28 @@
+digraph "CFG for 'math_random' function" {
+	label="CFG for 'math_random' function";
+
+	Node0x1715bfa0 [shape=record,label="{lmathlib.c:560:}"];
+	Node0x1715bfa0 -> Node0x174d1880;
+	Node0x1715bfa0 -> Node0x174d1c20;
+	Node0x1715bfa0 -> Node0x174d21a0;
+	Node0x1715bfa0 -> Node0x174d31c0;
+	Node0x174d1c20 [shape=record,label="{lmathlib.c:564:}"];
+	Node0x174d1c20 -> Node0x17450990;
+	Node0x174d21a0 [shape=record,label="{lmathlib.c:569:}"];
+	Node0x174d21a0 -> Node0x174d2af0;
+	Node0x174d21a0 -> Node0x174d17d0;
+	Node0x174d2af0 [shape=record,label="{lmathlib.c:571:}"];
+	Node0x174d2af0 -> Node0x17450990;
+	Node0x174d31c0 [shape=record,label="{lmathlib.c:577:}"];
+	Node0x174d31c0 -> Node0x174d17d0;
+	Node0x174d1880 [shape=record,label="{lmathlib.c:581:}"];
+	Node0x174d1880 -> Node0x17450990;
+	Node0x174d17d0 [shape=record,label="{lmathlib.c:584:}"];
+	Node0x174d17d0 -> Node0x174d45c0;
+	Node0x174d17d0 -> Node0x174d3ea0;
+	Node0x174d45c0 [shape=record,label="{lmathlib.c:584:}"];
+	Node0x174d45c0 -> Node0x174d3ea0;
+	Node0x174d3ea0 [shape=record,label="{lmathlib.c:586:}"];
+	Node0x174d3ea0 -> Node0x17450990;
+	Node0x17450990 [shape=record,label="{lmathlib.c:589:}"];
+}

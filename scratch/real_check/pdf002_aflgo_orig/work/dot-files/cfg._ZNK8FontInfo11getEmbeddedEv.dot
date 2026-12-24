@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK8FontInfo11getEmbeddedEv' function" {
+	label="CFG for '_ZNK8FontInfo11getEmbeddedEv' function";
+
+	Node0x1bb79210 [shape=record,label="{FontInfo.h:71:}"];
+}

@@ -1,0 +1,10 @@
+lcode.c:826:,100
+lcode.c:829:,100
+lcode.c:833:,90
+lcode.c:837:,90
+lcode.c:841:,90
+lcode.c:844:,100
+lcode.c:848:,90
+lcode.c:852:,90
+lcode.c:861:,92
+lcode.c:862:,90

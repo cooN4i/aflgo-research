@@ -1,0 +1,10 @@
+digraph "CFG for 'youngcollection' function" {
+	label="CFG for 'youngcollection' function";
+
+	Node0x1e641300 [shape=record,label="{lgc.c:1226:}"];
+	Node0x1e641300 -> Node0x1e5e0e50;
+	Node0x1e641300 -> Node0x1e5e0e00;
+	Node0x1e5e0e00 [shape=record,label="{lgc.c:1229:}"];
+	Node0x1e5e0e00 -> Node0x1e5e0e50;
+	Node0x1e5e0e50 [shape=record,label="{lgc.c:1232:}"];
+}

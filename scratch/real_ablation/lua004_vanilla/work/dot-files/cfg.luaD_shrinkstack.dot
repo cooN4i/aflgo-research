@@ -1,0 +1,13 @@
+digraph "CFG for 'luaD_shrinkstack' function" {
+	label="CFG for 'luaD_shrinkstack' function";
+
+	Node0x27b3c30 [shape=record,label="{ldo.c:275:}"];
+	Node0x27b3c30 -> Node0x27bf220;
+	Node0x27b3c30 -> Node0x27bf180;
+	Node0x27bf220 [shape=record,label="{ldo.c:278:}"];
+	Node0x27bf220 -> Node0x27bf130;
+	Node0x27bf220 -> Node0x27bf180;
+	Node0x27bf130 [shape=record,label="{ldo.c:286:}"];
+	Node0x27bf130 -> Node0x27bf180;
+	Node0x27bf180 [shape=record,label="{ldo.c:289:}"];
+}

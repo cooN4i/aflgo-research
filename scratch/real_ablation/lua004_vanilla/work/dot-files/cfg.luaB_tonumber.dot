@@ -1,0 +1,37 @@
+digraph "CFG for 'luaB_tonumber' function" {
+	label="CFG for 'luaB_tonumber' function";
+
+	Node0x14794c40 [shape=record,label="{lbaselib.c:82:}"];
+	Node0x14794c40 -> Node0x14799250;
+	Node0x14794c40 -> Node0x147992f0;
+	Node0x14799250 [shape=record,label="{lbaselib.c:83:}"];
+	Node0x14799250 -> Node0x1479d080;
+	Node0x14799250 -> Node0x14799370;
+	Node0x1479d080 [shape=record,label="{lbaselib.c:84:}"];
+	Node0x1479d080 -> Node0x1479cae0;
+	Node0x14799370 [shape=record,label="{lbaselib.c:88:}"];
+	Node0x14799370 -> Node0x1479f290;
+	Node0x14799370 -> Node0x1479f2e0;
+	Node0x1479f2e0 [shape=record,label="{lbaselib.c:90:}"];
+	Node0x1479f2e0 -> Node0x1479fd20;
+	Node0x1479f2e0 -> Node0x1479f290;
+	Node0x1479f290 [shape=record,label="{lbaselib.c:93:}"];
+	Node0x1479f290 -> Node0x147992a0;
+	Node0x1479fd20 [shape=record,label="{lbaselib.c:94:}"];
+	Node0x1479fd20 -> Node0x1479cae0;
+	Node0x147992f0 [shape=record,label="{lbaselib.c:97:}"];
+	Node0x147992f0 -> Node0x147a2720;
+	Node0x147992f0 -> Node0x147a2770;
+	Node0x147a2770 [shape=record,label="{lbaselib.c:103:}"];
+	Node0x147a2770 -> Node0x147a2720;
+	Node0x147a2720 [shape=record,label="{lbaselib.c:104:}"];
+	Node0x147a2720 -> Node0x147a35a0;
+	Node0x147a2720 -> Node0x145f0d60;
+	Node0x147a35a0 [shape=record,label="{lbaselib.c:105:}"];
+	Node0x147a35a0 -> Node0x1479cae0;
+	Node0x145f0d60 [shape=record,label="{lbaselib.c:108:}"];
+	Node0x145f0d60 -> Node0x147992a0;
+	Node0x147992a0 [shape=record,label="{lbaselib.c:109:}"];
+	Node0x147992a0 -> Node0x1479cae0;
+	Node0x1479cae0 [shape=record,label="{lbaselib.c:111:}"];
+}

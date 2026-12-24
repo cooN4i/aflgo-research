@@ -1,0 +1,7 @@
+lparser.c:1262:,80
+lparser.c:1265:,90
+lparser.c:1270:,100
+lparser.c:1272:,94
+lparser.c:1273:,92
+lparser.c:1273:,92
+lparser.c:1274:,90

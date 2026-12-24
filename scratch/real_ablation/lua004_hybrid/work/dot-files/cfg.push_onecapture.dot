@@ -1,0 +1,10 @@
+digraph "CFG for 'push_onecapture' function" {
+	label="CFG for 'push_onecapture' function";
+
+	Node0x1f5cd0a0 [shape=record,label="{lstrlib.c:727:}"];
+	Node0x1f5cd0a0 -> Node0x1f5cf520;
+	Node0x1f5cd0a0 -> Node0x1f4a9910;
+	Node0x1f4a9910 [shape=record,label="{lstrlib.c:730:}"];
+	Node0x1f4a9910 -> Node0x1f5cf520;
+	Node0x1f5cf520 [shape=record,label="{lstrlib.c:732:}"];
+}

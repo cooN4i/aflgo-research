@@ -1,0 +1,11 @@
+digraph "CFG for 'removevalues' function" {
+	label="CFG for 'removevalues' function";
+
+	Node0xd803140 [shape=record,label="{lcode.c:278:}"];
+	Node0xd803140 -> Node0xdc1c480;
+	Node0xd803140 -> Node0xdc1c610;
+	Node0xdc1c610 [shape=record,label="{lcode.c:279:}"];
+	Node0xdc1c610 -> Node0xdc1c480;
+	Node0xdc1c610 -> Node0xdc1c610;
+	Node0xdc1c480 [shape=record,label="{lcode.c:280:}"];
+}

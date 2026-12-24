@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_newthread' function" {
+	label="CFG for 'lua_newthread' function";
+
+	Node0x2344ce40 [shape=record,label="{lstate.c:291:}"];
+	Node0x2344ce40 -> Node0x236cb160;
+	Node0x2344ce40 -> Node0x236cb1b0;
+	Node0x236cb160 [shape=record,label="{lstate.c:292:}"];
+	Node0x236cb160 -> Node0x236cb1b0;
+	Node0x236cb1b0 [shape=record,label="{lstate.c:294:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for 'crcWriteHeader' function" {
+	label="CFG for 'crcWriteHeader' function";
+
+	Node0x2953e710 [shape=record,label="{mp3gain.c:480:}"];
+	Node0x2953e710 -> Node0x294b77e0;
+	Node0x2953e710 -> Node0x2938a560;
+	Node0x294b77e0 [shape=record,label="{mp3gain.c:482:}"];
+	Node0x294b77e0 -> Node0x29575ac0;
+	Node0x29575ac0 [shape=record,label="{mp3gain.c:483:}"];
+	Node0x29575ac0 -> Node0x2938a560 [weight=6.0];
+	Node0x29575ac0 -> Node0x29575ac0 [weight=6.0];
+	Node0x2938a560 [shape=record,label="{mp3gain.c:486:}"];
+}

@@ -1,0 +1,15 @@
+lauxlib.c:133:,95.91974466096698
+lauxlib.c:139:,100.0
+lauxlib.c:140:,90.0
+lauxlib.c:140:,90.0
+lauxlib.c:142:,100.0
+lauxlib.c:143:,80.0
+lauxlib.c:143:,80.0
+lauxlib.c:143:,80.0
+lauxlib.c:151:,100.0
+lauxlib.c:153:,80.0
+lauxlib.c:155:,80.0
+lauxlib.c:156:,90.0
+lauxlib.c:160:,100.0
+lauxlib.c:143:,80.0
+lauxlib.c:163:,100.0

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN23JArithmeticDecoderStatsC2Ei' function" {
+	label="CFG for '_ZN23JArithmeticDecoderStatsC2Ei' function";
+
+	Node0x7716650 [shape=record,label="{JArithmeticDecoder.cc:36:}"];
+	Node0x7716650 -> Node0x7f154d0;
+	Node0x7716650 -> Node0x73773d0;
+	Node0x73773d0 [shape=record,label="{JArithmeticDecoder.cc:39:}"];
+	Node0x73773d0 -> Node0x7f154d0;
+	Node0x7f154d0 [shape=record,label="{JArithmeticDecoder.cc:41:}"];
+}

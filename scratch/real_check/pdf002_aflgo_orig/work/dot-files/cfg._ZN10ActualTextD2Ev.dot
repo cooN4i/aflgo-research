@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN10ActualTextD2Ev' function" {
+	label="CFG for '_ZN10ActualTextD2Ev' function";
+
+	Node0x1279f180 [shape=record,label="{TextOutputDev.cc:5469:}"];
+	Node0x1279f180 -> Node0x127a1380;
+	Node0x1279f180 -> Node0x127a1400;
+	Node0x127a1400 [shape=record,label="{TextOutputDev.cc:5470:}"];
+	Node0x127a1400 -> Node0x127a1380;
+	Node0x127a1380 [shape=record,label="{TextOutputDev.cc:5471:}"];
+}

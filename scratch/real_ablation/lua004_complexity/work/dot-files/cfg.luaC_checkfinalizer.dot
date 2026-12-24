@@ -1,0 +1,31 @@
+digraph "CFG for 'luaC_checkfinalizer' function" {
+	label="CFG for 'luaC_checkfinalizer' function";
+
+	Node0x2dc2820 [shape=record,label="{lgc.c:1012:}"];
+	Node0x2dc2820 -> Node0x2dfb4d0;
+	Node0x2dc2820 -> Node0x2d9d120;
+	Node0x2d9d120 [shape=record,label="{lgc.c:1014:}"];
+	Node0x2d9d120 -> Node0x2d9d430;
+	Node0x2d9d120 -> Node0x2dfb4d0;
+	Node0x2d9d430 [shape=record,label="{lgc.c:1014:}"];
+	Node0x2d9d430 -> Node0x2dfb4d0;
+	Node0x2d9d430 -> Node0x2d9ccd0;
+	Node0x2d9ccd0 [shape=record,label="{lgc.c:1018:}"];
+	Node0x2d9ccd0 -> Node0x2dfb990;
+	Node0x2d9ccd0 -> Node0x2dfba30;
+	Node0x2dfb990 [shape=record,label="{lgc.c:1019:}"];
+	Node0x2dfb990 -> Node0x2dfcae0 [weight=2.25];
+	Node0x2dfb990 -> Node0x2dfb9e0 [weight=2.25];
+	Node0x2dfcae0 [shape=record,label="{lgc.c:1021:}"];
+	Node0x2dfcae0 -> Node0x2dfb9e0;
+	Node0x2dfba30 [shape=record,label="{lgc.c:1024:}"];
+	Node0x2dfba30 -> Node0x2dfb9e0;
+	Node0x2dfb9e0 [shape=record,label="{lgc.c:1026:}"];
+	Node0x2dfb9e0 -> Node0x2b7ead0 [weight=2.25];
+	Node0x2b7ead0 [shape=record,label="{lgc.c:1026:}"];
+	Node0x2b7ead0 -> Node0x2de8850 [weight=2.25];
+	Node0x2b7ead0 -> Node0x2b7ead0 [weight=2.25];
+	Node0x2de8850 [shape=record,label="{lgc.c:1027:}"];
+	Node0x2de8850 -> Node0x2dfb4d0;
+	Node0x2dfb4d0 [shape=record,label="{lgc.c:1032:}"];
+}

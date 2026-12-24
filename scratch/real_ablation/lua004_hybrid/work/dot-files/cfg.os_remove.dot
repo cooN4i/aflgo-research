@@ -1,0 +1,5 @@
+digraph "CFG for 'os_remove' function" {
+	label="CFG for 'os_remove' function";
+
+	Node0x12aa3410 [shape=record,label="{loslib.c:157:}"];
+}

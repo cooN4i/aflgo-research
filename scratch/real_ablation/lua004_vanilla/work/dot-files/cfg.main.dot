@@ -1,0 +1,12 @@
+digraph "CFG for 'main' function" {
+	label="CFG for 'main' function";
+
+	Node0x1f3db820 [shape=record,label="{lua.c:645:}"];
+	Node0x1f3db820 -> Node0x1f67ae90;
+	Node0x1f3db820 -> Node0x1f67ad80;
+	Node0x1f67ae90 [shape=record,label="{lua.c:647:}"];
+	Node0x1f67ae90 -> Node0x1f5d47c0;
+	Node0x1f67ad80 [shape=record,label="{lua.c:650:}"];
+	Node0x1f67ad80 -> Node0x1f5d47c0;
+	Node0x1f5d47c0 [shape=record,label="{lua.c:658:}"];
+}

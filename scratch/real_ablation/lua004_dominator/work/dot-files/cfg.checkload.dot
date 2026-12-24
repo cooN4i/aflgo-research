@@ -1,0 +1,12 @@
+digraph "CFG for 'checkload' function" {
+	label="CFG for 'checkload' function";
+
+	Node0x27bd660 [shape=record,label="{loadlib.c:535:}"];
+	Node0x27bd660 -> Node0x282a4c0 [weight=0.2];
+	Node0x27bd660 -> Node0x282a420;
+	Node0x282a420 [shape=record,label="{loadlib.c:536:}"];
+	Node0x282a420 -> Node0x2825280;
+	Node0x282a4c0 [shape=record,label="{loadlib.c:541:}"];
+	Node0x282a4c0 -> Node0x2825280;
+	Node0x2825280 [shape=record,label="{loadlib.c:542:}"];
+}

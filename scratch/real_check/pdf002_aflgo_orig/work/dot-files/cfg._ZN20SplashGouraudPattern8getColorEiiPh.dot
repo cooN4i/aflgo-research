@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN20SplashGouraudPattern8getColorEiiPh' function" {
+	label="CFG for '_ZN20SplashGouraudPattern8getColorEiiPh' function";
+
+	Node0x17a9ad40 [shape=record,label="{SplashOutputDev.h:141:}"];
+}

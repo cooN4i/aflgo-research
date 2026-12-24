@@ -1,0 +1,35 @@
+digraph "CFG for 'lua_tolstring' function" {
+	label="CFG for 'lua_tolstring' function";
+
+	Node0x2012c30 [shape=record,label="{lapi.c:410:}"];
+	Node0x2012c30 -> Node0x227bd40;
+	Node0x2012c30 -> Node0x227b760;
+	Node0x2012c30 -> Node0x227bd90 [weight=2.25];
+	Node0x227bd40 [shape=record,label="{lapi.c:413:}"];
+	Node0x227bd40 -> Node0x227ca60;
+	Node0x227bd40 -> Node0x227c300;
+	Node0x227c300 [shape=record,label="{lapi.c:413:}"];
+	Node0x227c300 -> Node0x227ca60;
+	Node0x227bd90 [shape=record,label="{lapi.c:417:}"];
+	Node0x227bd90 -> Node0x227d8b0;
+	Node0x227bd90 -> Node0x227dd90;
+	Node0x227d8b0 [shape=record,label="{lapi.c:418:}"];
+	Node0x227d8b0 -> Node0x227dd90;
+	Node0x227dd90 [shape=record,label="{lapi.c:419:}"];
+	Node0x227dd90 -> Node0x227b760;
+	Node0x227b760 [shape=record,label="{lapi.c:421:}"];
+	Node0x227b760 -> Node0x227f770;
+	Node0x227b760 -> Node0x227f2c0;
+	Node0x227f2c0 [shape=record,label="{lapi.c:422:}"];
+	Node0x227f2c0 -> Node0x227fa20;
+	Node0x227f2c0 -> Node0x227fa70;
+	Node0x227fa20 [shape=record,label="{lapi.c:422:}"];
+	Node0x227fa20 -> Node0x227fac0;
+	Node0x227fa70 [shape=record,label="{lapi.c:422:}"];
+	Node0x227fa70 -> Node0x227fac0;
+	Node0x227fac0 [shape=record,label="{lapi.c:422:}"];
+	Node0x227fac0 -> Node0x227f770;
+	Node0x227f770 [shape=record,label="{lapi.c:424:}"];
+	Node0x227f770 -> Node0x227ca60;
+	Node0x227ca60 [shape=record,label="{lapi.c:425:}"];
+}

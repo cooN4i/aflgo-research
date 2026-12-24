@@ -1,0 +1,10 @@
+digraph "CFG for 'getS' function" {
+	label="CFG for 'getS' function";
+
+	Node0x297099c0 [shape=record,label="{lauxlib.c:821:}"];
+	Node0x297099c0 -> Node0x29710640;
+	Node0x297099c0 -> Node0x2970fff0;
+	Node0x2970fff0 [shape=record,label="{lauxlib.c:822:}"];
+	Node0x2970fff0 -> Node0x29710640;
+	Node0x29710640 [shape=record,label="{lauxlib.c:825:}"];
+}

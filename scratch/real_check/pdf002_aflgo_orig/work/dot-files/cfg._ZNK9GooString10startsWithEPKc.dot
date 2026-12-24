@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK9GooString10startsWithEPKc' function" {
+	label="CFG for '_ZNK9GooString10startsWithEPKc' function";
+
+	Node0x406a0290 [shape=record,label="{GooString.cc:603:}"];
+	Node0x406a0290 -> Node0x406a34f0;
+	Node0x406a0290 -> Node0x406a3200;
+	Node0x406a3200 [shape=record,label="{GooString.cc:609:}"];
+	Node0x406a3200 -> Node0x406a34f0;
+	Node0x406a34f0 [shape=record,label="{GooString.cc:610:}"];
+}

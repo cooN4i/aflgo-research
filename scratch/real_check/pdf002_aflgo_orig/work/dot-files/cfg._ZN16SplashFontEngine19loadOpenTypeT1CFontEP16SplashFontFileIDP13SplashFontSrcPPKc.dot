@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN16SplashFontEngine19loadOpenTypeT1CFontEP16SplashFontFileIDP13SplashFontSrcPPKc' function" {
+	label="CFG for '_ZN16SplashFontEngine19loadOpenTypeT1CFontEP16SplashFontFileIDP13SplashFontSrcPPKc' function";
+
+	Node0x2d30e930 [shape=record,label="{SplashFontEngine.cc:127:}"];
+	Node0x2d30e930 -> Node0x2d311240;
+	Node0x2d30e930 -> Node0x2d3111f0;
+	Node0x2d3111f0 [shape=record,label="{SplashFontEngine.cc:128:}"];
+	Node0x2d3111f0 -> Node0x2d311240;
+	Node0x2d311240 [shape=record,label="{SplashFontEngine.cc:135:}"];
+	Node0x2d311240 -> Node0x2d312170;
+	Node0x2d311240 -> Node0x2d311e20;
+	Node0x2d311e20 [shape=record,label="{SplashFontEngine.cc:136:}"];
+	Node0x2d311e20 -> Node0x2d312170;
+	Node0x2d312170 [shape=record,label="{SplashFontEngine.cc:138:}"];
+}

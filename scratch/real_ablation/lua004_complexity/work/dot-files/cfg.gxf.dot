@@ -1,0 +1,17 @@
+digraph "CFG for 'gxf' function" {
+	label="CFG for 'gxf' function";
+
+	Node0xa4858d0 [shape=record,label="{ldebug.c:519:}"];
+	Node0xa4858d0 -> Node0xa4893c0;
+	Node0xa4858d0 -> Node0xa489320;
+	Node0xa489320 [shape=record,label="{ldebug.c:522:}"];
+	Node0xa489320 -> Node0xa489370;
+	Node0xa4893c0 [shape=record,label="{ldebug.c:524:}"];
+	Node0xa4893c0 -> Node0xa489370;
+	Node0xa489370 [shape=record,label="{ldebug.c:525:}"];
+	Node0xa489370 -> Node0xa489df0 [weight=4.75];
+	Node0xa489370 -> Node0xa489e40 [weight=4.75];
+	Node0xa489e40 [shape=record,label="{ldebug.c:525:}"];
+	Node0xa489e40 -> Node0xa489df0 [weight=4.75];
+	Node0xa489df0 [shape=record,label="{ldebug.c:526:}"];
+}

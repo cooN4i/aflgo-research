@@ -1,0 +1,19 @@
+digraph "CFG for '_ZN11JBIG2Stream8readLongEPi' function" {
+	label="CFG for '_ZN11JBIG2Stream8readLongEPi' function";
+
+	Node0x277e2300 [shape=record,label="{JBIG2Stream.cc:4117:}"];
+	Node0x277e2300 -> Node0x277e4f80;
+	Node0x277e2300 -> Node0x277e4c00;
+	Node0x277e4c00 [shape=record,label="{JBIG2Stream.cc:4117:}"];
+	Node0x277e4c00 -> Node0x277e4f80;
+	Node0x277e4c00 -> Node0x277e4b80;
+	Node0x277e4b80 [shape=record,label="{JBIG2Stream.cc:4117:}"];
+	Node0x277e4b80 -> Node0x277e4f80;
+	Node0x277e4b80 -> Node0x277e4b00;
+	Node0x277e4b00 [shape=record,label="{JBIG2Stream.cc:4117:}"];
+	Node0x277e4b00 -> Node0x277e4f80;
+	Node0x277e4b00 -> Node0x277e4ab0;
+	Node0x277e4ab0 [shape=record,label="{JBIG2Stream.cc:4120:}"];
+	Node0x277e4ab0 -> Node0x277e4f80;
+	Node0x277e4f80 [shape=record,label="{JBIG2Stream.cc:4126:}"];
+}

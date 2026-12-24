@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN8NameTree8addEntryEPNS_5EntryE' function" {
+	label="CFG for '_ZN8NameTree8addEntryEPNS_5EntryE' function";
+
+	Node0x2ed93010 [shape=record,label="{Catalog.cc:657:}"];
+	Node0x2ed93010 -> Node0x2ed93ee0;
+	Node0x2ed93010 -> Node0x2ed94dd0;
+	Node0x2ed93ee0 [shape=record,label="{Catalog.cc:658:}"];
+	Node0x2ed93ee0 -> Node0x2ed94dd0;
+	Node0x2ed94dd0 [shape=record,label="{Catalog.cc:666:}"];
+}

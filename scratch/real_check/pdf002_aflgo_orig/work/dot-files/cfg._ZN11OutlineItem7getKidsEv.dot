@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN11OutlineItem7getKidsEv' function" {
+	label="CFG for '_ZN11OutlineItem7getKidsEv' function";
+
+	Node0xae9f520 [shape=record,label="{Outline.cc:570:}"];
+	Node0xae9f520 -> Node0xae9f4a0;
+	Node0xae9f520 -> Node0x8d8ee00;
+	Node0x8d8ee00 [shape=record,label="{Outline.cc:572:}"];
+	Node0x8d8ee00 -> Node0xae9f4a0;
+	Node0x8d8ee00 -> Node0x8d8edb0;
+	Node0x8d8edb0 [shape=record,label="{Outline.cc:575:}"];
+	Node0x8d8edb0 -> Node0xae9f4a0;
+	Node0xae9f4a0 [shape=record,label="{Outline.cc:576:}"];
+}

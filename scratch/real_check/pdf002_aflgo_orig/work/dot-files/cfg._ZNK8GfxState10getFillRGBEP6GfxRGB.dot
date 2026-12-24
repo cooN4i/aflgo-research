@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK8GfxState10getFillRGBEP6GfxRGB' function" {
+	label="CFG for '_ZNK8GfxState10getFillRGBEP6GfxRGB' function";
+
+	Node0x17be2390 [shape=record,label="{GfxState.h:1476:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_toclose' function" {
+	label="CFG for 'lua_toclose' function";
+
+	Node0xdf720f0 [shape=record,label="{lapi.c:1274:}"];
+	Node0xdf720f0 -> Node0xe0370e0;
+	Node0xdf720f0 -> Node0xe036cc0;
+	Node0xe036cc0 [shape=record,label="{lapi.c:1279:}"];
+	Node0xe036cc0 -> Node0xe0370e0;
+	Node0xe0370e0 [shape=record,label="{lapi.c:1282:}"];
+}

@@ -1,0 +1,38 @@
+digraph "CFG for 'luaD_hook' function" {
+	label="CFG for 'luaD_hook' function";
+
+	Node0x1d205680 [shape=record,label="{ldo.c:308:}"];
+	Node0x1d205680 -> Node0x1d20b070;
+	Node0x1d205680 -> Node0x1d20b0c0;
+	Node0x1d20b0c0 [shape=record,label="{ldo.c:309:}"];
+	Node0x1d20b0c0 -> Node0x1d20b070;
+	Node0x1d20b0c0 -> Node0x1d20b020;
+	Node0x1d20b020 [shape=record,label="{ldo.c:311:}"];
+	Node0x1d20b020 -> Node0x1d2124d0;
+	Node0x1d20b020 -> Node0x1d212480;
+	Node0x1d212480 [shape=record,label="{ldo.c:320:}"];
+	Node0x1d212480 -> Node0x1d2124d0;
+	Node0x1d2124d0 [shape=record,label="{ldo.c:323:}"];
+	Node0x1d2124d0 -> Node0x1d213640 [weight=2.25];
+	Node0x1d2124d0 -> Node0x1d23a060 [weight=2.25];
+	Node0x1d23a060 [shape=record,label="{ldo.c:325:}"];
+	Node0x1d23a060 -> Node0x1d2135f0;
+	Node0x1d213640 [shape=record,label="{ldo.c:323:}"];
+	Node0x1d213640 -> Node0x1d2135a0 [weight=2.25];
+	Node0x1d213640 -> Node0x1d2135f0 [weight=2.25];
+	Node0x1d2135a0 [shape=record,label="{ldo.c:324:}"];
+	Node0x1d2135a0 -> Node0x1d2135f0;
+	Node0x1d2135f0 [shape=record,label="{ldo.c:325:}"];
+	Node0x1d2135f0 -> Node0x1d214bf0;
+	Node0x1d2135f0 -> Node0x1d214c40;
+	Node0x1d214bf0 [shape=record,label="{ldo.c:325:}"];
+	Node0x1d214bf0 -> Node0x1d214c40;
+	Node0x1d214c40 [shape=record,label="{ldo.c:326:}"];
+	Node0x1d214c40 -> Node0x1d215aa0;
+	Node0x1d214c40 -> Node0x1d215af0;
+	Node0x1d215aa0 [shape=record,label="{ldo.c:327:}"];
+	Node0x1d215aa0 -> Node0x1d215af0;
+	Node0x1d215af0 [shape=record,label="{ldo.c:328:}"];
+	Node0x1d215af0 -> Node0x1d20b070;
+	Node0x1d20b070 [shape=record,label="{ldo.c:339:}"];
+}

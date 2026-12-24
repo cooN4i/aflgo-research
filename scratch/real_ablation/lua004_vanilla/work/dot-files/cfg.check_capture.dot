@@ -1,0 +1,16 @@
+digraph "CFG for 'check_capture' function" {
+	label="CFG for 'check_capture' function";
+
+	Node0x9976820 [shape=record,label="{lstrlib.c:387:}"];
+	Node0x9976820 -> Node0x9988340;
+	Node0x9976820 -> Node0x99884b0;
+	Node0x99884b0 [shape=record,label="{lstrlib.c:388:}"];
+	Node0x99884b0 -> Node0x9988460;
+	Node0x99884b0 -> Node0x9988340;
+	Node0x9988460 [shape=record,label="{lstrlib.c:388:}"];
+	Node0x9988460 -> Node0x9988340;
+	Node0x9988460 -> Node0x9985190;
+	Node0x9988340 [shape=record,label="{lstrlib.c:390:}"];
+	Node0x9988340 -> Node0x9985190;
+	Node0x9985190 [shape=record,label="{lstrlib.c:392:}"];
+}

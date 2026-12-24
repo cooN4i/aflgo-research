@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN17DefaultAppearanceC2EO6ObjectdSt10unique_ptrI10AnnotColorSt14default_deleteIS3_EE' function" {
+	label="CFG for '_ZN17DefaultAppearanceC2EO6ObjectdSt10unique_ptrI10AnnotColorSt14default_deleteIS3_EE' function";
+
+	Node0x15c7a150 [shape=record,label="{Annot.cc:779:}"];
+}
