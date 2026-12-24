@@ -15,6 +15,7 @@
 #define AFL_LLVM_PASS
 
 #include "../afl-2.57b/config.h"
+#include "llvm/IR/Operator.h"
 #include "../afl-2.57b/debug.h"
 
 #include <stdio.h>
@@ -165,68 +166,101 @@ static bool isBlacklisted(const Function *F) {
 }
 
 static unsigned getCmpWeight(const CmpInst *CI) {
-    unsigned weight = 1;
-
     Value *op0 = CI->getOperand(0);
     Value *op1 = CI->getOperand(1);
 
-    // достаем реальную длину строки
+    // Length of a string literal operand. The literal is usually passed through
+    // a GEP (strcmp(s, "lit") -> getelementptr @.str), so strip pointer casts
+    // and look through constant / instruction GEPs.
     auto getStringLength = [](Value *v) -> unsigned {
-        if (auto *gv = dyn_cast<GlobalVariable>(v)) {
+        if (!v) return 0;
+        Value *base = v->stripPointerCasts();
+        if (auto *gep = dyn_cast<GEPOperator>(base))
+            base = gep->getPointerOperand()->stripPointerCasts();
+        if (auto *gv = dyn_cast<GlobalVariable>(base)) {
             if (gv->hasInitializer()) {
                 if (auto *cda = dyn_cast<ConstantDataArray>(gv->getInitializer())) {
                     if (cda->isString()) {
-                        return cda->getAsString().size();
+                        StringRef st = cda->getAsString();
+                        if (!st.empty() && st.back() == '\0') st = st.drop_back();
+                        return st.size();
                     }
-                    // если это просто массив байт (char array), но не C-строка
-                    if (cda->getElementType()->isIntegerTy(8)) {
-                        return cda->getNumElements();
-                    }
+                    if (cda->getElementType()->isIntegerTy(8)) return cda->getNumElements();
                 }
             }
         }
         return 0;
     };
 
-    unsigned predicate = CI->getPredicate();
-    bool isEquality = (predicate == CmpInst::ICMP_EQ || predicate == CmpInst::ICMP_NE);
-
-    if (isEquality) {
-        unsigned strLen0 = getStringLength(op0);
-        unsigned strLen1 = getStringLength(op1);
-        unsigned maxStrLen = std::max(strLen0, strLen1);
-
-        if (maxStrLen > 0) {
-            // каждый символ = 1 байт = 8 бит информации
-            weight = maxStrLen * 8;
-        } else {
-            // берем реальную ширину типа в битах прямо из LLVM
-            Type *opType = op0->getType();
-            
-            if (opType->isIntegerTy()) {
-                weight = opType->getIntegerBitWidth();
-            } else if (opType->isPointerTy()) {
-                weight = 64; // указатели на 64-битных системах требуют совпадения 64 бит
-            } else if (opType->isFloatTy()) {
-                weight = 32;
-            } else if (opType->isDoubleTy()) {
-                weight = 64;
-            } else {
-                weight = 32; // значение на случай не перечисленных типов
+    // strcmp(s, "lit") / memcmp(...) is lowered to a call whose result is
+    // compared to a constant; the string length lives in the call arguments.
+    auto getCallStringLength = [&](Value *v) -> unsigned {
+        if (auto *call = dyn_cast<CallInst>(v)) {
+            if (Function *f = call->getCalledFunction()) {
+                StringRef n = f->getName();
+                if (n == "strcmp" || n == "strncmp" || n == "memcmp" ||
+                    n == "strcasecmp" || n == "strncasecmp") {
+                    unsigned best = 0;
+                    for (unsigned i = 0; i < call->arg_size(); ++i)
+                        best = std::max(best, getStringLength(call->getArgOperand(i)));
+                    return best;
+                }
             }
         }
-        
-        // гарантируем, что вес не будет нулевым
-        if (weight == 0) weight = 1;
-        weight = weight * 5;
-        
-    } else {
-        // для неравенств (>, <, >=, <=) фаззеру достаточно угадать одно направление
-        // вероятность успеха 50%, энтропия = 1 бит.
-        weight = 1;
+        return 0;
+    };
+
+    unsigned strLen = std::max(getStringLength(op0), getStringLength(op1));
+    if (strLen == 0)
+        strLen = std::max(getCallStringLength(op0), getCallStringLength(op1));
+    if (strLen > 0) return strLen * 8;
+
+    // Significant bits of an integer constant. 0, 1 and -1 are trivial.
+    auto constBits = [](const ConstantInt *C) -> unsigned {
+        if (!C) return 0;
+        const APInt &V = C->getValue();
+        if (V.isNullValue() || V.isOneValue() || V.isAllOnesValue()) return 1;
+        unsigned hi = 0;
+        for (unsigned i = 0; i < V.getBitWidth(); ++i)
+            if (V[i]) hi = i + 1;
+        return hi == 0 ? 1 : hi;
+    };
+
+    auto isNullPtr = [](Value *v) -> bool {
+        if (isa<ConstantPointerNull>(v)) return true;
+        if (auto *ci = dyn_cast<ConstantInt>(v)) return ci->getValue().isNullValue();
+        return false;
+    };
+
+    bool isEquality = (CI->getPredicate() == CmpInst::ICMP_EQ ||
+                       CI->getPredicate() == CmpInst::ICMP_NE);
+
+    Type *ty0 = op0->getType();
+
+    if (ty0->isPointerTy()) {
+        // x == NULL / x != NULL is trivially satisfiable; any constant pointer
+        // comparison is not a magic-value check either.
+        if (isNullPtr(op0) || isNullPtr(op1)) return 1;
+        return 8;
     }
 
-    return weight;
+    if (!isEquality) {
+        // Range checks: guessing a threshold is cheap; weight weakly.
+        const ConstantInt *C = dyn_cast<ConstantInt>(op0);
+        if (!C) C = dyn_cast<ConstantInt>(op1);
+        unsigned b = constBits(C);
+        return b > 3 ? b / 3 : 1;
+    }
+
+    const ConstantInt *C = dyn_cast<ConstantInt>(op0);
+    if (!C) C = dyn_cast<ConstantInt>(op1);
+    if (C) return constBits(C);
+
+    // variable vs variable
+    if (ty0->isIntegerTy()) return ty0->getIntegerBitWidth();
+    if (ty0->isFloatTy()) return 32;
+    if (ty0->isDoubleTy()) return 64;
+    return 32;
 }
 
 bool AFLCoverage::runOnModule(Module &M) {
@@ -276,8 +310,14 @@ bool AFLCoverage::runOnModule(Module &M) {
         if (!bb_name.empty() && bb_name.back() == ':') bb_name.pop_back();
         int bb_dis = (int) (100.0 * atof(line.substr(pos + 1, line.length()).c_str()));
 
-        bb_to_dis.emplace(bb_name, bb_dis);
-        basic_blocks.push_back(bb_name);
+        auto it = bb_to_dis.find(bb_name);
+        if (it == bb_to_dis.end()) {
+          bb_to_dis.emplace(bb_name, bb_dis);
+          basic_blocks.push_back(bb_name);
+        } else if (bb_dis >= 0 && (it->second < 0 || bb_dis < it->second)) {
+          /* Keep the smallest distance when duplicate BB names exist. */
+          it->second = bb_dis;
+        }
 
       }
       cf.close();
@@ -433,6 +473,11 @@ bool AFLCoverage::runOnModule(Module &M) {
           for (auto &I : BB) {
             if (auto *CI = dyn_cast<CmpInst>(&I)) {
               complexity += getCmpWeight(CI);
+            } else if (auto *SI = dyn_cast<SwitchInst>(&I)) {
+              unsigned n = SI->getNumCases();
+              unsigned bits = 0;
+              while ((1u << bits) < n && bits < 16) ++bits;
+              complexity += 8u * (bits > 0 ? bits : 1u);
             }
           }
 
@@ -516,7 +561,8 @@ bool AFLCoverage::runOnModule(Module &M) {
             unsigned line;
             getDebugLoc(&I, filename, line);
 
-            if (filename.empty() || line == 0)
+            static const std::string Xlibs("/usr/");
+            if (filename.empty() || line == 0 || !filename.compare(0, Xlibs.size(), Xlibs))
               continue;
             std::size_t found = filename.find_last_of("/\\");
             if (found != std::string::npos)
@@ -528,21 +574,17 @@ bool AFLCoverage::runOnModule(Module &M) {
 
           if (!bb_name.empty()) {
 
-            if (find(basic_blocks.begin(), basic_blocks.end(), bb_name) == basic_blocks.end()) {
+            auto it = bb_to_dis.find(bb_name);
+            if (it == bb_to_dis.end()) {
 
               if (is_selective)
                 continue;
 
             } else {
 
-              /* Find distance for BB */
-
+              /* Find distance for BB (O(log N) lookup instead of linear scan) */
               if (AFL_R(100) < dinst_ratio) {
-                std::map<std::string,int>::iterator it;
-                for (it = bb_to_dis.begin(); it != bb_to_dis.end(); ++it)
-                  if (it->first.compare(bb_name) == 0)
-                    distance = it->second;
-
+                distance = it->second;
               }
             }
           }
@@ -591,23 +633,19 @@ bool AFLCoverage::runOnModule(Module &M) {
           ConstantInt *Distance =
               ConstantInt::get(LargestType, (unsigned) distance);
 
-          /* Add distance to shm[MAPSIZE] */
-
           Value *MapDistPtr = IRB.CreateBitCast(
               IRB.CreateGEP(MapPtr, MapDistLoc), LargestType->getPointerTo());
           LoadInst *MapDist = IRB.CreateLoad(MapDistPtr);
           MapDist->setMetadata(M.getMDKindID("nosanitize"), MDNode::get(C, None));
 
-          Value *IncrDist = IRB.CreateAdd(MapDist, Distance);
-          IRB.CreateStore(IncrDist, MapDistPtr)
-              ->setMetadata(M.getMDKindID("nosanitize"), MDNode::get(C, None));
-
-          /* Increase count at shm[MAPSIZE + (4 or 8)] */
-
           Value *MapCntPtr = IRB.CreateBitCast(
               IRB.CreateGEP(MapPtr, MapCntLoc), LargestType->getPointerTo());
           LoadInst *MapCnt = IRB.CreateLoad(MapCntPtr);
           MapCnt->setMetadata(M.getMDKindID("nosanitize"), MDNode::get(C, None));
+
+          Value *IncrDist = IRB.CreateAdd(MapDist, Distance);
+          IRB.CreateStore(IncrDist, MapDistPtr)
+              ->setMetadata(M.getMDKindID("nosanitize"), MDNode::get(C, None));
 
           Value *IncrCnt = IRB.CreateAdd(MapCnt, One);
           IRB.CreateStore(IncrCnt, MapCntPtr)

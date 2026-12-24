@@ -689,6 +689,8 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
         "-e", "AFL_I_DONT_CARE_ABOUT_MISSING_CRASHES=1",
         "-e", "ASAN_OPTIONS=abort_on_error=1:symbolize=0:detect_leaks=0:use_sigaltstack=0",
     ]
+    if fuzzer_id in ("aflgo_mod", "aflgo_orig") and os.environ.get("BENCH_DIST_LOG", "0") == "1":
+        docker_run_cmd.extend(["-e", "AFLGO_DIST_LOG=/out/dist_log.csv"])
     if fuzzer_id == "fishfuzz":
         docker_run_cmd.extend(["-e", "TMP_DIR=/target/TEMP"])
         (bin_dir / "TEMP" / "runtimes").mkdir(parents=True, exist_ok=True)
@@ -814,6 +816,31 @@ def run_single_trial(fuzzer: Dict[str, Any], target: Dict[str, Any], trial_idx: 
             for line in stats_file.read_text(encoding="utf-8", errors="replace").splitlines():
                 if line.startswith("execs_done"):
                     result["total_execs"] = int(line.split(":")[1].strip())
+
+        # Parse optional distance convergence log (d_min / d_avg over time)
+        dist_log = out_dir / "dist_log.csv"
+        if dist_log.exists():
+            ds = []
+            pfs = []
+            for line in dist_log.read_text(encoding="utf-8", errors="replace").splitlines()[1:]:
+                parts = line.split(",")
+                # q->fname may contain commas (e.g. id:000001,src:000000,op:havoc),
+                # so index the numeric columns from the right.
+                if len(parts) >= 8:
+                    try:
+                        dval = float(parts[-6])
+                        pf = float(parts[-2])
+                        if dval > 0:
+                            ds.append(dval)
+                        pfs.append(pf)
+                    except ValueError:
+                        pass
+            if ds:
+                result["d_min"] = round(min(ds), 4)
+                result["d_avg"] = round(sum(ds) / len(ds), 4)
+                result["d_final_min"] = round(min(ds[-min(len(ds), 50):]), 4)
+                result["pf_avg"] = round(sum(pfs) / len(pfs), 4) if pfs else None
+                result["dist_samples"] = len(ds)
 
         # Save trial result
         with open(run_dir / "trial_result.json", "w", encoding="utf-8") as f:

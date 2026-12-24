@@ -4975,17 +4975,34 @@ static u32 calculate_score(struct queue_entry* q) {
   if (perf_score > HAVOC_MAX_MULT * 100) perf_score = HAVOC_MAX_MULT * 100;
 
 #if AFLGO_IMPL
-  /* AFLGO-DEBUGGING */
-  /*
-  fprintf(stderr, "[Time %llu] "
-                  "q->distance: %4lf, "
-                  "max_distance: %4lf, "
-                  "min_distance: %4lf, "
-                  "T: %4.3lf, "
-                  "power_factor: %4.3lf, "
-                  "adjusted perf_score: %4d\n",
-    t, q->distance, max_distance, min_distance, T, power_factor, perf_score);
-  */
+  /* Optional diagnostic CSV logger (zero overhead when AFLGO_DIST_LOG is unset). */
+  {
+    static int dist_log_checked = 0;
+    static FILE* dist_log_fp = NULL;
+    static u64 dist_log_count = 0;
+    if (!dist_log_checked) {
+      char* dl_path = getenv("AFLGO_DIST_LOG");
+      if (dl_path && dl_path[0]) {
+        dist_log_fp = fopen(dl_path, "w");
+        if (dist_log_fp) {
+          fprintf(dist_log_fp, "time_s,fname,distance,min_d,max_d,T,power_factor,perf_score\n");
+          fflush(dist_log_fp);
+        }
+      }
+      dist_log_checked = 1;
+    }
+    if (dist_log_fp && dist_log_count < 2000) {
+      double norm_d = -1.0;
+      if (q->distance > 0)
+        norm_d = (max_distance != min_distance) ? (q->distance - min_distance) / (max_distance - min_distance) : 0.0;
+      (void)norm_d;
+      fprintf(dist_log_fp, "%llu,%s,%.4f,%.4f,%.4f,%.4f,%.4f,%u\n",
+              (unsigned long long)t, q->fname, q->distance,
+              min_distance, max_distance, T, power_factor, perf_score);
+      if ((dist_log_count & 63) == 0) fflush(dist_log_fp);
+      dist_log_count++;
+    }
+  }
 #endif // AFLGO_IMPL
 
   return perf_score;

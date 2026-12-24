@@ -7,7 +7,7 @@ target:
     type: Assertion Failure / Null Deref
     reference: CVE-2019-20218 / Magma SQL002
     target_file: sqlite3.c
-    target_line: sqlite3.c:130326
+    target_line: sqlite3.c:130573
 build:
   configure_cmd: ./configure --disable-shared --enable-rtree
   make_cmd: make sqlite3.c

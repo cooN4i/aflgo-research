@@ -30,7 +30,7 @@ docker compose up -d
 ### Сравниваемые фаззеры (5 DGF):
 | Фаззер | Архитектурная роль / Принцип | Репозиторий / Источник |
 | :--- | :--- | :--- |
-| **`aflgo_mod`** | **Кандидат (наша модификация):** учет цикломатической сложности блоков, энтропии и дерева доминаторов | [aflgo-research](https://github.com/cooN4i/aflgo-research) (branch: `develop`) |
+| **`aflgo_mod`** | **Кандидат (наша модификация):** гибридный учёт сложности сравнений на альтернативных ветках с защитой обязательных доминаторов цели | [aflgo-research](https://github.com/cooN4i/aflgo-research) (branch: `develop`) |
 | **`aflgo_orig`** | **Базовый эталон:** классический Vanilla AFLGo (ACM CCS '17) | [aflgo-research](https://github.com/cooN4i/aflgo-research) (branch: `develop`) |
 | **`dafl`** | **SotA:** селективная инструментация и скоринг функций (USENIX Security '23) | `prosyslab/DAFL` |
 | **`fishfuzz`** | **SotA:** мульти-дистанции и динамический ранкинг таргетов (USENIX Security '23) | `HexHive/FishFuzz` |
