@@ -1,0 +1,9 @@
+digraph "CFG for '_ZN25GfxGouraudTriangleShading11getTriangleEiPdS0_P8GfxColorS0_S0_S2_S0_S0_S2_' function" {
+	label="CFG for '_ZN25GfxGouraudTriangleShading11getTriangleEiPdS0_P8GfxColorS0_S0_S2_S0_S0_S2_' function";
+
+	Node0x3ab05250 [shape=record,label="{GfxState.cc:4879:}"];
+	Node0x3ab05250 -> Node0x3ab0d010;
+	Node0x3ab05250 -> Node0x3ab0d060;
+	Node0x3ab0d010 [shape=record,label="{GfxState.cc:4879:}"];
+	Node0x3ab0d060 [shape=record,label="{GfxState.cc:4881:}"];
+}

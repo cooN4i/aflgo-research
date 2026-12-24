@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN18GfxFunctionShadingC2EPKS_' function" {
+	label="CFG for '_ZN18GfxFunctionShadingC2EPKS_' function";
+
+	Node0x3a5525c0 [shape=record,label="{GfxState.cc:3576:}"];
+	Node0x3a5525c0 -> Node0x3a888720;
+	Node0x3a5525c0 -> Node0x395c4160;
+	Node0x3a888720 [shape=record,label="{GfxState.cc:3584:}"];
+	Node0x3a888720 -> Node0x395c41b0;
+	Node0x395c4160 [shape=record,label="{GfxState.cc:3584:}"];
+	Node0x395c41b0 [shape=record,label="{GfxState.cc:3584:}"];
+	Node0x395c41b0 -> Node0x395c41b0;
+	Node0x395c41b0 -> Node0x395c4160;
+}

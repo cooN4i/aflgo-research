@@ -1,0 +1,18 @@
+digraph "CFG for '_ZN9TextBlockD2Ev' function" {
+	label="CFG for '_ZN9TextBlockD2Ev' function";
+
+	Node0x120dff20 [shape=record,label="{TextOutputDev.cc:1606:}"];
+	Node0x120dff20 -> Node0x120e4e90;
+	Node0x120dff20 -> Node0x120e4e40;
+	Node0x120e4e40 [shape=record,label="{TextOutputDev.cc:1606:}"];
+	Node0x120e4e40 -> Node0x120e4e90;
+	Node0x120e4e90 [shape=record,label="{TextOutputDev.cc:1607:}"];
+	Node0x120e4e90 -> Node0x120e52c0;
+	Node0x120e4e90 -> Node0x120392b0;
+	Node0x120392b0 [shape=record,label="{TextOutputDev.cc:1607:}"];
+	Node0x120392b0 -> Node0x120e5500;
+	Node0x120e5500 [shape=record,label="{TextOutputDev.cc:1609:}"];
+	Node0x120e5500 -> Node0x120e52c0;
+	Node0x120e5500 -> Node0x120e5500;
+	Node0x120e52c0 [shape=record,label="{TextOutputDev.cc:1612:}"];
+}

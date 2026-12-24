@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10SplashPipeC2Ev' function" {
+	label="CFG for '_ZN10SplashPipeC2Ev' function";
+
+	Node0xaf0bea0 [shape=record,label="{Splash.cc:150:}"];
+}

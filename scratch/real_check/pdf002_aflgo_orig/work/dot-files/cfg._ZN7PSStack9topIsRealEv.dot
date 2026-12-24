@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN7PSStack9topIsRealEv' function" {
+	label="CFG for '_ZN7PSStack9topIsRealEv' function";
+
+	Node0x3ceb9300 [shape=record,label="{Function.cc:982:}"];
+	Node0x3ceb9300 -> Node0x3ceba770;
+	Node0x3ceb9300 -> Node0x3ceba720;
+	Node0x3ceba770 [shape=record,label="{Function.cc:982:}"];
+	Node0x3ceba770 -> Node0x3ceba720;
+	Node0x3ceba720 [shape=record,label="{Function.cc:982:}"];
+}

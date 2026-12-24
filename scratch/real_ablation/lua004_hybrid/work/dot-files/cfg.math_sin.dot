@@ -1,0 +1,5 @@
+digraph "CFG for 'math_sin' function" {
+	label="CFG for 'math_sin' function";
+
+	Node0x249c0d50 [shape=record,label="{lmathlib.c:41:}"];
+}

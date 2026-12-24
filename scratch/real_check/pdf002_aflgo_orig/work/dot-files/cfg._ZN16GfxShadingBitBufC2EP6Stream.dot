@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN16GfxShadingBitBufC2EP6Stream' function" {
+	label="CFG for '_ZN16GfxShadingBitBufC2EP6Stream' function";
+
+	Node0x3a5bf2e0 [shape=record,label="{GfxState.cc:4537:}"];
+}

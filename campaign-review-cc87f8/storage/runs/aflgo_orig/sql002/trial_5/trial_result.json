@@ -1,0 +1,14 @@
+{
+  "fuzzer": "aflgo_orig",
+  "target": "sql002",
+  "trial": 5,
+  "status": "SUCCESS",
+  "reached": true,
+  "ttt": 30.03,
+  "ett": 96,
+  "triggered": true,
+  "tte": 15286.02,
+  "ete": 1458383,
+  "total_execs": 1461217,
+  "wall_time": 43200
+}

@@ -1,0 +1,19 @@
+digraph "CFG for 'codenot' function" {
+	label="CFG for 'codenot' function";
+
+	Node0x38ff3140 [shape=record,label="{lcode.c:1187:}"];
+	Node0x38ff3140 -> Node0x38ff6200;
+	Node0x38ff3140 -> Node0x38f70220;
+	Node0x38ff3140 -> Node0x38f70580;
+	Node0x38ff3140 -> Node0x38f70950;
+	Node0x38ff3140 -> Node0x38f70d40 [weight=4.75];
+	Node0x38f70220 [shape=record,label="{lcode.c:1189:}"];
+	Node0x38f70220 -> Node0x38ff6200;
+	Node0x38f70580 [shape=record,label="{lcode.c:1193:}"];
+	Node0x38f70580 -> Node0x38ff6200;
+	Node0x38f70950 [shape=record,label="{lcode.c:1197:}"];
+	Node0x38f70950 -> Node0x38ff6200;
+	Node0x38f70d40 [shape=record,label="{lcode.c:1202:}"];
+	Node0x38f70d40 -> Node0x38ff6200;
+	Node0x38ff6200 [shape=record,label="{lcode.c:1211:}"];
+}

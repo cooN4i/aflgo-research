@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash11getLineDashEv' function" {
+	label="CFG for '_ZN6Splash11getLineDashEv' function";
+
+	Node0xbbd0740 [shape=record,label="{Splash.cc:1545:}"];
+}

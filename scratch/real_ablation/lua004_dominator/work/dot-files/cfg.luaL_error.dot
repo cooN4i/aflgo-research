@@ -1,0 +1,5 @@
+digraph "CFG for 'luaL_error' function" {
+	label="CFG for 'luaL_error' function";
+
+	Node0x3c55f850 [shape=record,label="{lauxlib.c:235:}"];
+}

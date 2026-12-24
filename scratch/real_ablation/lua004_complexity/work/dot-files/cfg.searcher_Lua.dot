@@ -1,0 +1,10 @@
+digraph "CFG for 'searcher_Lua' function" {
+	label="CFG for 'searcher_Lua' function";
+
+	Node0xf114400 [shape=record,label="{loadlib.c:547:}"];
+	Node0xf114400 -> Node0xf11e5c0;
+	Node0xf114400 -> Node0xf11df50;
+	Node0xf11df50 [shape=record,label="{loadlib.c:550:}"];
+	Node0xf11df50 -> Node0xf11e5c0;
+	Node0xf11e5c0 [shape=record,label="{loadlib.c:551:}"];
+}

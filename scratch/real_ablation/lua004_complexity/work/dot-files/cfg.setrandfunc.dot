@@ -1,0 +1,5 @@
+digraph "CFG for 'setrandfunc' function" {
+	label="CFG for 'setrandfunc' function";
+
+	Node0xc8f2e20 [shape=record,label="{lmathlib.c:643:}"];
+}

@@ -1,0 +1,9 @@
+digraph "CFG for 'fixjump' function" {
+	label="CFG for 'fixjump' function";
+
+	Node0xdcbbef0 [shape=record,label="{lcode.c:168:}"];
+	Node0xdcbbef0 -> Node0xdcc1f10;
+	Node0xdcbbef0 -> Node0xdcc1ec0 [weight=0.2];
+	Node0xdcc1ec0 [shape=record,label="{lcode.c:172:}"];
+	Node0xdcc1f10 [shape=record,label="{lcode.c:174:}"];
+}

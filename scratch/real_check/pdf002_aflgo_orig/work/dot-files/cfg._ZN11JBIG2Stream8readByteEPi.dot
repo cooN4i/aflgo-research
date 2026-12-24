@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN11JBIG2Stream8readByteEPi' function" {
+	label="CFG for '_ZN11JBIG2Stream8readByteEPi' function";
+
+	Node0x27358230 [shape=record,label="{JBIG2Stream.cc:4078:}"];
+	Node0x27358230 -> Node0x277d5930;
+	Node0x27358230 -> Node0x277d55e0;
+	Node0x277d55e0 [shape=record,label="{JBIG2Stream.cc:4081:}"];
+	Node0x277d55e0 -> Node0x277d5930;
+	Node0x277d5930 [shape=record,label="{JBIG2Stream.cc:4087:}"];
+}

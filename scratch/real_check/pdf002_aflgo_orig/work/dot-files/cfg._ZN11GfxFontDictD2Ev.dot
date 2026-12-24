@@ -1,0 +1,16 @@
+digraph "CFG for '_ZN11GfxFontDictD2Ev' function" {
+	label="CFG for '_ZN11GfxFontDictD2Ev' function";
+
+	Node0x3b12f850 [shape=record,label="{GfxFont.cc:2400:}"];
+	Node0x3b12f850 -> Node0x3baf4710;
+	Node0x3b12f850 -> Node0x3baf4420;
+	Node0x3baf4710 [shape=record,label="{GfxFont.cc:2401:}"];
+	Node0x3baf4710 -> Node0x3baf4680;
+	Node0x3baf4710 -> Node0x3baf4be0;
+	Node0x3baf4be0 [shape=record,label="{GfxFont.cc:2402:}"];
+	Node0x3baf4be0 -> Node0x3baf4680;
+	Node0x3baf4680 [shape=record,label="{GfxFont.cc:2400:}"];
+	Node0x3baf4680 -> Node0x3baf4710;
+	Node0x3baf4680 -> Node0x3baf4420;
+	Node0x3baf4420 [shape=record,label="{GfxFont.cc:2405:}"];
+}

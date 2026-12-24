@@ -1,0 +1,18 @@
+digraph "CFG for '_ZN11FlateStream11getCodeWordEi' function" {
+	label="CFG for '_ZN11FlateStream11getCodeWordEi' function";
+
+	Node0x27018300 [shape=record,label="{Stream.cc:4563:}"];
+	Node0x27018300 -> Node0x26bd24d0;
+	Node0x27018300 -> Node0x27019ee0;
+	Node0x26bd24d0 [shape=record,label="{Stream.cc:4563:}"];
+	Node0x26bd24d0 -> Node0x2701a1f0;
+	Node0x2701a1f0 [shape=record,label="{Stream.cc:4564:}"];
+	Node0x2701a1f0 -> Node0x2701a760;
+	Node0x2701a1f0 -> Node0x2701a3a0;
+	Node0x2701a3a0 [shape=record,label="{Stream.cc:4566:}"];
+	Node0x2701a3a0 -> Node0x2701a1f0;
+	Node0x2701a3a0 -> Node0x27019ee0;
+	Node0x27019ee0 [shape=record,label="{Stream.cc:4563:}"];
+	Node0x27019ee0 -> Node0x2701a760;
+	Node0x2701a760 [shape=record,label="{Stream.cc:4573:}"];
+}

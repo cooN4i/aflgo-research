@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN5Annot19createResourcesDictEPKcO6ObjectS1_dS1_' function" {
+	label="CFG for '_ZN5Annot19createResourcesDictEPKcO6ObjectS1_dS1_' function";
+
+	Node0x15faf260 [shape=record,label="{Annot.cc:1888:}"];
+	Node0x15faf260 -> Node0x160f4c80;
+	Node0x15faf260 -> Node0x160f4cd0;
+	Node0x160f4c80 [shape=record,label="{Annot.cc:1890:}"];
+	Node0x160f4c80 -> Node0x160f4cd0;
+	Node0x160f4cd0 [shape=record,label="{Annot.cc:1893:}"];
+	Node0x160f4cd0 -> Node0x160f5e70;
+	Node0x160f4cd0 -> Node0x160f5e20;
+	Node0x160f5e20 [shape=record,label="{Annot.cc:1894:}"];
+	Node0x160f5e20 -> Node0x160f5e70;
+	Node0x160f5e70 [shape=record,label="{Annot.cc:1895:}"];
+}

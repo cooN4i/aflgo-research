@@ -1,0 +1,12 @@
+digraph "CFG for 'nextc' function" {
+	label="CFG for 'nextc' function";
+
+	Node0x36ee5c30 [shape=record,label="{liolib.c:439:}"];
+	Node0x36ee5c30 -> Node0x36efc120;
+	Node0x36ee5c30 -> Node0x36efc1c0;
+	Node0x36efc120 [shape=record,label="{liolib.c:440:}"];
+	Node0x36efc120 -> Node0x36e4bbb0;
+	Node0x36efc1c0 [shape=record,label="{liolib.c:444:}"];
+	Node0x36efc1c0 -> Node0x36e4bbb0;
+	Node0x36e4bbb0 [shape=record,label="{liolib.c:448:}"];
+}

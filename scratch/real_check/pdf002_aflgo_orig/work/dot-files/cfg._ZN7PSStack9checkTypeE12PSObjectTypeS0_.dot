@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN7PSStack9checkTypeE12PSObjectTypeS0_' function" {
+	label="CFG for '_ZN7PSStack9checkTypeE12PSObjectTypeS0_' function";
+
+	Node0x3cdc7300 [shape=record,label="{Function.cc:1029:}"];
+	Node0x3cdc7300 -> Node0x3cdc7350;
+	Node0x3cdc7300 -> Node0x3cdc8ce0;
+	Node0x3cdc8ce0 [shape=record,label="{Function.cc:1030:}"];
+	Node0x3cdc8ce0 -> Node0x3cdc7350;
+	Node0x3cdc7350 [shape=record,label="{Function.cc:1034:}"];
+}

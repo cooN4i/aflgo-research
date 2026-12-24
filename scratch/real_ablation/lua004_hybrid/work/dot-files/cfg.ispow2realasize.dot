@@ -1,0 +1,10 @@
+digraph "CFG for 'ispow2realasize' function" {
+	label="CFG for 'ispow2realasize' function";
+
+	Node0x1d641fd0 [shape=record,label="{ltable.c:280:}"];
+	Node0x1d641fd0 -> Node0x1d523430;
+	Node0x1d641fd0 -> Node0x1d5233e0;
+	Node0x1d523430 [shape=record,label="{ltable.c:280:}"];
+	Node0x1d523430 -> Node0x1d5233e0;
+	Node0x1d5233e0 [shape=record,label="{ltable.c:280:}"];
+}

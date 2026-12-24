@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_checktype' function" {
+	label="CFG for 'luaL_checktype' function";
+
+	Node0x295471f0 [shape=record,label="{lauxlib.c:391:}"];
+	Node0x295471f0 -> Node0x2960ec00;
+	Node0x295471f0 -> Node0x2960ebb0;
+	Node0x2960ebb0 [shape=record,label="{lauxlib.c:392:}"];
+	Node0x2960ebb0 -> Node0x2960ec00;
+	Node0x2960ec00 [shape=record,label="{lauxlib.c:393:}"];
+}

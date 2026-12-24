@@ -1,0 +1,36 @@
+digraph "CFG for 'numarith' function" {
+	label="CFG for 'numarith' function";
+
+	Node0x2a13ebb0 [shape=record,label="{lobject.c:75:}"];
+	Node0x2a13ebb0 -> Node0x2a13e270 [weight=4.231];
+	Node0x2a13ebb0 -> Node0x2a1457a0 [weight=4.231];
+	Node0x2a13ebb0 -> Node0x2a145ac0 [weight=4.231];
+	Node0x2a13ebb0 -> Node0x2a145de0 [weight=4.231];
+	Node0x2a13ebb0 -> Node0x2a146100 [weight=4.231];
+	Node0x2a13ebb0 -> Node0x2a0f4850 [weight=4.231];
+	Node0x2a13ebb0 -> Node0x2a0f61a0 [weight=4.231];
+	Node0x2a13ebb0 -> Node0x2a0f6440 [weight=4.231];
+	Node0x2a13ebb0 -> Node0x2a0f6580 [weight=4.231];
+	Node0x2a1457a0 [shape=record,label="{lobject.c:76:}"];
+	Node0x2a1457a0 -> Node0x2a13e270;
+	Node0x2a145ac0 [shape=record,label="{lobject.c:77:}"];
+	Node0x2a145ac0 -> Node0x2a13e270;
+	Node0x2a145de0 [shape=record,label="{lobject.c:78:}"];
+	Node0x2a145de0 -> Node0x2a13e270;
+	Node0x2a146100 [shape=record,label="{lobject.c:79:}"];
+	Node0x2a146100 -> Node0x2a13e270;
+	Node0x2a0f4850 [shape=record,label="{lobject.c:80:}"];
+	Node0x2a0f4850 -> Node0x2a0f4970;
+	Node0x2a0f4850 -> Node0x2a0f49c0;
+	Node0x2a0f4970 [shape=record,label="{lobject.c:80:}"];
+	Node0x2a0f4970 -> Node0x2a13e270;
+	Node0x2a0f49c0 [shape=record,label="{lobject.c:80:}"];
+	Node0x2a0f49c0 -> Node0x2a13e270;
+	Node0x2a0f61a0 [shape=record,label="{lobject.c:81:}"];
+	Node0x2a0f61a0 -> Node0x2a13e270;
+	Node0x2a0f6440 [shape=record,label="{lobject.c:82:}"];
+	Node0x2a0f6440 -> Node0x2a13e270;
+	Node0x2a0f6580 [shape=record,label="{lobject.c:83:}"];
+	Node0x2a0f6580 -> Node0x2a13e270;
+	Node0x2a13e270 [shape=record,label="{lobject.c:86:}"];
+}

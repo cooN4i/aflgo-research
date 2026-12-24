@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK12LinkOCGState7getKindEv' function" {
+	label="CFG for '_ZNK12LinkOCGState7getKindEv' function";
+
+	Node0x28cf20d0 [shape=record,label="{Link.h:438:}"];
+}

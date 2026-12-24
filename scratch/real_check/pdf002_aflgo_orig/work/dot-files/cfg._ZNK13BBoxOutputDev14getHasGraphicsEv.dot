@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK13BBoxOutputDev14getHasGraphicsEv' function" {
+	label="CFG for '_ZNK13BBoxOutputDev14getHasGraphicsEv' function";
+
+	Node0x40dfe4b0 [shape=record,label="{BBoxOutputDev.cc:53:}"];
+}

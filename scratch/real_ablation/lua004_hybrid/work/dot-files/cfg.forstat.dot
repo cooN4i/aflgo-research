@@ -1,0 +1,14 @@
+digraph "CFG for 'forstat' function" {
+	label="CFG for 'forstat' function";
+
+	Node0x3723bca0 [shape=record,label="{lparser.c:1621:}"];
+	Node0x3723bca0 -> Node0x372c41f0;
+	Node0x3723bca0 -> Node0x372c4300 [weight=3.5];
+	Node0x3723bca0 -> Node0x3713b400 [weight=3.5];
+	Node0x372c4300 [shape=record,label="{lparser.c:1628:}"];
+	Node0x372c4300 -> Node0x372c3eb0;
+	Node0x3713b400 [shape=record,label="{lparser.c:1629:}"];
+	Node0x3713b400 -> Node0x372c3eb0;
+	Node0x372c41f0 [shape=record,label="{lparser.c:1630:}"];
+	Node0x372c3eb0 [shape=record,label="{lparser.c:1632:}"];
+}

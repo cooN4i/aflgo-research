@@ -1,0 +1,23 @@
+digraph "CFG for 'sweeplist' function" {
+	label="CFG for 'sweeplist' function";
+
+	Node0x2f426e10 [shape=record,label="{lgc.c:818:}"];
+	Node0x2f426e10 -> Node0x2f46e7f0;
+	Node0x2f426e10 -> Node0x2f46e420;
+	Node0x2f46e7f0 [shape=record,label="{lgc.c:824:}"];
+	Node0x2f46e7f0 -> Node0x2f46ff20;
+	Node0x2f46e7f0 -> Node0x2f46fe80;
+	Node0x2f46fe80 [shape=record,label="{lgc.c:826:}"];
+	Node0x2f46fe80 -> Node0x2f46fed0;
+	Node0x2f46ff20 [shape=record,label="{lgc.c:830:}"];
+	Node0x2f46ff20 -> Node0x2f46fed0;
+	Node0x2f46fed0 [shape=record,label="{lgc.c:822:}"];
+	Node0x2f46fed0 -> Node0x2f46e7f0;
+	Node0x2f46fed0 -> Node0x2f46e420;
+	Node0x2f46e420 [shape=record,label="{lgc.c:822:}"];
+	Node0x2f46e420 -> Node0x2f470ce0;
+	Node0x2f46e420 -> Node0x2f3fdb50;
+	Node0x2f3fdb50 [shape=record,label="{lgc.c:835:}"];
+	Node0x2f3fdb50 -> Node0x2f470ce0;
+	Node0x2f470ce0 [shape=record,label="{lgc.c:836:}"];
+}

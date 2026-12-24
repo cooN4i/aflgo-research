@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN8TextPage7endPageEv' function" {
+	label="CFG for '_ZN8TextPage7endPageEv' function";
+
+	Node0x10f8c740 [shape=record,label="{TextOutputDev.cc:2480:}"];
+	Node0x10f8c740 -> Node0x122c66f0;
+	Node0x10f8c740 -> Node0x122c66a0;
+	Node0x122c66a0 [shape=record,label="{TextOutputDev.cc:2481:}"];
+	Node0x122c66a0 -> Node0x122c66f0;
+	Node0x122c66f0 [shape=record,label="{TextOutputDev.cc:2483:}"];
+}

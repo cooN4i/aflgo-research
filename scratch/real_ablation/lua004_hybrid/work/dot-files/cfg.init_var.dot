@@ -1,0 +1,5 @@
+digraph "CFG for 'init_var' function" {
+	label="CFG for 'init_var' function";
+
+	Node0x37276210 [shape=record,label="{lparser.c:267:}"];
+}

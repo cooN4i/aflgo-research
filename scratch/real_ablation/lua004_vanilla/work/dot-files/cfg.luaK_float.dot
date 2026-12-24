@@ -1,0 +1,15 @@
+digraph "CFG for 'luaK_float' function" {
+	label="CFG for 'luaK_float' function";
+
+	Node0x1c36b860 [shape=record,label="{lcode.c:681:}"];
+	Node0x1c36b860 -> Node0x1c372620;
+	Node0x1c36b860 -> Node0x1c372670;
+	Node0x1c372670 [shape=record,label="{lcode.c:682:}"];
+	Node0x1c372670 -> Node0x1c372620;
+	Node0x1c372670 -> Node0x1c372580;
+	Node0x1c372580 [shape=record,label="{lcode.c:683:}"];
+	Node0x1c372580 -> Node0x1c3725d0;
+	Node0x1c372620 [shape=record,label="{lcode.c:685:}"];
+	Node0x1c372620 -> Node0x1c3725d0;
+	Node0x1c3725d0 [shape=record,label="{lcode.c:686:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash14getFillPatternEv' function" {
+	label="CFG for '_ZN6Splash14getFillPatternEv' function";
+
+	Node0xbb04dd0 [shape=record,label="{Splash.cc:1495:}"];
+}

@@ -1,0 +1,19 @@
+digraph "CFG for '_ZN11PSOutputDev15drawMaskedImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbS5_iibb' function" {
+	label="CFG for '_ZN11PSOutputDev15drawMaskedImageEP8GfxStateP6ObjectP6StreamiiP16GfxImageColorMapbS5_iibb' function";
+
+	Node0x2ed62100 [shape=record,label="{PSOutputDev.cc:5231:}"];
+	Node0x2ed62100 -> Node0x2ed6a9e0;
+	Node0x2ed62100 -> Node0x2ed6af30;
+	Node0x2ed62100 -> Node0x2ed6b5e0;
+	Node0x2ed62100 -> Node0x2ed6c1e0;
+	Node0x2ed62100 -> Node0x2ed6ca40;
+	Node0x2ed6af30 [shape=record,label="{PSOutputDev.cc:5234:}"];
+	Node0x2ed6af30 -> Node0x2ed6a9e0;
+	Node0x2ed6b5e0 [shape=record,label="{PSOutputDev.cc:5238:}"];
+	Node0x2ed6b5e0 -> Node0x2ed6a9e0;
+	Node0x2ed6c1e0 [shape=record,label="{PSOutputDev.cc:5242:}"];
+	Node0x2ed6c1e0 -> Node0x2ed6a9e0;
+	Node0x2ed6ca40 [shape=record,label="{PSOutputDev.cc:5246:}"];
+	Node0x2ed6ca40 -> Node0x2ed6a9e0;
+	Node0x2ed6a9e0 [shape=record,label="{PSOutputDev.cc:5249:}"];
+}

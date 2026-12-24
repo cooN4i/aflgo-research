@@ -1,0 +1,5 @@
+digraph "CFG for 'luaE_setdebt' function" {
+	label="CFG for 'luaE_setdebt' function";
+
+	Node0x1b263b20 [shape=record,label="{lstate.c:90:}"];
+}

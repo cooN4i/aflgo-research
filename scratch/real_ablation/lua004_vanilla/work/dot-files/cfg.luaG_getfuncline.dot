@@ -1,0 +1,46 @@
+digraph "CFG for 'luaG_getfuncline' function" {
+	label="CFG for 'luaG_getfuncline' function";
+
+	Node0x2382b150 [shape=record,label="{ldebug.c:84:}"];
+	Node0x2382b150 -> Node0x23a45ad0;
+	Node0x2382b150 -> Node0x23a76c70;
+	Node0x23a76c70 [shape=record,label="{ldebug.c:87:}"];
+	Node0x23a76c70 -> Node0x23bb8f20;
+	Node0x23a76c70 -> Node0x23a7d030;
+	Node0x23bb8f20 [shape=record,label="{ldebug.c:89:}"];
+	Node0x23bb8f20 -> Node0x23b03880;
+	Node0x23bb8f20 -> Node0x23bad8b0;
+	Node0x23bad8b0 [shape=record,label="{ldebug.c:89:}"];
+	Node0x23bad8b0 -> Node0x23bc2950;
+	Node0x23bad8b0 -> Node0x23bbc230;
+	Node0x23bbc230 [shape=record,label="{ldebug.c:89:}"];
+	Node0x23bbc230 -> Node0x23b09d80;
+	Node0x23b09d80 [shape=record,label="{ldebug.c:91:}"];
+	Node0x23b09d80 -> Node0x23bc2950;
+	Node0x23b09d80 -> Node0x23b09d80;
+	Node0x23bc2950 [shape=record,label="{%59}"];
+	Node0x23bc2950 -> Node0x23b09680;
+	Node0x23bc2950 -> Node0x23bc2640;
+	Node0x23bc2640 [shape=record,label="{ldebug.c:91:}"];
+	Node0x23bc2640 -> Node0x23b09680;
+	Node0x23b09680 [shape=record,label="{ldebug.c:91:}"];
+	Node0x23b09680 -> Node0x23bba580;
+	Node0x23b09680 -> Node0x23b03880;
+	Node0x23b03880 [shape=record,label="{ldebug.c:89:}"];
+	Node0x23b03880 -> Node0x23ab14d0;
+	Node0x23b03880 -> Node0x23bb6030;
+	Node0x23bb6030 [shape=record,label="{ldebug.c:91:}"];
+	Node0x23bb6030 -> Node0x23ab14d0;
+	Node0x23bb6030 -> Node0x23bb6030;
+	Node0x23ab14d0 [shape=record,label="{ldebug.c:89:}"];
+	Node0x23ab14d0 -> Node0x23bba580;
+	Node0x23ab14d0 -> Node0x23a7d560;
+	Node0x23a7d560 [shape=record,label="{ldebug.c:91:}"];
+	Node0x23a7d560 -> Node0x23bba580;
+	Node0x23a7d560 -> Node0x23a7d560;
+	Node0x23bba580 [shape=record,label="{ldebug.c:91:}"];
+	Node0x23bba580 -> Node0x23a7d030;
+	Node0x23a7d030 [shape=record,label="{ldebug.c:94:}"];
+	Node0x23a7d030 -> Node0x23a45ad0;
+	Node0x23a45ad0 [shape=record,label="{ldebug.c:95:}"];
+}

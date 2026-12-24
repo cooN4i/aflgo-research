@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12SplashScreenC2EPK18SplashScreenParams' function" {
+	label="CFG for '_ZN12SplashScreenC2EPK18SplashScreenParams' function";
+
+	Node0x3302cd70 [shape=record,label="{SplashScreen.cc:67:}"];
+}

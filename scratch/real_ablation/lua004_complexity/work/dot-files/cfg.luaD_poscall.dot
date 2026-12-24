@@ -1,0 +1,10 @@
+digraph "CFG for 'luaD_poscall' function" {
+	label="CFG for 'luaD_poscall' function";
+
+	Node0x1d22f190 [shape=record,label="{ldo.c:469:}"];
+	Node0x1d22f190 -> Node0x1d235160 [weight=1.731];
+	Node0x1d22f190 -> Node0x1d2351b0;
+	Node0x1d235160 [shape=record,label="{ldo.c:471:}"];
+	Node0x1d235160 -> Node0x1d2351b0;
+	Node0x1d2351b0 [shape=record,label="{ldo.c:469:}"];
+}

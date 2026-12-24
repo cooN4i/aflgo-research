@@ -1,0 +1,12 @@
+digraph "CFG for 'luaB_dofile' function" {
+	label="CFG for 'luaB_dofile' function";
+
+	Node0x13025200 [shape=record,label="{lbaselib.c:400:}"];
+	Node0x13025200 -> Node0x13036db0;
+	Node0x13025200 -> Node0x13036d60 [weight=0.2];
+	Node0x13036d60 [shape=record,label="{lbaselib.c:403:}"];
+	Node0x13036d60 -> Node0x13037180;
+	Node0x13036db0 [shape=record,label="{lbaselib.c:404:}"];
+	Node0x13036db0 -> Node0x13037180;
+	Node0x13037180 [shape=record,label="{lbaselib.c:406:}"];
+}

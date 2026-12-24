@@ -1,0 +1,15 @@
+digraph "CFG for 'skipcomment' function" {
+	label="CFG for 'skipcomment' function";
+
+	Node0x37ccfbb0 [shape=record,label="{lauxlib.c:764:}"];
+	Node0x37ccfbb0 -> Node0x37c190d0 [weight=1.731];
+	Node0x37ccfbb0 -> Node0x37cd2a70 [weight=1.731];
+	Node0x37c190d0 [shape=record,label="{lauxlib.c:768:}"];
+	Node0x37c190d0 -> Node0x37cd18f0;
+	Node0x37cd18f0 [shape=record,label="{lauxlib.c:767:}"];
+	Node0x37cd18f0 -> Node0x37cd18f0 [weight=2.25];
+	Node0x37cd18f0 -> Node0x37cd1850 [weight=2.25];
+	Node0x37cd1850 [shape=record,label="{lauxlib.c:769:}"];
+	Node0x37cd1850 -> Node0x37cd2a70;
+	Node0x37cd2a70 [shape=record,label="{lauxlib.c:773:}"];
+}

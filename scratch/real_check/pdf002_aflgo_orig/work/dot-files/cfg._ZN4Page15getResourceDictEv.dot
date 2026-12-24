@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN4Page15getResourceDictEv' function" {
+	label="CFG for '_ZN4Page15getResourceDictEv' function";
+
+	Node0xf35a290 [shape=record,label="{Page.cc:332:}"];
+}

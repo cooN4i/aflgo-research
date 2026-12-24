@@ -1,0 +1,13 @@
+digraph "CFG for 'luaF_close' function" {
+	label="CFG for 'luaF_close' function";
+
+	Node0x204255f0 [shape=record,label="{lfunc.c:229:}"];
+	Node0x204255f0 -> Node0x20429b30 [weight=2.25];
+	Node0x204255f0 -> Node0x203f3ee0 [weight=2.25];
+	Node0x203f3ee0 [shape=record,label="{lfunc.c:231:}"];
+	Node0x203f3ee0 -> Node0x20429f50;
+	Node0x20429f50 [shape=record,label="{lfunc.c:233:}"];
+	Node0x20429f50 -> Node0x20429b30 [weight=2.25];
+	Node0x20429f50 -> Node0x20429f50 [weight=2.25];
+	Node0x20429b30 [shape=record,label="{lfunc.c:237:}"];
+}

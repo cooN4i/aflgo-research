@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN6Splash14setStrokeAlphaEd' function" {
+	label="CFG for '_ZN6Splash14setStrokeAlphaEd' function";
+
+	Node0xbc9f4e0 [shape=record,label="{Splash.cc:1609:}"];
+	Node0xbc9f4e0 -> Node0xbc9ef80;
+	Node0xbc9f4e0 -> Node0xbc9ef30;
+	Node0xbc9ef30 [shape=record,label="{Splash.cc:1609:}"];
+	Node0xbc9ef30 -> Node0xbc9ef80;
+	Node0xbc9ef80 [shape=record,label="{Splash.cc:1609:}"];
+}

@@ -1,0 +1,26 @@
+digraph "CFG for '_ZN12GfxResources13lookupPatternEPKcP9OutputDevP8GfxState' function" {
+	label="CFG for '_ZN12GfxResources13lookupPatternEPKcP9OutputDevP8GfxState' function";
+
+	Node0x3f50f650 [shape=record,label="{Gfx.cc:385:}"];
+	Node0x3f50f650 -> Node0x3f511b10;
+	Node0x3f50f650 -> Node0x3fbe37b0;
+	Node0x3fbe37b0 [shape=record,label="{Gfx.cc:385:}"];
+	Node0x3fbe37b0 -> Node0x3f511ee0;
+	Node0x3f511ee0 [shape=record,label="{Gfx.cc:386:}"];
+	Node0x3f511ee0 -> Node0x3f512220;
+	Node0x3f511ee0 -> Node0x3f511e50;
+	Node0x3f512220 [shape=record,label="{Gfx.cc:387:}"];
+	Node0x3f512220 -> Node0x3f513a60;
+	Node0x3f512220 -> Node0x3f513cb0;
+	Node0x3f513cb0 [shape=record,label="{Gfx.cc:390:}"];
+	Node0x3f513cb0 -> Node0x3f513a60;
+	Node0x3f513a60 [shape=record,label="{Gfx.cc:392:}"];
+	Node0x3f513a60 -> Node0x3f511e50;
+	Node0x3f513a60 -> Node0x3f513ab0;
+	Node0x3f511e50 [shape=record,label="{Gfx.cc:385:}"];
+	Node0x3f511e50 -> Node0x3f511b10;
+	Node0x3f511e50 -> Node0x3f511ee0;
+	Node0x3f511b10 [shape=record,label="{Gfx.cc:394:}"];
+	Node0x3f511b10 -> Node0x3f513ab0;
+	Node0x3f513ab0 [shape=record,label="{Gfx.cc:396:}"];
+}

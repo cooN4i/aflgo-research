@@ -1,0 +1,19 @@
+digraph "CFG for 'lua_setiuservalue' function" {
+	label="CFG for 'lua_setiuservalue' function";
+
+	Node0x46c9140 [shape=record,label="{lapi.c:980:}"];
+	Node0x46c9140 -> Node0x46e6050;
+	Node0x46c9140 -> Node0x46e6000;
+	Node0x46e6050 [shape=record,label="{lapi.c:985:}"];
+	Node0x46e6050 -> Node0x46e6000;
+	Node0x46e6050 -> Node0x46e8940;
+	Node0x46e8940 [shape=record,label="{lapi.c:986:}"];
+	Node0x46e8940 -> Node0x46e6000;
+	Node0x46e8940 -> Node0x46e88f0;
+	Node0x46e88f0 [shape=record,label="{lapi.c:986:}"];
+	Node0x46e88f0 -> Node0x46e6000;
+	Node0x46e88f0 -> Node0x46e8800;
+	Node0x46e8800 [shape=record,label="{lapi.c:986:}"];
+	Node0x46e8800 -> Node0x46e6000;
+	Node0x46e6000 [shape=record,label="{lapi.c:989:}"];
+}

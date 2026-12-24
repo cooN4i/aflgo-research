@@ -1,0 +1,2 @@
+lmathlib.c:74:,92
+lmathlib.c:79:,90

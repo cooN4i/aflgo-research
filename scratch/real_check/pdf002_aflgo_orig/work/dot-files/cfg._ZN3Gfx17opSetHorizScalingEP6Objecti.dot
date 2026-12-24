@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN3Gfx17opSetHorizScalingEP6Objecti' function" {
+	label="CFG for '_ZN3Gfx17opSetHorizScalingEP6Objecti' function";
+
+	Node0x3f99f070 [shape=record,label="{Gfx.cc:3640:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_newmetatable' function" {
+	label="CFG for 'luaL_newmetatable' function";
+
+	Node0x37b9e690 [shape=record,label="{lauxlib.c:312:}"];
+	Node0x37b9e690 -> Node0x37bbe030;
+	Node0x37b9e690 -> Node0x37bb96e0;
+	Node0x37bbe030 [shape=record,label="{lauxlib.c:314:}"];
+	Node0x37bbe030 -> Node0x37bb96e0;
+	Node0x37bb96e0 [shape=record,label="{lauxlib.c:321:}"];
+}

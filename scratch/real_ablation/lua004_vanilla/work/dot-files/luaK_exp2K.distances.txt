@@ -1,0 +1,8 @@
+lcode.c:999:,83
+lcode.c:1001:,82
+lcode.c:1002:,80
+lcode.c:1003:,80
+lcode.c:1004:,80
+lcode.c:1005:,80
+lcode.c:1006:,80
+lcode.c:1007:,80

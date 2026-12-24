@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10BaseStream7getDictEv' function" {
+	label="CFG for '_ZN10BaseStream7getDictEv' function";
+
+	Node0x3f243bf0 [shape=record,label="{Stream.h:334:}"];
+}

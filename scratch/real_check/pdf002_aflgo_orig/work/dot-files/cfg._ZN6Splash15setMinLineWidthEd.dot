@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash15setMinLineWidthEd' function" {
+	label="CFG for '_ZN6Splash15setMinLineWidthEd' function";
+
+	Node0x17bd1590 [shape=record,label="{Splash.h:233:}"];
+}

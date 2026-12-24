@@ -1,0 +1,5 @@
+digraph "CFG for 'codebini' function" {
+	label="CFG for 'codebini' function";
+
+	Node0x1b1b5320 [shape=record,label="{lcode.c:1407:}"];
+}

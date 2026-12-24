@@ -1,0 +1,34 @@
+digraph "CFG for '_ZN11AnnotWidget10initializeEP6PDFDocP4Dict' function" {
+	label="CFG for '_ZN11AnnotWidget10initializeEP6PDFDocP4Dict' function";
+
+	Node0x16687bc0 [shape=record,label="{Annot.cc:3794:}"];
+	Node0x16687bc0 -> Node0x1668b830;
+	Node0x16687bc0 -> Node0x1668b880;
+	Node0x1668b830 [shape=record,label="{Annot.cc:3800:}"];
+	Node0x1668b830 -> Node0x1668b880;
+	Node0x1668b830 -> Node0x1668c120;
+	Node0x1668c120 [shape=record,label="{Annot.cc:3804:}"];
+	Node0x1668c120 -> Node0x1668b880;
+	Node0x1668c120 -> Node0x1668cb20;
+	Node0x1668cb20 [shape=record,label="{Annot.cc:3806:}"];
+	Node0x1668cb20 -> Node0x1668b880;
+	Node0x1668cb20 -> Node0x1668d320;
+	Node0x1668d320 [shape=record,label="{Annot.cc:3806:}"];
+	Node0x1668d320 -> Node0x1668b880;
+	Node0x1668b880 [shape=record,label="{Annot.cc:3815:}"];
+	Node0x1668b880 -> Node0x1668f000;
+	Node0x1668b880 -> Node0x1668f050;
+	Node0x1668f000 [shape=record,label="{Annot.cc:3817:}"];
+	Node0x1668f000 -> Node0x1668f050;
+	Node0x1668f050 [shape=record,label="{Annot.cc:3820:}"];
+	Node0x1668f050 -> Node0x1668fc40;
+	Node0x1668f050 -> Node0x160a5e90;
+	Node0x1668fc40 [shape=record,label="{Annot.cc:3822:}"];
+	Node0x1668fc40 -> Node0x160a5e90;
+	Node0x160a5e90 [shape=record,label="{Annot.cc:3825:}"];
+	Node0x160a5e90 -> Node0x160a8a80;
+	Node0x160a5e90 -> Node0x160a8ad0;
+	Node0x160a8a80 [shape=record,label="{Annot.cc:3836:}"];
+	Node0x160a8a80 -> Node0x160a8ad0;
+	Node0x160a8ad0 [shape=record,label="{Annot.cc:3839:}"];
+}

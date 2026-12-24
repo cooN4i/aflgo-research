@@ -1,0 +1,12 @@
+digraph "CFG for 'finishpcall' function" {
+	label="CFG for 'finishpcall' function";
+
+	Node0x2e3bdca0 [shape=record,label="{lbaselib.c:446:}"];
+	Node0x2e3bdca0 -> Node0x2e3c2e60;
+	Node0x2e3bdca0 -> Node0x2e3c3d70;
+	Node0x2e3c2e60 [shape=record,label="{lbaselib.c:447:}"];
+	Node0x2e3c2e60 -> Node0x2e2ac940;
+	Node0x2e3c3d70 [shape=record,label="{lbaselib.c:452:}"];
+	Node0x2e3c3d70 -> Node0x2e2ac940;
+	Node0x2e2ac940 [shape=record,label="{lbaselib.c:453:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'getco' function" {
+	label="CFG for 'getco' function";
+
+	Node0x11f7e830 [shape=record,label="{lcorolib.c:22:}"];
+	Node0x11f7e830 -> Node0x11fa0510;
+	Node0x11f7e830 -> Node0x11f9ffe0;
+	Node0x11fa0510 [shape=record,label="{lcorolib.c:23:}"];
+	Node0x11fa0510 -> Node0x11f9ffe0;
+	Node0x11f9ffe0 [shape=record,label="{lcorolib.c:24:}"];
+}

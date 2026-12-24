@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10SplashClip4copyEv' function" {
+	label="CFG for '_ZN10SplashClip4copyEv' function";
+
+	Node0x1d719ca0 [shape=record,label="{SplashClip.h:53:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler13page_renderer15set_paper_colorEj' function" {
+	label="CFG for '_ZN7poppler13page_renderer15set_paper_colorEj' function";
+
+	Node0x27056030 [shape=record,label="{poppler-page-renderer.cpp:144:}"];
+}

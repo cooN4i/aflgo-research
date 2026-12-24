@@ -1,0 +1,22 @@
+digraph "CFG for 'auxresume' function" {
+	label="CFG for 'auxresume' function";
+
+	Node0x18508960 [shape=record,label="{lcorolib.c:33:}"];
+	Node0x18508960 -> Node0x18511d30;
+	Node0x18508960 -> Node0x18511d80;
+	Node0x18511d30 [shape=record,label="{lcorolib.c:35:}"];
+	Node0x18511d30 -> Node0x18512520;
+	Node0x18511d80 [shape=record,label="{lcorolib.c:38:}"];
+	Node0x18511d80 -> Node0x18514ca0;
+	Node0x18511d80 -> Node0x18514d40;
+	Node0x18514ca0 [shape=record,label="{lcorolib.c:41:}"];
+	Node0x18514ca0 -> Node0x18515480;
+	Node0x18514ca0 -> Node0x185154d0;
+	Node0x18515480 [shape=record,label="{lcorolib.c:42:}"];
+	Node0x18515480 -> Node0x18512520;
+	Node0x185154d0 [shape=record,label="{lcorolib.c:46:}"];
+	Node0x185154d0 -> Node0x18512520;
+	Node0x18514d40 [shape=record,label="{lcorolib.c:50:}"];
+	Node0x18514d40 -> Node0x18512520;
+	Node0x18512520 [shape=record,label="{lcorolib.c:53:}"];
+}

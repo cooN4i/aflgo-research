@@ -1,0 +1,2 @@
+lstrlib.c:727:,80
+lstrlib.c:730:,90

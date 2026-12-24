@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN9EOFStreamD2Ev' function" {
+	label="CFG for '_ZN9EOFStreamD2Ev' function";
+
+	Node0x27024d10 [shape=record,label="{Stream.cc:4583:}"];
+	Node0x27024d10 -> Node0x26d912a0;
+	Node0x27024d10 -> Node0x26d90de0;
+	Node0x26d90de0 [shape=record,label="{Stream.cc:4584:}"];
+	Node0x26d90de0 -> Node0x26d912a0;
+	Node0x26d912a0 [shape=record,label="{Stream.cc:4585:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN8TextSpanC2EP9GooStringP7GfxFont6GfxRGB' function" {
+	label="CFG for '_ZN8TextSpanC2EP9GooStringP7GfxFont6GfxRGB' function";
+
+	Node0x2c42be80 [shape=record,label="{MarkedContentOutputDev.h:51:}"];
+	Node0x2c42be80 -> Node0x2d6d2960;
+	Node0x2c42be80 -> Node0x2bd3b920;
+	Node0x2bd3b920 [shape=record,label="{MarkedContentOutputDev.h:57:}"];
+	Node0x2bd3b920 -> Node0x2d6d2960;
+	Node0x2d6d2960 [shape=record,label="{MarkedContentOutputDev.h:58:}"];
+}

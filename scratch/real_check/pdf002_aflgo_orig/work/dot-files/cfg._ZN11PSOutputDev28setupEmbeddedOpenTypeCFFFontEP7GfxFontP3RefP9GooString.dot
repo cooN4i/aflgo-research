@@ -1,0 +1,45 @@
+digraph "CFG for '_ZN11PSOutputDev28setupEmbeddedOpenTypeCFFFontEP7GfxFontP3RefP9GooString' function" {
+	label="CFG for '_ZN11PSOutputDev28setupEmbeddedOpenTypeCFFFontEP7GfxFontP3RefP9GooString' function";
+
+	Node0x2e8c2dd0 [shape=record,label="{PSOutputDev.cc:2639:}"];
+	Node0x2e8c2dd0 -> Node0x2e862230;
+	Node0x2e8c2dd0 -> Node0x2e8ce7a0;
+	Node0x2e862230 [shape=record,label="{PSOutputDev.cc:2644:}"];
+	Node0x2e862230 -> Node0x2e8ceb30;
+	Node0x2e8ce910 [shape=record,label="{PSOutputDev.cc:2644:}"];
+	Node0x2e8ce910 -> Node0x2e8ceb30;
+	Node0x2e8ce910 -> Node0x2e8ce7a0;
+	Node0x2e8ceb30 [shape=record,label="{PSOutputDev.cc:2645:}"];
+	Node0x2e8ceb30 -> Node0x2e8cf000;
+	Node0x2e8ceb30 -> Node0x2e8ce910;
+	Node0x2e8cf000 [shape=record,label="{PSOutputDev.cc:2645:}"];
+	Node0x2e8cf000 -> Node0x2e8cf6b0;
+	Node0x2e8ce7a0 [shape=record,label="{PSOutputDev.cc:2644:}"];
+	Node0x2e8ce7a0 -> Node0x2e8d0ea0;
+	Node0x2e8ce7a0 -> Node0x2e8d0ef0;
+	Node0x2e8d0ea0 [shape=record,label="{PSOutputDev.cc:2652:}"];
+	Node0x2e8d0ea0 -> Node0x2e8d0ef0;
+	Node0x2e8d0ef0 [shape=record,label="{PSOutputDev.cc:2655:}"];
+	Node0x2e8d0ef0 -> Node0x2e8d3a70;
+	Node0x2e8d0ef0 -> Node0x2e8d1a70;
+	Node0x2e8d1a70 [shape=record,label="{PSOutputDev.cc:2667:}"];
+	Node0x2e8d1a70 -> Node0x2e8d41f0;
+	Node0x2e8d1a70 -> Node0x2e8d41a0;
+	Node0x2e8d41a0 [shape=record,label="{PSOutputDev.cc:2668:}"];
+	Node0x2e8d41a0 -> Node0x2e8d4800;
+	Node0x2e8d41a0 -> Node0x2e8d6440;
+	Node0x2e8d4800 [shape=record,label="{PSOutputDev.cc:2669:}"];
+	Node0x2e8d4800 -> Node0x2e8d4bd0;
+	Node0x2e8d4800 -> Node0x2e8d4c70;
+	Node0x2e8d4bd0 [shape=record,label="{PSOutputDev.cc:2671:}"];
+	Node0x2e8d4bd0 -> Node0x2e8d6440;
+	Node0x2e8d4c70 [shape=record,label="{PSOutputDev.cc:2674:}"];
+	Node0x2e8d4c70 -> Node0x2e8d6440;
+	Node0x2e8d6440 [shape=record,label="{PSOutputDev.cc:2677:}"];
+	Node0x2e8d6440 -> Node0x2e8d41f0;
+	Node0x2e8d41f0 [shape=record,label="{PSOutputDev.cc:2679:}"];
+	Node0x2e8d41f0 -> Node0x2e8d3a70;
+	Node0x2e8d3a70 [shape=record,label="{PSOutputDev.cc:2683:}"];
+	Node0x2e8d3a70 -> Node0x2e8cf6b0;
+	Node0x2e8cf6b0 [shape=record,label="{PSOutputDev.cc:2684:}"];
+}

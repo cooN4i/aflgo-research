@@ -1,0 +1,34 @@
+digraph "CFG for '_Z23utf8CountUtf16CodeUnitsPKc' function" {
+	label="CFG for '_Z23utf8CountUtf16CodeUnitsPKc' function";
+
+	Node0x109b8890 [shape=record,label="{UTF.cc:575:}"];
+	Node0x109b8890 -> Node0x109bb6d0;
+	Node0x109b8890 -> Node0x109bb8f0;
+	Node0x109bb8f0 [shape=record,label="{UTF.cc:580:}"];
+	Node0x109bb8f0 -> Node0x109a7a90;
+	Node0x109bb8f0 -> Node0x109b4430;
+	Node0x109bb8f0 -> Node0x1098d350;
+	Node0x109b4430 [shape=record,label="{UTF.cc:582:}"];
+	Node0x109b4430 -> Node0x109bc880;
+	Node0x109b4430 -> Node0x109bc920;
+	Node0x109bc880 [shape=record,label="{UTF.cc:583:}"];
+	Node0x109bc880 -> Node0x109a7a90;
+	Node0x109bc920 [shape=record,label="{UTF.cc:584:}"];
+	Node0x109bc920 -> Node0x1098c7e0;
+	Node0x109bc920 -> Node0x1098c880;
+	Node0x1098c7e0 [shape=record,label="{UTF.cc:585:}"];
+	Node0x1098c7e0 -> Node0x109a7a90;
+	Node0x1098c880 [shape=record,label="{UTF.cc:587:}"];
+	Node0x1098c880 -> Node0x109a7a90;
+	Node0x1098d350 [shape=record,label="{UTF.cc:589:}"];
+	Node0x1098d350 -> Node0x109a7a90;
+	Node0x109a7a90 [shape=record,label="{UTF.cc:592:}"];
+	Node0x109a7a90 -> Node0x109bb6d0;
+	Node0x109a7a90 -> Node0x109bb8f0;
+	Node0x109bb6d0 [shape=record,label="{UTF.cc:594:}"];
+	Node0x109bb6d0 -> Node0x1098e010;
+	Node0x109bb6d0 -> Node0x1098e060;
+	Node0x1098e010 [shape=record,label="{UTF.cc:595:}"];
+	Node0x1098e010 -> Node0x1098e060;
+	Node0x1098e060 [shape=record,label="{UTF.cc:598:}"];
+}

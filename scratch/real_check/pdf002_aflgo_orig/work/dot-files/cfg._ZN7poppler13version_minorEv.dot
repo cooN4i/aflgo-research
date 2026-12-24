@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler13version_minorEv' function" {
+	label="CFG for '_ZN7poppler13version_minorEv' function";
+
+	Node0x1a527180 [shape=record,label="{poppler-version.cpp:71:}"];
+}

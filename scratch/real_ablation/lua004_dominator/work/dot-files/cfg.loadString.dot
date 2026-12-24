@@ -1,0 +1,9 @@
+digraph "CFG for 'loadString' function" {
+	label="CFG for 'loadString' function";
+
+	Node0x17397f30 [shape=record,label="{lundump.c:137:}"];
+	Node0x17397f30 -> Node0x17404380 [weight=0.2];
+	Node0x17397f30 -> Node0x174043d0;
+	Node0x17404380 [shape=record,label="{lundump.c:139:}"];
+	Node0x174043d0 [shape=record,label="{lundump.c:140:}"];
+}

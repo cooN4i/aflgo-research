@@ -1,0 +1,12 @@
+digraph "CFG for 'db_upvalueid' function" {
+	label="CFG for 'db_upvalueid' function";
+
+	Node0x30460040 [shape=record,label="{ldblib.c:299:}"];
+	Node0x30460040 -> Node0x30461610;
+	Node0x30460040 -> Node0x304606b0;
+	Node0x304606b0 [shape=record,label="{ldblib.c:301:}"];
+	Node0x304606b0 -> Node0x304607c0;
+	Node0x30461610 [shape=record,label="{ldblib.c:303:}"];
+	Node0x30461610 -> Node0x304607c0;
+	Node0x304607c0 [shape=record,label="{ldblib.c:304:}"];
+}

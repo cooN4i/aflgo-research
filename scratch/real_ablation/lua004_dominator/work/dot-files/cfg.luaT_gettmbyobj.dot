@@ -1,0 +1,22 @@
+digraph "CFG for 'luaT_gettmbyobj' function" {
+	label="CFG for 'luaT_gettmbyobj' function";
+
+	Node0x39f03140 [shape=record,label="{ltm.c:73:}"];
+	Node0x39f03140 -> Node0x39f0ac20;
+	Node0x39f03140 -> Node0x39f0b030;
+	Node0x39f03140 -> Node0x39f0b140;
+	Node0x39f0b030 [shape=record,label="{ltm.c:75:}"];
+	Node0x39f0b030 -> Node0x39f05fd0;
+	Node0x39f0b140 [shape=record,label="{ltm.c:78:}"];
+	Node0x39f0b140 -> Node0x39f05fd0;
+	Node0x39f0ac20 [shape=record,label="{ltm.c:81:}"];
+	Node0x39f0ac20 -> Node0x39f05fd0;
+	Node0x39f05fd0 [shape=record,label="{ltm.c:83:}"];
+	Node0x39f05fd0 -> Node0x39ee4870;
+	Node0x39f05fd0 -> Node0x39ee4820;
+	Node0x39ee4820 [shape=record,label="{ltm.c:83:}"];
+	Node0x39ee4820 -> Node0x39ee48c0;
+	Node0x39ee4870 [shape=record,label="{ltm.c:83:}"];
+	Node0x39ee4870 -> Node0x39ee48c0;
+	Node0x39ee48c0 [shape=record,label="{ltm.c:83:}"];
+}

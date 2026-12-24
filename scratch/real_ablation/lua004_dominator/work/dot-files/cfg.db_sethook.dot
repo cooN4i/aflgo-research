@@ -1,0 +1,17 @@
+digraph "CFG for 'db_sethook' function" {
+	label="CFG for 'db_sethook' function";
+
+	Node0x30461f80 [shape=record,label="{ldblib.c:366:}"];
+	Node0x30461f80 -> Node0x304684e0 [weight=0.5];
+	Node0x30461f80 -> Node0x30468580;
+	Node0x304684e0 [shape=record,label="{ldblib.c:370:}"];
+	Node0x304684e0 -> Node0x30468530 [weight=0.2];
+	Node0x30468580 [shape=record,label="{ldblib.c:374:}"];
+	Node0x30468580 -> Node0x30468530 [weight=0.2];
+	Node0x30468530 [shape=record,label="{ldblib.c:379:}"];
+	Node0x30468530 -> Node0x303c6a30;
+	Node0x30468530 -> Node0x30469c80;
+	Node0x303c6a30 [shape=record,label="{ldblib.c:381:}"];
+	Node0x303c6a30 -> Node0x30469c80;
+	Node0x30469c80 [shape=record,label="{ldblib.c:386:}"];
+}

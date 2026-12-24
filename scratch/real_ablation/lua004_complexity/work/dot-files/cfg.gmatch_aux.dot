@@ -1,0 +1,21 @@
+digraph "CFG for 'gmatch_aux' function" {
+	label="CFG for 'gmatch_aux' function";
+
+	Node0xb5c3c90 [shape=record,label="{lstrlib.c:839:}"];
+	Node0xb5c3c90 -> Node0xb5e46b0;
+	Node0xb5c3c90 -> Node0xb6ee230 [weight=2.25];
+	Node0xb6ee230 [shape=record,label="{lstrlib.c:842:}"];
+	Node0xb6ee230 -> Node0xb5e1f50 [weight=2.25];
+	Node0xb5e1f50 [shape=record,label="{lstrlib.c:844:}"];
+	Node0xb5e1f50 -> Node0xb5e1ec0;
+	Node0xb5e1f50 -> Node0xb5e2bc0;
+	Node0xb5e2bc0 [shape=record,label="{lstrlib.c:845:}"];
+	Node0xb5e2bc0 -> Node0xb5e1ec0 [weight=2.25];
+	Node0xb5e2bc0 -> Node0xb5e4470;
+	Node0xb5e4470 [shape=record,label="{lstrlib.c:846:}"];
+	Node0xb5e4470 -> Node0xb5e46b0;
+	Node0xb5e1ec0 [shape=record,label="{lstrlib.c:842:}"];
+	Node0xb5e1ec0 -> Node0xb5e46b0;
+	Node0xb5e1ec0 -> Node0xb5e1f50 [weight=2.25];
+	Node0xb5e46b0 [shape=record,label="{lstrlib.c:851:}"];
+}

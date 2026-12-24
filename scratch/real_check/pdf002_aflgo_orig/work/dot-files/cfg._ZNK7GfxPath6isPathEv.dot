@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxPath6isPathEv' function" {
+	label="CFG for '_ZNK7GfxPath6isPathEv' function";
+
+	Node0x3e2766a0 [shape=record,label="{GfxState.h:1342:}"];
+}

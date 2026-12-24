@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_gethookmask' function" {
+	label="CFG for 'lua_gethookmask' function";
+
+	Node0x1c4d36e0 [shape=record,label="{ldebug.c:155:}"];
+}

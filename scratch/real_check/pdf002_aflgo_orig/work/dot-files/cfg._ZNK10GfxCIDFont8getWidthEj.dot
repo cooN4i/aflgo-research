@@ -1,0 +1,24 @@
+digraph "CFG for '_ZNK10GfxCIDFont8getWidthEj' function" {
+	label="CFG for '_ZNK10GfxCIDFont8getWidthEj' function";
+
+	Node0x3bad9030 [shape=record,label="{GfxFont.cc:2323:}"];
+	Node0x3bad9030 -> Node0x3badafb0;
+	Node0x3bad9030 -> Node0x3badaf60;
+	Node0x3badafb0 [shape=record,label="{GfxFont.cc:2324:}"];
+	Node0x3badafb0 -> Node0x3badaf60;
+	Node0x3badafb0 -> Node0x3a919380;
+	Node0x3a919380 [shape=record,label="{GfxFont.cc:2328:}"];
+	Node0x3a919380 -> Node0x3badc3b0;
+	Node0x3a919380 -> Node0x3badc070;
+	Node0x3badc3b0 [shape=record,label="{GfxFont.cc:2329:}"];
+	Node0x3badc3b0 -> Node0x3badc3b0;
+	Node0x3badc3b0 -> Node0x3b9e88d0;
+	Node0x3b9e88d0 [shape=record,label="{GfxFont.cc:2336:}"];
+	Node0x3b9e88d0 -> Node0x3badc070;
+	Node0x3badc070 [shape=record,label="{GfxFont.cc:2336:}"];
+	Node0x3badc070 -> Node0x3badaf60;
+	Node0x3badc070 -> Node0x3badd9e0;
+	Node0x3badd9e0 [shape=record,label="{GfxFont.cc:2337:}"];
+	Node0x3badd9e0 -> Node0x3badaf60;
+	Node0x3badaf60 [shape=record,label="{GfxFont.cc:2340:}"];
+}

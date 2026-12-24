@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN8TextWord14ensureCapacityEi' function" {
+	label="CFG for '_ZN8TextWord14ensureCapacityEi' function";
+
+	Node0x11f692a0 [shape=record,label="{TextOutputDev.cc:590:}"];
+	Node0x11f692a0 -> Node0x11f43450;
+	Node0x11f692a0 -> Node0x11f69230;
+	Node0x11f43450 [shape=record,label="{TextOutputDev.cc:591:}"];
+	Node0x11f43450 -> Node0x11f69230;
+	Node0x11f69230 [shape=record,label="{TextOutputDev.cc:599:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for 'luaS_eqlngstr' function" {
+	label="CFG for 'luaS_eqlngstr' function";
+
+	Node0x3bc5e970 [shape=record,label="{lstring.c:35:}"];
+	Node0x3bc5e970 -> Node0x3bdfa830;
+	Node0x3bc5e970 -> Node0x3bdfa880;
+	Node0x3bdfa880 [shape=record,label="{lstring.c:38:}"];
+	Node0x3bdfa880 -> Node0x3bdfad80;
+	Node0x3bdfa880 -> Node0x3bdfa830;
+	Node0x3bdfad80 [shape=record,label="{lstring.c:39:}"];
+	Node0x3bdfad80 -> Node0x3bdfa830;
+	Node0x3bdfa830 [shape=record,label="{lstring.c:37:}"];
+}

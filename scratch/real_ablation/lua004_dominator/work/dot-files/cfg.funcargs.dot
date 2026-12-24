@@ -1,0 +1,35 @@
+digraph "CFG for 'funcargs' function" {
+	label="CFG for 'funcargs' function";
+
+	Node0x2bbf9c40 [shape=record,label="{lparser.c:1025:}"];
+	Node0x2bbf9c40 -> Node0x2bb91720;
+	Node0x2bbf9c40 -> Node0x2bb91ac0 [weight=0.2];
+	Node0x2bbf9c40 -> Node0x2bc02e20 [weight=0.2];
+	Node0x2bbf9c40 -> Node0x2bc030f0;
+	Node0x2bb91ac0 [shape=record,label="{lparser.c:1030:}"];
+	Node0x2bb91ac0 -> Node0x2bb91cf0 [weight=0.5];
+	Node0x2bb91ac0 -> Node0x2bb91d90;
+	Node0x2bb91cf0 [shape=record,label="{lparser.c:1032:}"];
+	Node0x2bb91cf0 -> Node0x2bb91d40 [weight=0.2];
+	Node0x2bb91d90 [shape=record,label="{lparser.c:1034:}"];
+	Node0x2bb91d90 -> Node0x2ba82e40;
+	Node0x2bb91d90 -> Node0x2bb91d40 [weight=0.2];
+	Node0x2ba82e40 [shape=record,label="{lparser.c:1036:}"];
+	Node0x2ba82e40 -> Node0x2bb91d40 [weight=0.2];
+	Node0x2bb91d40 [shape=record,label="{lparser.c:1038:}"];
+	Node0x2bb91d40 -> Node0x2bb913e0 [weight=0.2];
+	Node0x2bc02e20 [shape=record,label="{lparser.c:1042:}"];
+	Node0x2bc02e20 -> Node0x2bb913e0 [weight=0.2];
+	Node0x2bc030f0 [shape=record,label="{lparser.c:1046:}"];
+	Node0x2bc030f0 -> Node0x2bb913e0 [weight=0.2];
+	Node0x2bb91720 [shape=record,label="{lparser.c:1051:}"];
+	Node0x2bb913e0 [shape=record,label="{lparser.c:1055:}"];
+	Node0x2bb913e0 -> Node0x2bc04bd0;
+	Node0x2bb913e0 -> Node0x2bc04330 [weight=0.2];
+	Node0x2bb913e0 -> Node0x2bc04c20;
+	Node0x2bc04bd0 [shape=record,label="{lparser.c:1060:}"];
+	Node0x2bc04bd0 -> Node0x2bc04c20;
+	Node0x2bc04c20 [shape=record,label="{lparser.c:1061:}"];
+	Node0x2bc04c20 -> Node0x2bc04330 [weight=0.2];
+	Node0x2bc04330 [shape=record,label="{lparser.c:1063:}"];
+}

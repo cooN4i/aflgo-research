@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11EmbedStream7restoreEv' function" {
+	label="CFG for '_ZN11EmbedStream7restoreEv' function";
+
+	Node0x26d9f370 [shape=record,label="{Stream.cc:1173:}"];
+}

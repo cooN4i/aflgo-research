@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN3GfxC2EP6PDFDocP9OutputDeviP4DictddPK12PDFRectangleS8_iPFbPvES9_P4XRef' function" {
+	label="CFG for '_ZN3GfxC2EP6PDFDocP9OutputDeviP4DictddPK12PDFRectangleS8_iPFbPvES9_P4XRef' function";
+
+	Node0x3f58d460 [shape=record,label="{Gfx.cc:457:}"];
+	Node0x3f58d460 -> Node0x3f5d3470;
+	Node0x3f58d460 -> Node0x3f5d35d0;
+	Node0x3f5d3470 [shape=record,label="{Gfx.cc:462:}"];
+	Node0x3f5d3470 -> Node0x3f5d35d0;
+	Node0x3f5d35d0 [shape=record,label="{Gfx.cc:462:}"];
+	Node0x3f5d35d0 -> Node0x3f5ecdd0;
+	Node0x3f5d35d0 -> Node0x3f5ecd80;
+	Node0x3f5ecd80 [shape=record,label="{Gfx.cc:494:}"];
+	Node0x3f5ecd80 -> Node0x3f5ecdd0;
+	Node0x3f5ecdd0 [shape=record,label="{Gfx.cc:506:}"];
+}

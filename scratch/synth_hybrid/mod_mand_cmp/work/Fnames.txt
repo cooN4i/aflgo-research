@@ -1,0 +1,10 @@
+bug_sink
+easy_s3
+easy_s2
+easy_s1
+hard_s3
+hard_s2
+hard_s1
+run_branching
+run_mandatory
+main

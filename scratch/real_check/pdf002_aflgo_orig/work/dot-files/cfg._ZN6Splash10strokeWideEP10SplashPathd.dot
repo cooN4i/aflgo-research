@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash10strokeWideEP10SplashPathd' function" {
+	label="CFG for '_ZN6Splash10strokeWideEP10SplashPathd' function";
+
+	Node0xbd04e50 [shape=record,label="{Splash.cc:2028:}"];
+}

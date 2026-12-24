@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7EmbFile4sizeEv' function" {
+	label="CFG for '_ZNK7EmbFile4sizeEv' function";
+
+	Node0x23550090 [shape=record,label="{FileSpec.h:31:}"];
+}

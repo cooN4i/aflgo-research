@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN3Gfx18doPatternImageMaskEP6ObjectP6Streamiibb' function" {
+	label="CFG for '_ZN3Gfx18doPatternImageMaskEP6ObjectP6Streamiibb' function";
+
+	Node0x3f6d01b0 [shape=record,label="{Gfx.cc:1962:}"];
+}

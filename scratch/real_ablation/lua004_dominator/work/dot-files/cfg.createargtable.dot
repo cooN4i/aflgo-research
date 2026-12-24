@@ -1,0 +1,13 @@
+digraph "CFG for 'createargtable' function" {
+	label="CFG for 'createargtable' function";
+
+	Node0xaa90600 [shape=record,label="{lua.c:182:}"];
+	Node0xaa90600 -> Node0xab87ff0;
+	Node0xaa90600 -> Node0xaa94520 [weight=0.2];
+	Node0xab87ff0 [shape=record,label="{lua.c:185:}"];
+	Node0xab87ff0 -> Node0xaa94da0;
+	Node0xaa94da0 [shape=record,label="{lua.c:186:}"];
+	Node0xaa94da0 -> Node0xaa94520 [weight=0.2];
+	Node0xaa94da0 -> Node0xaa94da0;
+	Node0xaa94520 [shape=record,label="{lua.c:189:}"];
+}

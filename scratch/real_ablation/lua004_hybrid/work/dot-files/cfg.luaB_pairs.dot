@@ -1,0 +1,12 @@
+digraph "CFG for 'luaB_pairs' function" {
+	label="CFG for 'luaB_pairs' function";
+
+	Node0x20959120 [shape=record,label="{lbaselib.c:270:}"];
+	Node0x20959120 -> Node0x2093ad60;
+	Node0x20959120 -> Node0x2093ae00;
+	Node0x2093ad60 [shape=record,label="{lbaselib.c:272:}"];
+	Node0x2093ad60 -> Node0x2093adb0;
+	Node0x2093ae00 [shape=record,label="{lbaselib.c:277:}"];
+	Node0x2093ae00 -> Node0x2093adb0;
+	Node0x2093adb0 [shape=record,label="{lbaselib.c:280:}"];
+}

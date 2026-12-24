@@ -1,0 +1,5 @@
+digraph "CFG for 'luaK_semerror' function" {
+	label="CFG for 'luaK_semerror' function";
+
+	Node0x38de62c0 [shape=record,label="{lcode.c:47:}"];
+}

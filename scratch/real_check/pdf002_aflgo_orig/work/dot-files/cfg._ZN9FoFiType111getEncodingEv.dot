@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN9FoFiType111getEncodingEv' function" {
+	label="CFG for '_ZN9FoFiType111getEncodingEv' function";
+
+	Node0x25f2cf20 [shape=record,label="{FoFiType1.cc:99:}"];
+	Node0x25f2cf20 -> Node0x25f2c9c0;
+	Node0x25f2cf20 -> Node0x25f2a280;
+	Node0x25f2c9c0 [shape=record,label="{FoFiType1.cc:100:}"];
+	Node0x25f2c9c0 -> Node0x25f2a280;
+	Node0x25f2a280 [shape=record,label="{FoFiType1.cc:102:}"];
+}

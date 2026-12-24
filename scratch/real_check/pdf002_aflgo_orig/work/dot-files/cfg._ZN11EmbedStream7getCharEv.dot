@@ -1,0 +1,27 @@
+digraph "CFG for '_ZN11EmbedStream7getCharEv' function" {
+	label="CFG for '_ZN11EmbedStream7getCharEv' function";
+
+	Node0x26da2f90 [shape=record,label="{Stream.cc:1186:}"];
+	Node0x26da2f90 -> Node0x26da49b0;
+	Node0x26da2f90 -> Node0x26da4910;
+	Node0x26da4910 [shape=record,label="{Stream.cc:1187:}"];
+	Node0x26da4910 -> Node0x26da4c00;
+	Node0x26da4910 -> Node0x26da0c10;
+	Node0x26da4c00 [shape=record,label="{Stream.cc:1188:}"];
+	Node0x26da4c00 -> Node0x26da0c10;
+	Node0x26da49b0 [shape=record,label="{Stream.cc:1192:}"];
+	Node0x26da49b0 -> Node0x26da5af0;
+	Node0x26da49b0 -> Node0x26da5b40;
+	Node0x26da5b40 [shape=record,label="{Stream.cc:1192:}"];
+	Node0x26da5b40 -> Node0x26da0c10;
+	Node0x26da5b40 -> Node0x26da5af0;
+	Node0x26da5af0 [shape=record,label="{Stream.cc:1195:}"];
+	Node0x26da5af0 -> Node0x26da0c10;
+	Node0x26da5af0 -> Node0x26da6a70;
+	Node0x26da6a70 [shape=record,label="{Stream.cc:1198:}"];
+	Node0x26da6a70 -> Node0x26da0c10;
+	Node0x26da6a70 -> Node0x26da7c80;
+	Node0x26da7c80 [shape=record,label="{Stream.cc:1201:}"];
+	Node0x26da7c80 -> Node0x26da0c10;
+	Node0x26da0c10 [shape=record,label="{Stream.cc:1207:}"];
+}

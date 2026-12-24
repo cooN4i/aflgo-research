@@ -1,0 +1,22 @@
+digraph "CFG for 'lua_geti' function" {
+	label="CFG for 'lua_geti' function";
+
+	Node0xdca1cd0 [shape=record,label="{lapi.c:701:}"];
+	Node0xdca1cd0 -> Node0xdf7f4f0 [weight=0.2];
+	Node0xdca1cd0 -> Node0xdf7f450 [weight=0.2];
+	Node0xdf7f4f0 [shape=record,label="{lapi.c:702:}"];
+	Node0xdf7f4f0 -> Node0xdf7fa70 [weight=0.2];
+	Node0xdf7f4f0 -> Node0xdf7fac0 [weight=0.2];
+	Node0xdf7fa70 [shape=record,label="{lapi.c:702:}"];
+	Node0xdf7fa70 -> Node0xdf7fb10 [weight=0.2];
+	Node0xdf7fac0 [shape=record,label="{lapi.c:702:}"];
+	Node0xdf7fac0 -> Node0xdf7fb10 [weight=0.2];
+	Node0xdf7fb10 [shape=record,label="{lapi.c:702:}"];
+	Node0xdf7fb10 -> Node0xdf7f450 [weight=0.2];
+	Node0xdf7fb10 -> Node0xdf7f3b0;
+	Node0xdf7f3b0 [shape=record,label="{lapi.c:703:}"];
+	Node0xdf7f3b0 -> Node0xdf7f400;
+	Node0xdf7f450 [shape=record,label="{lapi.c:702:}"];
+	Node0xdf7f450 -> Node0xdf7f400;
+	Node0xdf7f400 [shape=record,label="{lapi.c:710:}"];
+}

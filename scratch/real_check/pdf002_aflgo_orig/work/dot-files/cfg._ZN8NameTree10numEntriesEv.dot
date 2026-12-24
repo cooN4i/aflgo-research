@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN8NameTree10numEntriesEv' function" {
+	label="CFG for '_ZN8NameTree10numEntriesEv' function";
+
+	Node0x3e1670d0 [shape=record,label="{Catalog.h:80:}"];
+}

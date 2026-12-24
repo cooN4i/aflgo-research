@@ -1,0 +1,5 @@
+digraph "CFG for 'luaG_typeerror' function" {
+	label="CFG for 'luaG_typeerror' function";
+
+	Node0x23afb120 [shape=record,label="{ldebug.c:723:}"];
+}

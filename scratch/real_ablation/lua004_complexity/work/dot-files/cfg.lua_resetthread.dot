@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_resetthread' function" {
+	label="CFG for 'lua_resetthread' function";
+
+	Node0x236e3010 [shape=record,label="{lstate.c:350:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN7poppler21page_renderer_private14conv_line_modeENS_13page_renderer14line_mode_enumER18SplashThinLineMode' function" {
+	label="CFG for '_ZN7poppler21page_renderer_private14conv_line_modeENS_13page_renderer14line_mode_enumER18SplashThinLineMode' function";
+
+	Node0x27049340 [shape=record,label="{poppler-page-renderer.cpp:82:}"];
+	Node0x27049340 -> Node0x26fa3ef0;
+	Node0x27049340 -> Node0x27046850;
+	Node0x26fa3ef0 [shape=record,label="{poppler-page-renderer.cpp:96:}"];
+	Node0x26fa3ef0 -> Node0x27046850;
+	Node0x27046850 [shape=record,label="{poppler-page-renderer.cpp:96:}"];
+}

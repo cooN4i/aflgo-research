@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_getallocf' function" {
+	label="CFG for 'lua_getallocf' function";
+
+	Node0x38dd1670 [shape=record,label="{lapi.c:1312:}"];
+	Node0x38dd1670 -> Node0x38dd2c60;
+	Node0x38dd1670 -> Node0x38dd2c10;
+	Node0x38dd2c10 [shape=record,label="{lapi.c:1312:}"];
+	Node0x38dd2c10 -> Node0x38dd2c60;
+	Node0x38dd2c60 [shape=record,label="{lapi.c:1313:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_absindex' function" {
+	label="CFG for 'lua_absindex' function";
+
+	Node0xde8ca40 [shape=record,label="{lapi.c:171:}"];
+	Node0xde8ca40 -> Node0xde92a00;
+	Node0xde8ca40 -> Node0xde8c350;
+	Node0xde8c350 [shape=record,label="{lapi.c:173:}"];
+	Node0xde8c350 -> Node0xde92a00;
+	Node0xde92a00 [shape=record,label="{lapi.c:171:}"];
+}

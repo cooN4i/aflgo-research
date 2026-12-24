@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15StreamPredictorD2Ev' function" {
+	label="CFG for '_ZN15StreamPredictorD2Ev' function";
+
+	Node0x26cccf10 [shape=record,label="{Stream.cc:729:}"];
+}

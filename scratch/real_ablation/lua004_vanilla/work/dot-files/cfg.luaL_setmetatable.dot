@@ -1,0 +1,5 @@
+digraph "CFG for 'luaL_setmetatable' function" {
+	label="CFG for 'luaL_setmetatable' function";
+
+	Node0x295f1630 [shape=record,label="{lauxlib.c:325:}"];
+}

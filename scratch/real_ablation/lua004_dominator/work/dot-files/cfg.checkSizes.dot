@@ -1,0 +1,13 @@
+digraph "CFG for 'checkSizes' function" {
+	label="CFG for 'checkSizes' function";
+
+	Node0x2f5356d0 [shape=record,label="{lgc.c:864:}"];
+	Node0x2f5356d0 -> Node0x2f533a40 [weight=0.2];
+	Node0x2f5356d0 -> Node0x2f533a90;
+	Node0x2f533a40 [shape=record,label="{lgc.c:865:}"];
+	Node0x2f533a40 -> Node0x2f3a5540 [weight=0.2];
+	Node0x2f533a40 -> Node0x2f533a90;
+	Node0x2f3a5540 [shape=record,label="{lgc.c:866:}"];
+	Node0x2f3a5540 -> Node0x2f533a90;
+	Node0x2f533a90 [shape=record,label="{lgc.c:871:}"];
+}

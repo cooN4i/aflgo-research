@@ -1,0 +1,12 @@
+digraph "CFG for 'str_sub' function" {
+	label="CFG for 'str_sub' function";
+
+	Node0x21e054b0 [shape=record,label="{lstrlib.c:101:}"];
+	Node0x21e054b0 -> Node0x21e08210;
+	Node0x21e054b0 -> Node0x21e08170 [weight=0.2];
+	Node0x21e08170 [shape=record,label="{lstrlib.c:106:}"];
+	Node0x21e08170 -> Node0x21e081c0;
+	Node0x21e08210 [shape=record,label="{lstrlib.c:107:}"];
+	Node0x21e08210 -> Node0x21e081c0;
+	Node0x21e081c0 [shape=record,label="{lstrlib.c:109:}"];
+}

@@ -1,0 +1,11 @@
+digraph "CFG for 'patchlistaux' function" {
+	label="CFG for 'patchlistaux' function";
+
+	Node0x1c1cf030 [shape=record,label="{lcode.c:290:}"];
+	Node0x1c1cf030 -> Node0x1c330f30;
+	Node0x1c1cf030 -> Node0x1c331180;
+	Node0x1c331180 [shape=record,label="{lcode.c:291:}"];
+	Node0x1c331180 -> Node0x1c330f30;
+	Node0x1c331180 -> Node0x1c331180;
+	Node0x1c330f30 [shape=record,label="{lcode.c:298:}"];
+}

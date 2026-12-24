@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN4XRef16XRefStreamWriter10writeEntryExi13XRefEntryType' function" {
+	label="CFG for '_ZN4XRef16XRefStreamWriter10writeEntryExi13XRefEntryType' function";
+
+	Node0x1283ebe0 [shape=record,label="{XRef.cc:1534:}"];
+	Node0x1283ebe0 -> Node0x1280c530;
+	Node0x1283ebe0 -> Node0x128460e0;
+	Node0x1280c530 [shape=record,label="{XRef.cc:1537:}"];
+	Node0x1280c530 -> Node0x12846130;
+	Node0x128460e0 [shape=record,label="{XRef.cc:1534:}"];
+	Node0x12846130 [shape=record,label="{XRef.cc:1538:}"];
+	Node0x12846130 -> Node0x12846130;
+	Node0x12846130 -> Node0x128460e0;
+}

@@ -1,0 +1,17 @@
+digraph "CFG for 'codeorder' function" {
+	label="CFG for 'codeorder' function";
+
+	Node0x390454d0 [shape=record,label="{lcode.c:1512:}"];
+	Node0x390454d0 -> Node0x390c25b0;
+	Node0x390454d0 -> Node0x390c2510;
+	Node0x390c2510 [shape=record,label="{lcode.c:1516:}"];
+	Node0x390c2510 -> Node0x390c2560;
+	Node0x390c25b0 [shape=record,label="{lcode.c:1520:}"];
+	Node0x390c25b0 -> Node0x390c33f0;
+	Node0x390c25b0 -> Node0x390c3350;
+	Node0x390c3350 [shape=record,label="{lcode.c:1522:}"];
+	Node0x390c3350 -> Node0x390c2560 [weight=1.731];
+	Node0x390c33f0 [shape=record,label="{lcode.c:1527:}"];
+	Node0x390c33f0 -> Node0x390c2560;
+	Node0x390c2560 [shape=record,label="{lcode.c:1530:}"];
+}

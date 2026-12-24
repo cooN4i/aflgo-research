@@ -1,0 +1,12 @@
+digraph "CFG for 'undefgoto' function" {
+	label="CFG for 'undefgoto' function";
+
+	Node0x2bbb0230 [shape=record,label="{lparser.c:659:}"];
+	Node0x2bbb0230 -> Node0x2bbc5040 [weight=0.2];
+	Node0x2bbb0230 -> Node0x2bbc50e0 [weight=0.2];
+	Node0x2bbc5040 [shape=record,label="{lparser.c:661:}"];
+	Node0x2bbc5040 -> Node0x2bbc5090;
+	Node0x2bbc50e0 [shape=record,label="{lparser.c:665:}"];
+	Node0x2bbc50e0 -> Node0x2bbc5090;
+	Node0x2bbc5090 [shape=record,label="{lparser.c:667:}"];
+}

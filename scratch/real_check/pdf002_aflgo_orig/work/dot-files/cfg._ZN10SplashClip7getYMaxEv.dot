@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10SplashClip7getYMaxEv' function" {
+	label="CFG for '_ZN10SplashClip7getYMaxEv' function";
+
+	Node0xc5dfbc0 [shape=record,label="{SplashClip.h:104:}"];
+}

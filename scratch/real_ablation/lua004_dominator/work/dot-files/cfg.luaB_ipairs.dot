@@ -1,0 +1,5 @@
+digraph "CFG for 'luaB_ipairs' function" {
+	label="CFG for 'luaB_ipairs' function";
+
+	Node0x13043190 [shape=record,label="{lbaselib.c:299:}"];
+}

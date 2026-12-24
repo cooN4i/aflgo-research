@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK19GfxCalRGBColorSpace15getDefaultColorEP8GfxColor' function" {
+	label="CFG for '_ZNK19GfxCalRGBColorSpace15getDefaultColorEP8GfxColor' function";
+
+	Node0x3a43da90 [shape=record,label="{GfxState.cc:1234:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for 'checkstack' function" {
+	label="CFG for 'checkstack' function";
+
+	Node0x250f0700 [shape=record,label="{ldblib.c:36:}"];
+	Node0x250f0700 -> Node0x250f8260;
+	Node0x250f0700 -> Node0x250f8330 [weight=2.25];
+	Node0x250f8330 [shape=record,label="{ldblib.c:36:}"];
+	Node0x250f8330 -> Node0x250f8210 [weight=2.25];
+	Node0x250f8330 -> Node0x250f8260;
+	Node0x250f8210 [shape=record,label="{ldblib.c:37:}"];
+	Node0x250f8210 -> Node0x250f8260;
+	Node0x250f8260 [shape=record,label="{ldblib.c:38:}"];
+}

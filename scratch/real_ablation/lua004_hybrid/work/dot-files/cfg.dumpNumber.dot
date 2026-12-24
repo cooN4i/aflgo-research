@@ -1,0 +1,5 @@
+digraph "CFG for 'dumpNumber' function" {
+	label="CFG for 'dumpNumber' function";
+
+	Node0x2dd63e60 [shape=record,label="{ldump.c:79:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'arith_mul' function" {
+	label="CFG for 'arith_mul' function";
+
+	Node0x21e64c20 [shape=record,label="{lstrlib.c:306:}"];
+}

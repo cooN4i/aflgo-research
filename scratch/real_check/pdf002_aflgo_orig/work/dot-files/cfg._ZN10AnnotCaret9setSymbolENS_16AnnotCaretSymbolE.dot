@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10AnnotCaret9setSymbolENS_16AnnotCaretSymbolE' function" {
+	label="CFG for '_ZN10AnnotCaret9setSymbolENS_16AnnotCaretSymbolE' function";
+
+	Node0x16a1b0a0 [shape=record,label="{Annot.cc:5916:}"];
+}

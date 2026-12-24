@@ -1,0 +1,18 @@
+digraph "CFG for '_ZN20SplashGouraudPattern21getParameterizedColorEd15SplashColorModePh' function" {
+	label="CFG for '_ZN20SplashGouraudPattern21getParameterizedColorEd15SplashColorModePh' function";
+
+	Node0x168389c0 [shape=record,label="{SplashOutputDev.cc:198:}"];
+	Node0x168389c0 -> Node0x172de960;
+	Node0x168389c0 -> Node0x172dd780;
+	Node0x172dd780 [shape=record,label="{SplashOutputDev.cc:202:}"];
+	Node0x172dd780 -> Node0x17ba91e0;
+	Node0x172dd780 -> Node0x172dd7d0;
+	Node0x17ba91e0 [shape=record,label="{SplashOutputDev.cc:203:}"];
+	Node0x17ba91e0 -> Node0x172df790;
+	Node0x172df790 [shape=record,label="{SplashOutputDev.cc:204:}"];
+	Node0x172df790 -> Node0x172dd7d0;
+	Node0x172df790 -> Node0x172df790;
+	Node0x172de960 [shape=record,label="{SplashOutputDev.cc:206:}"];
+	Node0x172de960 -> Node0x172dd7d0;
+	Node0x172dd7d0 [shape=record,label="{SplashOutputDev.cc:209:}"];
+}

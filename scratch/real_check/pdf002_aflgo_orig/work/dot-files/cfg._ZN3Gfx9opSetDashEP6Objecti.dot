@@ -1,0 +1,16 @@
+digraph "CFG for '_ZN3Gfx9opSetDashEP6Objecti' function" {
+	label="CFG for '_ZN3Gfx9opSetDashEP6Objecti' function";
+
+	Node0x3f680f70 [shape=record,label="{Gfx.cc:888:}"];
+	Node0x3f680f70 -> Node0x3db10b70;
+	Node0x3f680f70 -> Node0x3f683220;
+	Node0x3f683220 [shape=record,label="{Gfx.cc:893:}"];
+	Node0x3f683220 -> Node0x3f753840;
+	Node0x3f683220 -> Node0x3db10b70;
+	Node0x3f753840 [shape=record,label="{Gfx.cc:894:}"];
+	Node0x3f753840 -> Node0x3f684430;
+	Node0x3f684430 [shape=record,label="{Gfx.cc:895:}"];
+	Node0x3f684430 -> Node0x3db10b70;
+	Node0x3f684430 -> Node0x3f684430;
+	Node0x3db10b70 [shape=record,label="{Gfx.cc:898:}"];
+}

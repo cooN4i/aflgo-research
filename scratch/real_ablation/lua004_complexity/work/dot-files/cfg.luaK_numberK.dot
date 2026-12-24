@@ -1,0 +1,12 @@
+digraph "CFG for 'luaK_numberK' function" {
+	label="CFG for 'luaK_numberK' function";
+
+	Node0x38f42640 [shape=record,label="{lcode.c:603:}"];
+	Node0x38f42640 -> Node0x39061a80;
+	Node0x38f42640 -> Node0x39061b20;
+	Node0x39061a80 [shape=record,label="{lcode.c:607:}"];
+	Node0x39061a80 -> Node0x39062390;
+	Node0x39061b20 [shape=record,label="{lcode.c:610:}"];
+	Node0x39061b20 -> Node0x39062390;
+	Node0x39062390 [shape=record,label="{lcode.c:619:}"];
+}

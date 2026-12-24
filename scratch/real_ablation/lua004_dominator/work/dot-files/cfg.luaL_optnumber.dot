@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_optnumber' function" {
+	label="CFG for 'luaL_optnumber' function";
+
+	Node0x3c63eb20 [shape=record,label="{lauxlib.c:430:}"];
+	Node0x3c63eb20 -> Node0x3c643bd0 [weight=0.2];
+	Node0x3c63eb20 -> Node0x3c643b80 [weight=0.2];
+	Node0x3c643b80 [shape=record,label="{lauxlib.c:430:}"];
+	Node0x3c643b80 -> Node0x3c643bd0 [weight=0.2];
+	Node0x3c643bd0 [shape=record,label="{lauxlib.c:430:}"];
+}

@@ -1,0 +1,17 @@
+digraph "CFG for 'hookf' function" {
+	label="CFG for 'hookf' function";
+
+	Node0x250de340 [shape=record,label="{ldblib.c:326:}"];
+	Node0x250de340 -> Node0x250e0070;
+	Node0x250de340 -> Node0x250e00c0;
+	Node0x250e0070 [shape=record,label="{ldblib.c:329:}"];
+	Node0x250e0070 -> Node0x250f4ce0;
+	Node0x250e0070 -> Node0x250f4d80;
+	Node0x250f4ce0 [shape=record,label="{ldblib.c:331:}"];
+	Node0x250f4ce0 -> Node0x250f4d30;
+	Node0x250f4d80 [shape=record,label="{ldblib.c:332:}"];
+	Node0x250f4d80 -> Node0x250f4d30;
+	Node0x250f4d30 [shape=record,label="{ldblib.c:334:}"];
+	Node0x250f4d30 -> Node0x250e00c0;
+	Node0x250e00c0 [shape=record,label="{ldblib.c:336:}"];
+}

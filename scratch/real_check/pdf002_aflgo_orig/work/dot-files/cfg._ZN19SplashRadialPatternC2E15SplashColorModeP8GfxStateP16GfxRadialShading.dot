@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN19SplashRadialPatternC2E15SplashColorModeP8GfxStateP16GfxRadialShading' function" {
+	label="CFG for '_ZN19SplashRadialPatternC2E15SplashColorModeP8GfxStateP16GfxRadialShading' function";
+
+	Node0x1732b8d0 [shape=record,label="{SplashOutputDev.cc:324:}"];
+	Node0x1732b8d0 -> Node0x1584f3c0;
+	Node0x1732b8d0 -> Node0x17331e40;
+	Node0x1584f3c0 [shape=record,label="{SplashOutputDev.cc:334:}"];
+	Node0x1584f3c0 -> Node0x17331e40;
+	Node0x17331e40 [shape=record,label="{SplashOutputDev.cc:335:}"];
+}

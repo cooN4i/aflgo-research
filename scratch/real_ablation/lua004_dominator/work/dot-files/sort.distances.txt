@@ -1,0 +1,6 @@
+ltablib.c:399:,80.0
+ltablib.c:401:,80.0
+ltablib.c:401:,80.0
+ltablib.c:402:,87.05676855895197
+ltablib.c:403:,110.0
+ltablib.c:404:,70.0

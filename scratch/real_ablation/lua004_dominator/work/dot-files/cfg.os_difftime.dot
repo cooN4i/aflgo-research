@@ -1,0 +1,5 @@
+digraph "CFG for 'os_difftime' function" {
+	label="CFG for 'os_difftime' function";
+
+	Node0x336202b0 [shape=record,label="{loslib.c:373:}"];
+}

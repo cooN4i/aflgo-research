@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN20SplashGouraudPattern6isCMYKEv' function" {
+	label="CFG for '_ZN20SplashGouraudPattern6isCMYKEv' function";
+
+	Node0x17dbc8c0 [shape=record,label="{SplashOutputDev.h:147:}"];
+}

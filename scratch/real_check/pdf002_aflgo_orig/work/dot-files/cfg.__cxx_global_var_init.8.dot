@@ -1,0 +1,5 @@
+digraph "CFG for '__cxx_global_var_init.8' function" {
+	label="CFG for '__cxx_global_var_init.8' function";
+
+	Node0x145be870 [shape=record,label="{afl_driver.cpp:73:}"];
+}

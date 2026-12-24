@@ -1,0 +1,35 @@
+digraph "CFG for 'findsetreg' function" {
+	label="CFG for 'findsetreg' function";
+
+	Node0x1c58c2a0 [shape=record,label="{ldebug.c:472:}"];
+	Node0x1c58c2a0 -> Node0x1c5c8310;
+	Node0x1c58c2a0 -> Node0x1c614bb0;
+	Node0x1c5c8310 [shape=record,label="{ldebug.c:474:}"];
+	Node0x1c5c8310 -> Node0x1c614f80;
+	Node0x1c614f80 [shape=record,label="{ldebug.c:475:}"];
+	Node0x1c614f80 -> Node0x1c616d80;
+	Node0x1c614f80 -> Node0x1c616c90;
+	Node0x1c614f80 -> Node0x1c6183f0;
+	Node0x1c614f80 -> Node0x1c618af0;
+	Node0x1c614f80 -> Node0x1c50b6d0;
+	Node0x1c6183f0 [shape=record,label="{ldebug.c:486:}"];
+	Node0x1c6183f0 -> Node0x1c61ba20;
+	Node0x1c6183f0 -> Node0x1c61b9d0;
+	Node0x1c618af0 [shape=record,label="{ldebug.c:491:}"];
+	Node0x1c618af0 -> Node0x1c61ba20;
+	Node0x1c618af0 -> Node0x1c61b9d0;
+	Node0x1c50b6d0 [shape=record,label="{ldebug.c:496:}"];
+	Node0x1c50b6d0 -> Node0x1c61ba20;
+	Node0x1c616d80 [shape=record,label="{ldebug.c:504:}"];
+	Node0x1c616d80 -> Node0x1c61b9d0;
+	Node0x1c616d80 -> Node0x1c61ba20;
+	Node0x1c616c90 [shape=record,label="{ldebug.c:482:}"];
+	Node0x1c616c90 -> Node0x1c61b9d0;
+	Node0x1c616c90 -> Node0x1c61ba20;
+	Node0x1c61b9d0 [shape=record,label="{ldebug.c:508:}"];
+	Node0x1c61b9d0 -> Node0x1c61ba20;
+	Node0x1c61ba20 [shape=record,label="{ldebug.c:474:}"];
+	Node0x1c61ba20 -> Node0x1c614bb0;
+	Node0x1c61ba20 -> Node0x1c614f80;
+	Node0x1c614bb0 [shape=record,label="{ldebug.c:510:}"];
+}

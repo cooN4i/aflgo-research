@@ -1,0 +1,6 @@
+liolib.c:291:,100
+liolib.c:294:,80
+liolib.c:294:,80
+liolib.c:295:,92
+liolib.c:297:,90
+liolib.c:297:,90

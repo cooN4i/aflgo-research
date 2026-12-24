@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK13LinkResetForm7getKindEv' function" {
+	label="CFG for '_ZNK13LinkResetForm7getKindEv' function";
+
+	Node0x28cf3e30 [shape=record,label="{Link.h:512:}"];
+}

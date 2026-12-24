@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK6PDFDoc18getPDFMajorVersionEv' function" {
+	label="CFG for '_ZNK6PDFDoc18getPDFMajorVersionEv' function";
+
+	Node0x3f299bb0 [shape=record,label="{PDFDoc.h:282:}"];
+}

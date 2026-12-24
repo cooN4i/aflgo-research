@@ -1,0 +1,26 @@
+digraph "CFG for 'check_readonly' function" {
+	label="CFG for 'check_readonly' function";
+
+	Node0x17d6d140 [shape=record,label="{lparser.c:278:}"];
+	Node0x17d6d140 -> Node0x17d75fc0;
+	Node0x17d6d140 -> Node0x17d72510 [weight=3.5];
+	Node0x17d6d140 -> Node0x17d73120 [weight=3.5];
+	Node0x17d6d140 -> Node0x17d74800 [weight=3.5];
+	Node0x17d72510 [shape=record,label="{lparser.c:282:}"];
+	Node0x17d72510 -> Node0x17d71ee0;
+	Node0x17d73120 [shape=record,label="{lparser.c:286:}"];
+	Node0x17d73120 -> Node0x17d75fc0;
+	Node0x17d73120 -> Node0x17d73ce0;
+	Node0x17d73ce0 [shape=record,label="{lparser.c:288:}"];
+	Node0x17d73ce0 -> Node0x17d71ee0;
+	Node0x17d74800 [shape=record,label="{lparser.c:292:}"];
+	Node0x17d74800 -> Node0x17d75fc0;
+	Node0x17d74800 -> Node0x17d755e0;
+	Node0x17d755e0 [shape=record,label="{lparser.c:294:}"];
+	Node0x17d755e0 -> Node0x17d71ee0;
+	Node0x17d71ee0 [shape=record,label="{lparser.c:300:}"];
+	Node0x17d71ee0 -> Node0x17d75fc0;
+	Node0x17d71ee0 -> Node0x17d76480;
+	Node0x17d76480 [shape=record,label="{lparser.c:301:}"];
+	Node0x17d75fc0 [shape=record,label="{lparser.c:305:}"];
+}

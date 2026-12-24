@@ -1,0 +1,12 @@
+digraph "CFG for 'math_modf' function" {
+	label="CFG for 'math_modf' function";
+
+	Node0x249bc4f0 [shape=record,label="{lmathlib.c:140:}"];
+	Node0x249bc4f0 -> Node0x249bd150;
+	Node0x249bc4f0 -> Node0x249bd0b0;
+	Node0x249bd0b0 [shape=record,label="{lmathlib.c:141:}"];
+	Node0x249bd0b0 -> Node0x249bd100;
+	Node0x249bd150 [shape=record,label="{lmathlib.c:145:}"];
+	Node0x249bd150 -> Node0x249bd100;
+	Node0x249bd100 [shape=record,label="{lmathlib.c:152:}"];
+}

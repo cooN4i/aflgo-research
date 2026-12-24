@@ -1,0 +1,5 @@
+digraph "CFG for 'block' function" {
+	label="CFG for 'block' function";
+
+	Node0x252256d0 [shape=record,label="{lparser.c:1306:}"];
+}

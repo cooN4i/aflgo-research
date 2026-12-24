@@ -1,0 +1,20 @@
+digraph "CFG for '_ZN14CCITTFaxStreamC2EP6Streamibbiibbi' function" {
+	label="CFG for '_ZN14CCITTFaxStreamC2EP6Streamibbiibbi' function";
+
+	Node0x26e65e70 [shape=record,label="{Stream.cc:1773:}"];
+	Node0x26e65e70 -> Node0x275dde80;
+	Node0x26e65e70 -> Node0x26e6da90;
+	Node0x26e6da90 [shape=record,label="{Stream.cc:1781:}"];
+	Node0x26e6da90 -> Node0x275dde80;
+	Node0x26e6da90 -> Node0x26e6da40;
+	Node0x275dde80 [shape=record,label="{Stream.cc:1784:}"];
+	Node0x275dde80 -> Node0x26e6da40;
+	Node0x26e6da40 [shape=record,label="{Stream.cc:1784:}"];
+	Node0x26e6da40 -> Node0x26d1d3f0;
+	Node0x26e6da40 -> Node0x26d1d350;
+	Node0x26d1d350 [shape=record,label="{Stream.cc:1795:}"];
+	Node0x26d1d350 -> Node0x26d1d3a0;
+	Node0x26d1d3f0 [shape=record,label="{Stream.cc:1798:}"];
+	Node0x26d1d3f0 -> Node0x26d1d3a0;
+	Node0x26d1d3a0 [shape=record,label="{Stream.cc:1800:}"];
+}

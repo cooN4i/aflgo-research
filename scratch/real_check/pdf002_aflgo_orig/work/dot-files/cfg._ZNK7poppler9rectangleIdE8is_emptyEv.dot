@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK7poppler9rectangleIdE8is_emptyEv' function" {
+	label="CFG for '_ZNK7poppler9rectangleIdE8is_emptyEv' function";
+
+	Node0x18585050 [shape=record,label="{poppler-rectangle.h:34:}"];
+	Node0x18585050 -> Node0x18586530;
+	Node0x18585050 -> Node0x185864e0;
+	Node0x18586530 [shape=record,label="{poppler-rectangle.h:34:}"];
+	Node0x18586530 -> Node0x185864e0;
+	Node0x185864e0 [shape=record,label="{poppler-rectangle.h:34:}"];
+}

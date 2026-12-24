@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK9LinkNamed4isOkEv' function" {
+	label="CFG for '_ZNK9LinkNamed4isOkEv' function";
+
+	Node0x28ce4860 [shape=record,label="{Link.h:278:}"];
+}

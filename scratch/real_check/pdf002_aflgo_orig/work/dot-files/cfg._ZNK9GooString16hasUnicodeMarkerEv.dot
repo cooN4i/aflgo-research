@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK9GooString16hasUnicodeMarkerEv' function" {
+	label="CFG for '_ZNK9GooString16hasUnicodeMarkerEv' function";
+
+	Node0x12fb6960 [shape=record,label="{GooString.h:237:}"];
+}

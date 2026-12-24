@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN18PostScriptFunctionD0Ev' function" {
+	label="CFG for '_ZN18PostScriptFunctionD0Ev' function";
+
+	Node0x3caf9a20 [shape=record,label="{Function.cc:1172:}"];
+}

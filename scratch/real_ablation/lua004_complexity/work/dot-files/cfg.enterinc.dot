@@ -1,0 +1,5 @@
+digraph "CFG for 'enterinc' function" {
+	label="CFG for 'enterinc' function";
+
+	Node0x2df4dd0 [shape=record,label="{lgc.c:1309:}"];
+}

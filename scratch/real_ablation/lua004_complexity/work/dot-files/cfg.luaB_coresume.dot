@@ -1,0 +1,12 @@
+digraph "CFG for 'luaB_coresume' function" {
+	label="CFG for 'luaB_coresume' function";
+
+	Node0x3045ae10 [shape=record,label="{lcorolib.c:57:}"];
+	Node0x3045ae10 -> Node0x30482a80;
+	Node0x3045ae10 -> Node0x30389db0;
+	Node0x30389db0 [shape=record,label="{lcorolib.c:61:}"];
+	Node0x30389db0 -> Node0x30483780;
+	Node0x30482a80 [shape=record,label="{lcorolib.c:66:}"];
+	Node0x30482a80 -> Node0x30483780;
+	Node0x30483780 [shape=record,label="{lcorolib.c:70:}"];
+}

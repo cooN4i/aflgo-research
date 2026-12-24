@@ -1,0 +1,34 @@
+digraph "CFG for 'luaH_getint' function" {
+	label="CFG for 'luaH_getint' function";
+
+	Node0x3aaf31f0 [shape=record,label="{ltable.c:732:}"];
+	Node0x3aaf31f0 -> Node0x3aabcaf0;
+	Node0x3aaf31f0 -> Node0x3aabcb90;
+	Node0x3aabcaf0 [shape=record,label="{ltable.c:733:}"];
+	Node0x3aabcaf0 -> Node0x3aadcaa0;
+	Node0x3aabcb90 [shape=record,label="{ltable.c:734:}"];
+	Node0x3aabcb90 -> Node0x3aaf7d90;
+	Node0x3aabcb90 -> Node0x3aaf7de0;
+	Node0x3aaf7de0 [shape=record,label="{ltable.c:735:}"];
+	Node0x3aaf7de0 -> Node0x3aaf7cf0 [weight=6.0];
+	Node0x3aaf7de0 -> Node0x3aaf8820 [weight=6.0];
+	Node0x3aaf8820 [shape=record,label="{ltable.c:736:}"];
+	Node0x3aaf8820 -> Node0x3aaf7cf0;
+	Node0x3aaf8820 -> Node0x3aaf7d90;
+	Node0x3aaf7cf0 [shape=record,label="{ltable.c:737:}"];
+	Node0x3aaf7cf0 -> Node0x3aadcaa0;
+	Node0x3aaf7d90 [shape=record,label="{ltable.c:741:}"];
+	Node0x3aaf7d90 -> Node0x3aafaed0;
+	Node0x3aafaed0 [shape=record,label="{ltable.c:741:}"];
+	Node0x3aafaed0 -> Node0x3aafb3c0;
+	Node0x3aafaed0 -> Node0x3aafb370;
+	Node0x3aafb3c0 [shape=record,label="{ltable.c:743:}"];
+	Node0x3aafb3c0 -> Node0x3aafb2d0 [weight=6.0];
+	Node0x3aafb3c0 -> Node0x3aafb370 [weight=6.0];
+	Node0x3aafb2d0 [shape=record,label="{ltable.c:744:}"];
+	Node0x3aafb2d0 -> Node0x3aadcaa0;
+	Node0x3aafb370 [shape=record,label="{ltable.c:746:}"];
+	Node0x3aafb370 -> Node0x3aadcaa0;
+	Node0x3aafb370 -> Node0x3aafaed0;
+	Node0x3aadcaa0 [shape=record,label="{ltable.c:753:}"];
+}

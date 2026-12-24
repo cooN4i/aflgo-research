@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK18PostScriptFunction4copyEv' function" {
+	label="CFG for '_ZNK18PostScriptFunction4copyEv' function";
+
+	Node0x3cece5d0 [shape=record,label="{Function.h:229:}"];
+}

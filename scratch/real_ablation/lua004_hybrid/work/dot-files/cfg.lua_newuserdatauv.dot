@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_newuserdatauv' function" {
+	label="CFG for 'lua_newuserdatauv' function";
+
+	Node0x38dd9c40 [shape=record,label="{lapi.c:1347:}"];
+	Node0x38dd9c40 -> Node0x38ddf170;
+	Node0x38dd9c40 -> Node0x38ddf1c0;
+	Node0x38ddf170 [shape=record,label="{lapi.c:1350:}"];
+	Node0x38ddf170 -> Node0x38ddf1c0;
+	Node0x38ddf1c0 [shape=record,label="{lapi.c:1352:}"];
+}

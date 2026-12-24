@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN19X509CertificateInfo11setNickNameERK9GooString' function" {
+	label="CFG for '_ZN19X509CertificateInfo11setNickNameERK9GooString' function";
+
+	Node0x1efcced0 [shape=record,label="{CertificateInfo.cc:119:}"];
+}

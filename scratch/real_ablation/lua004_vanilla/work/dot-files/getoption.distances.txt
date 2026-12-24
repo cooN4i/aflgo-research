@@ -1,0 +1,8 @@
+lstrlib.c:1431:,78.566932004618096
+lstrlib.c:1446:,80
+lstrlib.c:1447:,80
+lstrlib.c:1448:,80
+lstrlib.c:1450:,72
+lstrlib.c:1452:,70
+lstrlib.c:1463:,80
+lstrlib.c:1466:,70

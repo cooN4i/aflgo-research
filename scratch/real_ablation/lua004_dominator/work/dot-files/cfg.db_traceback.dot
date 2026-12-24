@@ -1,0 +1,15 @@
+digraph "CFG for 'db_traceback' function" {
+	label="CFG for 'db_traceback' function";
+
+	Node0x30443290 [shape=record,label="{ldblib.c:436:}"];
+	Node0x30443290 -> Node0x304888d0;
+	Node0x30443290 -> Node0x30488880 [weight=0.2];
+	Node0x304888d0 [shape=record,label="{ldblib.c:439:}"];
+	Node0x304888d0 -> Node0x30488880 [weight=0.2];
+	Node0x304888d0 -> Node0x304883f0;
+	Node0x304883f0 [shape=record,label="{ldblib.c:440:}"];
+	Node0x304883f0 -> Node0x30488830;
+	Node0x30488880 [shape=record,label="{ldblib.c:442:}"];
+	Node0x30488880 -> Node0x30488830;
+	Node0x30488830 [shape=record,label="{ldblib.c:446:}"];
+}

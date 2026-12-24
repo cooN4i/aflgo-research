@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash10clipToRectEdddd' function" {
+	label="CFG for '_ZN6Splash10clipToRectEdddd' function";
+
+	Node0xbcb4770 [shape=record,label="{Splash.cc:1692:}"];
+}

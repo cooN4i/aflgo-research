@@ -1,0 +1,29 @@
+digraph "CFG for 'lua_pushcclosure' function" {
+	label="CFG for 'lua_pushcclosure' function";
+
+	Node0x22b68b0 [shape=record,label="{lapi.c:583:}"];
+	Node0x22b68b0 -> Node0x22bc810;
+	Node0x22b68b0 -> Node0x22bc8b0;
+	Node0x22bc810 [shape=record,label="{lapi.c:584:}"];
+	Node0x22bc810 -> Node0x22bc860;
+	Node0x22bc8b0 [shape=record,label="{lapi.c:591:}"];
+	Node0x22bc8b0 -> Node0x22be940;
+	Node0x22bc8b0 -> Node0x23e4800;
+	Node0x23e4800 [shape=record,label="{lapi.c:594:}"];
+	Node0x23e4800 -> Node0x233f150;
+	Node0x23e4800 -> Node0x2233f60;
+	Node0x2233f60 [shape=record,label="{lapi.c:595:}"];
+	Node0x2233f60 -> Node0x233f150;
+	Node0x233f150 [shape=record,label="{lapi.c:594:}"];
+	Node0x233f150 -> Node0x22be940;
+	Node0x233f150 -> Node0x2301b40;
+	Node0x2301b40 [shape=record,label="{lapi.c:595:}"];
+	Node0x2301b40 -> Node0x22be940;
+	Node0x2301b40 -> Node0x2301b40;
+	Node0x22be940 [shape=record,label="{lapi.c:599:}"];
+	Node0x22be940 -> Node0x22bdc00;
+	Node0x22be940 -> Node0x22bc860;
+	Node0x22bdc00 [shape=record,label="{lapi.c:601:}"];
+	Node0x22bdc00 -> Node0x22bc860;
+	Node0x22bc860 [shape=record,label="{lapi.c:604:}"];
+}

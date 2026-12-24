@@ -1,0 +1,19 @@
+digraph "CFG for 'markold' function" {
+	label="CFG for 'markold' function";
+
+	Node0xecb7f10 [shape=record,label="{lgc.c:1196:}"];
+	Node0xecb7f10 -> Node0xee06930 [weight=2.25];
+	Node0xecb7f10 -> Node0xee06d00 [weight=2.25];
+	Node0xee06d00 [shape=record,label="{lgc.c:1197:}"];
+	Node0xee06d00 -> Node0xee07180;
+	Node0xee06d00 -> Node0xee06c70;
+	Node0xee07180 [shape=record,label="{lgc.c:1199:}"];
+	Node0xee07180 -> Node0xee06c70;
+	Node0xee07180 -> Node0xee07b30;
+	Node0xee07b30 [shape=record,label="{lgc.c:1201:}"];
+	Node0xee07b30 -> Node0xee06c70;
+	Node0xee06c70 [shape=record,label="{lgc.c:1196:}"];
+	Node0xee06c70 -> Node0xee06930 [weight=2.25];
+	Node0xee06c70 -> Node0xee06d00 [weight=2.25];
+	Node0xee06930 [shape=record,label="{lgc.c:1204:}"];
+}

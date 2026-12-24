@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9GooString6insertEiPKci' function" {
+	label="CFG for '_ZN9GooString6insertEiPKci' function";
+
+	Node0x2721cc10 [shape=record,label="{GooString.h:211:}"];
+}

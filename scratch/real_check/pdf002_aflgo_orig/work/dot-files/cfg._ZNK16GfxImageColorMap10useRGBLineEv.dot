@@ -1,0 +1,16 @@
+digraph "CFG for '_ZNK16GfxImageColorMap10useRGBLineEv' function" {
+	label="CFG for '_ZNK16GfxImageColorMap10useRGBLineEv' function";
+
+	Node0x177203a0 [shape=record,label="{GfxState.h:1220:}"];
+	Node0x177203a0 -> Node0x17d21df0;
+	Node0x177203a0 -> Node0x177204c0;
+	Node0x177204c0 [shape=record,label="{GfxState.h:1220:}"];
+	Node0x177204c0 -> Node0x17720a70;
+	Node0x177204c0 -> Node0x17d21df0;
+	Node0x17d21df0 [shape=record,label="{GfxState.h:1220:}"];
+	Node0x17d21df0 -> Node0x17d25410;
+	Node0x17d21df0 -> Node0x17720a70;
+	Node0x17d25410 [shape=record,label="{GfxState.h:1220:}"];
+	Node0x17d25410 -> Node0x17720a70;
+	Node0x17720a70 [shape=record,label="{GfxState.h:1220:}"];
+}

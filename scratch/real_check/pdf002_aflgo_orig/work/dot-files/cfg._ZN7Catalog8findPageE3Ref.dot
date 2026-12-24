@@ -1,0 +1,21 @@
+digraph "CFG for '_ZN7Catalog8findPageE3Ref' function" {
+	label="CFG for '_ZN7Catalog8findPageE3Ref' function";
+
+	Node0x2ed22240 [shape=record,label="{Catalog.cc:340:}"];
+	Node0x2ed22240 -> Node0x2ed234e0;
+	Node0x2ed234e0 [shape=record,label="{Catalog.cc:340:}"];
+	Node0x2ed234e0 -> Node0x2ed23620;
+	Node0x2ed234e0 -> Node0x2ed24c00;
+	Node0x2ed23620 [shape=record,label="{Catalog.cc:341:}"];
+	Node0x2ed23620 -> Node0x2ed24600;
+	Node0x2ed23620 -> Node0x2ed24650;
+	Node0x2ed24650 [shape=record,label="{Catalog.cc:342:}"];
+	Node0x2ed24650 -> Node0x2d02f410;
+	Node0x2ed24650 -> Node0x2ed24600;
+	Node0x2ed24600 [shape=record,label="{Catalog.cc:344:}"];
+	Node0x2ed24600 -> Node0x2d02f410;
+	Node0x2d02f410 [shape=record,label="{%12}"];
+	Node0x2d02f410 -> Node0x2ed234e0;
+	Node0x2d02f410 -> Node0x2ed24c00;
+	Node0x2ed24c00 [shape=record,label="{Catalog.cc:346:}"];
+}

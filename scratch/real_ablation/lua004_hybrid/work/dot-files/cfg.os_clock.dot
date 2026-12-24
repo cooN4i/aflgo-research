@@ -1,0 +1,5 @@
+digraph "CFG for 'os_clock' function" {
+	label="CFG for 'os_clock' function";
+
+	Node0x12a4cb10 [shape=record,label="{loslib.c:187:}"];
+}

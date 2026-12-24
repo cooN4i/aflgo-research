@@ -1,0 +1,13 @@
+digraph "CFG for 'isneg' function" {
+	label="CFG for 'isneg' function";
+
+	Node0x29d50f40 [shape=record,label="{lobject.c:142:}"];
+	Node0x29d50f40 -> Node0x29d4fae0;
+	Node0x29d50f40 -> Node0x29e18180;
+	Node0x29d50f40 -> Node0x29d51ea0;
+	Node0x29d51ea0 [shape=record,label="{lobject.c:143:}"];
+	Node0x29d51ea0 -> Node0x29e18180;
+	Node0x29e18180 [shape=record,label="{lobject.c:145:}"];
+	Node0x29e18180 -> Node0x29d4fae0;
+	Node0x29d4fae0 [shape=record,label="{lobject.c:145:}"];
+}

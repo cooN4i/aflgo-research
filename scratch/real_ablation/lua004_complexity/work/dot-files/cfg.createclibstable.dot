@@ -1,0 +1,5 @@
+digraph "CFG for 'createclibstable' function" {
+	label="CFG for 'createclibstable' function";
+
+	Node0xf0b2780 [shape=record,label="{loadlib.c:731:}"];
+}

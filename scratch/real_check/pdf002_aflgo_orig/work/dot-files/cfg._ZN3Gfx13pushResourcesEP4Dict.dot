@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN3Gfx13pushResourcesEP4Dict' function" {
+	label="CFG for '_ZN3Gfx13pushResourcesEP4Dict' function";
+
+	Node0x3fc38fa0 [shape=record,label="{Gfx.cc:5353:}"];
+}

@@ -1,0 +1,18 @@
+digraph "CFG for '_ZNK12FoFiTrueType9seekTableEPKc' function" {
+	label="CFG for '_ZNK12FoFiTrueType9seekTableEPKc' function";
+
+	Node0x3b692c60 [shape=record,label="{FoFiTrueType.cc:1685:}"];
+	Node0x3b692c60 -> Node0x3bc1e670;
+	Node0x3b692c60 -> Node0x3b6964e0;
+	Node0x3bc1e670 [shape=record,label="{FoFiTrueType.cc:1687:}"];
+	Node0x3bc1e670 -> Node0x3b695650;
+	Node0x3b695650 [shape=record,label="{FoFiTrueType.cc:1687:}"];
+	Node0x3b695650 -> Node0x3b6cd990;
+	Node0x3b695650 -> Node0x3b6955c0;
+	Node0x3b6955c0 [shape=record,label="{FoFiTrueType.cc:1686:}"];
+	Node0x3b6955c0 -> Node0x3b695650;
+	Node0x3b6955c0 -> Node0x3b6964e0;
+	Node0x3b6cd990 [shape=record,label="{FoFiTrueType.cc:1687:}"];
+	Node0x3b6cd990 -> Node0x3b6964e0;
+	Node0x3b6964e0 [shape=record,label="{FoFiTrueType.cc:1692:}"];
+}

@@ -1,0 +1,11 @@
+digraph "CFG for 'luaD_closeprotected' function" {
+	label="CFG for 'luaD_closeprotected' function";
+
+	Node0x34472170 [shape=record,label="{ldo.c:879:}"];
+	Node0x34472170 -> Node0x344832b0;
+	Node0x34472170 -> Node0x34482b70;
+	Node0x34482b70 [shape=record,label="{ldo.c:888:}"];
+	Node0x34482b70 -> Node0x344832b0;
+	Node0x34482b70 -> Node0x34482b70;
+	Node0x344832b0 [shape=record,label="{ldo.c:886:}"];
+}

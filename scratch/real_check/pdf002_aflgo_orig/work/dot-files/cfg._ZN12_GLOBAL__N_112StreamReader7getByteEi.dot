@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN12_GLOBAL__N_112StreamReader7getByteEi' function" {
+	label="CFG for '_ZN12_GLOBAL__N_112StreamReader7getByteEi' function";
+
+	Node0x10daf650 [shape=record,label="{FoFiIdentifier.cc:330:}"];
+	Node0x10daf650 -> Node0x10db0500;
+	Node0x10daf650 -> Node0x10daf800;
+	Node0x10db0500 [shape=record,label="{FoFiIdentifier.cc:333:}"];
+	Node0x10db0500 -> Node0x10daf800;
+	Node0x10daf800 [shape=record,label="{FoFiIdentifier.cc:334:}"];
+}

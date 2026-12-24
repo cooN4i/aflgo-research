@@ -1,0 +1,19 @@
+digraph "CFG for 'singlematch' function" {
+	label="CFG for 'singlematch' function";
+
+	Node0x1f5b7bc0 [shape=record,label="{lstrlib.c:472:}"];
+	Node0x1f5b7bc0 -> Node0x1f572080 [weight=2.25];
+	Node0x1f5b7bc0 -> Node0x1f5b7d40 [weight=2.25];
+	Node0x1f572080 [shape=record,label="{lstrlib.c:475:}"];
+	Node0x1f572080 -> Node0x1f572ec0 [weight=3.5];
+	Node0x1f572080 -> Node0x1f5b7d40 [weight=3.5];
+	Node0x1f572080 -> Node0x1f573300 [weight=3.5];
+	Node0x1f572080 -> Node0x1f5738c0 [weight=3.5];
+	Node0x1f573300 [shape=record,label="{lstrlib.c:478:}"];
+	Node0x1f573300 -> Node0x1f5b7d40;
+	Node0x1f5738c0 [shape=record,label="{lstrlib.c:479:}"];
+	Node0x1f5738c0 -> Node0x1f5b7d40;
+	Node0x1f572ec0 [shape=record,label="{lstrlib.c:480:}"];
+	Node0x1f572ec0 -> Node0x1f5b7d40 [weight=2.25];
+	Node0x1f5b7d40 [shape=record,label="{lstrlib.c:483:}"];
+}

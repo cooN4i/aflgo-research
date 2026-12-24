@@ -1,0 +1,10 @@
+digraph "CFG for 'finishrawget' function" {
+	label="CFG for 'finishrawget' function";
+
+	Node0xe08fa80 [shape=record,label="{lapi.c:717:}"];
+	Node0xe08fa80 -> Node0xe0907c0;
+	Node0xe08fa80 -> Node0xe090810;
+	Node0xe090810 [shape=record,label="{lapi.c:720:}"];
+	Node0xe090810 -> Node0xe0907c0;
+	Node0xe0907c0 [shape=record,label="{lapi.c:718:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'newlabelentry' function" {
+	label="CFG for 'newlabelentry' function";
+
+	Node0x17d20880 [shape=record,label="{lparser.c:561:}"];
+}

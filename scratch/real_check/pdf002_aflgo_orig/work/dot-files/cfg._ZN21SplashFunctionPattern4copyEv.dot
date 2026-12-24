@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN21SplashFunctionPattern4copyEv' function" {
+	label="CFG for '_ZN21SplashFunctionPattern4copyEv' function";
+
+	Node0x17e26770 [shape=record,label="{SplashOutputDev.h:64:}"];
+}

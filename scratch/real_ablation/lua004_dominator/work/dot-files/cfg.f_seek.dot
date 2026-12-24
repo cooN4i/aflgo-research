@@ -1,0 +1,12 @@
+digraph "CFG for 'f_seek' function" {
+	label="CFG for 'f_seek' function";
+
+	Node0x36f3b280 [shape=record,label="{liolib.c:700:}"];
+	Node0x36f3b280 -> Node0x36f43760;
+	Node0x36f3b280 -> Node0x36f43870 [weight=0.2];
+	Node0x36f43870 [shape=record,label="{liolib.c:708:}"];
+	Node0x36f43870 -> Node0x36f44b40;
+	Node0x36f43760 [shape=record,label="{liolib.c:710:}"];
+	Node0x36f43760 -> Node0x36f44b40;
+	Node0x36f44b40 [shape=record,label="{liolib.c:713:}"];
+}

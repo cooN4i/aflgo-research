@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN7PSStack8topIsIntEv' function" {
+	label="CFG for '_ZN7PSStack8topIsIntEv' function";
+
+	Node0x3cb01410 [shape=record,label="{Function.cc:980:}"];
+	Node0x3cb01410 -> Node0x3cb01670;
+	Node0x3cb01410 -> Node0x3cb01620;
+	Node0x3cb01670 [shape=record,label="{Function.cc:980:}"];
+	Node0x3cb01670 -> Node0x3cb01620;
+	Node0x3cb01620 [shape=record,label="{Function.cc:980:}"];
+}

@@ -1,0 +1,19 @@
+digraph "CFG for '_ZN4XRef14isRefEncryptedE3Ref' function" {
+	label="CFG for '_ZN4XRef14isRefEncryptedE3Ref' function";
+
+	Node0x127867a0 [shape=record,label="{XRef.cc:1045:}"];
+	Node0x127867a0 -> Node0x127aba60;
+	Node0x127867a0 -> Node0x11949970;
+	Node0x127aba60 [shape=record,label="{XRef.cc:1052:}"];
+	Node0x127aba60 -> Node0x11949970;
+	Node0x127aba60 -> Node0x127ac680;
+	Node0x127aba60 -> Node0x122d7c00;
+	Node0x127ac680 [shape=record,label="{XRef.cc:1054:}"];
+	Node0x127ac680 -> Node0x11949970;
+	Node0x127ac680 -> Node0x127ac7f0;
+	Node0x127ac7f0 [shape=record,label="{XRef.cc:1054:}"];
+	Node0x127ac7f0 -> Node0x11949970;
+	Node0x122d7c00 [shape=record,label="{XRef.cc:1058:}"];
+	Node0x122d7c00 -> Node0x11949970;
+	Node0x11949970 [shape=record,label="{XRef.cc:1067:}"];
+}

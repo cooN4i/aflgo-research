@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash11getLineJoinEv' function" {
+	label="CFG for '_ZN6Splash11getLineJoinEv' function";
+
+	Node0xbc900c0 [shape=record,label="{Splash.cc:1530:}"];
+}

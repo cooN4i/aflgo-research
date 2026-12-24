@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN14LinkJavaScript12createObjectEP4XRefRK9GooString' function" {
+	label="CFG for '_ZN14LinkJavaScript12createObjectEP4XRefRK9GooString' function";
+
+	Node0x2889c1e0 [shape=record,label="{Link.cc:769:}"];
+}

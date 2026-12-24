@@ -1,0 +1,29 @@
+digraph "CFG for '_ZN11JBIG2Stream14discardSegmentEj' function" {
+	label="CFG for '_ZN11JBIG2Stream14discardSegmentEj' function";
+
+	Node0x27790350 [shape=record,label="{JBIG2Stream.cc:3972:}"];
+	Node0x27790350 -> Node0x27797340;
+	Node0x27790350 -> Node0x27797f70;
+	Node0x27797340 [shape=record,label="{JBIG2Stream.cc:3973:}"];
+	Node0x27797340 -> Node0x27798170;
+	Node0x27797340 -> Node0x277972a0;
+	Node0x27798170 [shape=record,label="{JBIG2Stream.cc:3974:}"];
+	Node0x27798170 -> Node0x27799fa0;
+	Node0x277972a0 [shape=record,label="{JBIG2Stream.cc:3972:}"];
+	Node0x277972a0 -> Node0x27797340;
+	Node0x277972a0 -> Node0x27797f70;
+	Node0x27797f70 [shape=record,label="{JBIG2Stream.cc:3972:}"];
+	Node0x27797f70 -> Node0x2779a770;
+	Node0x27797f70 -> Node0x2779af20;
+	Node0x2779a770 [shape=record,label="{JBIG2Stream.cc:3979:}"];
+	Node0x2779a770 -> Node0x2779b120;
+	Node0x2779a770 -> Node0x2779a690;
+	Node0x2779b120 [shape=record,label="{JBIG2Stream.cc:3980:}"];
+	Node0x2779b120 -> Node0x2779af20;
+	Node0x2779a690 [shape=record,label="{JBIG2Stream.cc:3978:}"];
+	Node0x2779a690 -> Node0x2779a770;
+	Node0x2779a690 -> Node0x2779af20;
+	Node0x2779af20 [shape=record,label="{JBIG2Stream.cc:3978:}"];
+	Node0x2779af20 -> Node0x27799fa0;
+	Node0x27799fa0 [shape=record,label="{JBIG2Stream.cc:3984:}"];
+}

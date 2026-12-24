@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN14RGBGrayEncoderC2EP6Stream' function" {
+	label="CFG for '_ZN14RGBGrayEncoderC2EP6Stream' function";
+
+	Node0x27109ec0 [shape=record,label="{Stream.cc:5136:}"];
+}

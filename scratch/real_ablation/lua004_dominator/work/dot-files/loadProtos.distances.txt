@@ -1,0 +1,13 @@
+lundump.c:193:,110.0
+lundump.c:196:,101.8
+lundump.c:196:,101.8
+lundump.c:196:,101.8
+lundump.c:196:,101.8
+lundump.c:197:,101.8
+lundump.c:198:,101.4
+lundump.c:198:,101.4
+lundump.c:197:,101.8
+lundump.c:199:,101.2
+lundump.c:200:,101.2
+lundump.c:200:,101.2
+lundump.c:201:,100.0

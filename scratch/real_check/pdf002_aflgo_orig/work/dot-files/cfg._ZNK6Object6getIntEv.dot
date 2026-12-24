@@ -1,0 +1,9 @@
+digraph "CFG for '_ZNK6Object6getIntEv' function" {
+	label="CFG for '_ZNK6Object6getIntEv' function";
+
+	Node0x2fbced30 [shape=record,label="{Object.h:383:}"];
+	Node0x2fbced30 -> Node0x2fbcff30;
+	Node0x2fbced30 -> Node0x2fbd0960;
+	Node0x2fbd0960 [shape=record,label="{Object.h:383:}"];
+	Node0x2fbcff30 [shape=record,label="{Object.h:384:}"];
+}

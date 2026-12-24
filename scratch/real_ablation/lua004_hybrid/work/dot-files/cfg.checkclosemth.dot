@@ -1,0 +1,9 @@
+digraph "CFG for 'checkclosemth' function" {
+	label="CFG for 'checkclosemth' function";
+
+	Node0x4b7a530 [shape=record,label="{lfunc.c:127:}"];
+	Node0x4b7a530 -> Node0x4b88fa0;
+	Node0x4b7a530 -> Node0x4b8aa80;
+	Node0x4b88fa0 [shape=record,label="{lfunc.c:129:}"];
+	Node0x4b8aa80 [shape=record,label="{lfunc.c:134:}"];
+}

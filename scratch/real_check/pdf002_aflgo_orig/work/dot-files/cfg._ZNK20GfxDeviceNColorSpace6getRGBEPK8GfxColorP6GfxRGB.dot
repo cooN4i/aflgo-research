@@ -1,0 +1,19 @@
+digraph "CFG for '_ZNK20GfxDeviceNColorSpace6getRGBEPK8GfxColorP6GfxRGB' function" {
+	label="CFG for '_ZNK20GfxDeviceNColorSpace6getRGBEPK8GfxColorP6GfxRGB' function";
+
+	Node0x3a785700 [shape=record,label="{GfxState.cc:2986:}"];
+	Node0x3a785700 -> Node0x3a78ac00;
+	Node0x3a785700 -> Node0x3a78a900;
+	Node0x3a78ac00 [shape=record,label="{GfxState.cc:2990:}"];
+	Node0x3a78ac00 -> Node0x3a78ac90;
+	Node0x3a78ac90 [shape=record,label="{GfxState.cc:2991:}"];
+	Node0x3a78ac90 -> Node0x3a78a900;
+	Node0x3a78ac90 -> Node0x3a78ac90;
+	Node0x3a78a900 [shape=record,label="{GfxState.cc:2993:}"];
+	Node0x3a78a900 -> Node0x3a78c5f0;
+	Node0x3a78a900 -> Node0x3a78c000;
+	Node0x3a78c5f0 [shape=record,label="{GfxState.cc:2995:}"];
+	Node0x3a78c5f0 -> Node0x3a78c5f0;
+	Node0x3a78c5f0 -> Node0x3a78c000;
+	Node0x3a78c000 [shape=record,label="{GfxState.cc:2997:}"];
+}

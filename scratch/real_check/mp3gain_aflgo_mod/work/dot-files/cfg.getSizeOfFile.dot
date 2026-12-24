@@ -1,0 +1,10 @@
+digraph "CFG for 'getSizeOfFile' function" {
+	label="CFG for 'getSizeOfFile' function";
+
+	Node0xbbde860 [shape=record,label="{mp3gain.c:497:}"];
+	Node0xbbde860 -> Node0xbbe0030;
+	Node0xbbde860 -> Node0xbbdffe0;
+	Node0xbbdffe0 [shape=record,label="{mp3gain.c:499:}"];
+	Node0xbbdffe0 -> Node0xbbe0030;
+	Node0xbbe0030 [shape=record,label="{mp3gain.c:504:}"];
+}

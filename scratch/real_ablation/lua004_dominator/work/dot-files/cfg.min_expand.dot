@@ -1,0 +1,13 @@
+digraph "CFG for 'min_expand' function" {
+	label="CFG for 'min_expand' function";
+
+	Node0x21d05ec0 [shape=record,label="{lstrlib.c:523:}"];
+	Node0x21d05ec0 -> Node0x21d587a0 [weight=0.2];
+	Node0x21d587a0 [shape=record,label="{lstrlib.c:524:}"];
+	Node0x21d587a0 -> Node0x21d59800;
+	Node0x21d587a0 -> Node0x21d06040;
+	Node0x21d59800 [shape=record,label="{lstrlib.c:527:}"];
+	Node0x21d59800 -> Node0x21d06040;
+	Node0x21d59800 -> Node0x21d587a0 [weight=0.2];
+	Node0x21d06040 [shape=record,label="{lstrlib.c:531:}"];
+}

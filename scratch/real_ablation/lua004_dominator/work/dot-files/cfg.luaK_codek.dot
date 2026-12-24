@@ -1,0 +1,12 @@
+digraph "CFG for 'luaK_codek' function" {
+	label="CFG for 'luaK_codek' function";
+
+	Node0xdb7b9c0 [shape=record,label="{lcode.c:452:}"];
+	Node0xdb7b9c0 -> Node0xdcdc2f0 [weight=0.2];
+	Node0xdb7b9c0 -> Node0xdcdc390 [weight=0.2];
+	Node0xdcdc2f0 [shape=record,label="{lcode.c:453:}"];
+	Node0xdcdc2f0 -> Node0xdcda610;
+	Node0xdcdc390 [shape=record,label="{lcode.c:455:}"];
+	Node0xdcdc390 -> Node0xdcda610;
+	Node0xdcda610 [shape=record,label="{lcode.c:459:}"];
+}

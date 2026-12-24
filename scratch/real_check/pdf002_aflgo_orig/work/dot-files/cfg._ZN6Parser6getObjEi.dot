@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Parser6getObjEi' function" {
+	label="CFG for '_ZN6Parser6getObjEi' function";
+
+	Node0x3724d120 [shape=record,label="{Parser.cc:67:}"];
+}

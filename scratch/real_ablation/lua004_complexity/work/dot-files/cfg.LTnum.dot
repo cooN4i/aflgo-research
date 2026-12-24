@@ -1,0 +1,22 @@
+digraph "CFG for 'LTnum' function" {
+	label="CFG for 'LTnum' function";
+
+	Node0x35d73a20 [shape=record,label="{lvm.c:478:}"];
+	Node0x35d73a20 -> Node0x35d744f0;
+	Node0x35d73a20 -> Node0x35d74590;
+	Node0x35d744f0 [shape=record,label="{lvm.c:479:}"];
+	Node0x35d744f0 -> Node0x35cc5b50;
+	Node0x35d744f0 -> Node0x35cc5bf0;
+	Node0x35cc5b50 [shape=record,label="{lvm.c:481:}"];
+	Node0x35cc5b50 -> Node0x35bb75e0;
+	Node0x35cc5bf0 [shape=record,label="{lvm.c:483:}"];
+	Node0x35cc5bf0 -> Node0x35bb75e0;
+	Node0x35d74590 [shape=record,label="{lvm.c:486:}"];
+	Node0x35d74590 -> Node0x359cda50 [weight=1.402];
+	Node0x35d74590 -> Node0x35be3b10 [weight=1.402];
+	Node0x359cda50 [shape=record,label="{lvm.c:488:}"];
+	Node0x359cda50 -> Node0x35bb75e0;
+	Node0x35be3b10 [shape=record,label="{lvm.c:490:}"];
+	Node0x35be3b10 -> Node0x35bb75e0;
+	Node0x35bb75e0 [shape=record,label="{lvm.c:492:}"];
+}

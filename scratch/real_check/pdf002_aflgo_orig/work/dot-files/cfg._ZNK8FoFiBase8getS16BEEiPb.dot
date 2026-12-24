@@ -1,0 +1,15 @@
+digraph "CFG for '_ZNK8FoFiBase8getS16BEEiPb' function" {
+	label="CFG for '_ZNK8FoFiBase8getS16BEEiPb' function";
+
+	Node0x302a6ce0 [shape=record,label="{FoFiBase.cc:119:}"];
+	Node0x302a6ce0 -> Node0x302a8e00;
+	Node0x302a6ce0 -> Node0x302a8ea0;
+	Node0x302a8ea0 [shape=record,label="{FoFiBase.cc:119:}"];
+	Node0x302a8ea0 -> Node0x302a8e50;
+	Node0x302a8ea0 -> Node0x302a8e00;
+	Node0x302a8e00 [shape=record,label="{FoFiBase.cc:120:}"];
+	Node0x302a8e00 -> Node0x302a9d60;
+	Node0x302a8e50 [shape=record,label="{FoFiBase.cc:123:}"];
+	Node0x302a8e50 -> Node0x302a9d60;
+	Node0x302a9d60 [shape=record,label="{FoFiBase.cc:129:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK20GfxIndexedColorSpace14useGetCMYKLineEv' function" {
+	label="CFG for '_ZNK20GfxIndexedColorSpace14useGetCMYKLineEv' function";
+
+	Node0x3b4b8560 [shape=record,label="{GfxState.h:632:}"];
+}

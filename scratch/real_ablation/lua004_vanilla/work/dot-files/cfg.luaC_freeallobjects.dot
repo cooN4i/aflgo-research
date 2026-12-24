@@ -1,0 +1,5 @@
+digraph "CFG for 'luaC_freeallobjects' function" {
+	label="CFG for 'luaC_freeallobjects' function";
+
+	Node0x1e516c90 [shape=record,label="{lgc.c:1504:}"];
+}

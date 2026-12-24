@@ -1,0 +1,5 @@
+digraph "CFG for 'warnfoff' function" {
+	label="CFG for 'warnfoff' function";
+
+	Node0x10254060 [shape=record,label="{lauxlib.c:1059:}"];
+}

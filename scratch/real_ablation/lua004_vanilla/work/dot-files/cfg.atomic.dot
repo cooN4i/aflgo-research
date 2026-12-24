@@ -1,0 +1,18 @@
+digraph "CFG for 'atomic' function" {
+	label="CFG for 'atomic' function";
+
+	Node0x1e565350 [shape=record,label="{lgc.c:1517:}"];
+	Node0x1e565350 -> Node0x1e569c50;
+	Node0x1e565350 -> Node0x1e569c00;
+	Node0x1e569c00 [shape=record,label="{lgc.c:1525:}"];
+	Node0x1e569c00 -> Node0x1e569c50;
+	Node0x1e569c50 [shape=record,label="{lgc.c:1527:}"];
+	Node0x1e569c50 -> Node0x1e56a6b0;
+	Node0x1e569c50 -> Node0x1e56a700;
+	Node0x1e56a700 [shape=record,label="{lgc.c:1527:}"];
+	Node0x1e56a700 -> Node0x1e56a6b0;
+	Node0x1e56a700 -> Node0x1e56a660;
+	Node0x1e56a660 [shape=record,label="{lgc.c:1527:}"];
+	Node0x1e56a660 -> Node0x1e56a6b0;
+	Node0x1e56a6b0 [shape=record,label="{lgc.c:1528:}"];
+}

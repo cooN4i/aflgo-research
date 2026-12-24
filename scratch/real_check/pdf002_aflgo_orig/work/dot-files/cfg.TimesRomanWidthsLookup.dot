@@ -1,0 +1,24 @@
+digraph "CFG for 'TimesRomanWidthsLookup' function" {
+	label="CFG for 'TimesRomanWidthsLookup' function";
+
+	Node0x2b0972b0 [shape=record,label="{TimesRomanWidths.gperf:126:}"];
+	Node0x2b0972b0 -> Node0x2b10b820;
+	Node0x2b0972b0 -> Node0x2b10b870;
+	Node0x2b10b820 [shape=record,label="{TimesRomanWidths.gperf:127:}"];
+	Node0x2b10b820 -> Node0x2afa4530;
+	Node0x2b10b820 -> Node0x2b149e70;
+	Node0x2afa4530 [shape=record,label="{TimesRomanWidths.gperf:130:}"];
+	Node0x2afa4530 -> Node0x2b147ec0;
+	Node0x2afa4530 -> Node0x2b10b7d0;
+	Node0x2b147ec0 [shape=record,label="{TimesRomanWidths.gperf:132:}"];
+	Node0x2b147ec0 -> Node0x2b149e70;
+	Node0x2b147ec0 -> Node0x2b10b7d0;
+	Node0x2b10b7d0 [shape=record,label="{%17}"];
+	Node0x2b10b7d0 -> Node0x2b149e70;
+	Node0x2b149e70 [shape=record,label="{%18}"];
+	Node0x2b149e70 -> Node0x2b10b870;
+	Node0x2b149e70 -> Node0x2b0973e0;
+	Node0x2b10b870 [shape=record,label="{TimesRomanWidths.gperf:136:}"];
+	Node0x2b10b870 -> Node0x2b0973e0;
+	Node0x2b0973e0 [shape=record,label="{TimesRomanWidths.gperf:137:}"];
+}

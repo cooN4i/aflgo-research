@@ -1,0 +1,12 @@
+digraph "CFG for 'LTfloatint' function" {
+	label="CFG for 'LTfloatint' function";
+
+	Node0x35cc48a0 [shape=record,label="{lvm.c:444:}"];
+	Node0x35cc48a0 -> Node0x35be5b80 [weight=3.712];
+	Node0x35cc48a0 -> Node0x35be5c20 [weight=3.712];
+	Node0x35be5b80 [shape=record,label="{lvm.c:445:}"];
+	Node0x35be5b80 -> Node0x35be6710;
+	Node0x35be5c20 [shape=record,label="{lvm.c:447:}"];
+	Node0x35be5c20 -> Node0x35be6710;
+	Node0x35be6710 [shape=record,label="{lvm.c:453:}"];
+}

@@ -1,0 +1,15 @@
+digraph "CFG for 'pushglobalfuncname' function" {
+	label="CFG for 'pushglobalfuncname' function";
+
+	Node0x10207520 [shape=record,label="{lauxlib.c:80:}"];
+	Node0x10207520 -> Node0x10211cf0;
+	Node0x10207520 -> Node0x1020f260;
+	Node0x1020f260 [shape=record,label="{lauxlib.c:84:}"];
+	Node0x1020f260 -> Node0x1020fa10;
+	Node0x1020f260 -> Node0x10210380;
+	Node0x1020fa10 [shape=record,label="{lauxlib.c:86:}"];
+	Node0x1020fa10 -> Node0x10210380;
+	Node0x10210380 [shape=record,label="{lauxlib.c:89:}"];
+	Node0x10210380 -> Node0x10211cf0;
+	Node0x10211cf0 [shape=record,label="{lauxlib.c:97:}"];
+}

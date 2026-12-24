@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_setlocal' function" {
+	label="CFG for 'lua_setlocal' function";
+
+	Node0xa3739b0 [shape=record,label="{ldebug.c:247:}"];
+	Node0xa3739b0 -> Node0xa382d50;
+	Node0xa3739b0 -> Node0xa382d00;
+	Node0xa382d00 [shape=record,label="{ldebug.c:252:}"];
+	Node0xa382d00 -> Node0xa382d50;
+	Node0xa382d50 [shape=record,label="{ldebug.c:257:}"];
+}

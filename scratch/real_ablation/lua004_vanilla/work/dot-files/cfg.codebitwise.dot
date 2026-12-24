@@ -1,0 +1,23 @@
+digraph "CFG for 'codebitwise' function" {
+	label="CFG for 'codebitwise' function";
+
+	Node0x1c3353c0 [shape=record,label="{lcode.c:1489:}"];
+	Node0x1c3353c0 -> Node0x1c3bd690;
+	Node0x1c3353c0 -> Node0x1c3bd640;
+	Node0x1c3bd690 [shape=record,label="{lcode.c:1489:}"];
+	Node0x1c3bd690 -> Node0x1c3bd640;
+	Node0x1c3bd690 -> Node0x1c3bd5a0;
+	Node0x1c3bd5a0 [shape=record,label="{lcode.c:1490:}"];
+	Node0x1c3bd5a0 -> Node0x1c3bd5f0;
+	Node0x1c3bd640 [shape=record,label="{lcode.c:1493:}"];
+	Node0x1c3bd640 -> Node0x1c3be3f0;
+	Node0x1c3bd640 -> Node0x1c3be350;
+	Node0x1c3be3f0 [shape=record,label="{lcode.c:1493:}"];
+	Node0x1c3be3f0 -> Node0x1c3be350;
+	Node0x1c3be3f0 -> Node0x1c3bd5f0;
+	Node0x1c3be350 [shape=record,label="{lcode.c:1494:}"];
+	Node0x1c3be350 -> Node0x1c3bf160;
+	Node0x1c3bd5f0 [shape=record,label="{lcode.c:1498:}"];
+	Node0x1c3bd5f0 -> Node0x1c3bf160;
+	Node0x1c3bf160 [shape=record,label="{lcode.c:1503:}"];
+}

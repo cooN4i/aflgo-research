@@ -1,0 +1,5 @@
+digraph "CFG for 'luaK_reserveregs' function" {
+	label="CFG for 'luaK_reserveregs' function";
+
+	Node0x1b03b290 [shape=record,label="{lcode.c:481:}"];
+}

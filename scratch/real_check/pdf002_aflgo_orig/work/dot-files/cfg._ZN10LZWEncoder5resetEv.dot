@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN10LZWEncoder5resetEv' function" {
+	label="CFG for '_ZN10LZWEncoder5resetEv' function";
+
+	Node0x270ce480 [shape=record,label="{Stream.cc:4956:}"];
+	Node0x270ce480 -> Node0x270d4260;
+	Node0x270d4260 [shape=record,label="{Stream.cc:4960:}"];
+	Node0x270d4260 -> Node0x270cea10;
+	Node0x270d4260 -> Node0x270d4260;
+	Node0x270cea10 [shape=record,label="{Stream.cc:4964:}"];
+}

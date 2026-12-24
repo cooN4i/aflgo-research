@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN17GfxShadingPattern10getShadingEv' function" {
+	label="CFG for '_ZN17GfxShadingPattern10getShadingEv' function";
+
+	Node0x3e28cbe0 [shape=record,label="{GfxState.h:840:}"];
+}

@@ -1,0 +1,24 @@
+digraph "CFG for 'ReadMP3ID3v1Tag' function" {
+	label="CFG for 'ReadMP3ID3v1Tag' function";
+
+	Node0x269a5e60 [shape=record,label="{apetag.c:20:}"];
+	Node0x269a5e60 -> Node0x26a44b90;
+	Node0x269a5e60 -> Node0x26a44520;
+	Node0x26a44520 [shape=record,label="{apetag.c:23:}"];
+	Node0x26a44520 -> Node0x26a44df0;
+	Node0x26a44520 -> Node0x26a44b90;
+	Node0x26a44df0 [shape=record,label="{apetag.c:24:}"];
+	Node0x26a44df0 -> Node0x26a45f20;
+	Node0x26a44df0 -> Node0x26a44b90;
+	Node0x26a45f20 [shape=record,label="{apetag.c:25:}"];
+	Node0x26a45f20 -> Node0x26a46c40;
+	Node0x26a45f20 -> Node0x26a44b90;
+	Node0x26a46c40 [shape=record,label="{apetag.c:28:}"];
+	Node0x26a46c40 -> Node0x26a48560;
+	Node0x26a46c40 -> Node0x26a48510;
+	Node0x26a48510 [shape=record,label="{apetag.c:29:}"];
+	Node0x26a48510 -> Node0x26a48560;
+	Node0x26a48560 [shape=record,label="{apetag.c:30:}"];
+	Node0x26a48560 -> Node0x26a44b90;
+	Node0x26a44b90 [shape=record,label="{apetag.c:35:}"];
+}

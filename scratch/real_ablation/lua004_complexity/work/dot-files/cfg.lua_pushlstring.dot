@@ -1,0 +1,17 @@
+digraph "CFG for 'lua_pushlstring' function" {
+	label="CFG for 'lua_pushlstring' function";
+
+	Node0x21b6f00 [shape=record,label="{lapi.c:531:}"];
+	Node0x21b6f00 -> Node0x21e00d0;
+	Node0x21b6f00 -> Node0x21e0120;
+	Node0x21e00d0 [shape=record,label="{lapi.c:531:}"];
+	Node0x21e00d0 -> Node0x21e0170;
+	Node0x21e0120 [shape=record,label="{lapi.c:531:}"];
+	Node0x21e0120 -> Node0x21e0170;
+	Node0x21e0170 [shape=record,label="{lapi.c:531:}"];
+	Node0x21e0170 -> Node0x22a74f0;
+	Node0x21e0170 -> Node0x22a7540;
+	Node0x22a74f0 [shape=record,label="{lapi.c:534:}"];
+	Node0x22a74f0 -> Node0x22a7540;
+	Node0x22a7540 [shape=record,label="{lapi.c:536:}"];
+}

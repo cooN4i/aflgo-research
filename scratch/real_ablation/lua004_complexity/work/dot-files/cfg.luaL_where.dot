@@ -1,0 +1,15 @@
+digraph "CFG for 'luaL_where' function" {
+	label="CFG for 'luaL_where' function";
+
+	Node0x10078640 [shape=record,label="{lauxlib.c:217:}"];
+	Node0x10078640 -> Node0x1007c9d0;
+	Node0x10078640 -> Node0x1007c980;
+	Node0x1007c980 [shape=record,label="{lauxlib.c:219:}"];
+	Node0x1007c980 -> Node0x1007d9a0;
+	Node0x1007c980 -> Node0x1007c9d0;
+	Node0x1007d9a0 [shape=record,label="{lauxlib.c:221:}"];
+	Node0x1007d9a0 -> Node0x1007e660;
+	Node0x1007c9d0 [shape=record,label="{lauxlib.c:225:}"];
+	Node0x1007c9d0 -> Node0x1007e660;
+	Node0x1007e660 [shape=record,label="{lauxlib.c:226:}"];
+}

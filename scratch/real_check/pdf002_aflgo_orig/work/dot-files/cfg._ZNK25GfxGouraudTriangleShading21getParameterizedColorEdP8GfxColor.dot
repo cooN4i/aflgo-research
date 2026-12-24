@@ -1,0 +1,16 @@
+digraph "CFG for '_ZNK25GfxGouraudTriangleShading21getParameterizedColorEdP8GfxColor' function" {
+	label="CFG for '_ZNK25GfxGouraudTriangleShading21getParameterizedColorEdP8GfxColor' function";
+
+	Node0x3ab12490 [shape=record,label="{GfxState.cc:4897:}"];
+	Node0x3ab12490 -> Node0x3b43af00;
+	Node0x3ab12490 -> Node0x3ab14ca0;
+	Node0x3b43af00 [shape=record,label="{GfxState.cc:4902:}"];
+	Node0x3b43af00 -> Node0x3ab16870;
+	Node0x3ab14ca0 [shape=record,label="{GfxState.cc:4900:}"];
+	Node0x3ab14ca0 -> Node0x3ab14ca0;
+	Node0x3ab14ca0 -> Node0x3b43af00;
+	Node0x3ab16820 [shape=record,label="{GfxState.cc:4905:}"];
+	Node0x3ab16870 [shape=record,label="{GfxState.cc:4903:}"];
+	Node0x3ab16870 -> Node0x3ab16820;
+	Node0x3ab16870 -> Node0x3ab16870;
+}

@@ -1,0 +1,14 @@
+digraph "CFG for '_ZN7Catalog15hasEmbeddedFileERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function" {
+	label="CFG for '_ZN7Catalog15hasEmbeddedFileERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function";
+
+	Node0x2ed4d510 [shape=record,label="{Catalog.cc:445:}"];
+	Node0x2ed4d510 -> Node0x2ed50370;
+	Node0x2ed4d510 -> Node0x2dfd3e00;
+	Node0x2ed50100 [shape=record,label="{Catalog.cc:446:}"];
+	Node0x2ed50100 -> Node0x2ed50370;
+	Node0x2ed50100 -> Node0x2dfd3e00;
+	Node0x2ed50370 [shape=record,label="{Catalog.cc:447:}"];
+	Node0x2ed50370 -> Node0x2dfd3e00;
+	Node0x2ed50370 -> Node0x2ed50100;
+	Node0x2dfd3e00 [shape=record,label="{Catalog.cc:451:}"];
+}

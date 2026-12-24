@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN16GfxImageColorMapD2Ev' function" {
+	label="CFG for '_ZN16GfxImageColorMapD2Ev' function";
+
+	Node0x3ad3d2c0 [shape=record,label="{GfxState.cc:5760:}"];
+	Node0x3ad3d2c0 -> Node0x3a53cf40;
+	Node0x3ad3d2c0 -> Node0x3ad78e80;
+	Node0x3ad78e80 [shape=record,label="{GfxState.cc:5760:}"];
+	Node0x3ad78e80 -> Node0x3a53cf40;
+	Node0x3a53cf40 [shape=record,label="{GfxState.cc:5761:}"];
+	Node0x3a53cf40 -> Node0x3ad79650;
+	Node0x3ad79650 [shape=record,label="{GfxState.cc:5762:}"];
+	Node0x3ad79650 -> Node0x3ad790d0;
+	Node0x3ad79650 -> Node0x3ad79650;
+	Node0x3ad790d0 [shape=record,label="{GfxState.cc:5765:}"];
+}

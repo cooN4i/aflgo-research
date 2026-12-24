@@ -1,0 +1,9 @@
+digraph "CFG for '_ZNK6Object8isStringEv' function" {
+	label="CFG for '_ZNK6Object8isStringEv' function";
+
+	Node0x2faa6160 [shape=record,label="{Object.h:301:}"];
+	Node0x2faa6160 -> Node0x2faa6300;
+	Node0x2faa6160 -> Node0x2faa6350;
+	Node0x2faa6300 [shape=record,label="{Object.h:301:}"];
+	Node0x2faa6350 [shape=record,label="{Object.h:302:}"];
+}

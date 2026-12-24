@@ -1,0 +1,16 @@
+digraph "CFG for 'skipBOM' function" {
+	label="CFG for 'skipBOM' function";
+
+	Node0x102435b0 [shape=record,label="{lauxlib.c:745:}"];
+	Node0x102435b0 -> Node0x10248760 [weight=2.25];
+	Node0x102435b0 -> Node0x10249340 [weight=2.25];
+	Node0x10248760 [shape=record,label="{lauxlib.c:749:}"];
+	Node0x10248760 -> Node0x1007d9f0 [weight=2.25];
+	Node0x10248760 -> Node0x10249340 [weight=2.25];
+	Node0x10249340 [shape=record,label="{lauxlib.c:753:}"];
+	Node0x1007d9f0 [shape=record,label="{lauxlib.c:749:}"];
+	Node0x1007d9f0 -> Node0x1018d520 [weight=2.25];
+	Node0x1007d9f0 -> Node0x10249340 [weight=2.25];
+	Node0x1018d520 [shape=record,label="{lauxlib.c:749:}"];
+	Node0x1018d520 -> Node0x10249340 [weight=2.25];
+}

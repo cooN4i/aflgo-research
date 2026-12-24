@@ -1,0 +1,24 @@
+digraph "CFG for 'luaF_getlocalname' function" {
+	label="CFG for 'luaF_getlocalname' function";
+
+	Node0x20442950 [shape=record,label="{lfunc.c:285:}"];
+	Node0x20442950 -> Node0x203fbd10;
+	Node0x20442950 -> Node0x20446b00;
+	Node0x203fbd10 [shape=record,label="{lfunc.c:285:}"];
+	Node0x203fbd10 -> Node0x204445b0;
+	Node0x204445b0 [shape=record,label="{lfunc.c:285:}"];
+	Node0x204445b0 -> Node0x20446b00;
+	Node0x204445b0 -> Node0x204444e0;
+	Node0x204444e0 [shape=record,label="{lfunc.c:286:}"];
+	Node0x204444e0 -> Node0x20444bc0;
+	Node0x204444e0 -> Node0x20444450;
+	Node0x20444bc0 [shape=record,label="{lfunc.c:287:}"];
+	Node0x20444bc0 -> Node0x20445e20;
+	Node0x20444bc0 -> Node0x20444450;
+	Node0x20445e20 [shape=record,label="{lfunc.c:285:}"];
+	Node0x20445e20 -> Node0x20446b00;
+	Node0x20444450 [shape=record,label="{lfunc.c:285:}"];
+	Node0x20444450 -> Node0x204445b0;
+	Node0x20444450 -> Node0x20446b00;
+	Node0x20446b00 [shape=record,label="{lfunc.c:293:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for 'luaE_checkcstack' function" {
+	label="CFG for 'luaE_checkcstack' function";
+
+	Node0x1b4d0cb0 [shape=record,label="{lstate.c:166:}"];
+	Node0x1b4d0cb0 -> Node0x1b4cd230;
+	Node0x1b4d0cb0 -> Node0x1b4cd2d0;
+	Node0x1b4cd230 [shape=record,label="{lstate.c:167:}"];
+	Node0x1b4cd2d0 [shape=record,label="{lstate.c:168:}"];
+	Node0x1b4cd2d0 -> Node0x1b4d4320;
+	Node0x1b4cd2d0 -> Node0x1b4cd280;
+	Node0x1b4d4320 [shape=record,label="{lstate.c:169:}"];
+	Node0x1b4cd280 [shape=record,label="{lstate.c:170:}"];
+}

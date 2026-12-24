@@ -1,0 +1,42 @@
+digraph "Call graph: /out/pass1_bin.0.0.preopt.bc" {
+	label="Call graph: /out/pass1_bin.0.0.preopt.bc";
+
+	Node0x18f47210 [shape=record,label="{bug_sink}"];
+	Node0x18f47210 -> Node0x18f47290;
+	Node0x18f47210 -> Node0x18f47340;
+	Node0x18f47210 -> Node0x18f47420;
+	Node0x18f47290 [shape=record,label="{malloc}"];
+	Node0x18f31ca0 [shape=record,label="{hard_s1}"];
+	Node0x18f31ca0 -> Node0x18f31d20;
+	Node0x18f31ca0 -> Node0x18f31bf0;
+	Node0x18f47340 [shape=record,label="{free}"];
+	Node0x18f47420 [shape=record,label="{abort}"];
+	Node0x18f47630 [shape=record,label="{easy_s3}"];
+	Node0x18f47630 -> Node0x18f47210;
+	Node0x18f47830 [shape=record,label="{easy_s2}"];
+	Node0x18f47830 -> Node0x18f47630;
+	Node0x18f478e0 [shape=record,label="{easy_s1}"];
+	Node0x18f478e0 -> Node0x18f47830;
+	Node0x18f47990 [shape=record,label="{hard_s3}"];
+	Node0x18f47990 -> Node0x18f47a10;
+	Node0x18f47990 -> Node0x18f47210;
+	Node0x18f47a10 [shape=record,label="{strcmp}"];
+	Node0x18f31bf0 [shape=record,label="{hard_s2}"];
+	Node0x18f31bf0 -> Node0x18f47990;
+	Node0x18f31d20 [shape=record,label="{bcmp}"];
+	Node0x18f31e30 [shape=record,label="{run_branching}"];
+	Node0x18f31e30 -> Node0x18f478e0;
+	Node0x18f31e30 -> Node0x18f31ca0;
+	Node0x18f31e30 -> Node0x18f31d20;
+	Node0x18f31f40 [shape=record,label="{llvm.lifetime.start.p0i8}"];
+	Node0x18f31fc0 [shape=record,label="{llvm.lifetime.end.p0i8}"];
+	Node0x18f32040 [shape=record,label="{main}"];
+	Node0x18f32040 -> Node0x18f320c0;
+	Node0x18f32040 -> Node0x18f482a0;
+	Node0x18f32040 -> Node0x18f48320;
+	Node0x18f32040 -> Node0x18f31e30;
+	Node0x18f320c0 [shape=record,label="{fopen}"];
+	Node0x18f48960 [shape=record,label="{llvm.memset.p0i8.i64}"];
+	Node0x18f482a0 [shape=record,label="{fread}"];
+	Node0x18f48320 [shape=record,label="{fclose}"];
+}

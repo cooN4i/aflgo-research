@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_next' function" {
+	label="CFG for 'lua_next' function";
+
+	Node0x46e17c0 [shape=record,label="{lapi.c:1258:}"];
+}

@@ -1,0 +1,17 @@
+digraph "CFG for 'lua_tonumberx' function" {
+	label="CFG for 'lua_tonumberx' function";
+
+	Node0x38c47560 [shape=record,label="{lapi.c:382:}"];
+	Node0x38c47560 -> Node0x38c4bb30 [weight=1.402];
+	Node0x38c47560 -> Node0x38c4bb80 [weight=1.402];
+	Node0x38c4bb30 [shape=record,label="{lapi.c:384:}"];
+	Node0x38c4bb30 -> Node0x38c4bbd0;
+	Node0x38c4bb80 [shape=record,label="{lapi.c:384:}"];
+	Node0x38c4bb80 -> Node0x38c4bbd0;
+	Node0x38c4bbd0 [shape=record,label="{lapi.c:384:}"];
+	Node0x38c4bbd0 -> Node0x38c4c650;
+	Node0x38c4bbd0 -> Node0x38c4c600;
+	Node0x38c4c600 [shape=record,label="{lapi.c:386:}"];
+	Node0x38c4c600 -> Node0x38c4c650;
+	Node0x38c4c650 [shape=record,label="{lapi.c:387:}"];
+}

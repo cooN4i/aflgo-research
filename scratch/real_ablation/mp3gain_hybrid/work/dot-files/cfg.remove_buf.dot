@@ -1,0 +1,12 @@
+digraph "CFG for 'remove_buf' function" {
+	label="CFG for 'remove_buf' function";
+
+	Node0x2401b510 [shape=record,label="{interface.c:112:}"];
+	Node0x2401b510 -> Node0x240276b0;
+	Node0x2401b510 -> Node0x24027610;
+	Node0x24027610 [shape=record,label="{interface.c:116:}"];
+	Node0x24027610 -> Node0x24027660;
+	Node0x240276b0 [shape=record,label="{interface.c:118:}"];
+	Node0x240276b0 -> Node0x24027660;
+	Node0x24027660 [shape=record,label="{interface.c:121:}"];
+}

@@ -1,0 +1,20 @@
+digraph "CFG for '_ZN3Gfx10opShowTextEP6Objecti' function" {
+	label="CFG for '_ZN3Gfx10opShowTextEP6Objecti' function";
+
+	Node0x3f9ab780 [shape=record,label="{Gfx.cc:3696:}"];
+	Node0x3f9ab780 -> Node0x3f9af220;
+	Node0x3f9ab780 -> Node0x3f9af270;
+	Node0x3f9af220 [shape=record,label="{Gfx.cc:3697:}"];
+	Node0x3f9af220 -> Node0x3f9b0600;
+	Node0x3f9af270 [shape=record,label="{Gfx.cc:3700:}"];
+	Node0x3f9af270 -> Node0x3f9b0190;
+	Node0x3f9af270 -> Node0x3f9afa70;
+	Node0x3f9afa70 [shape=record,label="{Gfx.cc:3701:}"];
+	Node0x3f9afa70 -> Node0x3f9b0190;
+	Node0x3f9b0190 [shape=record,label="{Gfx.cc:3704:}"];
+	Node0x3f9b0190 -> Node0x3db11d10;
+	Node0x3f9b0190 -> Node0x3f9b0600;
+	Node0x3db11d10 [shape=record,label="{Gfx.cc:3708:}"];
+	Node0x3db11d10 -> Node0x3f9b0600;
+	Node0x3f9b0600 [shape=record,label="{Gfx.cc:3710:}"];
+}

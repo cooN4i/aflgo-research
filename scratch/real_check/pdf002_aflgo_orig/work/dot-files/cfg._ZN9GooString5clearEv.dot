@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9GooString5clearEv' function" {
+	label="CFG for '_ZN9GooString5clearEv' function";
+
+	Node0x17965100 [shape=record,label="{GooString.h:158:}"];
+}

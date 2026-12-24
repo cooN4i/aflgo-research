@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13ASCII85StreamC2EP6Stream' function" {
+	label="CFG for '_ZN13ASCII85StreamC2EP6Stream' function";
+
+	Node0x25993d10 [shape=record,label="{Stream.cc:1373:}"];
+}

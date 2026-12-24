@@ -1,0 +1,42 @@
+digraph "CFG for 'lua_setmetatable' function" {
+	label="CFG for 'lua_setmetatable' function";
+
+	Node0xdf57340 [shape=record,label="{lapi.c:940:}"];
+	Node0xdf57340 -> Node0xdf1b3d0;
+	Node0xdf57340 -> Node0xdf1b420;
+	Node0xdf1b420 [shape=record,label="{lapi.c:945:}"];
+	Node0xdf1b420 -> Node0xdf1b3d0;
+	Node0xdf1b3d0 [shape=record,label="{lapi.c:947:}"];
+	Node0xdf1b3d0 -> Node0xdf1c7d0;
+	Node0xdf1b3d0 -> Node0xdf1cbb0;
+	Node0xdf1b3d0 -> Node0xdfee100;
+	Node0xdf1cbb0 [shape=record,label="{lapi.c:949:}"];
+	Node0xdf1cbb0 -> Node0xdf1c4b0;
+	Node0xdf1cbb0 -> Node0xdf1d280;
+	Node0xdf1d280 [shape=record,label="{lapi.c:951:}"];
+	Node0xdf1d280 -> Node0xdf1d640;
+	Node0xdf1d280 -> Node0xdf1d690;
+	Node0xdf1d690 [shape=record,label="{lapi.c:951:}"];
+	Node0xdf1d690 -> Node0xdf1d640;
+	Node0xdf1d690 -> Node0xdf1d5a0;
+	Node0xdf1d5a0 [shape=record,label="{lapi.c:951:}"];
+	Node0xdf1d5a0 -> Node0xdf1d640;
+	Node0xdf1d640 [shape=record,label="{lapi.c:952:}"];
+	Node0xdf1d640 -> Node0xdf1c4b0;
+	Node0xdfee100 [shape=record,label="{lapi.c:957:}"];
+	Node0xdfee100 -> Node0xdf1c4b0;
+	Node0xdfee100 -> Node0xdfee9d0;
+	Node0xdfee9d0 [shape=record,label="{lapi.c:959:}"];
+	Node0xdfee9d0 -> Node0xdfeed90;
+	Node0xdfee9d0 -> Node0xdfeede0;
+	Node0xdfeede0 [shape=record,label="{lapi.c:959:}"];
+	Node0xdfeede0 -> Node0xdfeed90;
+	Node0xdfeede0 -> Node0xdfeecf0;
+	Node0xdfeecf0 [shape=record,label="{lapi.c:959:}"];
+	Node0xdfeecf0 -> Node0xdfeed90;
+	Node0xdfeed90 [shape=record,label="{lapi.c:960:}"];
+	Node0xdfeed90 -> Node0xdf1c4b0;
+	Node0xdf1c7d0 [shape=record,label="{lapi.c:965:}"];
+	Node0xdf1c7d0 -> Node0xdf1c4b0;
+	Node0xdf1c4b0 [shape=record,label="{lapi.c:969:}"];
+}

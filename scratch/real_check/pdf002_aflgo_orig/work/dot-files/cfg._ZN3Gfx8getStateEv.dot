@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN3Gfx8getStateEv' function" {
+	label="CFG for '_ZN3Gfx8getStateEv' function";
+
+	Node0x17d9f5d0 [shape=record,label="{Gfx.h:191:}"];
+}

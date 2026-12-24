@@ -1,0 +1,19 @@
+digraph "CFG for 'luaE_shrinkCI' function" {
+	label="CFG for 'luaE_shrinkCI' function";
+
+	Node0x1b4c9f90 [shape=record,label="{lstate.c:139:}"];
+	Node0x1b4c9f90 -> Node0x1b4cdf90;
+	Node0x1b4c9f90 -> Node0x1b52cef0;
+	Node0x1b52cef0 [shape=record,label="{lstate.c:143:}"];
+	Node0x1b52cef0 -> Node0x1b4cdf90;
+	Node0x1b52cef0 -> Node0x1b4ea9c0;
+	Node0x1b4ea9c0 [shape=record,label="{lstate.c:143:}"];
+	Node0x1b4ea9c0 -> Node0x1b4ce7b0;
+	Node0x1b4ce7b0 [shape=record,label="{lstate.c:144:}"];
+	Node0x1b4ce7b0 -> Node0x1b4cdf90;
+	Node0x1b4ce7b0 -> Node0x1b4cfd00;
+	Node0x1b4cfd00 [shape=record,label="{lstate.c:151:}"];
+	Node0x1b4cfd00 -> Node0x1b4cdf90;
+	Node0x1b4cfd00 -> Node0x1b4ce7b0;
+	Node0x1b4cdf90 [shape=record,label="{lstate.c:155:}"];
+}

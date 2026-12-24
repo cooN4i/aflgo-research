@@ -1,0 +1,20 @@
+digraph "CFG for 'luaB_select' function" {
+	label="CFG for 'luaB_select' function";
+
+	Node0x14791f70 [shape=record,label="{lbaselib.c:423:}"];
+	Node0x14791f70 -> Node0x14794ce0;
+	Node0x14791f70 -> Node0x14794c90;
+	Node0x14794ce0 [shape=record,label="{lbaselib.c:424:}"];
+	Node0x14794ce0 -> Node0x14793650;
+	Node0x14794ce0 -> Node0x14794c90;
+	Node0x14793650 [shape=record,label="{lbaselib.c:425:}"];
+	Node0x14793650 -> Node0x14795b50;
+	Node0x14794c90 [shape=record,label="{lbaselib.c:429:}"];
+	Node0x14794c90 -> Node0x14797250;
+	Node0x14794c90 -> Node0x147972a0;
+	Node0x147972a0 [shape=record,label="{lbaselib.c:432:}"];
+	Node0x147972a0 -> Node0x14797250;
+	Node0x14797250 [shape=record,label="{lbaselib.c:433:}"];
+	Node0x14797250 -> Node0x14795b50;
+	Node0x14795b50 [shape=record,label="{lbaselib.c:435:}"];
+}

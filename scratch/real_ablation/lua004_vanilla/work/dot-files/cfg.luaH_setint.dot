@@ -1,0 +1,12 @@
+digraph "CFG for 'luaH_setint' function" {
+	label="CFG for 'luaH_setint' function";
+
+	Node0x30b063b0 [shape=record,label="{ltable.c:832:}"];
+	Node0x30b063b0 -> Node0x30b0bba0;
+	Node0x30b063b0 -> Node0x30b0bc40;
+	Node0x30b0bba0 [shape=record,label="{ltable.c:834:}"];
+	Node0x30b0bba0 -> Node0x30b0bbf0;
+	Node0x30b0bc40 [shape=record,label="{ltable.c:839:}"];
+	Node0x30b0bc40 -> Node0x30b0bbf0;
+	Node0x30b0bbf0 [shape=record,label="{ltable.c:840:}"];
+}

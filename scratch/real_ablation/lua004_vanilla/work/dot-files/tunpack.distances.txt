@@ -1,0 +1,10 @@
+ltablib.c:195:,110
+ltablib.c:196:,80
+ltablib.c:196:,80
+ltablib.c:196:,80
+ltablib.c:198:,75.313911394587137
+ltablib.c:199:,80
+ltablib.c:202:,72
+ltablib.c:201:,70
+ltablib.c:203:,70
+ltablib.c:205:,70

@@ -1,0 +1,10 @@
+digraph "CFG for 'luaD_inctop' function" {
+	label="CFG for 'luaD_inctop' function";
+
+	Node0x357bb750 [shape=record,label="{ldo.c:294:}"];
+	Node0x357bb750 -> Node0x35798da0;
+	Node0x357bb750 -> Node0x35798df0;
+	Node0x35798da0 [shape=record,label="{ldo.c:294:}"];
+	Node0x35798da0 -> Node0x35798df0;
+	Node0x35798df0 [shape=record,label="{ldo.c:295:}"];
+}

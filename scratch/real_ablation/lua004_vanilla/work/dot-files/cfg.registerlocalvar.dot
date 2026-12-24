@@ -1,0 +1,28 @@
+digraph "CFG for 'registerlocalvar' function" {
+	label="CFG for 'registerlocalvar' function";
+
+	Node0x250a06d0 [shape=record,label="{lparser.c:176:}"];
+	Node0x250a06d0 -> Node0x252bddf0;
+	Node0x250a06d0 -> Node0x251bd8f0;
+	Node0x252bddf0 [shape=record,label="{lparser.c:180:}"];
+	Node0x252bddf0 -> Node0x2517a5b0;
+	Node0x252bddf0 -> Node0x251dc5a0;
+	Node0x251dc5a0 [shape=record,label="{lparser.c:181:}"];
+	Node0x251dc5a0 -> Node0x2517a5b0;
+	Node0x251dc5a0 -> Node0x251dc5a0;
+	Node0x2517a5b0 [shape=record,label="{lparser.c:180:}"];
+	Node0x2517a5b0 -> Node0x251bd8f0;
+	Node0x2517a5b0 -> Node0x251bdd10;
+	Node0x251bdd10 [shape=record,label="{lparser.c:181:}"];
+	Node0x251bdd10 -> Node0x251bdd10;
+	Node0x251bdd10 -> Node0x251bd8f0;
+	Node0x251bd8f0 [shape=record,label="{lparser.c:182:}"];
+	Node0x251bd8f0 -> Node0x252289f0;
+	Node0x251bd8f0 -> Node0x25228a40;
+	Node0x25228a40 [shape=record,label="{lparser.c:184:}"];
+	Node0x25228a40 -> Node0x252289f0;
+	Node0x25228a40 -> Node0x252272e0;
+	Node0x252272e0 [shape=record,label="{lparser.c:184:}"];
+	Node0x252272e0 -> Node0x252289f0;
+	Node0x252289f0 [shape=record,label="{lparser.c:185:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9OutputDev11setSoftMaskEP8GfxStatePKdbP8FunctionP8GfxColor' function" {
+	label="CFG for '_ZN9OutputDev11setSoftMaskEP8GfxStatePKdbP8FunctionP8GfxColor' function";
+
+	Node0x2fe5ac00 [shape=record,label="{OutputDev.h:338:}"];
+}

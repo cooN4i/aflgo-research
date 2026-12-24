@@ -1,0 +1,10 @@
+digraph "CFG for 'luaG_errormsg' function" {
+	label="CFG for 'luaG_errormsg' function";
+
+	Node0x3b1e0c70 [shape=record,label="{ldebug.c:796:}"];
+	Node0x3b1e0c70 -> Node0x3b1e4100;
+	Node0x3b1e0c70 -> Node0x3b1dc360;
+	Node0x3b1dc360 [shape=record,label="{ldebug.c:797:}"];
+	Node0x3b1dc360 -> Node0x3b1e4100;
+	Node0x3b1e4100 [shape=record,label="{ldebug.c:804:}"];
+}

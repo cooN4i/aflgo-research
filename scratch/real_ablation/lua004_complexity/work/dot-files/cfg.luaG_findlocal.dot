@@ -1,0 +1,33 @@
+digraph "CFG for 'luaG_findlocal' function" {
+	label="CFG for 'luaG_findlocal' function";
+
+	Node0xa139c30 [shape=record,label="{ldebug.c:201:}"];
+	Node0xa139c30 -> Node0xa3683a0;
+	Node0xa139c30 -> Node0xa0ce2a0;
+	Node0xa3683a0 [shape=record,label="{ldebug.c:204:}"];
+	Node0xa3683a0 -> Node0xa3688b0;
+	Node0xa3683a0 -> Node0xa3683f0;
+	Node0xa3688b0 [shape=record,label="{ldebug.c:205:}"];
+	Node0xa3688b0 -> Node0xa358ee0;
+	Node0xa3683f0 [shape=record,label="{ldebug.c:207:}"];
+	Node0xa3683f0 -> Node0xa0ce2a0;
+	Node0xa3683f0 -> Node0xa36f4a0;
+	Node0xa0ce2a0 [shape=record,label="{ldebug.c:210:}"];
+	Node0xa0ce2a0 -> Node0xa370060 [weight=2.25];
+	Node0xa0ce2a0 -> Node0xa3700b0 [weight=2.25];
+	Node0xa370060 [shape=record,label="{ldebug.c:210:}"];
+	Node0xa370060 -> Node0xa370100 [weight=2.25];
+	Node0xa3700b0 [shape=record,label="{ldebug.c:210:}"];
+	Node0xa3700b0 -> Node0xa370100 [weight=2.25];
+	Node0xa370100 [shape=record,label="{ldebug.c:210:}"];
+	Node0xa370100 -> Node0xa35c640 [weight=2.25];
+	Node0xa370100 -> Node0xa358ee0 [weight=2.25];
+	Node0xa35c640 [shape=record,label="{ldebug.c:213:}"];
+	Node0xa35c640 -> Node0xa36f4a0;
+	Node0xa36f4a0 [shape=record,label="{ldebug.c:218:}"];
+	Node0xa36f4a0 -> Node0xa358ee0;
+	Node0xa36f4a0 -> Node0xa372fa0;
+	Node0xa372fa0 [shape=record,label="{ldebug.c:219:}"];
+	Node0xa372fa0 -> Node0xa358ee0;
+	Node0xa358ee0 [shape=record,label="{ldebug.c:221:}"];
+}

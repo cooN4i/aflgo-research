@@ -1,0 +1,13 @@
+digraph "CFG for 'lua_type' function" {
+	label="CFG for 'lua_type' function";
+
+	Node0x45b9150 [shape=record,label="{lapi.c:287:}"];
+	Node0x45b9150 -> Node0x45bcc80;
+	Node0x45b9150 -> Node0x45bcb90;
+	Node0x45bcc80 [shape=record,label="{lapi.c:288:}"];
+	Node0x45bcc80 -> Node0x45bcc30;
+	Node0x45bcc80 -> Node0x45bcb90;
+	Node0x45bcb90 [shape=record,label="{lapi.c:288:}"];
+	Node0x45bcb90 -> Node0x45bcc30;
+	Node0x45bcc30 [shape=record,label="{lapi.c:288:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'luaB_type' function" {
+	label="CFG for 'luaB_type' function";
+
+	Node0x20963d10 [shape=record,label="{lbaselib.c:245:}"];
+	Node0x20963d10 -> Node0x20996d60;
+	Node0x20963d10 -> Node0x20996920;
+	Node0x20996d60 [shape=record,label="{lbaselib.c:246:}"];
+	Node0x20996d60 -> Node0x20996920;
+	Node0x20996920 [shape=record,label="{lbaselib.c:247:}"];
+}

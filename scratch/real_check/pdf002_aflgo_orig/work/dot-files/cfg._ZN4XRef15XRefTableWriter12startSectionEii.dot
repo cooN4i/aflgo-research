@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN4XRef15XRefTableWriter12startSectionEii' function" {
+	label="CFG for '_ZN4XRef15XRefTableWriter12startSectionEii' function";
+
+	Node0x1282d660 [shape=record,label="{XRef.cc:1504:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_Z15checkedMultiplyIiEbT_S0_PS0_' function" {
+	label="CFG for '_Z15checkedMultiplyIiEbT_S0_PS0_' function";
+
+	Node0x12da5d90 [shape=record,label="{GooCheckedOps.h:83:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'luaK_setreturns' function" {
+	label="CFG for 'luaK_setreturns' function";
+
+	Node0xdbb1be0 [shape=record,label="{lcode.c:722:}"];
+	Node0xdbb1be0 -> Node0xdbf81a0;
+	Node0xdbb1be0 -> Node0xdbf81f0 [weight=0.2];
+	Node0xdbf81f0 [shape=record,label="{lcode.c:728:}"];
+	Node0xdbf81f0 -> Node0xdbf81a0;
+	Node0xdbf81a0 [shape=record,label="{lcode.c:731:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10GfxFontLocC2Ev' function" {
+	label="CFG for '_ZN10GfxFontLocC2Ev' function";
+
+	Node0x3b46ecd0 [shape=record,label="{GfxFont.cc:174:}"];
+}

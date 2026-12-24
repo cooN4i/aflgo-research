@@ -1,0 +1,25 @@
+digraph "CFG for '_ZN11JBIG2Bitmap9nextPixelEP14JBIG2BitmapPtr' function" {
+	label="CFG for '_ZN11JBIG2Bitmap9nextPixelEP14JBIG2BitmapPtr' function";
+
+	Node0x27c9b3c0 [shape=record,label="{JBIG2Stream.cc:738:}"];
+	Node0x27c9b3c0 -> Node0x27ca14f0;
+	Node0x27c9b3c0 -> Node0x27ca1540;
+	Node0x27ca1540 [shape=record,label="{JBIG2Stream.cc:740:}"];
+	Node0x27ca1540 -> Node0x27ca1bd0;
+	Node0x27ca1540 -> Node0x27ca1c70;
+	Node0x27ca1bd0 [shape=record,label="{JBIG2Stream.cc:741:}"];
+	Node0x27ca1bd0 -> Node0x27ca14f0;
+	Node0x27ca1c70 [shape=record,label="{JBIG2Stream.cc:744:}"];
+	Node0x27ca1c70 -> Node0x27ca2f00;
+	Node0x27ca1c70 -> Node0x27ca2fa0;
+	Node0x27ca2f00 [shape=record,label="{JBIG2Stream.cc:746:}"];
+	Node0x27ca2f00 -> Node0x27ca14f0;
+	Node0x27ca2fa0 [shape=record,label="{JBIG2Stream.cc:747:}"];
+	Node0x27ca2fa0 -> Node0x27ca3a70;
+	Node0x27ca2fa0 -> Node0x27ca3b10;
+	Node0x27ca3a70 [shape=record,label="{JBIG2Stream.cc:748:}"];
+	Node0x27ca3a70 -> Node0x27ca14f0;
+	Node0x27ca3b10 [shape=record,label="{JBIG2Stream.cc:751:}"];
+	Node0x27ca3b10 -> Node0x27ca14f0;
+	Node0x27ca14f0 [shape=record,label="{JBIG2Stream.cc:754:}"];
+}

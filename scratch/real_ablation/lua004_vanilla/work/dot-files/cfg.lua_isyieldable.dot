@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_isyieldable' function" {
+	label="CFG for 'lua_isyieldable' function";
+
+	Node0x282f9b0 [shape=record,label="{ldo.c:821:}"];
+}

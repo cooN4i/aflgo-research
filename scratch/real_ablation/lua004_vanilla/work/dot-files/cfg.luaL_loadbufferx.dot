@@ -1,0 +1,5 @@
+digraph "CFG for 'luaL_loadbufferx' function" {
+	label="CFG for 'luaL_loadbufferx' function";
+
+	Node0x29674950 [shape=record,label="{lauxlib.c:830:}"];
+}

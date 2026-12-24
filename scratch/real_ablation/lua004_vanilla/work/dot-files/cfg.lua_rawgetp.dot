@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_rawgetp' function" {
+	label="CFG for 'lua_rawgetp' function";
+
+	Node0x43952f0 [shape=record,label="{lapi.c:756:}"];
+}

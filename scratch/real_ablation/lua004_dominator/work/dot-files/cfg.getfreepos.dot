@@ -1,0 +1,16 @@
+digraph "CFG for 'getfreepos' function" {
+	label="CFG for 'getfreepos' function";
+
+	Node0x279cabb0 [shape=record,label="{ltable.c:647:}"];
+	Node0x279cabb0 -> Node0x279d0330;
+	Node0x279cabb0 -> Node0x27985320;
+	Node0x27985320 [shape=record,label="{ltable.c:648:}"];
+	Node0x27985320 -> Node0x279d0b80;
+	Node0x279d0b80 [shape=record,label="{ltable.c:648:}"];
+	Node0x279d0b80 -> Node0x279d1bc0;
+	Node0x279d0b80 -> Node0x279d0330;
+	Node0x279d1bc0 [shape=record,label="{ltable.c:649:}"];
+	Node0x279d1bc0 -> Node0x279d0330;
+	Node0x279d1bc0 -> Node0x279d0b80;
+	Node0x279d0330 [shape=record,label="{ltable.c:655:}"];
+}

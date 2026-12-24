@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN10FoFiType1C4makeEPKci' function" {
+	label="CFG for '_ZN10FoFiType1C4makeEPKci' function";
+
+	Node0x30a7e340 [shape=record,label="{FoFiType1C.cc:52:}"];
+	Node0x30a7e340 -> Node0x303a4e00;
+	Node0x30a7e340 -> Node0x3019ac10;
+	Node0x3019ac10 [shape=record,label="{FoFiType1C.cc:54:}"];
+	Node0x3019ac10 -> Node0x303a4e00;
+	Node0x303a4e00 [shape=record,label="{FoFiType1C.cc:58:}"];
+}

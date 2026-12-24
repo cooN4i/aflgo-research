@@ -1,0 +1,10 @@
+digraph "CFG for 'luaF_unlinkupval' function" {
+	label="CFG for 'luaF_unlinkupval' function";
+
+	Node0x22c9f130 [shape=record,label="{lfunc.c:185:}"];
+	Node0x22c9f130 -> Node0x22ca3ce0;
+	Node0x22c9f130 -> Node0x22ca3c90;
+	Node0x22ca3c90 [shape=record,label="{lfunc.c:187:}"];
+	Node0x22ca3c90 -> Node0x22ca3ce0;
+	Node0x22ca3ce0 [shape=record,label="{lfunc.c:188:}"];
+}

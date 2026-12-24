@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13BaseMemStreamIcE4copyEv' function" {
+	label="CFG for '_ZN13BaseMemStreamIcE4copyEv' function";
+
+	Node0x17d83a80 [shape=record,label="{Stream.h:640:}"];
+}

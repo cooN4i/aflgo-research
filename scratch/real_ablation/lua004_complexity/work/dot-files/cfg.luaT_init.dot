@@ -1,0 +1,10 @@
+digraph "CFG for 'luaT_init' function" {
+	label="CFG for 'luaT_init' function";
+
+	Node0x1767af30 [shape=record,label="{ltm.c:49:}"];
+	Node0x1767af30 -> Node0x178b7fb0;
+	Node0x178b7fb0 [shape=record,label="{ltm.c:50:}"];
+	Node0x178b7fb0 -> Node0x178b7b60 [weight=1.402];
+	Node0x178b7fb0 -> Node0x178b7fb0 [weight=1.402];
+	Node0x178b7b60 [shape=record,label="{ltm.c:53:}"];
+}

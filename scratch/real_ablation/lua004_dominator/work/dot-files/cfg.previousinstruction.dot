@@ -1,0 +1,10 @@
+digraph "CFG for 'previousinstruction' function" {
+	label="CFG for 'previousinstruction' function";
+
+	Node0xdcb8960 [shape=record,label="{lcode.c:118:}"];
+	Node0xdcb8960 -> Node0xdcbb7b0;
+	Node0xdcb8960 -> Node0xdcb8120;
+	Node0xdcbb7b0 [shape=record,label="{lcode.c:119:}"];
+	Node0xdcbb7b0 -> Node0xdcb8120;
+	Node0xdcb8120 [shape=record,label="{lcode.c:122:}"];
+}

@@ -1,0 +1,24 @@
+digraph "CFG for 'luaH_get' function" {
+	label="CFG for 'luaH_get' function";
+
+	Node0x3aa85380 [shape=record,label="{ltable.c:790:}"];
+	Node0x3aa85380 -> Node0x3ab0fb00 [weight=3.5];
+	Node0x3aa85380 -> Node0x3ab13b50 [weight=3.5];
+	Node0x3aa85380 -> Node0x3ab14150 [weight=3.5];
+	Node0x3aa85380 -> Node0x3ab12360 [weight=3.5];
+	Node0x3aa85380 -> Node0x3ab14880 [weight=3.5];
+	Node0x3ab13b50 [shape=record,label="{ltable.c:791:}"];
+	Node0x3ab13b50 -> Node0x3ab12360;
+	Node0x3ab14150 [shape=record,label="{ltable.c:792:}"];
+	Node0x3ab14150 -> Node0x3ab12360;
+	Node0x3ab14880 [shape=record,label="{ltable.c:795:}"];
+	Node0x3ab14880 -> Node0x3aba6640;
+	Node0x3ab14880 -> Node0x3ab15820;
+	Node0x3aba6640 [shape=record,label="{ltable.c:799:}"];
+	Node0x3aba6640 -> Node0x3ab0fb00;
+	Node0x3ab15820 [shape=record,label="{ltable.c:797:}"];
+	Node0x3ab15820 -> Node0x3ab12360;
+	Node0x3ab0fb00 [shape=record,label="{ltable.c:801:}"];
+	Node0x3ab0fb00 -> Node0x3ab12360;
+	Node0x3ab12360 [shape=record,label="{ltable.c:803:}"];
+}

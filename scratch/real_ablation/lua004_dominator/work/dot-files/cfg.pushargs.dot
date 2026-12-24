@@ -1,0 +1,18 @@
+digraph "CFG for 'pushargs' function" {
+	label="CFG for 'pushargs' function";
+
+	Node0xaad6a00 [shape=record,label="{lua.c:229:}"];
+	Node0xaad6a00 -> Node0xaad7730;
+	Node0xaad6a00 -> Node0xaad7620 [weight=0.2];
+	Node0xaad7620 [shape=record,label="{lua.c:230:}"];
+	Node0xaad7620 -> Node0xaad7730;
+	Node0xaad7730 [shape=record,label="{lua.c:231:}"];
+	Node0xaad7730 -> Node0xaad9560;
+	Node0xaad7730 -> Node0xaa7a250;
+	Node0xaa7a250 [shape=record,label="{lua.c:233:}"];
+	Node0xaa7a250 -> Node0xaadafe0;
+	Node0xaadafe0 [shape=record,label="{lua.c:234:}"];
+	Node0xaadafe0 -> Node0xaad9560;
+	Node0xaadafe0 -> Node0xaadafe0;
+	Node0xaad9560 [shape=record,label="{lua.c:235:}"];
+}

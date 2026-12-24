@@ -1,0 +1,10 @@
+digraph "CFG for 'stack_init' function" {
+	label="CFG for 'stack_init' function";
+
+	Node0x16fb3220 [shape=record,label="{lstate.c:183:}"];
+	Node0x16fb3220 -> Node0x16fe8bd0;
+	Node0x16fe8bd0 [shape=record,label="{lstate.c:186:}"];
+	Node0x16fe8bd0 -> Node0x16fe8800;
+	Node0x16fe8bd0 -> Node0x16fe8bd0;
+	Node0x16fe8800 [shape=record,label="{lstate.c:187:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'id3_get_syncsafe_int' function" {
+	label="CFG for 'id3_get_syncsafe_int' function";
+
+	Node0x18ef37f0 [shape=record,label="{id3tag.c:145:}"];
+	Node0x18ef37f0 -> Node0x18f2d8c0;
+	Node0x18ef37f0 -> Node0x18f2bb80;
+	Node0x18f2d8c0 [shape=record,label="{id3tag.c:145:}"];
+	Node0x18f2d8c0 -> Node0x18f2bb80;
+	Node0x18f2bb80 [shape=record,label="{id3tag.c:148:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN20GfxPatternColorSpaceD2Ev' function" {
+	label="CFG for '_ZN20GfxPatternColorSpaceD2Ev' function";
+
+	Node0x3a7c1ac0 [shape=record,label="{GfxState.cc:3139:}"];
+	Node0x3a7c1ac0 -> Node0x3a4b47c0;
+	Node0x3a7c1ac0 -> Node0x3a7c2530;
+	Node0x3a7c2530 [shape=record,label="{GfxState.cc:3141:}"];
+	Node0x3a7c2530 -> Node0x3a4b47c0;
+	Node0x3a4b47c0 [shape=record,label="{GfxState.cc:3143:}"];
+}

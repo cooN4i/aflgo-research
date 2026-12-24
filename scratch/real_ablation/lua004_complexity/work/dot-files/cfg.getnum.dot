@@ -1,0 +1,11 @@
+digraph "CFG for 'getnum' function" {
+	label="CFG for 'getnum' function";
+
+	Node0xb63a900 [shape=record,label="{lstrlib.c:1390:}"];
+	Node0xb63a900 -> Node0xb645300;
+	Node0xb63a900 -> Node0xb648ef0;
+	Node0xb648ef0 [shape=record,label="{lstrlib.c:1395:}"];
+	Node0xb648ef0 -> Node0xb648ef0 [weight=2.652];
+	Node0xb648ef0 -> Node0xb645300 [weight=2.652];
+	Node0xb645300 [shape=record,label="{lstrlib.c:1399:}"];
+}

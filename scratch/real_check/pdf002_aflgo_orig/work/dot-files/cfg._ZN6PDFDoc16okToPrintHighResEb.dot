@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6PDFDoc16okToPrintHighResEb' function" {
+	label="CFG for '_ZN6PDFDoc16okToPrintHighResEb' function";
+
+	Node0x3f2db7c0 [shape=record,label="{PDFDoc.h:228:}"];
+}

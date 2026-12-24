@@ -1,0 +1,43 @@
+digraph "CFG for '_ZN6Splash8pipeIncXEP10SplashPipe' function" {
+	label="CFG for '_ZN6Splash8pipeIncXEP10SplashPipe' function";
+
+	Node0xaf025b0 [shape=record,label="{Splash.cc:1229:}"];
+	Node0xaf025b0 -> Node0xaf04430;
+	Node0xaf025b0 -> Node0xaf043e0;
+	Node0xaf043e0 [shape=record,label="{Splash.cc:1231:}"];
+	Node0xaf043e0 -> Node0xaf04430;
+	Node0xaf04430 [shape=record,label="{Splash.cc:1233:}"];
+	Node0xaf04430 -> Node0xaf04c70;
+	Node0xaf04430 -> Node0xaf05360;
+	Node0xaf04430 -> Node0xaf08420;
+	Node0xaf04430 -> Node0xaf087d0;
+	Node0xaf04430 -> Node0xaf08bb0;
+	Node0xaf04430 -> Node0xaf08f90;
+	Node0xaf04430 -> Node0xaf09410;
+	Node0xaf05360 [shape=record,label="{Splash.cc:1235:}"];
+	Node0xaf05360 -> Node0xaf07710;
+	Node0xaf05360 -> Node0xaf04c70;
+	Node0xaf07710 [shape=record,label="{Splash.cc:1236:}"];
+	Node0xaf07710 -> Node0xaf04c70;
+	Node0xaf08420 [shape=record,label="{Splash.cc:1241:}"];
+	Node0xaf08420 -> Node0xaf04c70;
+	Node0xaf087d0 [shape=record,label="{Splash.cc:1245:}"];
+	Node0xaf087d0 -> Node0xaf04c70;
+	Node0xaf08bb0 [shape=record,label="{Splash.cc:1248:}"];
+	Node0xaf08bb0 -> Node0xaf04c70;
+	Node0xaf08f90 [shape=record,label="{Splash.cc:1251:}"];
+	Node0xaf08f90 -> Node0xaf04c70;
+	Node0xaf09410 [shape=record,label="{Splash.cc:1254:}"];
+	Node0xaf09410 -> Node0xaf04c70;
+	Node0xaf04c70 [shape=record,label="{Splash.cc:1257:}"];
+	Node0xaf04c70 -> Node0xaf09a20;
+	Node0xaf04c70 -> Node0xaf04f80;
+	Node0xaf04f80 [shape=record,label="{Splash.cc:1258:}"];
+	Node0xaf04f80 -> Node0xaf09a20;
+	Node0xaf09a20 [shape=record,label="{Splash.cc:1260:}"];
+	Node0xaf09a20 -> Node0xaf0a370;
+	Node0xaf09a20 -> Node0xaf0a320;
+	Node0xaf0a320 [shape=record,label="{Splash.cc:1261:}"];
+	Node0xaf0a320 -> Node0xaf0a370;
+	Node0xaf0a370 [shape=record,label="{Splash.cc:1263:}"];
+}

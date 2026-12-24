@@ -1,0 +1,16 @@
+digraph "CFG for '_ZNK7poppler4page11orientationEv' function" {
+	label="CFG for '_ZNK7poppler4page11orientationEv' function";
+
+	Node0x1803e6c0 [shape=record,label="{poppler-page.cpp:107:}"];
+	Node0x1803e6c0 -> Node0x1803f4b0;
+	Node0x1803e6c0 -> Node0x180426e0;
+	Node0x1803e6c0 -> Node0x18042800;
+	Node0x1803e6c0 -> Node0x18042a30;
+	Node0x18042800 [shape=record,label="{poppler-page.cpp:113:}"];
+	Node0x18042800 -> Node0x180426e0;
+	Node0x18042a30 [shape=record,label="{poppler-page.cpp:116:}"];
+	Node0x18042a30 -> Node0x180426e0;
+	Node0x1803f4b0 [shape=record,label="{poppler-page.cpp:119:}"];
+	Node0x1803f4b0 -> Node0x180426e0;
+	Node0x180426e0 [shape=record,label="{poppler-page.cpp:121:}"];
+}

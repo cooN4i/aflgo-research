@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN22AnnotAppearanceBuilder18lineEndingXShortenE20AnnotLineEndingStyled' function" {
+	label="CFG for '_ZN22AnnotAppearanceBuilder18lineEndingXShortenE20AnnotLineEndingStyled' function";
+
+	Node0x15fa3f70 [shape=record,label="{Annot.cc:1831:}"];
+	Node0x15fa3f70 -> Node0x15fa5b10;
+	Node0x15fa3f70 -> Node0x15f9c0e0;
+	Node0x15fa5b10 [shape=record,label="{Annot.cc:1840:}"];
+	Node0x15fa5b10 -> Node0x15f9c0e0;
+	Node0x15f9c0e0 [shape=record,label="{Annot.cc:1841:}"];
+}

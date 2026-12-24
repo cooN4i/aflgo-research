@@ -1,0 +1,13 @@
+lparser.c:1025:,109.07557995105842
+lparser.c:1030:,110.0
+lparser.c:1032:,100.61728535179525
+lparser.c:1034:,110.0
+lparser.c:1036:,130.0
+lparser.c:1038:,90.0
+lparser.c:1042:,90.0
+lparser.c:1046:,110.0
+lparser.c:1051:,100.0
+lparser.c:1055:,103.54306220095694
+lparser.c:1060:,110.0
+lparser.c:1061:,92.0
+lparser.c:1063:,90.0

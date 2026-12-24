@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN13PDFDocFactoryC2EPSt6vectorIP13PDFDocBuilderSaIS2_EE' function" {
+	label="CFG for '_ZN13PDFDocFactoryC2EPSt6vectorIP13PDFDocBuilderSaIS2_EE' function";
+
+	Node0x26024940 [shape=record,label="{PDFDocFactory.cc:34:}"];
+	Node0x26024940 -> Node0x2748b440;
+	Node0x26024940 -> Node0x2748b3a0;
+	Node0x2748b3a0 [shape=record,label="{PDFDocFactory.cc:35:}"];
+	Node0x2748b3a0 -> Node0x2748b3f0;
+	Node0x2748b440 [shape=record,label="{PDFDocFactory.cc:37:}"];
+	Node0x2748b440 -> Node0x2748b3f0;
+	Node0x2748b3f0 [shape=record,label="{PDFDocFactory.cc:39:}"];
+}

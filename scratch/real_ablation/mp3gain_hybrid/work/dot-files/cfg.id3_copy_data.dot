@@ -1,0 +1,19 @@
+digraph "CFG for 'id3_copy_data' function" {
+	label="CFG for 'id3_copy_data' function";
+
+	Node0x18fa2200 [shape=record,label="{id3tag.c:1027:}"];
+	Node0x18fa2200 -> Node0x18fa5e70;
+	Node0x18fa2200 -> Node0x18fa57c0;
+	Node0x18fa5e70 [shape=record,label="{id3tag.c:1033:}"];
+	Node0x18fa5e70 -> Node0x18fa6db0 [weight=2.009];
+	Node0x18fa5e70 -> Node0x18fa6e00 [weight=2.009];
+	Node0x18fa6db0 [shape=record,label="{id3tag.c:1036:}"];
+	Node0x18fa6db0 -> Node0x18fa57c0;
+	Node0x18fa6e00 [shape=record,label="{id3tag.c:1040:}"];
+	Node0x18fa6e00 -> Node0x18fa8070 [weight=6.0];
+	Node0x18fa6e00 -> Node0x18fa57c0 [weight=6.0];
+	Node0x18fa8070 [shape=record,label="{id3tag.c:1044:}"];
+	Node0x18fa8070 -> Node0x18fa57c0;
+	Node0x18fa8070 -> Node0x18fa5e70;
+	Node0x18fa57c0 [shape=record,label="{id3tag.c:1048:}"];
+}

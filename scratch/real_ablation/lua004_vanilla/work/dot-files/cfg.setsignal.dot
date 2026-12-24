@@ -1,0 +1,5 @@
+digraph "CFG for 'setsignal' function" {
+	label="CFG for 'setsignal' function";
+
+	Node0x1f4c05a0 [shape=record,label="{lua.c:46:}"];
+}

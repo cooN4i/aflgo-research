@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11GfxFontDict14hashFontObjectEP6Object' function" {
+	label="CFG for '_ZN11GfxFontDict14hashFontObjectEP6Object' function";
+
+	Node0x3bafd6c0 [shape=record,label="{GfxFont.cc:2448:}"];
+}

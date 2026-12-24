@@ -1,0 +1,3 @@
+lobject.c:55:,72
+lobject.c:59:,70
+lobject.c:60:,70

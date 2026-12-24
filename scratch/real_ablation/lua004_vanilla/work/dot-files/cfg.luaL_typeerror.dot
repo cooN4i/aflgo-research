@@ -1,0 +1,15 @@
+digraph "CFG for 'luaL_typeerror' function" {
+	label="CFG for 'luaL_typeerror' function";
+
+	Node0x2950f660 [shape=record,label="{lauxlib.c:196:}"];
+	Node0x2950f660 -> Node0x29535c20;
+	Node0x2950f660 -> Node0x29535cc0;
+	Node0x29535c20 [shape=record,label="{lauxlib.c:197:}"];
+	Node0x29535c20 -> Node0x29535c70;
+	Node0x29535cc0 [shape=record,label="{lauxlib.c:198:}"];
+	Node0x29535cc0 -> Node0x29535c70;
+	Node0x29535cc0 -> Node0x29537270;
+	Node0x29537270 [shape=record,label="{lauxlib.c:201:}"];
+	Node0x29537270 -> Node0x29535c70;
+	Node0x29535c70 [shape=record,label="{lauxlib.c:202:}"];
+}

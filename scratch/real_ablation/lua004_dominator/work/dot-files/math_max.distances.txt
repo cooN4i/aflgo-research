@@ -1,0 +1,4 @@
+lmathlib.c:221:,76.33376792698827
+lmathlib.c:224:,80.0
+lmathlib.c:225:,71.2
+lmathlib.c:226:,70.0

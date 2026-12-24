@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN6Splash12setFillAlphaEd' function" {
+	label="CFG for '_ZN6Splash12setFillAlphaEd' function";
+
+	Node0xbca1480 [shape=record,label="{Splash.cc:1614:}"];
+	Node0xbca1480 -> Node0xbca1f30;
+	Node0xbca1480 -> Node0xbc9fb90;
+	Node0xbc9fb90 [shape=record,label="{Splash.cc:1614:}"];
+	Node0xbc9fb90 -> Node0xbca1f30;
+	Node0xbca1f30 [shape=record,label="{Splash.cc:1614:}"];
+}

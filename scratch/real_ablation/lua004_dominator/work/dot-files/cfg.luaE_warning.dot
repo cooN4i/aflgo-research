@@ -1,0 +1,10 @@
+digraph "CFG for 'luaE_warning' function" {
+	label="CFG for 'luaE_warning' function";
+
+	Node0x16faa200 [shape=record,label="{lstate.c:420:}"];
+	Node0x16faa200 -> Node0x16fd49c0;
+	Node0x16faa200 -> Node0x16fd4970;
+	Node0x16fd4970 [shape=record,label="{lstate.c:422:}"];
+	Node0x16fd4970 -> Node0x16fd49c0;
+	Node0x16fd49c0 [shape=record,label="{lstate.c:423:}"];
+}

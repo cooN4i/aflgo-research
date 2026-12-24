@@ -1,0 +1,10 @@
+digraph "CFG for 'dolibrary' function" {
+	label="CFG for 'dolibrary' function";
+
+	Node0x122f9740 [shape=record,label="{lua.c:215:}"];
+	Node0x122f9740 -> Node0x12306a90;
+	Node0x122f9740 -> Node0x12307440;
+	Node0x12306a90 [shape=record,label="{lua.c:219:}"];
+	Node0x12306a90 -> Node0x12307440;
+	Node0x12307440 [shape=record,label="{lua.c:220:}"];
+}

@@ -1,0 +1,21 @@
+digraph "CFG for 'auxstatus' function" {
+	label="CFG for 'auxstatus' function";
+
+	Node0x2078aad0 [shape=record,label="{lcorolib.c:128:}"];
+	Node0x2078aad0 -> Node0x207533a0;
+	Node0x2078aad0 -> Node0x2078c220;
+	Node0x2078c220 [shape=record,label="{lcorolib.c:130:}"];
+	Node0x2078c220 -> Node0x20793370;
+	Node0x2078c220 -> Node0x207533a0;
+	Node0x2078c220 -> Node0x20793ac0;
+	Node0x20793ac0 [shape=record,label="{lcorolib.c:134:}"];
+	Node0x20793ac0 -> Node0x207848d0;
+	Node0x20793ac0 -> Node0x207975f0;
+	Node0x207848d0 [shape=record,label="{lcorolib.c:137:}"];
+	Node0x207848d0 -> Node0x207975f0;
+	Node0x207975f0 [shape=record,label="{lcorolib.c:141:}"];
+	Node0x207975f0 -> Node0x207533a0;
+	Node0x20793370 [shape=record,label="{lcorolib.c:143:}"];
+	Node0x20793370 -> Node0x207533a0;
+	Node0x207533a0 [shape=record,label="{lcorolib.c:146:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN7GfxFont22invalidateEmbeddedFontEv' function" {
+	label="CFG for '_ZN7GfxFont22invalidateEmbeddedFontEv' function";
+
+	Node0x17cfe2e0 [shape=record,label="{GfxFont.h:237:}"];
+	Node0x17cfe2e0 -> Node0x17cfe7d0;
+	Node0x17cfe2e0 -> Node0x17cfe330;
+	Node0x17cfe7d0 [shape=record,label="{GfxFont.h:238:}"];
+	Node0x17cfe7d0 -> Node0x17cfe330;
+	Node0x17cfe330 [shape=record,label="{GfxFont.h:242:}"];
+}

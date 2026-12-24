@@ -1,0 +1,5 @@
+digraph "CFG for 'io_noclose' function" {
+	label="CFG for 'io_noclose' function";
+
+	Node0x36f4a450 [shape=record,label="{liolib.c:798:}"];
+}

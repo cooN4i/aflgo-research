@@ -1,0 +1,15 @@
+digraph "CFG for 'luaL_requiref' function" {
+	label="CFG for 'luaL_requiref' function";
+
+	Node0x101dd360 [shape=record,label="{lauxlib.c:969:}"];
+	Node0x101dd360 -> Node0x101e3440;
+	Node0x101dd360 -> Node0x101e3490;
+	Node0x101e3440 [shape=record,label="{lauxlib.c:972:}"];
+	Node0x101e3440 -> Node0x101e3490;
+	Node0x101e3490 [shape=record,label="{lauxlib.c:979:}"];
+	Node0x101e3490 -> Node0x101e4810;
+	Node0x101e3490 -> Node0x101e3ea0;
+	Node0x101e3ea0 [shape=record,label="{lauxlib.c:981:}"];
+	Node0x101e3ea0 -> Node0x101e4810;
+	Node0x101e4810 [shape=record,label="{lauxlib.c:984:}"];
+}

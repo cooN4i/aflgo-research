@@ -1,0 +1,18 @@
+digraph "CFG for 'msghandler' function" {
+	label="CFG for 'msghandler' function";
+
+	Node0x1f54a3d0 [shape=record,label="{lua.c:134:}"];
+	Node0x1f54a3d0 -> Node0x1f6cace0;
+	Node0x1f54a3d0 -> Node0x1f6cb230;
+	Node0x1f6cace0 [shape=record,label="{lua.c:136:}"];
+	Node0x1f6cace0 -> Node0x1f6cb640;
+	Node0x1f6cace0 -> Node0x1f6cb690;
+	Node0x1f6cb690 [shape=record,label="{lua.c:137:}"];
+	Node0x1f6cb690 -> Node0x1f6cba20;
+	Node0x1f6cb690 -> Node0x1f6cb640;
+	Node0x1f6cb640 [shape=record,label="{lua.c:141:}"];
+	Node0x1f6cb640 -> Node0x1f6cb230;
+	Node0x1f6cb230 [shape=record,label="{lua.c:143:}"];
+	Node0x1f6cb230 -> Node0x1f6cba20;
+	Node0x1f6cba20 [shape=record,label="{lua.c:145:}"];
+}

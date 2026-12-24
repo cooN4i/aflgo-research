@@ -1,0 +1,17 @@
+digraph "CFG for 'g_iofile' function" {
+	label="CFG for 'g_iofile' function";
+
+	Node0x14e9a160 [shape=record,label="{liolib.c:319:}"];
+	Node0x14e9a160 -> Node0x14ec24e0;
+	Node0x14e9a160 -> Node0x14ec2490;
+	Node0x14ec2490 [shape=record,label="{liolib.c:320:}"];
+	Node0x14ec2490 -> Node0x14ec3900;
+	Node0x14ec2490 -> Node0x14ec3320;
+	Node0x14ec3320 [shape=record,label="{liolib.c:322:}"];
+	Node0x14ec3320 -> Node0x14ec38b0;
+	Node0x14ec3900 [shape=record,label="{liolib.c:324:}"];
+	Node0x14ec3900 -> Node0x14ec38b0;
+	Node0x14ec38b0 [shape=record,label="{liolib.c:327:}"];
+	Node0x14ec38b0 -> Node0x14ec24e0;
+	Node0x14ec24e0 [shape=record,label="{liolib.c:330:}"];
+}

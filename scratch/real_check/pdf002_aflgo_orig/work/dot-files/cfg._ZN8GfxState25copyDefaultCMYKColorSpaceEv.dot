@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN8GfxState25copyDefaultCMYKColorSpaceEv' function" {
+	label="CFG for '_ZN8GfxState25copyDefaultCMYKColorSpaceEv' function";
+
+	Node0x405b4c20 [shape=record,label="{GfxState.h:1638:}"];
+	Node0x405b4c20 -> Node0x405b5300;
+	Node0x405b4c20 -> Node0x405b52b0;
+	Node0x405b52b0 [shape=record,label="{GfxState.h:1639:}"];
+	Node0x405b52b0 -> Node0x405b4c70;
+	Node0x405b5300 [shape=record,label="{GfxState.h:1641:}"];
+	Node0x405b5300 -> Node0x405b4c70;
+	Node0x405b4c70 [shape=record,label="{GfxState.h:1642:}"];
+}

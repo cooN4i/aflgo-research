@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN17GfxShadingPatternD2Ev' function" {
+	label="CFG for '_ZN17GfxShadingPatternD2Ev' function";
+
+	Node0x3a846d90 [shape=record,label="{GfxState.cc:3390:}"];
+	Node0x3a846d90 -> Node0x3a846e10;
+	Node0x3a846d90 -> Node0x3a846710;
+	Node0x3a846710 [shape=record,label="{GfxState.cc:3391:}"];
+	Node0x3a846710 -> Node0x3a846e10;
+	Node0x3a846e10 [shape=record,label="{GfxState.cc:3392:}"];
+}

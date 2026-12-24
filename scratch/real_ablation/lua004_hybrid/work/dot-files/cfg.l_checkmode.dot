@@ -1,0 +1,13 @@
+digraph "CFG for 'l_checkmode' function" {
+	label="CFG for 'l_checkmode' function";
+
+	Node0x2cf244d0 [shape=record,label="{liolib.c:41:}"];
+	Node0x2cf244d0 -> Node0x2cf20620;
+	Node0x2cf244d0 -> Node0x2cf20740;
+	Node0x2cf20740 [shape=record,label="{liolib.c:41:}"];
+	Node0x2cf20740 -> Node0x2cf20620;
+	Node0x2cf20740 -> Node0x2cf206c0;
+	Node0x2cf206c0 [shape=record,label="{liolib.c:42:}"];
+	Node0x2cf206c0 -> Node0x2cf20620 [weight=6.162];
+	Node0x2cf20620 [shape=record,label="{liolib.c:41:}"];
+}

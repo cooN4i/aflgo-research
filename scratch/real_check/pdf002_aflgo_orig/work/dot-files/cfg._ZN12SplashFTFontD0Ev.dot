@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12SplashFTFontD0Ev' function" {
+	label="CFG for '_ZN12SplashFTFontD0Ev' function";
+
+	Node0xf84bf10 [shape=record,label="{SplashFTFont.cc:150:}"];
+}

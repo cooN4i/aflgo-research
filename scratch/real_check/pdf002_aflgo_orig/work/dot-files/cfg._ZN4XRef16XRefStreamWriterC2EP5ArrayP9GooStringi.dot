@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN4XRef16XRefStreamWriterC2EP5ArrayP9GooStringi' function" {
+	label="CFG for '_ZN4XRef16XRefStreamWriterC2EP5ArrayP9GooStringi' function";
+
+	Node0x12835c20 [shape=record,label="{XRef.cc:1520:}"];
+}

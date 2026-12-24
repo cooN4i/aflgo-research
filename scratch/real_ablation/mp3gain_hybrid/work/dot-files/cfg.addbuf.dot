@@ -1,0 +1,17 @@
+digraph "CFG for 'addbuf' function" {
+	label="CFG for 'addbuf' function";
+
+	Node0x2406cb90 [shape=record,label="{interface.c:81:}"];
+	Node0x2406cb90 -> Node0x240b1b90;
+	Node0x2406cb90 -> Node0x240b1be0;
+	Node0x240b1b90 [shape=record,label="{interface.c:83:}"];
+	Node0x240b1b90 -> Node0x240b2250;
+	Node0x240b1be0 [shape=record,label="{interface.c:86:}"];
+	Node0x240b1be0 -> Node0x240b27b0;
+	Node0x240b1be0 -> Node0x240b2800;
+	Node0x240b27b0 [shape=record,label="{interface.c:88:}"];
+	Node0x240b27b0 -> Node0x240b2250;
+	Node0x240b2800 [shape=record,label="{interface.c:91:}"];
+	Node0x240b2800 -> Node0x240b2250;
+	Node0x240b2250 [shape=record,label="{interface.c:108:}"];
+}

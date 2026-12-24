@@ -1,0 +1,9 @@
+digraph "CFG for '_ZNK6Object9getRefNumEv' function" {
+	label="CFG for '_ZNK6Object9getRefNumEv' function";
+
+	Node0x2fd21100 [shape=record,label="{Object.h:457:}"];
+	Node0x2fd21100 -> Node0x2fd21270;
+	Node0x2fd21100 -> Node0x2fd21220;
+	Node0x2fd21220 [shape=record,label="{Object.h:457:}"];
+	Node0x2fd21270 [shape=record,label="{Object.h:458:}"];
+}

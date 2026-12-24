@@ -1,0 +1,17 @@
+lutf8lib.c:184:,100
+lutf8lib.c:189:,80
+lutf8lib.c:191:,78.544303797468359
+lutf8lib.c:196:,77.538461538461547
+lutf8lib.c:197:,70
+lutf8lib.c:198:,83
+lutf8lib.c:208:,82
+lutf8lib.c:199:,85
+lutf8lib.c:200:,82
+lutf8lib.c:201:,83
+lutf8lib.c:200:,82
+lutf8lib.c:202:,83
+lutf8lib.c:203:,82
+lutf8lib.c:208:,82
+lutf8lib.c:208:,82
+lutf8lib.c:210:,83
+lutf8lib.c:189:,80

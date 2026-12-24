@@ -1,0 +1,16 @@
+digraph "CFG for 'markbeingfnz' function" {
+	label="CFG for 'markbeingfnz' function";
+
+	Node0xeda3cd0 [shape=record,label="{lgc.c:342:}"];
+	Node0xeda3cd0 -> Node0xedacc60;
+	Node0xeda3cd0 -> Node0xedad880;
+	Node0xedad880 [shape=record,label="{lgc.c:343:}"];
+	Node0xedad880 -> Node0xedad7f0;
+	Node0xedad880 -> Node0xedade50;
+	Node0xedade50 [shape=record,label="{lgc.c:344:}"];
+	Node0xedade50 -> Node0xedad7f0;
+	Node0xedad7f0 [shape=record,label="{lgc.c:342:}"];
+	Node0xedad7f0 -> Node0xedacc60;
+	Node0xedad7f0 -> Node0xedad880;
+	Node0xedacc60 [shape=record,label="{lgc.c:346:}"];
+}

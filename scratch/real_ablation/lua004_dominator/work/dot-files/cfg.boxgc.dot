@@ -1,0 +1,5 @@
+digraph "CFG for 'boxgc' function" {
+	label="CFG for 'boxgc' function";
+
+	Node0x3c64cab0 [shape=record,label="{lauxlib.c:489:}"];
+}

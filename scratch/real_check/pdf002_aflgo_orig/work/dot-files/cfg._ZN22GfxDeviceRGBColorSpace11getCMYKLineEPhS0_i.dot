@@ -1,0 +1,11 @@
+digraph "CFG for '_ZN22GfxDeviceRGBColorSpace11getCMYKLineEPhS0_i' function" {
+	label="CFG for '_ZN22GfxDeviceRGBColorSpace11getCMYKLineEPhS0_i' function";
+
+	Node0x3a32fad0 [shape=record,label="{GfxState.cc:938:}"];
+	Node0x3a32fad0 -> Node0x3a333920;
+	Node0x3a32fad0 -> Node0x3a3338d0;
+	Node0x3a3338d0 [shape=record,label="{GfxState.cc:954:}"];
+	Node0x3a333920 [shape=record,label="{GfxState.cc:939:}"];
+	Node0x3a333920 -> Node0x3a3338d0;
+	Node0x3a333920 -> Node0x3a333920;
+}

@@ -1,0 +1,33 @@
+digraph "CFG for '_ZN11SplashStateD2Ev' function" {
+	label="CFG for '_ZN11SplashStateD2Ev' function";
+
+	Node0x1d5ef770 [shape=record,label="{SplashState.cc:202:}"];
+	Node0x1d5ef770 -> Node0x1d5fbf90;
+	Node0x1d5ef770 -> Node0x1d5fb110;
+	Node0x1d5fb110 [shape=record,label="{SplashState.cc:202:}"];
+	Node0x1d5fb110 -> Node0x1d5fbf90;
+	Node0x1d5fbf90 [shape=record,label="{SplashState.cc:203:}"];
+	Node0x1d5fbf90 -> Node0x1d5fc480;
+	Node0x1d5fbf90 -> Node0x1d5fc120;
+	Node0x1d5fc120 [shape=record,label="{SplashState.cc:203:}"];
+	Node0x1d5fc120 -> Node0x1d5fc480;
+	Node0x1d5fc480 [shape=record,label="{SplashState.cc:204:}"];
+	Node0x1d5fc480 -> Node0x1d5fcaf0;
+	Node0x1d5fc480 -> Node0x1d5fc6f0;
+	Node0x1d5fc6f0 [shape=record,label="{SplashState.cc:204:}"];
+	Node0x1d5fc6f0 -> Node0x1d5fcaf0;
+	Node0x1d5fcaf0 [shape=record,label="{SplashState.cc:205:}"];
+	Node0x1d5fcaf0 -> Node0x1d5fe210;
+	Node0x1d5fcaf0 -> Node0x1d5fdea0;
+	Node0x1d5fdea0 [shape=record,label="{SplashState.cc:206:}"];
+	Node0x1d5fdea0 -> Node0x1d5fe210;
+	Node0x1d5fe210 [shape=record,label="{SplashState.cc:207:}"];
+	Node0x1d5fe210 -> Node0x1d5ff860;
+	Node0x1d5fe210 -> Node0x1d5ff8b0;
+	Node0x1d5ff8b0 [shape=record,label="{SplashState.cc:207:}"];
+	Node0x1d5ff8b0 -> Node0x1d5ff860;
+	Node0x1d5ff8b0 -> Node0x1d5ffe00;
+	Node0x1d5ffe00 [shape=record,label="{SplashState.cc:208:}"];
+	Node0x1d5ffe00 -> Node0x1d5ff860;
+	Node0x1d5ff860 [shape=record,label="{SplashState.cc:210:}"];
+}

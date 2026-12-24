@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN13BBoxOutputDev11updateImageEP12PDFRectanglePK8GfxState' function" {
+	label="CFG for '_ZN13BBoxOutputDev11updateImageEP12PDFRectanglePK8GfxState' function";
+
+	Node0x3dff1500 [shape=record,label="{BBoxOutputDev.cc:214:}"];
+	Node0x3dff1500 -> Node0x3dff1550;
+	Node0x3dff1500 -> Node0x40fe6bf0;
+	Node0x40fe6bf0 [shape=record,label="{BBoxOutputDev.cc:216:}"];
+	Node0x40fe6bf0 -> Node0x3dff1550;
+	Node0x3dff1550 [shape=record,label="{BBoxOutputDev.cc:218:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN11FlateStream11getRawCharsEiPi' function" {
+	label="CFG for '_ZN11FlateStream11getRawCharsEiPi' function";
+
+	Node0x26fb5db0 [shape=record,label="{Stream.cc:4218:}"];
+	Node0x26fb5db0 -> Node0x2766acf0;
+	Node0x26fb5db0 -> Node0x26fc0d80;
+	Node0x2766acf0 [shape=record,label="{Stream.cc:4218:}"];
+	Node0x2766acf0 -> Node0x26fc0dd0;
+	Node0x26fc0d80 [shape=record,label="{Stream.cc:4220:}"];
+	Node0x26fc0dd0 [shape=record,label="{Stream.cc:4219:}"];
+	Node0x26fc0dd0 -> Node0x26fc0d80;
+	Node0x26fc0dd0 -> Node0x26fc0dd0;
+}

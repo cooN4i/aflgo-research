@@ -1,0 +1,16 @@
+digraph "CFG for 'getendpos' function" {
+	label="CFG for 'getendpos' function";
+
+	Node0x21cad2c0 [shape=record,label="{lstrlib.c:89:}"];
+	Node0x21cad2c0 -> Node0x21cbdeb0;
+	Node0x21cad2c0 -> Node0x21cbd8b0;
+	Node0x21cbd8b0 [shape=record,label="{lstrlib.c:92:}"];
+	Node0x21cbd8b0 -> Node0x21cbdeb0;
+	Node0x21cbd8b0 -> Node0x21cbe040;
+	Node0x21cbe040 [shape=record,label="{lstrlib.c:94:}"];
+	Node0x21cbe040 -> Node0x21cbdeb0;
+	Node0x21cbe040 -> Node0x21cbe610;
+	Node0x21cbe610 [shape=record,label="{lstrlib.c:96:}"];
+	Node0x21cbe610 -> Node0x21cbdeb0;
+	Node0x21cbdeb0 [shape=record,label="{lstrlib.c:97:}"];
+}

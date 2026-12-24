@@ -1,0 +1,24 @@
+digraph "CFG for 'luaL_ref' function" {
+	label="CFG for 'luaL_ref' function";
+
+	Node0x3c668530 [shape=record,label="{lauxlib.c:662:}"];
+	Node0x3c668530 -> Node0x3c670230;
+	Node0x3c668530 -> Node0x3c670280 [weight=0.2];
+	Node0x3c670230 [shape=record,label="{lauxlib.c:663:}"];
+	Node0x3c670230 -> Node0x3c670900;
+	Node0x3c670280 [shape=record,label="{lauxlib.c:666:}"];
+	Node0x3c670280 -> Node0x3c6eeb80 [weight=0.5];
+	Node0x3c670280 -> Node0x3c6714d0 [weight=0.2];
+	Node0x3c6eeb80 [shape=record,label="{lauxlib.c:669:}"];
+	Node0x3c6eeb80 -> Node0x3c62b040 [weight=0.5];
+	Node0x3c6714d0 [shape=record,label="{lauxlib.c:674:}"];
+	Node0x3c6714d0 -> Node0x3c62b040 [weight=0.5];
+	Node0x3c6714d0 -> Node0x3c61f360 [weight=0.2];
+	Node0x3c61f360 [shape=record,label="{lauxlib.c:678:}"];
+	Node0x3c61f360 -> Node0x3c671840 [weight=0.2];
+	Node0x3c62b040 [shape=record,label="{lauxlib.c:682:}"];
+	Node0x3c62b040 -> Node0x3c671840 [weight=0.2];
+	Node0x3c671840 [shape=record,label="{lauxlib.c:683:}"];
+	Node0x3c671840 -> Node0x3c670900;
+	Node0x3c670900 [shape=record,label="{lauxlib.c:685:}"];
+}

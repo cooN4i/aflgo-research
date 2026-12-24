@@ -1,0 +1,10 @@
+digraph "CFG for 'aux_lines' function" {
+	label="CFG for 'aux_lines' function";
+
+	Node0x14ed5060 [shape=record,label="{liolib.c:364:}"];
+	Node0x14ed5060 -> Node0x14edc890;
+	Node0x14ed5060 -> Node0x14edcd80;
+	Node0x14edcd80 [shape=record,label="{liolib.c:365:}"];
+	Node0x14edcd80 -> Node0x14edc890;
+	Node0x14edc890 [shape=record,label="{liolib.c:364:}"];
+}

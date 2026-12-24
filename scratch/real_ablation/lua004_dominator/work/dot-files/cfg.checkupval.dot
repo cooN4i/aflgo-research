@@ -1,0 +1,15 @@
+digraph "CFG for 'checkupval' function" {
+	label="CFG for 'checkupval' function";
+
+	Node0x30455210 [shape=record,label="{ldblib.c:287:}"];
+	Node0x30455210 -> Node0x3045f130;
+	Node0x30455210 -> Node0x3045eb40 [weight=0.2];
+	Node0x3045eb40 [shape=record,label="{ldblib.c:291:}"];
+	Node0x3045eb40 -> Node0x3045f3e0 [weight=0.2];
+	Node0x3045eb40 -> Node0x3045f390;
+	Node0x3045f3e0 [shape=record,label="{ldblib.c:291:}"];
+	Node0x3045f3e0 -> Node0x3045f390;
+	Node0x3045f390 [shape=record,label="{ldblib.c:292:}"];
+	Node0x3045f390 -> Node0x3045f130;
+	Node0x3045f130 [shape=record,label="{ldblib.c:294:}"];
+}

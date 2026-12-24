@@ -1,0 +1,15 @@
+lstrlib.c:873:,100.0
+lstrlib.c:877:,90.0
+lstrlib.c:878:,90.0
+lstrlib.c:881:,90.0
+lstrlib.c:881:,90.0
+lstrlib.c:881:,90.0
+lstrlib.c:883:,90.0
+lstrlib.c:884:,88.265897346258
+lstrlib.c:885:,80.0
+lstrlib.c:888:,90.0
+lstrlib.c:890:,90.0
+lstrlib.c:891:,88.95518949240274
+lstrlib.c:893:,70.0
+lstrlib.c:894:,87.94634996534639
+lstrlib.c:877:,90.0

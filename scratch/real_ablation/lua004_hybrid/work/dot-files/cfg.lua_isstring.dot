@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_isstring' function" {
+	label="CFG for 'lua_isstring' function";
+
+	Node0x38c65770 [shape=record,label="{lapi.c:319:}"];
+}

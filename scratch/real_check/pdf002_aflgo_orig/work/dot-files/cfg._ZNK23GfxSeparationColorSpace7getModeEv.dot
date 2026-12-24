@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK23GfxSeparationColorSpace7getModeEv' function" {
+	label="CFG for '_ZNK23GfxSeparationColorSpace7getModeEv' function";
+
+	Node0x3b4b9390 [shape=record,label="{GfxState.h:664:}"];
+}

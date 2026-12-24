@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK5Sound9getObjectEv' function" {
+	label="CFG for '_ZNK5Sound9getObjectEv' function";
+
+	Node0x179fb2e0 [shape=record,label="{Sound.h:57:}"];
+}

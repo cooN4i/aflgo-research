@@ -1,0 +1,20 @@
+digraph "CFG for '_ZN8LinkHideC2EPK6Object' function" {
+	label="CFG for '_ZN8LinkHideC2EPK6Object' function";
+
+	Node0x288e00f0 [shape=record,label="{Link.cc:828:}"];
+	Node0x288e00f0 -> Node0x288e43e0;
+	Node0x288e00f0 -> Node0x288e4430;
+	Node0x288e43e0 [shape=record,label="{Link.cc:833:}"];
+	Node0x288e43e0 -> Node0x288e4dd0;
+	Node0x288e43e0 -> Node0x288e4e20;
+	Node0x288e4dd0 [shape=record,label="{Link.cc:835:}"];
+	Node0x288e4dd0 -> Node0x288e4e20;
+	Node0x288e4e20 [shape=record,label="{Link.cc:838:}"];
+	Node0x288e4e20 -> Node0x288e7110;
+	Node0x288e4e20 -> Node0x288e7160;
+	Node0x288e7110 [shape=record,label="{Link.cc:840:}"];
+	Node0x288e7110 -> Node0x288e7160;
+	Node0x288e7160 [shape=record,label="{Link.cc:842:}"];
+	Node0x288e7160 -> Node0x288e4430;
+	Node0x288e4430 [shape=record,label="{Link.cc:843:}"];
+}

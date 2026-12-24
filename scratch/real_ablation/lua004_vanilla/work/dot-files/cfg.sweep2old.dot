@@ -1,0 +1,33 @@
+digraph "CFG for 'sweep2old' function" {
+	label="CFG for 'sweep2old' function";
+
+	Node0x1e607a80 [shape=record,label="{lgc.c:1055:}"];
+	Node0x1e607a80 -> Node0x1e609a20;
+	Node0x1e607a80 -> Node0x1e5c4f20;
+	Node0x1e5c4f20 [shape=record,label="{lgc.c:1054:}"];
+	Node0x1e5c4f20 -> Node0x1e609e30;
+	Node0x1e609e30 [shape=record,label="{lgc.c:1056:}"];
+	Node0x1e609e30 -> Node0x1e60a0e0;
+	Node0x1e609e30 -> Node0x1e60a040;
+	Node0x1e60a040 [shape=record,label="{lgc.c:1058:}"];
+	Node0x1e60a040 -> Node0x1e60a090;
+	Node0x1e60a0e0 [shape=record,label="{lgc.c:1062:}"];
+	Node0x1e60a0e0 -> Node0x1e60c660;
+	Node0x1e60a0e0 -> Node0x1e60b2a0;
+	Node0x1e60a0e0 -> Node0x1e60c6b0;
+	Node0x1e60b2a0 [shape=record,label="{lgc.c:1065:}"];
+	Node0x1e60b2a0 -> Node0x1e60b2f0;
+	Node0x1e60c6b0 [shape=record,label="{lgc.c:1067:}"];
+	Node0x1e60c6b0 -> Node0x1e60c660;
+	Node0x1e60c6b0 -> Node0x1e60c5c0;
+	Node0x1e60c5c0 [shape=record,label="{lgc.c:1068:}"];
+	Node0x1e60c5c0 -> Node0x1e60b2f0;
+	Node0x1e60c660 [shape=record,label="{lgc.c:1070:}"];
+	Node0x1e60c660 -> Node0x1e60b2f0;
+	Node0x1e60b2f0 [shape=record,label="{lgc.c:1071:}"];
+	Node0x1e60b2f0 -> Node0x1e60a090;
+	Node0x1e60a090 [shape=record,label="{lgc.c:1055:}"];
+	Node0x1e60a090 -> Node0x1e609a20;
+	Node0x1e60a090 -> Node0x1e609e30;
+	Node0x1e609a20 [shape=record,label="{lgc.c:1074:}"];
+}

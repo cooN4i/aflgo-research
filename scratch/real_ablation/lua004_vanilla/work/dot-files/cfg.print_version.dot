@@ -1,0 +1,5 @@
+digraph "CFG for 'print_version' function" {
+	label="CFG for 'print_version' function";
+
+	Node0x1f6ac0c0 [shape=record,label="{lua.c:167:}"];
+}

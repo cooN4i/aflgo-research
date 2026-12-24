@@ -1,0 +1,45 @@
+digraph "CFG for '_ZN25GfxGouraudTriangleShading4initEP12GfxResourcesP4DictP9OutputDevP8GfxState' function" {
+	label="CFG for '_ZN25GfxGouraudTriangleShading4initEP12GfxResourcesP4DictP9OutputDevP8GfxState' function";
+
+	Node0x3aac0a10 [shape=record,label="{GfxState.cc:4832:}"];
+	Node0x3aac0a10 -> Node0x3aafc610;
+	Node0x3aac0a10 -> Node0x3aafca00;
+	Node0x3aafc610 [shape=record,label="{GfxState.cc:4841:}"];
+	Node0x3aafc610 -> Node0x3aafd9c0;
+	Node0x3aafc610 -> Node0x3aafda60;
+	Node0x3aafd9c0 [shape=record,label="{GfxState.cc:4844:}"];
+	Node0x3aafd9c0 -> Node0x3aafdda0;
+	Node0x3aafd9c0 -> Node0x3aafdd50;
+	Node0x3aafdd50 [shape=record,label="{GfxState.cc:4845:}"];
+	Node0x3aafdd50 -> Node0x3aafca00;
+	Node0x3aafdda0 [shape=record,label="{GfxState.cc:4848:}"];
+	Node0x3aafdda0 -> Node0x3aafda10;
+	Node0x3aafdda0 -> Node0x3aafe9c0;
+	Node0x3aafe9c0 [shape=record,label="{GfxState.cc:4849:}"];
+	Node0x3aafe9c0 -> Node0x3aafca00;
+	Node0x3aafda60 [shape=record,label="{GfxState.cc:4852:}"];
+	Node0x3aafda60 -> Node0x3a5ded20;
+	Node0x3aafda60 -> Node0x3a5dedc0;
+	Node0x3a5ded20 [shape=record,label="{GfxState.cc:4853:}"];
+	Node0x3a5ded20 -> Node0x3ab018b0;
+	Node0x3a5ded20 -> Node0x3ab02d40;
+	Node0x3ab018b0 [shape=record,label="{GfxState.cc:4853:}"];
+	Node0x3ab018b0 -> Node0x3ab02510;
+	Node0x3ab018b0 -> Node0x3ab01b70;
+	Node0x3ab02510 [shape=record,label="{GfxState.cc:4858:}"];
+	Node0x3ab02510 -> Node0x3ab01da0;
+	Node0x3ab02510 -> Node0x3ab01b70;
+	Node0x3ab01da0 [shape=record,label="{GfxState.cc:4853:}"];
+	Node0x3ab01da0 -> Node0x3ab018b0;
+	Node0x3ab01da0 -> Node0x3ab02d40;
+	Node0x3ab01b70 [shape=record,label="{GfxState.cc:4853:}"];
+	Node0x3ab01b70 -> Node0x3aafca00;
+	Node0x3a5dedc0 [shape=record,label="{GfxState.cc:4863:}"];
+	Node0x3a5dedc0 -> Node0x3aafda10;
+	Node0x3a5dedc0 -> Node0x3aafca00;
+	Node0x3ab02d40 [shape=record,label="{GfxState.cc:4853:}"];
+	Node0x3ab02d40 -> Node0x3aafda10;
+	Node0x3aafda10 [shape=record,label="{GfxState.cc:4867:}"];
+	Node0x3aafda10 -> Node0x3aafca00;
+	Node0x3aafca00 [shape=record,label="{GfxState.cc:4868:}"];
+}

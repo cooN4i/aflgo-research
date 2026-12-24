@@ -1,0 +1,22 @@
+digraph "CFG for 'tonumeral' function" {
+	label="CFG for 'tonumeral' function";
+
+	Node0x1c220cf0 [shape=record,label="{lcode.c:57:}"];
+	Node0x1c220cf0 -> Node0x1c323d60;
+	Node0x1c220cf0 -> Node0x1c322940;
+	Node0x1c323d60 [shape=record,label="{lcode.c:59:}"];
+	Node0x1c323d60 -> Node0x1c322940;
+	Node0x1c323d60 -> Node0x1c324f90;
+	Node0x1c323d60 -> Node0x1c326190;
+	Node0x1c324f90 [shape=record,label="{lcode.c:61:}"];
+	Node0x1c324f90 -> Node0x1c322940;
+	Node0x1c324f90 -> Node0x1c325080;
+	Node0x1c325080 [shape=record,label="{lcode.c:61:}"];
+	Node0x1c325080 -> Node0x1c322940;
+	Node0x1c326190 [shape=record,label="{lcode.c:64:}"];
+	Node0x1c326190 -> Node0x1c322940;
+	Node0x1c326190 -> Node0x1c326280;
+	Node0x1c326280 [shape=record,label="{lcode.c:64:}"];
+	Node0x1c326280 -> Node0x1c322940;
+	Node0x1c322940 [shape=record,label="{lcode.c:68:}"];
+}

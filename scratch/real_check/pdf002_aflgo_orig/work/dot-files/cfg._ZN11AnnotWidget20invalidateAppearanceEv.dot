@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11AnnotWidget20invalidateAppearanceEv' function" {
+	label="CFG for '_ZN11AnnotWidget20invalidateAppearanceEv' function";
+
+	Node0x168b6280 [shape=record,label="{Annot.cc:5164:}"];
+}

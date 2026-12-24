@@ -1,0 +1,26 @@
+digraph "CFG for '_ZN15SplashOutputDev8startDocEP6PDFDoc' function" {
+	label="CFG for '_ZN15SplashOutputDev8startDocEP6PDFDoc' function";
+
+	Node0x17465f60 [shape=record,label="{SplashOutputDev.cc:1308:}"];
+	Node0x17465f60 -> Node0x17469f30;
+	Node0x17465f60 -> Node0x1746a420;
+	Node0x1746a420 [shape=record,label="{SplashOutputDev.cc:1310:}"];
+	Node0x1746a420 -> Node0x17469f30;
+	Node0x17469f30 [shape=record,label="{SplashOutputDev.cc:1312:}"];
+	Node0x17469f30 -> Node0x1748fd80;
+	Node0x17469f30 -> Node0x1748fd30;
+	Node0x1748fd80 [shape=record,label="{SplashOutputDev.cc:1312:}"];
+	Node0x1748fd80 -> Node0x1748fd30;
+	Node0x1748fd30 [shape=record,label="{SplashOutputDev.cc:1312:}"];
+	Node0x1748fd30 -> Node0x17490ea0;
+	Node0x1748fd30 -> Node0x17490520;
+	Node0x17490ea0 [shape=record,label="{SplashOutputDev.cc:1314:}"];
+	Node0x17490ea0 -> Node0x17490e10;
+	Node0x17490ea0 -> Node0x17491400;
+	Node0x17491400 [shape=record,label="{SplashOutputDev.cc:1314:}"];
+	Node0x17491400 -> Node0x17490e10;
+	Node0x17490e10 [shape=record,label="{SplashOutputDev.cc:1313:}"];
+	Node0x17490e10 -> Node0x17490ea0;
+	Node0x17490e10 -> Node0x17490520;
+	Node0x17490520 [shape=record,label="{SplashOutputDev.cc:1316:}"];
+}

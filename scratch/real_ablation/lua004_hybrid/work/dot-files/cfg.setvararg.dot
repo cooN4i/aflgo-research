@@ -1,0 +1,5 @@
+digraph "CFG for 'setvararg' function" {
+	label="CFG for 'setvararg' function";
+
+	Node0x371bba70 [shape=record,label="{lparser.c:953:}"];
+}

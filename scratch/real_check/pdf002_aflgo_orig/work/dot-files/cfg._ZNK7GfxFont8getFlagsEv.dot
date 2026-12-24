@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxFont8getFlagsEv' function" {
+	label="CFG for '_ZNK7GfxFont8getFlagsEv' function";
+
+	Node0x12d68e00 [shape=record,label="{GfxFont.h:249:}"];
+}

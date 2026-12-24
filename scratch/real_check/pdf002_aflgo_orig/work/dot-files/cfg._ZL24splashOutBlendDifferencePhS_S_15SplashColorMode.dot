@@ -1,0 +1,46 @@
+digraph "CFG for '_ZL24splashOutBlendDifferencePhS_S_15SplashColorMode' function" {
+	label="CFG for '_ZL24splashOutBlendDifferencePhS_S_15SplashColorMode' function";
+
+	Node0x17c7f2b0 [shape=record,label="{SplashOutputDev.cc:728:}"];
+	Node0x17c7f2b0 -> Node0x179649a0;
+	Node0x17c7f2b0 -> Node0x17c8cd00;
+	Node0x179649a0 [shape=record,label="{SplashOutputDev.cc:729:}"];
+	Node0x179649a0 -> Node0x17c8d6c0;
+	Node0x179649a0 -> Node0x17c8cd00;
+	Node0x17c8d6c0 [shape=record,label="{SplashOutputDev.cc:730:}"];
+	Node0x17c8d6c0 -> Node0x17c8d6c0;
+	Node0x17c8d6c0 -> Node0x17c8cd00;
+	Node0x17c8cd00 [shape=record,label="{SplashOutputDev.cc:735:}"];
+	Node0x17c8cd00 -> Node0x17c8f460;
+	Node0x17c8cd00 -> Node0x17c8f090;
+	Node0x17c8f460 [shape=record,label="{SplashOutputDev.cc:736:}"];
+	Node0x17c8f460 -> Node0x17c8f460;
+	Node0x17c8f460 -> Node0x17c8f090;
+	Node0x17c8f090 [shape=record,label="{SplashOutputDev.cc:739:}"];
+	Node0x17c8f090 -> Node0x17c70da0;
+	Node0x17c8f090 -> Node0x17c91aa0;
+	Node0x17c70da0 [shape=record,label="{SplashOutputDev.cc:740:}"];
+	Node0x17c70da0 -> Node0x17c923f0;
+	Node0x17c70da0 -> Node0x17c91aa0;
+	Node0x17c923f0 [shape=record,label="{SplashOutputDev.cc:741:}"];
+	Node0x17c923f0 -> Node0x17c923f0;
+	Node0x17c923f0 -> Node0x17c91aa0;
+	Node0x17c91aa0 [shape=record,label="{SplashOutputDev.cc:746:}"];
+	Node0x17c91aa0 -> Node0x17c89320;
+	Node0x17c91aa0 -> Node0x17c94530;
+	Node0x17c89320 [shape=record,label="{SplashOutputDev.cc:747:}"];
+	Node0x17c89320 -> Node0x17c94c30;
+	Node0x17c89320 -> Node0x17c94530;
+	Node0x17c94c30 [shape=record,label="{SplashOutputDev.cc:748:}"];
+	Node0x17c94c30 -> Node0x17c952b0;
+	Node0x17c94c30 -> Node0x17c94ba0;
+	Node0x17c952b0 [shape=record,label="{SplashOutputDev.cc:748:}"];
+	Node0x17c952b0 -> Node0x17c95210;
+	Node0x17c952b0 -> Node0x17c94ba0;
+	Node0x17c95210 [shape=record,label="{SplashOutputDev.cc:749:}"];
+	Node0x17c95210 -> Node0x17c94ba0;
+	Node0x17c94ba0 [shape=record,label="{SplashOutputDev.cc:747:}"];
+	Node0x17c94ba0 -> Node0x17c94c30;
+	Node0x17c94ba0 -> Node0x17c94530;
+	Node0x17c94530 [shape=record,label="{SplashOutputDev.cc:752:}"];
+}

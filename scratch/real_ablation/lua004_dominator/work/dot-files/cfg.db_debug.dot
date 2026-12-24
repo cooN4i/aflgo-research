@@ -1,0 +1,22 @@
+digraph "CFG for 'db_debug' function" {
+	label="CFG for 'db_debug' function";
+
+	Node0x302f6dc0 [shape=record,label="{ldblib.c:422:}"];
+	Node0x302f6dc0 -> Node0x303f5bf0;
+	Node0x302f6dc0 -> Node0x303f3580 [weight=0.2];
+	Node0x303f3580 [shape=record,label="{ldblib.c:425:}"];
+	Node0x303f3580 -> Node0x303f5bf0;
+	Node0x303f3580 -> Node0x303f3530 [weight=0.2];
+	Node0x303f3530 [shape=record,label="{ldblib.c:427:}"];
+	Node0x303f3530 -> Node0x303f5e50 [weight=0.2];
+	Node0x303f3530 -> Node0x303f5db0;
+	Node0x303f5e50 [shape=record,label="{ldblib.c:428:}"];
+	Node0x303f5e50 -> Node0x303f5e00;
+	Node0x303f5e50 -> Node0x303f5db0;
+	Node0x303f5db0 [shape=record,label="{ldblib.c:429:}"];
+	Node0x303f5db0 -> Node0x303f5e00;
+	Node0x303f5e00 [shape=record,label="{ldblib.c:430:}"];
+	Node0x303f5e00 -> Node0x303f5bf0;
+	Node0x303f5e00 -> Node0x303f3580 [weight=0.2];
+	Node0x303f5bf0 [shape=record,label="{ldblib.c:431:}"];
+}

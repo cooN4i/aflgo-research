@@ -1,0 +1,17 @@
+digraph "CFG for 'db_setlocal' function" {
+	label="CFG for 'db_setlocal' function";
+
+	Node0x34f6f160 [shape=record,label="{ldblib.c:235:}"];
+	Node0x34f6f160 -> Node0x34f79a10;
+	Node0x34f6f160 -> Node0x34f79a60;
+	Node0x34f79a10 [shape=record,label="{ldblib.c:242:}"];
+	Node0x34f79a10 -> Node0x34f7a740;
+	Node0x34f79a60 [shape=record,label="{ldblib.c:240:}"];
+	Node0x34f79a60 -> Node0x34f41d80;
+	Node0x34f79a60 -> Node0x34efac00;
+	Node0x34f41d80 [shape=record,label="{ldblib.c:249:}"];
+	Node0x34f41d80 -> Node0x34efac00;
+	Node0x34efac00 [shape=record,label="{ldblib.c:250:}"];
+	Node0x34efac00 -> Node0x34f7a740;
+	Node0x34f7a740 [shape=record,label="{ldblib.c:252:}"];
+}

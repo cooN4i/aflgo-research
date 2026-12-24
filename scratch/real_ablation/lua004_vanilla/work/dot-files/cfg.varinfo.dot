@@ -1,0 +1,16 @@
+digraph "CFG for 'varinfo' function" {
+	label="CFG for 'varinfo' function";
+
+	Node0x23b21e70 [shape=record,label="{ldebug.c:695:}"];
+	Node0x23b21e70 -> Node0x23b26fa0;
+	Node0x23b21e70 -> Node0x23b26ff0;
+	Node0x23b26fa0 [shape=record,label="{ldebug.c:699:}"];
+	Node0x23b26fa0 -> Node0x23b27f90;
+	Node0x23b26fa0 -> Node0x23b26ff0;
+	Node0x23b27f90 [shape=record,label="{ldebug.c:700:}"];
+	Node0x23b27f90 -> Node0x23b26ff0;
+	Node0x23b27f90 -> Node0x23a9aea0;
+	Node0x23a9aea0 [shape=record,label="{ldebug.c:701:}"];
+	Node0x23a9aea0 -> Node0x23b26ff0;
+	Node0x23b26ff0 [shape=record,label="{ldebug.c:704:}"];
+}

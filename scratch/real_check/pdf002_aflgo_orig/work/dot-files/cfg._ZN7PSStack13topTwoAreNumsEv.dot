@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN7PSStack13topTwoAreNumsEv' function" {
+	label="CFG for '_ZN7PSStack13topTwoAreNumsEv' function";
+
+	Node0x3cebae80 [shape=record,label="{Function.cc:983:}"];
+	Node0x3cebae80 -> Node0x3cebb1b0;
+	Node0x3cebae80 -> Node0x3cebb110;
+	Node0x3cebb1b0 [shape=record,label="{Function.cc:983:}"];
+	Node0x3cebb1b0 -> Node0x3cebb160;
+	Node0x3cebb1b0 -> Node0x3cebb110;
+	Node0x3cebb160 [shape=record,label="{Function.cc:983:}"];
+	Node0x3cebb110 [shape=record,label="{Function.cc:983:}"];
+}

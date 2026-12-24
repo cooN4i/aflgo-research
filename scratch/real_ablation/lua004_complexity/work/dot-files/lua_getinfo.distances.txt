@@ -1,0 +1,9 @@
+ldebug.c:392:,99.231
+ldebug.c:394:,97.5
+ldebug.c:400:,97.5
+ldebug.c:404:,94.25
+ldebug.c:404:,94.25
+ldebug.c:404:,94.25
+ldebug.c:407:,92.99999999999999
+ldebug.c:410:,92.0
+ldebug.c:411:,90.0

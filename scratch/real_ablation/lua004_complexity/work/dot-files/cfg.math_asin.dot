@@ -1,0 +1,5 @@
+digraph "CFG for 'math_asin' function" {
+	label="CFG for 'math_asin' function";
+
+	Node0xc8bebd0 [shape=record,label="{lmathlib.c:56:}"];
+}

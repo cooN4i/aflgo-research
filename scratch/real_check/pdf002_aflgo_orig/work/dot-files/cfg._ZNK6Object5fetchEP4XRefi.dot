@@ -1,0 +1,16 @@
+digraph "CFG for '_ZNK6Object5fetchEP4XRefi' function" {
+	label="CFG for '_ZNK6Object5fetchEP4XRefi' function";
+
+	Node0x18725600 [shape=record,label="{Object.cc:76:}"];
+	Node0x18725600 -> Node0x18726930;
+	Node0x18725600 -> Node0x18726980;
+	Node0x18726930 [shape=record,label="{Object.cc:76:}"];
+	Node0x18726980 [shape=record,label="{Object.cc:78:}"];
+	Node0x18726980 -> Node0x18726eb0;
+	Node0x18726980 -> Node0x18726f60;
+	Node0x18726eb0 [shape=record,label="{Object.cc:78:}"];
+	Node0x18726eb0 -> Node0x18726fb0;
+	Node0x18726f60 [shape=record,label="{Object.cc:78:}"];
+	Node0x18726f60 -> Node0x18726fb0;
+	Node0x18726fb0 [shape=record,label="{Object.cc:78:}"];
+}

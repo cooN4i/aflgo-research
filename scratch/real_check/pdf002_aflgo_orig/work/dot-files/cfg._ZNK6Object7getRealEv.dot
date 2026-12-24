@@ -1,0 +1,9 @@
+digraph "CFG for '_ZNK6Object7getRealEv' function" {
+	label="CFG for '_ZNK6Object7getRealEv' function";
+
+	Node0x406f3540 [shape=record,label="{Object.h:388:}"];
+	Node0x406f3540 -> Node0x406f31f0;
+	Node0x406f3540 -> Node0x406f3b10;
+	Node0x406f3b10 [shape=record,label="{Object.h:388:}"];
+	Node0x406f31f0 [shape=record,label="{Object.h:389:}"];
+}

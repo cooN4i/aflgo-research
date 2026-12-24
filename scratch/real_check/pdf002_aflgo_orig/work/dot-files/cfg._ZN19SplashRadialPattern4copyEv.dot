@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN19SplashRadialPattern4copyEv' function" {
+	label="CFG for '_ZN19SplashRadialPattern4copyEv' function";
+
+	Node0x17bf22c0 [shape=record,label="{SplashOutputDev.h:173:}"];
+}

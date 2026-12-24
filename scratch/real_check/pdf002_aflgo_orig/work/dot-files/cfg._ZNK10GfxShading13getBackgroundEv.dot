@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK10GfxShading13getBackgroundEv' function" {
+	label="CFG for '_ZNK10GfxShading13getBackgroundEv' function";
+
+	Node0x406053a0 [shape=record,label="{GfxState.h:870:}"];
+}

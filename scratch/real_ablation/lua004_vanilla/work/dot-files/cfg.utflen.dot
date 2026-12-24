@@ -1,0 +1,28 @@
+digraph "CFG for 'utflen' function" {
+	label="CFG for 'utflen' function";
+
+	Node0x21f4f2b0 [shape=record,label="{lutf8lib.c:94:}"];
+	Node0x21f4f2b0 -> Node0x21f36c30;
+	Node0x21f4f2b0 -> Node0x21f36be0;
+	Node0x21f36c30 [shape=record,label="{lutf8lib.c:99:}"];
+	Node0x21f36c30 -> Node0x21f36be0;
+	Node0x21f36be0 [shape=record,label="{lutf8lib.c:101:}"];
+	Node0x21f36be0 -> Node0x21f37ed0;
+	Node0x21f36be0 -> Node0x21f37e80;
+	Node0x21f37ed0 [shape=record,label="{lutf8lib.c:101:}"];
+	Node0x21f37ed0 -> Node0x21f37e80;
+	Node0x21f37e80 [shape=record,label="{lutf8lib.c:103:}"];
+	Node0x21f37e80 -> Node0x21f605a0;
+	Node0x21f37e80 -> Node0x21f5b6d0;
+	Node0x21f605a0 [shape=record,label="{lutf8lib.c:103:}"];
+	Node0x21f605a0 -> Node0x21f59530;
+	Node0x21f59530 [shape=record,label="{lutf8lib.c:104:}"];
+	Node0x21f59530 -> Node0x21f4af60;
+	Node0x21f59530 -> Node0x21f5aaa0;
+	Node0x21f4af60 [shape=record,label="{lutf8lib.c:106:}"];
+	Node0x21f4af60 -> Node0x21f5b6d0;
+	Node0x21f5aaa0 [shape=record,label="{lutf8lib.c:110:}"];
+	Node0x21f5aaa0 -> Node0x21f59530;
+	Node0x21f5aaa0 -> Node0x21f5b6d0;
+	Node0x21f5b6d0 [shape=record,label="{lutf8lib.c:115:}"];
+}

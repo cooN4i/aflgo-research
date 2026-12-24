@@ -1,0 +1,10 @@
+digraph "CFG for 'luaH_realasize' function" {
+	label="CFG for 'luaH_realasize' function";
+
+	Node0x3aa57c80 [shape=record,label="{ltable.c:254:}"];
+	Node0x3aa57c80 -> Node0x3aa64060;
+	Node0x3aa57c80 -> Node0x3aa802d0;
+	Node0x3aa802d0 [shape=record,label="{ltable.c:259:}"];
+	Node0x3aa802d0 -> Node0x3aa64060;
+	Node0x3aa64060 [shape=record,label="{ltable.c:271:}"];
+}

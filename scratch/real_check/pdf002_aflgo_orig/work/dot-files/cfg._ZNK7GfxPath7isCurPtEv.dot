@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK7GfxPath7isCurPtEv' function" {
+	label="CFG for '_ZNK7GfxPath7isCurPtEv' function";
+
+	Node0x3f02eba0 [shape=record,label="{GfxState.h:1339:}"];
+	Node0x3f02eba0 -> Node0x3e26f580;
+	Node0x3f02eba0 -> Node0x405b9e60;
+	Node0x405b9e60 [shape=record,label="{GfxState.h:1339:}"];
+	Node0x405b9e60 -> Node0x3e26f580;
+	Node0x3e26f580 [shape=record,label="{GfxState.h:1339:}"];
+}

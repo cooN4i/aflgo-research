@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Parser9getStreamEv' function" {
+	label="CFG for '_ZN6Parser9getStreamEv' function";
+
+	Node0x4071aeb0 [shape=record,label="{Parser.h:60:}"];
+}

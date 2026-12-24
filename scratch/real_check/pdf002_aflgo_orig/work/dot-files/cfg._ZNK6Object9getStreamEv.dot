@@ -1,0 +1,9 @@
+digraph "CFG for '_ZNK6Object9getStreamEv' function" {
+	label="CFG for '_ZNK6Object9getStreamEv' function";
+
+	Node0x235810a0 [shape=record,label="{Object.h:447:}"];
+	Node0x235810a0 -> Node0x2357f0e0;
+	Node0x235810a0 -> Node0x2357f090;
+	Node0x2357f090 [shape=record,label="{Object.h:447:}"];
+	Node0x2357f0e0 [shape=record,label="{Object.h:448:}"];
+}

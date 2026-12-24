@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12FilterStream5closeEv' function" {
+	label="CFG for '_ZN12FilterStream5closeEv' function";
+
+	Node0x26c6fe60 [shape=record,label="{Stream.cc:563:}"];
+}

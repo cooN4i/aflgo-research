@@ -1,0 +1,18 @@
+digraph "CFG for 'lua_topointer' function" {
+	label="CFG for 'lua_topointer' function";
+
+	Node0xdebddf0 [shape=record,label="{lapi.c:478:}"];
+	Node0xdebddf0 -> Node0xdf24cc0;
+	Node0xdebddf0 -> Node0xdf250a0;
+	Node0xdebddf0 -> Node0xdf25690;
+	Node0xdf250a0 [shape=record,label="{lapi.c:480:}"];
+	Node0xdf250a0 -> Node0xdf25640;
+	Node0xdf25690 [shape=record,label="{lapi.c:482:}"];
+	Node0xdf25690 -> Node0xdf25640;
+	Node0xdf24cc0 [shape=record,label="{lapi.c:484:}"];
+	Node0xdf24cc0 -> Node0xdf25640;
+	Node0xdf24cc0 -> Node0xdf25b20;
+	Node0xdf25b20 [shape=record,label="{lapi.c:485:}"];
+	Node0xdf25b20 -> Node0xdf25640;
+	Node0xdf25640 [shape=record,label="{lapi.c:490:}"];
+}

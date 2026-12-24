@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN18StdinPDFDocBuilder8supportsERK9GooString' function" {
+	label="CFG for '_ZN18StdinPDFDocBuilder8supportsERK9GooString' function";
+
+	Node0x1c8dda20 [shape=record,label="{StdinPDFDocBuilder.cc:31:}"];
+}

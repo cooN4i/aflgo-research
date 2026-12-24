@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN8LinkHideD2Ev' function" {
+	label="CFG for '_ZN8LinkHideD2Ev' function";
+
+	Node0x288e1ea0 [shape=record,label="{Link.cc:845:}"];
+}

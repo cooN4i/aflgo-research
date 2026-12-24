@@ -1,0 +1,10 @@
+digraph "CFG for 'forbody' function" {
+	label="CFG for 'forbody' function";
+
+	Node0x25299540 [shape=record,label="{lparser.c:1547:}"];
+	Node0x25299540 -> Node0x2529b130;
+	Node0x25299540 -> Node0x2510a360;
+	Node0x2510a360 [shape=record,label="{lparser.c:1559:}"];
+	Node0x2510a360 -> Node0x2529b130;
+	Node0x2529b130 [shape=record,label="{lparser.c:1562:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for 'posrelatI' function" {
+	label="CFG for 'posrelatI' function";
+
+	Node0x1f250390 [shape=record,label="{lstrlib.c:72:}"];
+	Node0x1f250390 -> Node0x1f524f90;
+	Node0x1f250390 -> Node0x1f51c310;
+	Node0x1f51c310 [shape=record,label="{lstrlib.c:74:}"];
+	Node0x1f51c310 -> Node0x1f524f90;
+	Node0x1f51c310 -> Node0x1f5275a0;
+	Node0x1f5275a0 [shape=record,label="{lstrlib.c:78:}"];
+	Node0x1f5275a0 -> Node0x1f524f90;
+	Node0x1f524f90 [shape=record,label="{lstrlib.c:79:}"];
+}

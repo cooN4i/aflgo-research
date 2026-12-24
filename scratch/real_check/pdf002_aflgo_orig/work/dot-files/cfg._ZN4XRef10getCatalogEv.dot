@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN4XRef10getCatalogEv' function" {
+	label="CFG for '_ZN4XRef10getCatalogEv' function";
+
+	Node0x127bacc0 [shape=record,label="{XRef.cc:1125:}"];
+	Node0x127bacc0 -> Node0x127be2f0;
+	Node0x127bacc0 -> Node0x126d5d00;
+	Node0x126d5d00 [shape=record,label="{XRef.cc:1129:}"];
+	Node0x126d5d00 -> Node0x126d6720;
+	Node0x126d5d00 -> Node0x126d6770;
+	Node0x126d6720 [shape=record,label="{XRef.cc:1131:}"];
+	Node0x126d6720 -> Node0x126d6770;
+	Node0x126d6770 [shape=record,label="{XRef.cc:1134:}"];
+	Node0x126d6770 -> Node0x127be2f0;
+	Node0x127be2f0 [shape=record,label="{XRef.cc:1134:}"];
+}

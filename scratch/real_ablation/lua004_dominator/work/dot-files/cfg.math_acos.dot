@@ -1,0 +1,5 @@
+digraph "CFG for 'math_acos' function" {
+	label="CFG for 'math_acos' function";
+
+	Node0x2a05afe0 [shape=record,label="{lmathlib.c:61:}"];
+}

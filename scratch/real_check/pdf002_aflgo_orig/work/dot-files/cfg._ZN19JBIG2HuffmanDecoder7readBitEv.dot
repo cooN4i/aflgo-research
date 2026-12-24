@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN19JBIG2HuffmanDecoder7readBitEv' function" {
+	label="CFG for '_ZN19JBIG2HuffmanDecoder7readBitEv' function";
+
+	Node0x26f1b130 [shape=record,label="{JBIG2Stream.cc:286:}"];
+	Node0x26f1b130 -> Node0x26eff490;
+	Node0x26f1b130 -> Node0x26f15950;
+	Node0x26eff490 [shape=record,label="{JBIG2Stream.cc:287:}"];
+	Node0x26eff490 -> Node0x26f15950;
+	Node0x26f15950 [shape=record,label="{JBIG2Stream.cc:291:}"];
+}

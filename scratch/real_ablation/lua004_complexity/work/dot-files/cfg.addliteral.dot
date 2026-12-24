@@ -1,0 +1,25 @@
+digraph "CFG for 'addliteral' function" {
+	label="CFG for 'addliteral' function";
+
+	Node0xb5b8520 [shape=record,label="{lstrlib.c:1158:}"];
+	Node0xb5b8520 -> Node0xb5bc9c0 [weight=3.5];
+	Node0xb5b8520 -> Node0xb5bb230;
+	Node0xb5b8520 -> Node0xb5be190;
+	Node0xb5b8520 -> Node0xb5c2880;
+	Node0xb5bb230 [shape=record,label="{lstrlib.c:1160:}"];
+	Node0xb5bb230 -> Node0xb5bc390;
+	Node0xb5be190 [shape=record,label="{lstrlib.c:1166:}"];
+	Node0xb5be190 -> Node0xb5bf4d0;
+	Node0xb5be190 -> Node0xb5bf570;
+	Node0xb5bf4d0 [shape=record,label="{lstrlib.c:1169:}"];
+	Node0xb5bf4d0 -> Node0xb5bf520;
+	Node0xb5bf570 [shape=record,label="{lstrlib.c:1171:}"];
+	Node0xb5bf570 -> Node0xb5bf520;
+	Node0xb5bf520 [shape=record,label="{lstrlib.c:1177:}"];
+	Node0xb5bf520 -> Node0xb5bc390;
+	Node0xb5c2880 [shape=record,label="{lstrlib.c:1181:}"];
+	Node0xb5c2880 -> Node0xb5bc390;
+	Node0xb5bc9c0 [shape=record,label="{lstrlib.c:1186:}"];
+	Node0xb5bc9c0 -> Node0xb5bc390;
+	Node0xb5bc390 [shape=record,label="{lstrlib.c:1189:}"];
+}

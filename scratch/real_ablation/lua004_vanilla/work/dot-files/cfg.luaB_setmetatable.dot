@@ -1,0 +1,17 @@
+digraph "CFG for 'luaB_setmetatable' function" {
+	label="CFG for 'luaB_setmetatable' function";
+
+	Node0x14793760 [shape=record,label="{lbaselib.c:138:}"];
+	Node0x14793760 -> Node0x14799d10;
+	Node0x14793760 -> Node0x14798d40;
+	Node0x14799d10 [shape=record,label="{lbaselib.c:140:}"];
+	Node0x14799d10 -> Node0x14798d40;
+	Node0x14798d40 [shape=record,label="{lbaselib.c:141:}"];
+	Node0x14798d40 -> Node0x1479b660;
+	Node0x14798d40 -> Node0x1479b610;
+	Node0x1479b610 [shape=record,label="{lbaselib.c:142:}"];
+	Node0x1479b610 -> Node0x1479c210;
+	Node0x1479b660 [shape=record,label="{lbaselib.c:143:}"];
+	Node0x1479b660 -> Node0x1479c210;
+	Node0x1479c210 [shape=record,label="{lbaselib.c:146:}"];
+}

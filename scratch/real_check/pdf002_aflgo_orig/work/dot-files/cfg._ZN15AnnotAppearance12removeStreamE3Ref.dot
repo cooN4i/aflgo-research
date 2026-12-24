@@ -1,0 +1,36 @@
+digraph "CFG for '_ZN15AnnotAppearance12removeStreamE3Ref' function" {
+	label="CFG for '_ZN15AnnotAppearance12removeStreamE3Ref' function";
+
+	Node0x15f510d0 [shape=record,label="{Annot.cc:1007:}"];
+	Node0x15f510d0 -> Node0x15c40d50;
+	Node0x15f510d0 -> Node0x15c40a30;
+	Node0x15c40a30 [shape=record,label="{Annot.cc:1009:}"];
+	Node0x15c40a30 -> Node0x15c41c30;
+	Node0x15c40a30 -> Node0x15c41e80;
+	Node0x15c41c30 [shape=record,label="{Annot.cc:1011:}"];
+	Node0x15c41c30 -> Node0x15c42530;
+	Node0x15c41e80 [shape=record,label="{Annot.cc:1014:}"];
+	Node0x15c41e80 -> Node0x15f5a450;
+	Node0x15c41e80 -> Node0x15c42530;
+	Node0x15f5a450 [shape=record,label="{Annot.cc:1016:}"];
+	Node0x15f5a450 -> Node0x15f5e5a0;
+	Node0x15f5a450 -> Node0x15c409e0;
+	Node0x15f5e5a0 [shape=record,label="{Annot.cc:1017:}"];
+	Node0x15f5e5a0 -> Node0x15c42530;
+	Node0x15f5e5a0 -> Node0x15c409e0;
+	Node0x15c409e0 [shape=record,label="{Annot.cc:1015:}"];
+	Node0x15c409e0 -> Node0x15f5a450;
+	Node0x15c409e0 -> Node0x15c42530;
+	Node0x15c42530 [shape=record,label="{%23}"];
+	Node0x15c42530 -> Node0x15c40d50;
+	Node0x15c42530 -> Node0x15c40950;
+	Node0x15c40950 [shape=record,label="{Annot.cc:1008:}"];
+	Node0x15c40950 -> Node0x15c40d50;
+	Node0x15c40950 -> Node0x15c40a30;
+	Node0x15c40d50 [shape=record,label="{%27}"];
+	Node0x15c40d50 -> Node0x15f52540;
+	Node0x15c40d50 -> Node0x15f60970;
+	Node0x15f52540 [shape=record,label="{Annot.cc:1024:}"];
+	Node0x15f52540 -> Node0x15f60970;
+	Node0x15f60970 [shape=record,label="{Annot.cc:1025:}"];
+}

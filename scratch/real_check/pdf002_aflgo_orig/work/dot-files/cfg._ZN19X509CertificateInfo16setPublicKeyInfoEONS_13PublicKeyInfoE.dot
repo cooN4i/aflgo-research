@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN19X509CertificateInfo16setPublicKeyInfoEONS_13PublicKeyInfoE' function" {
+	label="CFG for '_ZN19X509CertificateInfo16setPublicKeyInfoEONS_13PublicKeyInfoE' function";
+
+	Node0x1efd1900 [shape=record,label="{CertificateInfo.cc:139:}"];
+}

@@ -1,0 +1,47 @@
+digraph "CFG for 'str_gsub' function" {
+	label="CFG for 'str_gsub' function";
+
+	Node0x21dbc340 [shape=record,label="{lstrlib.c:943:}"];
+	Node0x21dbc340 -> Node0x21dcc7c0 [weight=0.2];
+	Node0x21dbc340 -> Node0x21cb67d0;
+	Node0x21cb67d0 [shape=record,label="{lstrlib.c:954:}"];
+	Node0x21cb67d0 -> Node0x21dcc7c0 [weight=0.2];
+	Node0x21dcc7c0 [shape=record,label="{lstrlib.c:957:}"];
+	Node0x21dcc7c0 -> Node0x21dcdcc0 [weight=0.5];
+	Node0x21dcc7c0 -> Node0x21d191e0;
+	Node0x21d191e0 [shape=record,label="{lstrlib.c:961:}"];
+	Node0x21d191e0 -> Node0x21dce680 [weight=0.2];
+	Node0x21dcdcc0 [shape=record,label="{lstrlib.c:959:}"];
+	Node0x21dcdcc0 -> Node0x21dce680 [weight=0.2];
+	Node0x21dce680 [shape=record,label="{lstrlib.c:961:}"];
+	Node0x21dce680 -> Node0x21dcefa0 [weight=0.2];
+	Node0x21dcefa0 [shape=record,label="{lstrlib.c:962:}"];
+	Node0x21dcefa0 -> Node0x21dcf3f0 [weight=0.2];
+	Node0x21dcefa0 -> Node0x21dcf130;
+	Node0x21dcf3f0 [shape=record,label="{lstrlib.c:964:}"];
+	Node0x21dcf3f0 -> Node0x21dcfae0;
+	Node0x21dcf3f0 -> Node0x21dcfa40 [weight=0.2];
+	Node0x21dcfa40 [shape=record,label="{lstrlib.c:966:}"];
+	Node0x21dcfa40 -> Node0x21dd3330;
+	Node0x21dcfae0 [shape=record,label="{lstrlib.c:970:}"];
+	Node0x21dcfae0 -> Node0x21c52a40;
+	Node0x21dcfae0 -> Node0x21dcf130;
+	Node0x21c52a40 [shape=record,label="{lstrlib.c:971:}"];
+	Node0x21c52a40 -> Node0x21dd26b0;
+	Node0x21c52a40 -> Node0x21dd2700;
+	Node0x21dd2700 [shape=record,label="{lstrlib.c:971:}"];
+	Node0x21dd2700 -> Node0x21dd26b0;
+	Node0x21dd26b0 [shape=record,label="{lstrlib.c:971:}"];
+	Node0x21dd26b0 -> Node0x21dd3330;
+	Node0x21dd3330 [shape=record,label="{%56}"];
+	Node0x21dd3330 -> Node0x21dcf130;
+	Node0x21dd3330 -> Node0x21dcefa0 [weight=0.2];
+	Node0x21dcf130 [shape=record,label="{lstrlib.c:975:}"];
+	Node0x21dcf130 -> Node0x21d31d50;
+	Node0x21dcf130 -> Node0x21d31df0;
+	Node0x21d31d50 [shape=record,label="{lstrlib.c:976:}"];
+	Node0x21d31d50 -> Node0x21d31da0;
+	Node0x21d31df0 [shape=record,label="{lstrlib.c:978:}"];
+	Node0x21d31df0 -> Node0x21d31da0;
+	Node0x21d31da0 [shape=record,label="{lstrlib.c:981:}"];
+}

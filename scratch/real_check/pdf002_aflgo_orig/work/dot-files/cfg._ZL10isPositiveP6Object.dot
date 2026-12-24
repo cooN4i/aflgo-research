@@ -1,0 +1,10 @@
+digraph "CFG for '_ZL10isPositiveP6Object' function" {
+	label="CFG for '_ZL10isPositiveP6Object' function";
+
+	Node0x23f74d40 [shape=record,label="{StructElement.cc:138:}"];
+	Node0x23f74d40 -> Node0x240ee8d0;
+	Node0x23f74d40 -> Node0x23f75e50;
+	Node0x240ee8d0 [shape=record,label="{StructElement.cc:138:}"];
+	Node0x240ee8d0 -> Node0x23f75e50;
+	Node0x23f75e50 [shape=record,label="{StructElement.cc:138:}"];
+}

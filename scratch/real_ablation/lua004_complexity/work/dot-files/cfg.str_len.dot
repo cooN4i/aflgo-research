@@ -1,0 +1,5 @@
+digraph "CFG for 'str_len' function" {
+	label="CFG for 'str_len' function";
+
+	Node0xb601a80 [shape=record,label="{lstrlib.c:56:}"];
+}

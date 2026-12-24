@@ -1,0 +1,24 @@
+digraph "CFG for '_ZNK12FoFiTrueType11cvtEncodingEPPcPFvPvPKciES2_' function" {
+	label="CFG for '_ZNK12FoFiTrueType11cvtEncodingEPPcPFvPvPKciES2_' function";
+
+	Node0x3b5341d0 [shape=record,label="{FoFiTrueType.cc:1029:}"];
+	Node0x3b5341d0 -> Node0x3b5a12f0;
+	Node0x3b5341d0 -> Node0x3b5384b0;
+	Node0x3b5384b0 [shape=record,label="{FoFiTrueType.cc:1032:}"];
+	Node0x3b5384b0 -> Node0x3b539b70;
+	Node0x3b5384b0 -> Node0x3b539b20;
+	Node0x3b539b20 [shape=record,label="{FoFiTrueType.cc:1037:}"];
+	Node0x3b539b20 -> Node0x3b539b70;
+	Node0x3b539b70 [shape=record,label="{FoFiTrueType.cc:1038:}"];
+	Node0x3b539b70 -> Node0x3b537e00;
+	Node0x3b539b70 -> Node0x3b5384b0;
+	Node0x3b5a12f0 [shape=record,label="{FoFiTrueType.cc:1043:}"];
+	Node0x3b5a12f0 -> Node0x3b5a1260;
+	Node0x3b5a12f0 -> Node0x3b5a2000;
+	Node0x3b5a2000 [shape=record,label="{FoFiTrueType.cc:1045:}"];
+	Node0x3b5a2000 -> Node0x3b5a1260;
+	Node0x3b5a1260 [shape=record,label="{FoFiTrueType.cc:1042:}"];
+	Node0x3b5a1260 -> Node0x3b537e00;
+	Node0x3b5a1260 -> Node0x3b5a12f0;
+	Node0x3b537e00 [shape=record,label="{FoFiTrueType.cc:1048:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK14FormWidgetText10isRichTextEv' function" {
+	label="CFG for '_ZNK14FormWidgetText10isRichTextEv' function";
+
+	Node0x262f9600 [shape=record,label="{Form.cc:380:}"];
+}

@@ -1,0 +1,30 @@
+digraph "CFG for 'loadUpvalues' function" {
+	label="CFG for 'loadUpvalues' function";
+
+	Node0x362514b0 [shape=record,label="{lundump.c:214:}"];
+	Node0x362514b0 -> Node0x36256ed0;
+	Node0x362514b0 -> Node0x36257390;
+	Node0x36256ed0 [shape=record,label="{lundump.c:217:}"];
+	Node0x36256ed0 -> Node0x3624f4d0;
+	Node0x36256ed0 -> Node0x363026b0;
+	Node0x363026b0 [shape=record,label="{lundump.c:217:}"];
+	Node0x363026b0 -> Node0x36256f60;
+	Node0x3624f4d0 [shape=record,label="{lundump.c:217:}"];
+	Node0x3624f4d0 -> Node0x362ec180;
+	Node0x3624f4d0 -> Node0x36300610;
+	Node0x36300610 [shape=record,label="{lundump.c:218:}"];
+	Node0x36300610 -> Node0x362ec180;
+	Node0x36300610 -> Node0x36300610;
+	Node0x362ec180 [shape=record,label="{lundump.c:219:}"];
+	Node0x362ec180 -> Node0x36258020;
+	Node0x362ec180 -> Node0x36257390;
+	Node0x36258020 [shape=record,label="{lundump.c:219:}"];
+	Node0x36258020 -> Node0x362580b0;
+	Node0x36256f60 [shape=record,label="{lundump.c:218:}"];
+	Node0x36256f60 -> Node0x3624f4d0;
+	Node0x36256f60 -> Node0x36256f60;
+	Node0x362580b0 [shape=record,label="{lundump.c:220:}"];
+	Node0x362580b0 -> Node0x36257390;
+	Node0x362580b0 -> Node0x362580b0 [weight=6.0];
+	Node0x36257390 [shape=record,label="{lundump.c:224:}"];
+}

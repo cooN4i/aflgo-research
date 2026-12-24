@@ -1,0 +1,3 @@
+lmathlib.c:619:,102
+lmathlib.c:619:,102
+lmathlib.c:624:,100

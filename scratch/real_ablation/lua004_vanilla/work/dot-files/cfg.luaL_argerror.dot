@@ -1,0 +1,30 @@
+digraph "CFG for 'luaL_argerror' function" {
+	label="CFG for 'luaL_argerror' function";
+
+	Node0x29525820 [shape=record,label="{lauxlib.c:176:}"];
+	Node0x29525820 -> Node0x2952a2e0;
+	Node0x29525820 -> Node0x2952a330;
+	Node0x2952a2e0 [shape=record,label="{lauxlib.c:178:}"];
+	Node0x2952a2e0 -> Node0x2952c020;
+	Node0x2952a330 [shape=record,label="{lauxlib.c:179:}"];
+	Node0x2952a330 -> Node0x2952cbc0;
+	Node0x2952a330 -> Node0x2952cc10;
+	Node0x2952cbc0 [shape=record,label="{lauxlib.c:181:}"];
+	Node0x2952cbc0 -> Node0x2950e8f0;
+	Node0x2952cbc0 -> Node0x2952cc10;
+	Node0x2950e8f0 [shape=record,label="{lauxlib.c:184:}"];
+	Node0x2950e8f0 -> Node0x2952c020;
+	Node0x2952cc10 [shape=record,label="{lauxlib.c:186:}"];
+	Node0x2952cc10 -> Node0x2952fae0;
+	Node0x2952cc10 -> Node0x2952fb30;
+	Node0x2952fae0 [shape=record,label="{lauxlib.c:187:}"];
+	Node0x2952fae0 -> Node0x295232e0;
+	Node0x2952fae0 -> Node0x29523240;
+	Node0x29523240 [shape=record,label="{lauxlib.c:187:}"];
+	Node0x29523240 -> Node0x295232e0;
+	Node0x295232e0 [shape=record,label="{lauxlib.c:187:}"];
+	Node0x295232e0 -> Node0x2952fb30;
+	Node0x2952fb30 [shape=record,label="{lauxlib.c:189:}"];
+	Node0x2952fb30 -> Node0x2952c020;
+	Node0x2952c020 [shape=record,label="{lauxlib.c:190:}"];
+}

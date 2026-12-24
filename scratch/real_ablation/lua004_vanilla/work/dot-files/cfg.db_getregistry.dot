@@ -1,0 +1,5 @@
+digraph "CFG for 'db_getregistry' function" {
+	label="CFG for 'db_getregistry' function";
+
+	Node0x15520ff0 [shape=record,label="{ldblib.c:42:}"];
+}

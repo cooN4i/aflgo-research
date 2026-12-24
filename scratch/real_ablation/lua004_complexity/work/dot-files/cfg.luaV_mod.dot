@@ -1,0 +1,16 @@
+digraph "CFG for 'luaV_mod' function" {
+	label="CFG for 'luaV_mod' function";
+
+	Node0x35a587b0 [shape=record,label="{lvm.c:739:}"];
+	Node0x35a587b0 -> Node0x35a62a40;
+	Node0x35a587b0 -> Node0x35a62ae0;
+	Node0x35a62a40 [shape=record,label="{lvm.c:740:}"];
+	Node0x35a62a40 -> Node0x35a630d0;
+	Node0x35a62a40 -> Node0x35a0ac40;
+	Node0x35a630d0 [shape=record,label="{lvm.c:741:}"];
+	Node0x35a62ae0 [shape=record,label="{lvm.c:745:}"];
+	Node0x35a62ae0 -> Node0x35a0ac40;
+	Node0x35a62ae0 -> Node0x35a64190;
+	Node0x35a64190 [shape=record,label="{lvm.c:746:}"];
+	Node0x35a0ac40 [shape=record,label="{lvm.c:750:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15CMYKGrayEncoder5resetEv' function" {
+	label="CFG for '_ZN15CMYKGrayEncoder5resetEv' function";
+
+	Node0x270fca40 [shape=record,label="{Stream.cc:5102:}"];
+}

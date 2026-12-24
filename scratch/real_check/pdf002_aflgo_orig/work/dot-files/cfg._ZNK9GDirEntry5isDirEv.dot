@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK9GDirEntry5isDirEv' function" {
+	label="CFG for '_ZNK9GDirEntry5isDirEv' function";
+
+	Node0x83b2380 [shape=record,label="{gdir.h:57:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_Z9gbasenameB5cxx11PKc' function" {
+	label="CFG for '_Z9gbasenameB5cxx11PKc' function";
+
+	Node0xea8ba10 [shape=record,label="{gbasename.cc:56:}"];
+}

@@ -1,0 +1,22 @@
+digraph "CFG for 'db_debug' function" {
+	label="CFG for 'db_debug' function";
+
+	Node0x15420dc0 [shape=record,label="{ldblib.c:422:}"];
+	Node0x15420dc0 -> Node0x1551fbf0;
+	Node0x15420dc0 -> Node0x1551d580;
+	Node0x1551d580 [shape=record,label="{ldblib.c:425:}"];
+	Node0x1551d580 -> Node0x1551fbf0;
+	Node0x1551d580 -> Node0x1551d530;
+	Node0x1551d530 [shape=record,label="{ldblib.c:427:}"];
+	Node0x1551d530 -> Node0x1551fe50;
+	Node0x1551d530 -> Node0x1551fdb0;
+	Node0x1551fe50 [shape=record,label="{ldblib.c:428:}"];
+	Node0x1551fe50 -> Node0x1551fe00;
+	Node0x1551fe50 -> Node0x1551fdb0;
+	Node0x1551fdb0 [shape=record,label="{ldblib.c:429:}"];
+	Node0x1551fdb0 -> Node0x1551fe00;
+	Node0x1551fe00 [shape=record,label="{ldblib.c:430:}"];
+	Node0x1551fe00 -> Node0x1551fbf0;
+	Node0x1551fe00 -> Node0x1551d580;
+	Node0x1551fbf0 [shape=record,label="{ldblib.c:431:}"];
+}

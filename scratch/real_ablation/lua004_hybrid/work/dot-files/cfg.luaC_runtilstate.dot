@@ -1,0 +1,11 @@
+digraph "CFG for 'luaC_runtilstate' function" {
+	label="CFG for 'luaC_runtilstate' function";
+
+	Node0xecd25f0 [shape=record,label="{lgc.c:1644:}"];
+	Node0xecd25f0 -> Node0xecdc4b0;
+	Node0xecd25f0 -> Node0xecdbea0;
+	Node0xecdc4b0 [shape=record,label="{lgc.c:1646:}"];
+	Node0xecdc4b0 -> Node0xecdc4b0;
+	Node0xecdc4b0 -> Node0xecdbea0;
+	Node0xecdbea0 [shape=record,label="{lgc.c:1647:}"];
+}

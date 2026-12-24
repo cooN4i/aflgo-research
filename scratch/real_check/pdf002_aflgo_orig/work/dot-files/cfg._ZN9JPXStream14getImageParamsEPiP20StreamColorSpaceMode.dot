@@ -1,0 +1,26 @@
+digraph "CFG for '_ZN9JPXStream14getImageParamsEPiP20StreamColorSpaceMode' function" {
+	label="CFG for '_ZN9JPXStream14getImageParamsEPiP20StreamColorSpaceMode' function";
+
+	Node0x29a9a980 [shape=record,label="{JPEG2000Stream.cc:160:}"];
+	Node0x29a9a980 -> Node0x29a9e900;
+	Node0x29a9a980 -> Node0x29a9e8b0;
+	Node0x29a9e8b0 [shape=record,label="{JPEG2000Stream.cc:161:}"];
+	Node0x29a9e8b0 -> Node0x29a9e900;
+	Node0x29a9e900 [shape=record,label="{JPEG2000Stream.cc:164:}"];
+	Node0x29a9e900 -> Node0x29a9f5e0;
+	Node0x29a9e900 -> Node0x29a9f540;
+	Node0x29a9f540 [shape=record,label="{JPEG2000Stream.cc:165:}"];
+	Node0x29a9f540 -> Node0x29a9f5e0;
+	Node0x29a9f5e0 [shape=record,label="{JPEG2000Stream.cc:165:}"];
+	Node0x29a9f5e0 -> Node0x29a7c930;
+	Node0x29a9f5e0 -> Node0x29a7c8e0;
+	Node0x29a7c8e0 [shape=record,label="{JPEG2000Stream.cc:167:}"];
+	Node0x29a7c8e0 -> Node0x29a7c930;
+	Node0x29a7c8e0 -> Node0x29a7d1c0;
+	Node0x29a7d1c0 [shape=record,label="{JPEG2000Stream.cc:171:}"];
+	Node0x29a7d1c0 -> Node0x29a7c930;
+	Node0x29a7d1c0 -> Node0x29a7de30;
+	Node0x29a7de30 [shape=record,label="{JPEG2000Stream.cc:173:}"];
+	Node0x29a7de30 -> Node0x29a7c930;
+	Node0x29a7c930 [shape=record,label="{JPEG2000Stream.cc:177:}"];
+}

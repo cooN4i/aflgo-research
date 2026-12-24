@@ -1,0 +1,21 @@
+digraph "CFG for 'os_exit' function" {
+	label="CFG for 'os_exit' function";
+
+	Node0x16759850 [shape=record,label="{loslib.c:396:}"];
+	Node0x16759850 -> Node0x16744800;
+	Node0x16759850 -> Node0x16760650;
+	Node0x16744800 [shape=record,label="{loslib.c:397:}"];
+	Node0x16744800 -> Node0x16744910;
+	Node0x16760650 [shape=record,label="{loslib.c:399:}"];
+	Node0x16760650 -> Node0x16744910;
+	Node0x16744910 [shape=record,label="{loslib.c:400:}"];
+	Node0x16744910 -> Node0x16761d40;
+	Node0x16744910 -> Node0x16760f80;
+	Node0x16760f80 [shape=record,label="{loslib.c:401:}"];
+	Node0x16760f80 -> Node0x16761d40;
+	Node0x16761d40 [shape=record,label="{loslib.c:402:}"];
+	Node0x16761d40 -> Node0x167627e0;
+	Node0x16761d40 -> Node0x16762360;
+	Node0x16762360 [shape=record,label="{loslib.c:402:}"];
+	Node0x167627e0 [shape=record,label="{loslib.c:403:}"];
+}

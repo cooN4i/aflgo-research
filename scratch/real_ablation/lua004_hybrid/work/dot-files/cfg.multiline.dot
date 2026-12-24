@@ -1,0 +1,17 @@
+digraph "CFG for 'multiline' function" {
+	label="CFG for 'multiline' function";
+
+	Node0x1232a730 [shape=record,label="{lua.c:524:}"];
+	Node0x1232a730 -> Node0x1232e7e0;
+	Node0x1232a730 -> Node0x122aa110;
+	Node0x122aa110 [shape=record,label="{lua.c:527:}"];
+	Node0x122aa110 -> Node0x1232e7e0;
+	Node0x122aa110 -> Node0x12269950;
+	Node0x122effa0 [shape=record,label="{lua.c:527:}"];
+	Node0x122effa0 -> Node0x1232e7e0;
+	Node0x122effa0 -> Node0x12269950;
+	Node0x12269950 [shape=record,label="{lua.c:531:}"];
+	Node0x12269950 -> Node0x1232e7e0;
+	Node0x12269950 -> Node0x122effa0;
+	Node0x1232e7e0 [shape=record,label="{lua.c:525:}"];
+}

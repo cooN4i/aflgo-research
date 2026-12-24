@@ -1,0 +1,5 @@
+digraph "CFG for 'db_getupvalue' function" {
+	label="CFG for 'db_getupvalue' function";
+
+	Node0x15574f50 [shape=record,label="{ldblib.c:271:}"];
+}

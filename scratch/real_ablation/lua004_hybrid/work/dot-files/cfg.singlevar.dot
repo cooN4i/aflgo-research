@@ -1,0 +1,10 @@
+digraph "CFG for 'singlevar' function" {
+	label="CFG for 'singlevar' function";
+
+	Node0x3726c020 [shape=record,label="{lparser.c:464:}"];
+	Node0x3726c020 -> Node0x37112720;
+	Node0x3726c020 -> Node0x3726e050;
+	Node0x37112720 [shape=record,label="{lparser.c:468:}"];
+	Node0x37112720 -> Node0x3726e050;
+	Node0x3726e050 [shape=record,label="{lparser.c:474:}"];
+}

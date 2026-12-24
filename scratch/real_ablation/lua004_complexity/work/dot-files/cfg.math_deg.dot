@@ -1,0 +1,5 @@
+digraph "CFG for 'math_deg' function" {
+	label="CFG for 'math_deg' function";
+
+	Node0xc8c8a60 [shape=record,label="{lmathlib.c:196:}"];
+}

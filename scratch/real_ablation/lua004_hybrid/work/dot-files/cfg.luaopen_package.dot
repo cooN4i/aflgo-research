@@ -1,0 +1,5 @@
+digraph "CFG for 'luaopen_package' function" {
+	label="CFG for 'luaopen_package' function";
+
+	Node0x35bc6990 [shape=record,label="{loadlib.c:740:}"];
+}

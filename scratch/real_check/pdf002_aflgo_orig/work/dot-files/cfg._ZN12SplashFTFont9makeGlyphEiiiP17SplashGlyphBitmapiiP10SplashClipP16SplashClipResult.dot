@@ -1,0 +1,46 @@
+digraph "CFG for '_ZN12SplashFTFont9makeGlyphEiiiP17SplashGlyphBitmapiiP10SplashClipP16SplashClipResult' function" {
+	label="CFG for '_ZN12SplashFTFont9makeGlyphEiiiP17SplashGlyphBitmapiiP10SplashClipP16SplashClipResult' function";
+
+	Node0xf870440 [shape=record,label="{SplashFTFont.cc:189:}"];
+	Node0xf870440 -> Node0xf8786d0;
+	Node0xf870440 -> Node0xf878dd0;
+	Node0xf8786d0 [shape=record,label="{SplashFTFont.cc:200:}"];
+	Node0xf8786d0 -> Node0xf87b800;
+	Node0xf8786d0 -> Node0xf87b920;
+	Node0xf87b920 [shape=record,label="{SplashFTFont.cc:208:}"];
+	Node0xf87b920 -> Node0xf87a140;
+	Node0xf87b920 -> Node0xf87b800;
+	Node0xf87a140 [shape=record,label="{SplashFTFont.cc:209:}"];
+	Node0xf87a140 -> Node0xf87b800;
+	Node0xf87b800 [shape=record,label="{SplashFTFont.cc:214:}"];
+	Node0xf87b800 -> Node0xf87d990;
+	Node0xf87b800 -> Node0xf878dd0;
+	Node0xf87d990 [shape=record,label="{SplashFTFont.cc:220:}"];
+	Node0xf87d990 -> Node0xf88c8a0;
+	Node0xf87d990 -> Node0xf88d870;
+	Node0xf88c8a0 [shape=record,label="{SplashFTFont.cc:229:}"];
+	Node0xf88c8a0 -> Node0xf88e0c0;
+	Node0xf88d870 [shape=record,label="{SplashFTFont.cc:233:}"];
+	Node0xf88d870 -> Node0xf88e290;
+	Node0xf88d870 -> Node0xf88e0c0;
+	Node0xf88e290 [shape=record,label="{SplashFTFont.cc:237:}"];
+	Node0xf88e290 -> Node0xf88e0c0;
+	Node0xf88e290 -> Node0xf88f600;
+	Node0xf88f600 [shape=record,label="{SplashFTFont.cc:237:}"];
+	Node0xf88f600 -> Node0xf88e0c0;
+	Node0xf88f600 -> Node0xf88f5b0;
+	Node0xf88f5b0 [shape=record,label="{SplashFTFont.cc:243:}"];
+	Node0xf88f5b0 -> Node0xf88e0c0;
+	Node0xf88f5b0 -> Node0xf893210;
+	Node0xf893210 [shape=record,label="{SplashFTFont.cc:257:}"];
+	Node0xf893210 -> Node0xf8e5500;
+	Node0xf893210 -> Node0xf88e0c0;
+	Node0xf8e5500 [shape=record,label="{SplashFTFont.cc:258:}"];
+	Node0xf8e5500 -> Node0xf894d20;
+	Node0xf894d20 [shape=record,label="{SplashFTFont.cc:259:}"];
+	Node0xf894d20 -> Node0xf894d20;
+	Node0xf894d20 -> Node0xf88e0c0;
+	Node0xf88e0c0 [shape=record,label="{SplashFTFont.cc:263:}"];
+	Node0xf88e0c0 -> Node0xf878dd0;
+	Node0xf878dd0 [shape=record,label="{SplashFTFont.cc:263:}"];
+}

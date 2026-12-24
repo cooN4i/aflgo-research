@@ -1,0 +1,28 @@
+digraph "CFG for 'lua_compare' function" {
+	label="CFG for 'lua_compare' function";
+
+	Node0x45d5d10 [shape=record,label="{lapi.c:358:}"];
+	Node0x45d5d10 -> Node0x45ddcc0;
+	Node0x45d5d10 -> Node0x45ddc40;
+	Node0x45ddcc0 [shape=record,label="{lapi.c:360:}"];
+	Node0x45ddcc0 -> Node0x45ddbf0;
+	Node0x45ddcc0 -> Node0x45ddc40;
+	Node0x45ddc40 [shape=record,label="{lapi.c:360:}"];
+	Node0x45ddc40 -> Node0x45de5a0;
+	Node0x45ddc40 -> Node0x45ddba0;
+	Node0x45de5a0 [shape=record,label="{lapi.c:360:}"];
+	Node0x45de5a0 -> Node0x45ddbf0;
+	Node0x45de5a0 -> Node0x45ddba0;
+	Node0x45ddba0 [shape=record,label="{lapi.c:361:}"];
+	Node0x45ddba0 -> Node0x45ddbf0;
+	Node0x45ddba0 -> Node0x45df310;
+	Node0x45ddba0 -> Node0x45a7690;
+	Node0x45ddba0 -> Node0x45a7ed0;
+	Node0x45df310 [shape=record,label="{lapi.c:362:}"];
+	Node0x45df310 -> Node0x45ddbf0;
+	Node0x45a7690 [shape=record,label="{lapi.c:363:}"];
+	Node0x45a7690 -> Node0x45ddbf0;
+	Node0x45a7ed0 [shape=record,label="{lapi.c:364:}"];
+	Node0x45a7ed0 -> Node0x45ddbf0;
+	Node0x45ddbf0 [shape=record,label="{lapi.c:369:}"];
+}

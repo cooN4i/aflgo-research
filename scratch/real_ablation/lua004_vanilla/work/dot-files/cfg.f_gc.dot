@@ -1,0 +1,13 @@
+digraph "CFG for 'f_gc' function" {
+	label="CFG for 'f_gc' function";
+
+	Node0x14d7b100 [shape=record,label="{liolib.c:236:}"];
+	Node0x14d7b100 -> Node0x14f58600;
+	Node0x14d7b100 -> Node0x14f4e6b0;
+	Node0x14f4e6b0 [shape=record,label="{liolib.c:237:}"];
+	Node0x14f4e6b0 -> Node0x14f58600;
+	Node0x14f4e6b0 -> Node0x14f575a0;
+	Node0x14f575a0 [shape=record,label="{liolib.c:238:}"];
+	Node0x14f575a0 -> Node0x14f58600;
+	Node0x14f58600 [shape=record,label="{liolib.c:239:}"];
+}

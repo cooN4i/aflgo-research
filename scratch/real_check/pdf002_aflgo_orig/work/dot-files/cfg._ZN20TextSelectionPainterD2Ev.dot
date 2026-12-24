@@ -1,0 +1,26 @@
+digraph "CFG for '_ZN20TextSelectionPainterD2Ev' function" {
+	label="CFG for '_ZN20TextSelectionPainterD2Ev' function";
+
+	Node0x1037bc50 [shape=record,label="{TextOutputDev.cc:4648:}"];
+	Node0x1037bc50 -> Node0x1264bbb0;
+	Node0x1037bc50 -> Node0x1264bb60;
+	Node0x1264bb60 [shape=record,label="{TextOutputDev.cc:4649:}"];
+	Node0x1264bb60 -> Node0x12646f00;
+	Node0x1264bb60 -> Node0x12645ae0;
+	Node0x1264bbb0 [shape=record,label="{TextOutputDev.cc:4649:}"];
+	Node0x1264bbb0 -> Node0x12646990;
+	Node0x1264bbb0 -> Node0x12646940;
+	Node0x12646940 [shape=record,label="{TextOutputDev.cc:4650:}"];
+	Node0x12646940 -> Node0x12646990;
+	Node0x12646990 [shape=record,label="{TextOutputDev.cc:4649:}"];
+	Node0x12646990 -> Node0x1264bbb0;
+	Node0x12646990 -> Node0x1264bb60;
+	Node0x12645ae0 [shape=record,label="{TextOutputDev.cc:4652:}"];
+	Node0x12645ae0 -> Node0x12646f00;
+	Node0x12646f00 [shape=record,label="{TextOutputDev.cc:4653:}"];
+	Node0x12646f00 -> Node0x1264ccd0;
+	Node0x12646f00 -> Node0x1264cc80;
+	Node0x1264cc80 [shape=record,label="{TextOutputDev.cc:4653:}"];
+	Node0x1264cc80 -> Node0x1264ccd0;
+	Node0x1264ccd0 [shape=record,label="{TextOutputDev.cc:4654:}"];
+}

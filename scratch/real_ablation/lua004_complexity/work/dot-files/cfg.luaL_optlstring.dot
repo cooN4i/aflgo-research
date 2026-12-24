@@ -1,0 +1,20 @@
+digraph "CFG for 'luaL_optlstring' function" {
+	label="CFG for 'luaL_optlstring' function";
+
+	Node0x101535e0 [shape=record,label="{lauxlib.c:411:}"];
+	Node0x101535e0 -> Node0x10158fb0;
+	Node0x101535e0 -> Node0x10159050;
+	Node0x10158fb0 [shape=record,label="{lauxlib.c:412:}"];
+	Node0x10158fb0 -> Node0x10157630;
+	Node0x10158fb0 -> Node0x101594c0;
+	Node0x101594c0 [shape=record,label="{lauxlib.c:413:}"];
+	Node0x101594c0 -> Node0x10159830;
+	Node0x101594c0 -> Node0x10159790;
+	Node0x10159790 [shape=record,label="{lauxlib.c:413:}"];
+	Node0x10159790 -> Node0x10159830;
+	Node0x10159830 [shape=record,label="{lauxlib.c:413:}"];
+	Node0x10159830 -> Node0x10157630;
+	Node0x10159050 [shape=record,label="{lauxlib.c:416:}"];
+	Node0x10159050 -> Node0x10157630;
+	Node0x10157630 [shape=record,label="{lauxlib.c:417:}"];
+}

@@ -1,0 +1,16 @@
+digraph "CFG for 'easy_s1' function" {
+	label="CFG for 'easy_s1' function";
+
+	Node0xe1c7db0 [shape=record,label="{bench.c:31:}"];
+	Node0xe1c7db0 -> Node0xe1ca3f0;
+	Node0xe1c7db0 -> Node0xe1c94f0;
+	Node0xe1c94f0 [shape=record,label="{bench.c:32:}"];
+	Node0xe1c94f0 -> Node0xe1ca3f0;
+	Node0xe1c94f0 -> Node0xe1ca440;
+	Node0xe1ca440 [shape=record,label="{bench.c:32:}"];
+	Node0xe1ca440 -> Node0xe1ca3a0;
+	Node0xe1ca440 -> Node0xe1ca3f0;
+	Node0xe1ca3a0 [shape=record,label="{bench.c:33:}"];
+	Node0xe1ca3a0 -> Node0xe1ca3f0;
+	Node0xe1ca3f0 [shape=record,label="{bench.c:35:}"];
+}

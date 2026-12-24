@@ -1,0 +1,5 @@
+digraph "CFG for 'arith_sub' function" {
+	label="CFG for 'arith_sub' function";
+
+	Node0x21e661d0 [shape=record,label="{lstrlib.c:302:}"];
+}

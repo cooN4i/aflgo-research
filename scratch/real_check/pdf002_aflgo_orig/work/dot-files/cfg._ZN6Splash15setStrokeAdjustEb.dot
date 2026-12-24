@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash15setStrokeAdjustEb' function" {
+	label="CFG for '_ZN6Splash15setStrokeAdjustEb' function";
+
+	Node0xbcb16b0 [shape=record,label="{Splash.cc:1682:}"];
+}

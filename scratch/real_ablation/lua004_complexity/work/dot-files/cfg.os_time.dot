@@ -1,0 +1,19 @@
+digraph "CFG for 'os_time' function" {
+	label="CFG for 'os_time' function";
+
+	Node0x16713220 [shape=record,label="{loslib.c:348:}"];
+	Node0x16713220 -> Node0x16749a60;
+	Node0x16713220 -> Node0x16713690;
+	Node0x16749a60 [shape=record,label="{loslib.c:349:}"];
+	Node0x16749a60 -> Node0x16729a70;
+	Node0x16713690 [shape=record,label="{loslib.c:351:}"];
+	Node0x16713690 -> Node0x16729a70;
+	Node0x16729a70 [shape=record,label="{loslib.c:364:}"];
+	Node0x16729a70 -> Node0x1660c2d0;
+	Node0x16729a70 -> Node0x164caaa0;
+	Node0x1660c2d0 [shape=record,label="{loslib.c:365:}"];
+	Node0x1660c2d0 -> Node0x1677b550;
+	Node0x164caaa0 [shape=record,label="{loslib.c:367:}"];
+	Node0x164caaa0 -> Node0x1677b550;
+	Node0x1677b550 [shape=record,label="{loslib.c:369:}"];
+}

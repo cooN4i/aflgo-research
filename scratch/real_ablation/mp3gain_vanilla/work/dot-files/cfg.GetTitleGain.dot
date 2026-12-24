@@ -1,0 +1,10 @@
+digraph "CFG for 'GetTitleGain' function" {
+	label="CFG for 'GetTitleGain' function";
+
+	Node0x357e98c0 [shape=record,label="{gain_analysis.c:459:}"];
+	Node0x357e98c0 -> Node0x3579fcf0;
+	Node0x3579fcf0 [shape=record,label="{gain_analysis.c:461:}"];
+	Node0x3579fcf0 -> Node0x358d2360;
+	Node0x3579fcf0 -> Node0x3579fcf0;
+	Node0x358d2360 [shape=record,label="{gain_analysis.c:467:}"];
+}

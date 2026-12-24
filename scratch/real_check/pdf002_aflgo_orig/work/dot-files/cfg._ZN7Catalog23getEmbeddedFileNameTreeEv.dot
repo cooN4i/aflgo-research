@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN7Catalog23getEmbeddedFileNameTreeEv' function" {
+	label="CFG for '_ZN7Catalog23getEmbeddedFileNameTreeEv' function";
+
+	Node0x2ee8df80 [shape=record,label="{Catalog.cc:1148:}"];
+	Node0x2ee8df80 -> Node0x2ee8df10;
+	Node0x2ee8df80 -> Node0x2ee90100;
+	Node0x2ee8df10 [shape=record,label="{Catalog.cc:1150:}"];
+	Node0x2ee8df10 -> Node0x2ee8e250;
+	Node0x2ee8df10 -> Node0x2ee90100;
+	Node0x2ee8e250 [shape=record,label="{Catalog.cc:1153:}"];
+	Node0x2ee8e250 -> Node0x2ee90100;
+	Node0x2ee90100 [shape=record,label="{Catalog.cc:1158:}"];
+}

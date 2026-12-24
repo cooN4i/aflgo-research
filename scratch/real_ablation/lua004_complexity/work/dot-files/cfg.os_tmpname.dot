@@ -1,0 +1,12 @@
+digraph "CFG for 'os_tmpname' function" {
+	label="CFG for 'os_tmpname' function";
+
+	Node0x16782dc0 [shape=record,label="{loslib.c:170:}"];
+	Node0x16782dc0 -> Node0x16787cc0;
+	Node0x16782dc0 -> Node0x167871b0;
+	Node0x167871b0 [shape=record,label="{loslib.c:172:}"];
+	Node0x167871b0 -> Node0x16788e00;
+	Node0x16787cc0 [shape=record,label="{loslib.c:174:}"];
+	Node0x16787cc0 -> Node0x16788e00;
+	Node0x16788e00 [shape=record,label="{loslib.c:177:}"];
+}

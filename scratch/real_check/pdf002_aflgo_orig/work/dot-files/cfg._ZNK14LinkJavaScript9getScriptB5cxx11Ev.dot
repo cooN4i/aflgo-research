@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK14LinkJavaScript9getScriptB5cxx11Ev' function" {
+	label="CFG for '_ZNK14LinkJavaScript9getScriptB5cxx11Ev' function";
+
+	Node0x1e1a5d00 [shape=record,label="{Link.h:417:}"];
+}

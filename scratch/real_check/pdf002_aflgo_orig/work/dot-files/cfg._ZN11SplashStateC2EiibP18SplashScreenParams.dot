@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN11SplashStateC2EiibP18SplashScreenParams' function" {
+	label="CFG for '_ZN11SplashStateC2EiibP18SplashScreenParams' function";
+
+	Node0x1d140280 [shape=record,label="{SplashState.cc:43:}"];
+	Node0x1d140280 -> Node0x1d5b11c0;
+	Node0x1d5b11c0 [shape=record,label="{SplashState.cc:79:}"];
+	Node0x1d5b11c0 -> Node0x1d5ab560;
+	Node0x1d5b11c0 -> Node0x1d5b11c0;
+	Node0x1d5ab560 [shape=record,label="{SplashState.cc:91:}"];
+}

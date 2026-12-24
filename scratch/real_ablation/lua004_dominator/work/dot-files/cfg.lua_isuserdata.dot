@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_isuserdata' function" {
+	label="CFG for 'lua_isuserdata' function";
+
+	Node0xded9ce0 [shape=record,label="{lapi.c:325:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN7poppler3tocD2Ev' function" {
+	label="CFG for '_ZN7poppler3tocD2Ev' function";
+
+	Node0x2bf8cf40 [shape=record,label="{poppler-toc.cpp:104:}"];
+	Node0x2bf8cf40 -> Node0x2bf968c0;
+	Node0x2bf8cf40 -> Node0x2bf96870;
+	Node0x2bf96870 [shape=record,label="{poppler-toc.cpp:104:}"];
+	Node0x2bf96870 -> Node0x2bf968c0;
+	Node0x2bf968c0 [shape=record,label="{poppler-toc.cpp:105:}"];
+}

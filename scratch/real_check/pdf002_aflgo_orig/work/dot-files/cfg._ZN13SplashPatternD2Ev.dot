@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13SplashPatternD2Ev' function" {
+	label="CFG for '_ZN13SplashPatternD2Ev' function";
+
+	Node0x19b9f5e0 [shape=record,label="{SplashPattern.cc:34:}"];
+}

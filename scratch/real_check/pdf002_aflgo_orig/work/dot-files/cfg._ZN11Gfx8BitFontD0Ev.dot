@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11Gfx8BitFontD0Ev' function" {
+	label="CFG for '_ZN11Gfx8BitFontD0Ev' function";
+
+	Node0x3b9c77d0 [shape=record,label="{GfxFont.cc:1426:}"];
+}

@@ -1,0 +1,24 @@
+digraph "CFG for 'ZapfDingbatsWidthsLookup' function" {
+	label="CFG for 'ZapfDingbatsWidthsLookup' function";
+
+	Node0x3b12f150 [shape=record,label="{ZapfDingbatsWidths.gperf:192:}"];
+	Node0x3b12f150 -> Node0x3b2703b0;
+	Node0x3b12f150 -> Node0x3b270400;
+	Node0x3b2703b0 [shape=record,label="{ZapfDingbatsWidths.gperf:193:}"];
+	Node0x3b2703b0 -> Node0x3b132530;
+	Node0x3b2703b0 -> Node0x3b2898b0;
+	Node0x3b132530 [shape=record,label="{ZapfDingbatsWidths.gperf:196:}"];
+	Node0x3b132530 -> Node0x3b2878d0;
+	Node0x3b132530 -> Node0x3b270360;
+	Node0x3b2878d0 [shape=record,label="{ZapfDingbatsWidths.gperf:198:}"];
+	Node0x3b2878d0 -> Node0x3b2898b0;
+	Node0x3b2878d0 -> Node0x3b270360;
+	Node0x3b270360 [shape=record,label="{%17}"];
+	Node0x3b270360 -> Node0x3b2898b0;
+	Node0x3b2898b0 [shape=record,label="{%18}"];
+	Node0x3b2898b0 -> Node0x3b270400;
+	Node0x3b2898b0 -> Node0x3b12f3d0;
+	Node0x3b270400 [shape=record,label="{ZapfDingbatsWidths.gperf:202:}"];
+	Node0x3b270400 -> Node0x3b12f3d0;
+	Node0x3b12f3d0 [shape=record,label="{ZapfDingbatsWidths.gperf:203:}"];
+}

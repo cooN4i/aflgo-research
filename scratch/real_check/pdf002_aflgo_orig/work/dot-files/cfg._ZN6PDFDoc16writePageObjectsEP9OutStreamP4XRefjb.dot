@@ -1,0 +1,30 @@
+digraph "CFG for '_ZN6PDFDoc16writePageObjectsEP9OutStreamP4XRefjb' function" {
+	label="CFG for '_ZN6PDFDoc16writePageObjectsEP9OutStreamP4XRefjb' function";
+
+	Node0x9c54e70 [shape=record,label="{PDFDoc.cc:1905:}"];
+	Node0x9c54e70 -> Node0xa6f0590;
+	Node0x9c54e70 -> Node0x9c585d0;
+	Node0xa6f0590 [shape=record,label="{PDFDoc.cc:1910:}"];
+	Node0xa6f0590 -> Node0x9c58620;
+	Node0x9c585d0 [shape=record,label="{PDFDoc.cc:1930:}"];
+	Node0x9c58620 [shape=record,label="{PDFDoc.cc:1911:}"];
+	Node0x9c58620 -> Node0x9c58540;
+	Node0x9c58620 -> Node0x9c58c20;
+	Node0x9c58c20 [shape=record,label="{PDFDoc.cc:1912:}"];
+	Node0x9c58c20 -> Node0x9c5b5a0;
+	Node0x9c58c20 -> Node0x9c5b640;
+	Node0x9c5b5a0 [shape=record,label="{PDFDoc.cc:1919:}"];
+	Node0x9c5b5a0 -> Node0x9c5b5f0;
+	Node0x9c5b640 [shape=record,label="{PDFDoc.cc:1920:}"];
+	Node0x9c5b640 -> Node0x9c5bb90;
+	Node0x9c5b640 -> Node0x9c5bc30;
+	Node0x9c5bb90 [shape=record,label="{PDFDoc.cc:1921:}"];
+	Node0x9c5bb90 -> Node0x9c5b5f0;
+	Node0x9c5bc30 [shape=record,label="{PDFDoc.cc:1923:}"];
+	Node0x9c5bc30 -> Node0x9c5b5f0;
+	Node0x9c5b5f0 [shape=record,label="{PDFDoc.cc:1925:}"];
+	Node0x9c5b5f0 -> Node0x9c58540;
+	Node0x9c58540 [shape=record,label="{PDFDoc.cc:1910:}"];
+	Node0x9c58540 -> Node0x9c58620;
+	Node0x9c58540 -> Node0x9c585d0;
+}

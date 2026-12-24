@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK23JArithmeticDecoderStats7isValidEv' function" {
+	label="CFG for '_ZNK23JArithmeticDecoderStats7isValidEv' function";
+
+	Node0x27cb0690 [shape=record,label="{JArithmeticDecoder.h:48:}"];
+}

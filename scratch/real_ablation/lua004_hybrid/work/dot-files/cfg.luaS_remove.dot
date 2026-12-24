@@ -1,0 +1,13 @@
+digraph "CFG for 'luaS_remove' function" {
+	label="CFG for 'luaS_remove' function";
+
+	Node0x1659e7e0 [shape=record,label="{lstring.c:165:}"];
+	Node0x1659e7e0 -> Node0x165a76e0 [weight=2.25];
+	Node0x1659e7e0 -> Node0x165a7a40 [weight=2.25];
+	Node0x165a7a40 [shape=record,label="{lstring.c:167:}"];
+	Node0x165a7a40 -> Node0x165d1cb0 [weight=2.25];
+	Node0x165a7a40 -> Node0x165a7a40 [weight=2.25];
+	Node0x165d1cb0 [shape=record,label="{lstring.c:169:}"];
+	Node0x165d1cb0 -> Node0x165a76e0;
+	Node0x165a76e0 [shape=record,label="{lstring.c:169:}"];
+}

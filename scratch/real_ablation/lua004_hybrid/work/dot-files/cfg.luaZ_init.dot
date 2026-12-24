@@ -1,0 +1,5 @@
+digraph "CFG for 'luaZ_init' function" {
+	label="CFG for 'luaZ_init' function";
+
+	Node0x2edd9140 [shape=record,label="{lzio.c:39:}"];
+}

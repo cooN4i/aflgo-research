@@ -1,0 +1,5 @@
+digraph "CFG for '_ZL12close_stdoutv' function" {
+	label="CFG for '_ZL12close_stdoutv' function";
+
+	Node0x1463b2a0 [shape=record,label="{afl_driver.cpp:104:}"];
+}

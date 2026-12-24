@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash16setStrokePatternEP13SplashPattern' function" {
+	label="CFG for '_ZN6Splash16setStrokePatternEP13SplashPattern' function";
+
+	Node0xbc9a450 [shape=record,label="{Splash.cc:1589:}"];
+}

@@ -1,0 +1,36 @@
+digraph "CFG for 'remarkupvals' function" {
+	label="CFG for 'remarkupvals' function";
+
+	Node0xed89890 [shape=record,label="{lgc.c:363:}"];
+	Node0xed89890 -> Node0xed999e0;
+	Node0xed89890 -> Node0xed99df0;
+	Node0xed99df0 [shape=record,label="{lgc.c:366:}"];
+	Node0xed99df0 -> Node0xed9a230;
+	Node0xed99df0 -> Node0xed9a1e0;
+	Node0xed9a230 [shape=record,label="{lgc.c:367:}"];
+	Node0xed9a230 -> Node0xed9a1e0;
+	Node0xed9a230 -> Node0xed9a140;
+	Node0xed9a140 [shape=record,label="{lgc.c:368:}"];
+	Node0xed9a140 -> Node0xed9a190;
+	Node0xed9a1e0 [shape=record,label="{lgc.c:372:}"];
+	Node0xed9a1e0 -> Node0xed9a190;
+	Node0xed9a1e0 -> Node0xed9beb0;
+	Node0xed9beb0 [shape=record,label="{lgc.c:376:}"];
+	Node0xed9beb0 -> Node0xed9c470;
+	Node0xed9beb0 -> Node0xed9be20;
+	Node0xed9c470 [shape=record,label="{lgc.c:379:}"];
+	Node0xed9c470 -> Node0xed9be20;
+	Node0xed9c470 -> Node0xed9cce0;
+	Node0xed9cce0 [shape=record,label="{lgc.c:379:}"];
+	Node0xed9cce0 -> Node0xed9be20;
+	Node0xed9cce0 -> Node0xed9cc40;
+	Node0xed9cc40 [shape=record,label="{lgc.c:379:}"];
+	Node0xed9cc40 -> Node0xed9be20;
+	Node0xed9be20 [shape=record,label="{lgc.c:374:}"];
+	Node0xed9be20 -> Node0xed9a190;
+	Node0xed9be20 -> Node0xed9beb0;
+	Node0xed9a190 [shape=record,label="{lgc.c:366:}"];
+	Node0xed9a190 -> Node0xed999e0;
+	Node0xed9a190 -> Node0xed99df0;
+	Node0xed999e0 [shape=record,label="{lgc.c:384:}"];
+}

@@ -1,0 +1,2 @@
+lmathlib.c:30:,112
+lmathlib.c:36:,110

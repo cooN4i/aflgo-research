@@ -1,0 +1,35 @@
+digraph "CFG for '_ZN11JBIG2Stream20resetRefinementStatsEjP23JArithmeticDecoderStats' function" {
+	label="CFG for '_ZN11JBIG2Stream20resetRefinementStatsEjP23JArithmeticDecoderStats' function";
+
+	Node0x277a2ad0 [shape=record,label="{JBIG2Stream.cc:4012:}"];
+	Node0x277a2ad0 -> Node0x277a5240;
+	Node0x277a2ad0 -> Node0x277a5290;
+	Node0x277a5290 [shape=record,label="{JBIG2Stream.cc:4013:}"];
+	Node0x277a5290 -> Node0x264ad430;
+	Node0x277a5290 -> Node0x277a5240;
+	Node0x264ad430 [shape=record,label="{JBIG2Stream.cc:4014:}"];
+	Node0x264ad430 -> Node0x277a58e0;
+	Node0x264ad430 -> Node0x277a5980;
+	Node0x277a58e0 [shape=record,label="{JBIG2Stream.cc:4015:}"];
+	Node0x277a58e0 -> Node0x277a51f0;
+	Node0x277a5980 [shape=record,label="{JBIG2Stream.cc:4017:}"];
+	Node0x277a5980 -> Node0x277a6490;
+	Node0x277a5980 -> Node0x277a6440;
+	Node0x277a6440 [shape=record,label="{JBIG2Stream.cc:4017:}"];
+	Node0x277a6440 -> Node0x277a6490;
+	Node0x277a6490 [shape=record,label="{JBIG2Stream.cc:4018:}"];
+	Node0x277a6490 -> Node0x277a51f0;
+	Node0x277a5240 [shape=record,label="{JBIG2Stream.cc:4021:}"];
+	Node0x277a5240 -> Node0x277a6e40;
+	Node0x277a5240 -> Node0x277a6ee0;
+	Node0x277a6e40 [shape=record,label="{JBIG2Stream.cc:4022:}"];
+	Node0x277a6e40 -> Node0x277a51f0;
+	Node0x277a6ee0 [shape=record,label="{JBIG2Stream.cc:4024:}"];
+	Node0x277a6ee0 -> Node0x277a7930;
+	Node0x277a6ee0 -> Node0x277a78e0;
+	Node0x277a78e0 [shape=record,label="{JBIG2Stream.cc:4024:}"];
+	Node0x277a78e0 -> Node0x277a7930;
+	Node0x277a7930 [shape=record,label="{JBIG2Stream.cc:4025:}"];
+	Node0x277a7930 -> Node0x277a51f0;
+	Node0x277a51f0 [shape=record,label="{JBIG2Stream.cc:4028:}"];
+}

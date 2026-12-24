@@ -1,0 +1,5 @@
+digraph "CFG for 'getlocalvardesc' function" {
+	label="CFG for 'getlocalvardesc' function";
+
+	Node0x2bb0de90 [shape=record,label="{lparser.c:220:}"];
+}

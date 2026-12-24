@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN3Gfx11opRectangleEP6Objecti' function" {
+	label="CFG for '_ZN3Gfx11opRectangleEP6Objecti' function";
+
+	Node0x3f7801e0 [shape=record,label="{Gfx.cc:1683:}"];
+}

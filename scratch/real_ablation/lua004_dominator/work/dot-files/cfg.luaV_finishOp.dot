@@ -1,0 +1,28 @@
+digraph "CFG for 'luaV_finishOp' function" {
+	label="CFG for 'luaV_finishOp' function";
+
+	Node0x409ae9b0 [shape=record,label="{lvm.c:809:}"];
+	Node0x409ae9b0 -> Node0x408c77b0;
+	Node0x409ae9b0 -> Node0x409cc6f0;
+	Node0x409ae9b0 -> Node0x409d36b0;
+	Node0x409ae9b0 -> Node0x408c7cb0;
+	Node0x409ae9b0 -> Node0x409d8030 [weight=0.2];
+	Node0x409ae9b0 -> Node0x409db8d0;
+	Node0x409ae9b0 -> Node0x409dbb60;
+	Node0x409cc6f0 [shape=record,label="{lvm.c:815:}"];
+	Node0x409cc6f0 -> Node0x408c77b0;
+	Node0x409d36b0 [shape=record,label="{lvm.c:821:}"];
+	Node0x409d36b0 -> Node0x408c77b0;
+	Node0x408c7cb0 [shape=record,label="{lvm.c:828:}"];
+	Node0x408c7cb0 -> Node0x408c77b0;
+	Node0x408c7cb0 -> Node0x409d7460;
+	Node0x409d7460 [shape=record,label="{lvm.c:838:}"];
+	Node0x409d7460 -> Node0x408c77b0;
+	Node0x409d8030 [shape=record,label="{lvm.c:842:}"];
+	Node0x409d8030 -> Node0x408c77b0;
+	Node0x409db8d0 [shape=record,label="{lvm.c:851:}"];
+	Node0x409db8d0 -> Node0x408c77b0;
+	Node0x409dbb60 [shape=record,label="{lvm.c:855:}"];
+	Node0x409dbb60 -> Node0x408c77b0;
+	Node0x408c77b0 [shape=record,label="{lvm.c:871:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'repeatstat' function" {
+	label="CFG for 'repeatstat' function";
+
+	Node0x17d641e0 [shape=record,label="{lparser.c:1489:}"];
+	Node0x17d641e0 -> Node0x17d69140;
+	Node0x17d641e0 -> Node0x17d690f0;
+	Node0x17d690f0 [shape=record,label="{lparser.c:1500:}"];
+	Node0x17d690f0 -> Node0x17d69140;
+	Node0x17d69140 [shape=record,label="{lparser.c:1506:}"];
+}

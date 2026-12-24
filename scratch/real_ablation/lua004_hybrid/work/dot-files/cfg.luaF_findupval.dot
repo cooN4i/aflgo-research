@@ -1,0 +1,24 @@
+digraph "CFG for 'luaF_findupval' function" {
+	label="CFG for 'luaF_findupval' function";
+
+	Node0x4b37eb0 [shape=record,label="{lfunc.c:89:}"];
+	Node0x4b37eb0 -> Node0x4b3ca60;
+	Node0x4b37eb0 -> Node0x4b3e840;
+	Node0x4b3e840 [shape=record,label="{lfunc.c:92:}"];
+	Node0x4b3e840 -> Node0x4b3ca60 [weight=2.25];
+	Node0x4b3e840 -> Node0x4b083c0 [weight=2.25];
+	Node0x4b3cb30 [shape=record,label="{lfunc.c:92:}"];
+	Node0x4b3cb30 -> Node0x4b2f970 [weight=2.25];
+	Node0x4b3cb30 -> Node0x4b083c0 [weight=2.25];
+	Node0x4b083c0 [shape=record,label="{lfunc.c:94:}"];
+	Node0x4b083c0 -> Node0x4b3e4a0 [weight=2.25];
+	Node0x4b083c0 -> Node0x4b3dda0 [weight=2.25];
+	Node0x4b3dda0 [shape=record,label="{lfunc.c:96:}"];
+	Node0x4b3dda0 -> Node0x4b2f970;
+	Node0x4b3dda0 -> Node0x4b3cb30;
+	Node0x4b2f970 [shape=record,label="{lfunc.c:96:}"];
+	Node0x4b2f970 -> Node0x4b3ca60;
+	Node0x4b3ca60 [shape=record,label="{lfunc.c:99:}"];
+	Node0x4b3ca60 -> Node0x4b3e4a0;
+	Node0x4b3e4a0 [shape=record,label="{lfunc.c:100:}"];
+}

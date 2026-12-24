@@ -1,0 +1,12 @@
+digraph "CFG for 'labelstat' function" {
+	label="CFG for 'labelstat' function";
+
+	Node0x17d8c110 [shape=record,label="{lparser.c:1459:}"];
+	Node0x17d8c110 -> Node0x17d8d290;
+	Node0x17d8d290 [shape=record,label="{lparser.c:1460:}"];
+	Node0x17d8d290 -> Node0x17d8d310 [weight=2.25];
+	Node0x17d8d290 -> Node0x17d8de30 [weight=2.25];
+	Node0x17d8de30 [shape=record,label="{lparser.c:1461:}"];
+	Node0x17d8de30 -> Node0x17d8d290;
+	Node0x17d8d310 [shape=record,label="{lparser.c:1462:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'makemask' function" {
+	label="CFG for 'makemask' function";
+
+	Node0x34f67360 [shape=record,label="{ldblib.c:344:}"];
+}

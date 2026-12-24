@@ -1,0 +1,5 @@
+digraph "CFG for 'luaB_costatus' function" {
+	label="CFG for 'luaB_costatus' function";
+
+	Node0x184f6790 [shape=record,label="{lcorolib.c:150:}"];
+}

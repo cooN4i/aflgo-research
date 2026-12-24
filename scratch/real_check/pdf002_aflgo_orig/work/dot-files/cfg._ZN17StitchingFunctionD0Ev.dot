@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN17StitchingFunctionD0Ev' function" {
+	label="CFG for '_ZN17StitchingFunctionD0Ev' function";
+
+	Node0x3c9cb620 [shape=record,label="{Function.cc:787:}"];
+}

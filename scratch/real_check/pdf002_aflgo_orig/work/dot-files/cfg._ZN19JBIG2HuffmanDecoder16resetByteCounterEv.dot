@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN19JBIG2HuffmanDecoder16resetByteCounterEv' function" {
+	label="CFG for '_ZN19JBIG2HuffmanDecoder16resetByteCounterEv' function";
+
+	Node0x27be7e60 [shape=record,label="{JBIG2Stream.cc:201:}"];
+}

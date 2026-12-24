@@ -1,0 +1,10 @@
+digraph "CFG for 'read_all' function" {
+	label="CFG for 'read_all' function";
+
+	Node0x2cf57a20 [shape=record,label="{liolib.c:542:}"];
+	Node0x2cf57a20 -> Node0x2cf5f170;
+	Node0x2cf5f170 [shape=record,label="{liolib.c:545:}"];
+	Node0x2cf5f170 -> Node0x2cf5f170 [weight=2.824];
+	Node0x2cf5f170 -> Node0x2cf5f0d0 [weight=2.824];
+	Node0x2cf5f0d0 [shape=record,label="{liolib.c:549:}"];
+}

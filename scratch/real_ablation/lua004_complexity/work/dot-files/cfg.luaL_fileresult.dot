@@ -1,0 +1,19 @@
+digraph "CFG for 'luaL_fileresult' function" {
+	label="CFG for 'luaL_fileresult' function";
+
+	Node0x1007b960 [shape=record,label="{lauxlib.c:246:}"];
+	Node0x1007b960 -> Node0x10099db0;
+	Node0x1007b960 -> Node0x10099d10;
+	Node0x10099d10 [shape=record,label="{lauxlib.c:248:}"];
+	Node0x10099d10 -> Node0x1009a190;
+	Node0x10099db0 [shape=record,label="{lauxlib.c:252:}"];
+	Node0x10099db0 -> Node0x1009b4a0;
+	Node0x10099db0 -> Node0x1009b000;
+	Node0x1009b000 [shape=record,label="{lauxlib.c:254:}"];
+	Node0x1009b000 -> Node0x1009b450;
+	Node0x1009b4a0 [shape=record,label="{lauxlib.c:256:}"];
+	Node0x1009b4a0 -> Node0x1009b450;
+	Node0x1009b450 [shape=record,label="{lauxlib.c:257:}"];
+	Node0x1009b450 -> Node0x1009a190;
+	Node0x1009a190 [shape=record,label="{lauxlib.c:260:}"];
+}

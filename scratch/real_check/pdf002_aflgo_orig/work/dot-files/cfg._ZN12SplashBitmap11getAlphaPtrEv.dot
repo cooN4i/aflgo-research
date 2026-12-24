@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12SplashBitmap11getAlphaPtrEv' function" {
+	label="CFG for '_ZN12SplashBitmap11getAlphaPtrEv' function";
+
+	Node0x17d218b0 [shape=record,label="{SplashBitmap.h:69:}"];
+}

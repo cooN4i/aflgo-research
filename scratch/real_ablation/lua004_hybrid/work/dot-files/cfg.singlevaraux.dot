@@ -1,0 +1,27 @@
+digraph "CFG for 'singlevaraux' function" {
+	label="CFG for 'singlevaraux' function";
+
+	Node0x3726c750 [shape=record,label="{lparser.c:436:}"];
+	Node0x3726c750 -> Node0x37270750;
+	Node0x3726c750 -> Node0x372707f0;
+	Node0x37270750 [shape=record,label="{lparser.c:437:}"];
+	Node0x372707f0 [shape=record,label="{lparser.c:439:}"];
+	Node0x372707f0 -> Node0x36fb7a00;
+	Node0x372707f0 -> Node0x37271b10;
+	Node0x36fb7a00 [shape=record,label="{lparser.c:441:}"];
+	Node0x36fb7a00 -> Node0x372748a0;
+	Node0x36fb7a00 -> Node0x37271e40;
+	Node0x37271e40 [shape=record,label="{lparser.c:442:}"];
+	Node0x37271e40 -> Node0x372748a0;
+	Node0x37271b10 [shape=record,label="{lparser.c:445:}"];
+	Node0x37271b10 -> Node0x3710bde0;
+	Node0x37271b10 -> Node0x37273560;
+	Node0x3710bde0 [shape=record,label="{lparser.c:447:}"];
+	Node0x3710bde0 -> Node0x37273b70;
+	Node0x3710bde0 -> Node0x372748a0;
+	Node0x37273b70 [shape=record,label="{lparser.c:449:}"];
+	Node0x37273b70 -> Node0x37273560;
+	Node0x37273560 [shape=record,label="{lparser.c:453:}"];
+	Node0x37273560 -> Node0x372748a0;
+	Node0x372748a0 [shape=record,label="{%25}"];
+}

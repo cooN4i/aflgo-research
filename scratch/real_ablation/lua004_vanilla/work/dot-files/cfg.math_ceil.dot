@@ -1,0 +1,12 @@
+digraph "CFG for 'math_ceil' function" {
+	label="CFG for 'math_ceil' function";
+
+	Node0x1747f4a0 [shape=record,label="{lmathlib.c:107:}"];
+	Node0x1747f4a0 -> Node0x1747fee0;
+	Node0x1747f4a0 -> Node0x1747fe40;
+	Node0x1747fe40 [shape=record,label="{lmathlib.c:108:}"];
+	Node0x1747fe40 -> Node0x1747fe90;
+	Node0x1747fee0 [shape=record,label="{lmathlib.c:110:}"];
+	Node0x1747fee0 -> Node0x1747fe90;
+	Node0x1747fe90 [shape=record,label="{lmathlib.c:113:}"];
+}

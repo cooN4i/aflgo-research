@@ -1,0 +1,5 @@
+digraph "CFG for 'setminordebt' function" {
+	label="CFG for 'setminordebt' function";
+
+	Node0xedec740 [shape=record,label="{lgc.c:1349:}"];
+}

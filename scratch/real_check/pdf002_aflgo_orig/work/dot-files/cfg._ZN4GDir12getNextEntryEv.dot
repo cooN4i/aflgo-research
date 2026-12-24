@@ -1,0 +1,22 @@
+digraph "CFG for '_ZN4GDir12getNextEntryEv' function" {
+	label="CFG for '_ZN4GDir12getNextEntryEv' function";
+
+	Node0x371be420 [shape=record,label="{gfile.cc:504:}"];
+	Node0x371be420 -> Node0x371c0430;
+	Node0x371be420 -> Node0x3716f710;
+	Node0x3716f710 [shape=record,label="{gfile.cc:506:}"];
+	Node0x3716f710 -> Node0x371c0430;
+	Node0x3716f710 -> Node0x371c1540;
+	Node0x371c1540 [shape=record,label="{gfile.cc:507:}"];
+	Node0x371c1540 -> Node0x367bcc10;
+	Node0x371c1540 -> Node0x371c1860;
+	Node0x371c1860 [shape=record,label="{gfile.cc:507:}"];
+	Node0x371c1860 -> Node0x367bcc10;
+	Node0x371c1860 -> Node0x371c2860;
+	Node0x367bcc10 [shape=record,label="{gfile.cc:506:}"];
+	Node0x367bcc10 -> Node0x371c0430;
+	Node0x367bcc10 -> Node0x371c1540;
+	Node0x371c2860 [shape=record,label="{gfile.cc:509:}"];
+	Node0x371c2860 -> Node0x371c0430;
+	Node0x371c0430 [shape=record,label="{gfile.cc:514:}"];
+}

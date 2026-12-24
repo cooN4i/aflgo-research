@@ -1,0 +1,44 @@
+digraph "CFG for 'luaL_tolstring' function" {
+	label="CFG for 'luaL_tolstring' function";
+
+	Node0x29682ae0 [shape=record,label="{lauxlib.c:884:}"];
+	Node0x29682ae0 -> Node0x2968d040;
+	Node0x29682ae0 -> Node0x29689330;
+	Node0x29689330 [shape=record,label="{lauxlib.c:885:}"];
+	Node0x29689330 -> Node0x2968d5c0;
+	Node0x29689330 -> Node0x2968cff0;
+	Node0x2968d5c0 [shape=record,label="{lauxlib.c:886:}"];
+	Node0x2968d5c0 -> Node0x2968cff0;
+	Node0x2968d040 [shape=record,label="{lauxlib.c:889:}"];
+	Node0x2968d040 -> Node0x2968e4e0;
+	Node0x2968d040 -> Node0x2968e8c0;
+	Node0x2968d040 -> Node0x2968eec0;
+	Node0x2968d040 -> Node0x2968fe70;
+	Node0x2968d040 -> Node0x29690680;
+	Node0x2968e8c0 [shape=record,label="{lauxlib.c:891:}"];
+	Node0x2968e8c0 -> Node0x2968eac0;
+	Node0x2968e8c0 -> Node0x2968ea20;
+	Node0x2968ea20 [shape=record,label="{lauxlib.c:892:}"];
+	Node0x2968ea20 -> Node0x2968cff0;
+	Node0x2968eac0 [shape=record,label="{lauxlib.c:894:}"];
+	Node0x2968eac0 -> Node0x2968cff0;
+	Node0x2968eec0 [shape=record,label="{lauxlib.c:898:}"];
+	Node0x2968eec0 -> Node0x2968cff0;
+	Node0x2968fe70 [shape=record,label="{lauxlib.c:901:}"];
+	Node0x2968fe70 -> Node0x2968cff0;
+	Node0x29690680 [shape=record,label="{lauxlib.c:904:}"];
+	Node0x29690680 -> Node0x2968cff0;
+	Node0x2968e4e0 [shape=record,label="{lauxlib.c:907:}"];
+	Node0x2968e4e0 -> Node0x296919b0;
+	Node0x2968e4e0 -> Node0x29691a00;
+	Node0x296919b0 [shape=record,label="{lauxlib.c:908:}"];
+	Node0x296919b0 -> Node0x29691a50;
+	Node0x29691a00 [shape=record,label="{lauxlib.c:909:}"];
+	Node0x29691a00 -> Node0x29691a50;
+	Node0x29691a50 [shape=record,label="{lauxlib.c:908:}"];
+	Node0x29691a50 -> Node0x2968cff0;
+	Node0x29691a50 -> Node0x29692d40;
+	Node0x29692d40 [shape=record,label="{lauxlib.c:912:}"];
+	Node0x29692d40 -> Node0x2968cff0;
+	Node0x2968cff0 [shape=record,label="{lauxlib.c:917:}"];
+}

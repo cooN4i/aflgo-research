@@ -1,0 +1,23 @@
+digraph "CFG for 'adjust_assign' function" {
+	label="CFG for 'adjust_assign' function";
+
+	Node0x37112650 [shape=record,label="{lparser.c:482:}"];
+	Node0x37112650 -> Node0x372ddb30 [weight=3.5];
+	Node0x37112650 -> Node0x372dc260;
+	Node0x37112650 -> Node0x372ddb80 [weight=3.5];
+	Node0x372ddb30 [shape=record,label="{lparser.c:492:}"];
+	Node0x372ddb30 -> Node0x372ddb80;
+	Node0x372ddb80 [shape=record,label="{lparser.c:493:}"];
+	Node0x372ddb80 -> Node0x3727df00;
+	Node0x372ddb80 -> Node0x372df220;
+	Node0x3727df00 [shape=record,label="{lparser.c:494:}"];
+	Node0x3727df00 -> Node0x372dec80;
+	Node0x372dc260 [shape=record,label="{lparser.c:485:}"];
+	Node0x372dc260 -> Node0x372dec80;
+	Node0x372dc260 -> Node0x372df220;
+	Node0x372dec80 [shape=record,label="{lparser.c:497:}"];
+	Node0x372dec80 -> Node0x372df1d0;
+	Node0x372df220 [shape=record,label="{lparser.c:499:}"];
+	Node0x372df220 -> Node0x372df1d0;
+	Node0x372df1d0 [shape=record,label="{lparser.c:500:}"];
+}

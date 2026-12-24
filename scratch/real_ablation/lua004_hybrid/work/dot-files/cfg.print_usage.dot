@@ -1,0 +1,10 @@
+digraph "CFG for 'print_usage' function" {
+	label="CFG for 'print_usage' function";
+
+	Node0x122b2970 [shape=record,label="{lua.c:84:}"];
+	Node0x122b2970 -> Node0x122c27d0 [weight=2.25];
+	Node0x122b2970 -> Node0x122c2780 [weight=2.25];
+	Node0x122c27d0 [shape=record,label="{%8}"];
+	Node0x122c27d0 -> Node0x122c2780;
+	Node0x122c2780 [shape=record,label="{lua.c:89:}"];
+}

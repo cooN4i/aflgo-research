@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN15SplashOutputDev16clipToStrokePathEP8GfxState' function" {
+	label="CFG for '_ZN15SplashOutputDev16clipToStrokePathEP8GfxState' function";
+
+	Node0x174c1c50 [shape=record,label="{SplashOutputDev.cc:2139:}"];
+	Node0x174c1c50 -> Node0x174c4db0;
+	Node0x174c1c50 -> Node0x174c47d0;
+	Node0x174c47d0 [shape=record,label="{SplashOutputDev.cc:2142:}"];
+	Node0x174c47d0 -> Node0x174c4db0;
+	Node0x174c4db0 [shape=record,label="{SplashOutputDev.cc:2143:}"];
+}

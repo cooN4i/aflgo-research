@@ -1,0 +1,16 @@
+digraph "CFG for 'math_max' function" {
+	label="CFG for 'math_max' function";
+
+	Node0xc8ca6b0 [shape=record,label="{lmathlib.c:221:}"];
+	Node0xc8ca6b0 -> Node0xc8e5f60;
+	Node0xc8ca6b0 -> Node0xc8e6810;
+	Node0xc8e6810 [shape=record,label="{lmathlib.c:224:}"];
+	Node0xc8e6810 -> Node0xc8e6660;
+	Node0xc8e5f60 [shape=record,label="{lmathlib.c:225:}"];
+	Node0xc8e5f60 -> Node0xc8e6660;
+	Node0xc8e5f60 -> Node0xc8e6a30;
+	Node0xc8e6a30 [shape=record,label="{lmathlib.c:226:}"];
+	Node0xc8e6a30 -> Node0xc8e6660;
+	Node0xc8e6a30 -> Node0xc8e6a30 [weight=4.805];
+	Node0xc8e6660 [shape=record,label="{lmathlib.c:229:}"];
+}

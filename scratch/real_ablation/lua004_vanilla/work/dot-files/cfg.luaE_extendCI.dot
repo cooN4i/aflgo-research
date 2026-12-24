@@ -1,0 +1,5 @@
+digraph "CFG for 'luaE_extendCI' function" {
+	label="CFG for 'luaE_extendCI' function";
+
+	Node0x1b4b9720 [shape=record,label="{lstate.c:108:}"];
+}

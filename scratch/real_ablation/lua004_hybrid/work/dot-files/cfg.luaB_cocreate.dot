@@ -1,0 +1,5 @@
+digraph "CFG for 'luaB_cocreate' function" {
+	label="CFG for 'luaB_cocreate' function";
+
+	Node0x184e20a0 [shape=record,label="{lcorolib.c:97:}"];
+}

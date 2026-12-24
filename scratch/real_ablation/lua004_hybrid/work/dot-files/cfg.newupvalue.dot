@@ -1,0 +1,20 @@
+digraph "CFG for 'newupvalue' function" {
+	label="CFG for 'newupvalue' function";
+
+	Node0x3727d1f0 [shape=record,label="{lparser.c:365:}"];
+	Node0x3727d1f0 -> Node0x37283c20;
+	Node0x3727d1f0 -> Node0x37283cc0;
+	Node0x37283c20 [shape=record,label="{lparser.c:368:}"];
+	Node0x37283c20 -> Node0x37283c70;
+	Node0x37283cc0 [shape=record,label="{lparser.c:374:}"];
+	Node0x37283cc0 -> Node0x37283c70;
+	Node0x37283c70 [shape=record,label="{lparser.c:370:}"];
+	Node0x37283c70 -> Node0x37286b60;
+	Node0x37283c70 -> Node0x37286bb0;
+	Node0x37286bb0 [shape=record,label="{lparser.c:380:}"];
+	Node0x37286bb0 -> Node0x37286b60;
+	Node0x37286bb0 -> Node0x37286ac0;
+	Node0x37286ac0 [shape=record,label="{lparser.c:380:}"];
+	Node0x37286ac0 -> Node0x37286b60;
+	Node0x37286b60 [shape=record,label="{lparser.c:381:}"];
+}

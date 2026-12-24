@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK6Stream13getNextStreamEv' function" {
+	label="CFG for '_ZNK6Stream13getNextStreamEv' function";
+
+	Node0x3f249010 [shape=record,label="{Stream.h:240:}"];
+}

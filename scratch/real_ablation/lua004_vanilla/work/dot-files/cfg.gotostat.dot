@@ -1,0 +1,17 @@
+digraph "CFG for 'gotostat' function" {
+	label="CFG for 'gotostat' function";
+
+	Node0x252e8b40 [shape=record,label="{lparser.c:1416:}"];
+	Node0x252e8b40 -> Node0x252ebbc0;
+	Node0x252e8b40 -> Node0x252ebc60;
+	Node0x252ebbc0 [shape=record,label="{lparser.c:1422:}"];
+	Node0x252ebbc0 -> Node0x252ebc10;
+	Node0x252ebc60 [shape=record,label="{lparser.c:1425:}"];
+	Node0x252ebc60 -> Node0x252ecda0;
+	Node0x252ebc60 -> Node0x252ecdf0;
+	Node0x252ecda0 [shape=record,label="{lparser.c:1427:}"];
+	Node0x252ecda0 -> Node0x252ecdf0;
+	Node0x252ecdf0 [shape=record,label="{lparser.c:1429:}"];
+	Node0x252ecdf0 -> Node0x252ebc10;
+	Node0x252ebc10 [shape=record,label="{lparser.c:1431:}"];
+}

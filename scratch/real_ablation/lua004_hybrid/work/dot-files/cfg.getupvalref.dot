@@ -1,0 +1,18 @@
+digraph "CFG for 'getupvalref' function" {
+	label="CFG for 'getupvalref' function";
+
+	Node0x38e33170 [shape=record,label="{lapi.c:1420:}"];
+	Node0x38e33170 -> Node0x38e3ef80;
+	Node0x38e33170 -> Node0x38e3ef30;
+	Node0x38e3ef30 [shape=record,label="{lapi.c:1423:}"];
+	Node0x38e3ef30 -> Node0x38e3ef80;
+	Node0x38e3ef80 [shape=record,label="{lapi.c:1424:}"];
+	Node0x38e3ef80 -> Node0x38e3f5e0;
+	Node0x38e3ef80 -> Node0x38d75730;
+	Node0x38e3f5e0 [shape=record,label="{lapi.c:1424:}"];
+	Node0x38e3f5e0 -> Node0x38d75730;
+	Node0x38e3f5e0 -> Node0x38e3f4f0;
+	Node0x38e3f4f0 [shape=record,label="{lapi.c:1425:}"];
+	Node0x38e3f4f0 -> Node0x38d75730;
+	Node0x38d75730 [shape=record,label="{lapi.c:1428:}"];
+}

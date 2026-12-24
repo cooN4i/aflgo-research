@@ -1,0 +1,5 @@
+digraph "CFG for 'luaT_trybiniTM' function" {
+	label="CFG for 'luaT_trybiniTM' function";
+
+	Node0x312a9690 [shape=record,label="{ltm.c:186:}"];
+}

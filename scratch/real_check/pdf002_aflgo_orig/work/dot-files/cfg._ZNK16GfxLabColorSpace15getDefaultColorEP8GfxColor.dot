@@ -1,0 +1,21 @@
+digraph "CFG for '_ZNK16GfxLabColorSpace15getDefaultColorEP8GfxColor' function" {
+	label="CFG for '_ZNK16GfxLabColorSpace15getDefaultColorEP8GfxColor' function";
+
+	Node0x3a3e2d40 [shape=record,label="{GfxState.cc:1611:}"];
+	Node0x3a3e2d40 -> Node0x3a4c5090;
+	Node0x3a3e2d40 -> Node0x3a4c46d0;
+	Node0x3a4c46d0 [shape=record,label="{GfxState.cc:1614:}"];
+	Node0x3a4c46d0 -> Node0x3a4c5090;
+	Node0x3a4c46d0 -> Node0x3a4c4680;
+	Node0x3a4c5090 [shape=record,label="{%9}"];
+	Node0x3a4c5090 -> Node0x3a4c4680;
+	Node0x3a4c4680 [shape=record,label="{GfxState.cc:1619:}"];
+	Node0x3a4c4680 -> Node0x3a4c6c90;
+	Node0x3a4c4680 -> Node0x3a4c6150;
+	Node0x3a4c6150 [shape=record,label="{GfxState.cc:1621:}"];
+	Node0x3a4c6150 -> Node0x3a4c6c90;
+	Node0x3a4c6150 -> Node0x3a4c6100;
+	Node0x3a4c6c90 [shape=record,label="{%20}"];
+	Node0x3a4c6c90 -> Node0x3a4c6100;
+	Node0x3a4c6100 [shape=record,label="{GfxState.cc:1626:}"];
+}

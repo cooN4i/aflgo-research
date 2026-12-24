@@ -1,0 +1,9 @@
+digraph "CFG for '_ZN6Object13streamGetCharEv' function" {
+	label="CFG for '_ZN6Object13streamGetCharEv' function";
+
+	Node0x2f8c2f80 [shape=record,label="{Object.h:669:}"];
+	Node0x2f8c2f80 -> Node0x2f8c3270;
+	Node0x2f8c2f80 -> Node0x2f8c3220;
+	Node0x2f8c3220 [shape=record,label="{Object.h:669:}"];
+	Node0x2f8c3270 [shape=record,label="{Object.h:670:}"];
+}

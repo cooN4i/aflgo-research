@@ -1,0 +1,25 @@
+digraph "CFG for 'separatetobefnz' function" {
+	label="CFG for 'separatetobefnz' function";
+
+	Node0xedcfe90 [shape=record,label="{lgc.c:968:}"];
+	Node0xedcfe90 -> Node0xedd3a50 [weight=2.25];
+	Node0xedcfe90 -> Node0xee0f190 [weight=2.25];
+	Node0xee0f190 [shape=record,label="{lgc.c:969:}"];
+	Node0xee0f190 -> Node0xedd4020;
+	Node0xedd4020 [shape=record,label="{lgc.c:972:}"];
+	Node0xedd4020 -> Node0xedd4300;
+	Node0xedd4020 -> Node0xedd4260;
+	Node0xedd4260 [shape=record,label="{lgc.c:973:}"];
+	Node0xedd4260 -> Node0xedd42b0;
+	Node0xedd4300 [shape=record,label="{lgc.c:975:}"];
+	Node0xedd4300 -> Node0xedd4b50 [weight=2.25];
+	Node0xedd4300 -> Node0xedd4ba0 [weight=2.25];
+	Node0xedd4b50 [shape=record,label="{lgc.c:976:}"];
+	Node0xedd4b50 -> Node0xedd4ba0;
+	Node0xedd4ba0 [shape=record,label="{lgc.c:977:}"];
+	Node0xedd4ba0 -> Node0xedd42b0;
+	Node0xedd42b0 [shape=record,label="{lgc.c:970:}"];
+	Node0xedd42b0 -> Node0xedd3a50 [weight=2.25];
+	Node0xedd42b0 -> Node0xedd4020 [weight=2.25];
+	Node0xedd3a50 [shape=record,label="{lgc.c:983:}"];
+}

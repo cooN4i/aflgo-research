@@ -1,0 +1,10 @@
+digraph "CFG for 'luaE_incCstack' function" {
+	label="CFG for 'luaE_incCstack' function";
+
+	Node0x1b4d5090 [shape=record,label="{lstate.c:174:}"];
+	Node0x1b4d5090 -> Node0x1b4d2180;
+	Node0x1b4d5090 -> Node0x1b4d4ed0;
+	Node0x1b4d2180 [shape=record,label="{lstate.c:176:}"];
+	Node0x1b4d2180 -> Node0x1b4d4ed0;
+	Node0x1b4d4ed0 [shape=record,label="{lstate.c:177:}"];
+}

@@ -1,0 +1,12 @@
+digraph "CFG for 'lua_isnumber' function" {
+	label="CFG for 'lua_isnumber' function";
+
+	Node0x45c49c0 [shape=record,label="{lapi.c:312:}"];
+	Node0x45c49c0 -> Node0x45c7c50;
+	Node0x45c49c0 -> Node0x45c7ca0;
+	Node0x45c7c50 [shape=record,label="{lapi.c:314:}"];
+	Node0x45c7c50 -> Node0x45c7cf0;
+	Node0x45c7ca0 [shape=record,label="{lapi.c:314:}"];
+	Node0x45c7ca0 -> Node0x45c7cf0;
+	Node0x45c7cf0 [shape=record,label="{lapi.c:314:}"];
+}

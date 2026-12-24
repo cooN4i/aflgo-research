@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN11Gfx8BitFont12getResourcesEv' function" {
+	label="CFG for '_ZN11Gfx8BitFont12getResourcesEv' function";
+
+	Node0x3b9f8560 [shape=record,label="{GfxFont.cc:1716:}"];
+	Node0x3b9f8560 -> Node0x3b9f6a40;
+	Node0x3b9f8560 -> Node0x3b9f84f0;
+	Node0x3b9f6a40 [shape=record,label="{GfxFont.cc:1716:}"];
+	Node0x3b9f6a40 -> Node0x3b9f84f0;
+	Node0x3b9f84f0 [shape=record,label="{GfxFont.cc:1716:}"];
+}

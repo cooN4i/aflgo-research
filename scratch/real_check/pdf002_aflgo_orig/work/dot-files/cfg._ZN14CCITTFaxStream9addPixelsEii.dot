@@ -1,0 +1,20 @@
+digraph "CFG for '_ZN14CCITTFaxStream9addPixelsEii' function" {
+	label="CFG for '_ZN14CCITTFaxStream9addPixelsEii' function";
+
+	Node0x26ee2730 [shape=record,label="{Stream.cc:1866:}"];
+	Node0x26ee2730 -> Node0x26ee48f0;
+	Node0x26ee2730 -> Node0x26ee3b00;
+	Node0x26ee48f0 [shape=record,label="{Stream.cc:1867:}"];
+	Node0x26ee48f0 -> Node0x2746e240;
+	Node0x26ee48f0 -> Node0x2746e290;
+	Node0x2746e240 [shape=record,label="{Stream.cc:1868:}"];
+	Node0x2746e240 -> Node0x2746e290;
+	Node0x2746e290 [shape=record,label="{Stream.cc:1872:}"];
+	Node0x2746e290 -> Node0x2746f3c0;
+	Node0x2746e290 -> Node0x2746e8a0;
+	Node0x2746e8a0 [shape=record,label="{Stream.cc:1873:}"];
+	Node0x2746e8a0 -> Node0x2746f3c0;
+	Node0x2746f3c0 [shape=record,label="{Stream.cc:1875:}"];
+	Node0x2746f3c0 -> Node0x26ee3b00;
+	Node0x26ee3b00 [shape=record,label="{Stream.cc:1877:}"];
+}

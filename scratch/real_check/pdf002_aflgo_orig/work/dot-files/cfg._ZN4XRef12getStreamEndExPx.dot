@@ -1,0 +1,19 @@
+digraph "CFG for '_ZN4XRef12getStreamEndExPx' function" {
+	label="CFG for '_ZN4XRef12getStreamEndExPx' function";
+
+	Node0x127eb4d0 [shape=record,label="{XRef.cc:1314:}"];
+	Node0x127eb4d0 -> Node0x127eed50;
+	Node0x127eb4d0 -> Node0x127ee060;
+	Node0x127ee060 [shape=record,label="{XRef.cc:1314:}"];
+	Node0x127ee060 -> Node0x127eed50;
+	Node0x127ee060 -> Node0x127e5500;
+	Node0x127e5500 [shape=record,label="{XRef.cc:1321:}"];
+	Node0x127e5500 -> Node0x127ef9a0;
+	Node0x127e5500 -> Node0x127ef660;
+	Node0x127ef9a0 [shape=record,label="{XRef.cc:1322:}"];
+	Node0x127ef9a0 -> Node0x127ef9a0;
+	Node0x127ef9a0 -> Node0x127ef660;
+	Node0x127ef660 [shape=record,label="{XRef.cc:1329:}"];
+	Node0x127ef660 -> Node0x127eed50;
+	Node0x127eed50 [shape=record,label="{XRef.cc:1331:}"];
+}

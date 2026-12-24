@@ -1,0 +1,24 @@
+digraph "CFG for 'ReadMP3GainID3Tag' function" {
+	label="CFG for 'ReadMP3GainID3Tag' function";
+
+	Node0x3af28970 [shape=record,label="{id3tag.c:1059:}"];
+	Node0x3af28970 -> Node0x3af3ab90;
+	Node0x3af28970 -> Node0x3af3aa80;
+	Node0x3af3ab90 [shape=record,label="{id3tag.c:1065:}"];
+	Node0x3af3ab90 -> Node0x3af363d0;
+	Node0x3af3aa80 [shape=record,label="{id3tag.c:1069:}"];
+	Node0x3af3aa80 -> Node0x3af363d0 [weight=2.25];
+	Node0x3af3aa80 -> Node0x3af37c80 [weight=2.25];
+	Node0x3af3aa80 -> Node0x3af3c010 [weight=2.25];
+	Node0x3af37c80 [shape=record,label="{id3tag.c:1073:}"];
+	Node0x3af37c80 -> Node0x3af363d0;
+	Node0x3af3c010 [shape=record,label="{id3tag.c:1078:}"];
+	Node0x3af3c010 -> Node0x3af3ee70;
+	Node0x3af3c010 -> Node0x3af3eff0;
+	Node0x3af3eff0 [shape=record,label="{id3tag.c:1080:}"];
+	Node0x3af3eff0 -> Node0x3af3ee70;
+	Node0x3af3eff0 -> Node0x3af3eff0;
+	Node0x3af3ee70 [shape=record,label="{id3tag.c:1084:}"];
+	Node0x3af3ee70 -> Node0x3af363d0;
+	Node0x3af363d0 [shape=record,label="{id3tag.c:1088:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK17StitchingFunction4copyEv' function" {
+	label="CFG for '_ZNK17StitchingFunction4copyEv' function";
+
+	Node0x3cecb340 [shape=record,label="{Function.h:198:}"];
+}

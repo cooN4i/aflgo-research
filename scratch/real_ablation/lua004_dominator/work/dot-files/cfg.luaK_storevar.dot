@@ -1,0 +1,27 @@
+digraph "CFG for 'luaK_storevar' function" {
+	label="CFG for 'luaK_storevar' function";
+
+	Node0xdc23990 [shape=record,label="{lcode.c:1049:}"];
+	Node0xdc23990 -> Node0xdc29ee0;
+	Node0xdc23990 -> Node0xdc2a430;
+	Node0xdc23990 -> Node0xdc2ae00 [weight=0.2];
+	Node0xdc23990 -> Node0xdc2b8c0;
+	Node0xdc23990 -> Node0xdbd4270;
+	Node0xdc23990 -> Node0xdc2c540;
+	Node0xdc23990 -> Node0xdbf02a0;
+	Node0xdc2a430 [shape=record,label="{lcode.c:1051:}"];
+	Node0xdc2a430 -> Node0xdc28a60;
+	Node0xdc2ae00 [shape=record,label="{lcode.c:1056:}"];
+	Node0xdc2ae00 -> Node0xdc29ee0;
+	Node0xdc2b8c0 [shape=record,label="{lcode.c:1061:}"];
+	Node0xdc2b8c0 -> Node0xdc29ee0;
+	Node0xdbd4270 [shape=record,label="{lcode.c:1065:}"];
+	Node0xdbd4270 -> Node0xdc29ee0;
+	Node0xdc2c540 [shape=record,label="{lcode.c:1069:}"];
+	Node0xdc2c540 -> Node0xdc29ee0;
+	Node0xdbf02a0 [shape=record,label="{lcode.c:1073:}"];
+	Node0xdbf02a0 -> Node0xdc29ee0;
+	Node0xdc29ee0 [shape=record,label="{lcode.c:1078:}"];
+	Node0xdc29ee0 -> Node0xdc28a60;
+	Node0xdc28a60 [shape=record,label="{lcode.c:1079:}"];
+}

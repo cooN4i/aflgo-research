@@ -1,0 +1,13 @@
+digraph "CFG for 'luaV_tointegerns' function" {
+	label="CFG for 'luaV_tointegerns' function";
+
+	Node0x408cbad0 [shape=record,label="{lvm.c:138:}"];
+	Node0x408cbad0 -> Node0x408d8200;
+	Node0x408cbad0 -> Node0x408da140;
+	Node0x408cbad0 -> Node0x408dab90;
+	Node0x408da140 [shape=record,label="{lvm.c:139:}"];
+	Node0x408da140 -> Node0x408d8200;
+	Node0x408dab90 [shape=record,label="{lvm.c:141:}"];
+	Node0x408dab90 -> Node0x408d8200;
+	Node0x408d8200 [shape=record,label="{lvm.c:146:}"];
+}

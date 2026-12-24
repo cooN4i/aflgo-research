@@ -1,0 +1,12 @@
+digraph "CFG for 'math_toint' function" {
+	label="CFG for 'math_toint' function";
+
+	Node0x1748ca20 [shape=record,label="{lmathlib.c:74:}"];
+	Node0x1748ca20 -> Node0x1748e1f0;
+	Node0x1748ca20 -> Node0x1748e150;
+	Node0x1748e150 [shape=record,label="{lmathlib.c:77:}"];
+	Node0x1748e150 -> Node0x1748e1a0;
+	Node0x1748e1f0 [shape=record,label="{lmathlib.c:79:}"];
+	Node0x1748e1f0 -> Node0x1748e1a0;
+	Node0x1748e1a0 [shape=record,label="{lmathlib.c:83:}"];
+}

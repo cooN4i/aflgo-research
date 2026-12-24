@@ -1,0 +1,10 @@
+digraph "CFG for 'warnfcont' function" {
+	label="CFG for 'warnfcont' function";
+
+	Node0x3c741320 [shape=record,label="{lauxlib.c:1069:}"];
+	Node0x3c741320 -> Node0x3c7439f0;
+	Node0x3c741320 -> Node0x3c7439a0;
+	Node0x3c7439f0 [shape=record,label="{lauxlib.c:1073:}"];
+	Node0x3c7439f0 -> Node0x3c7439a0;
+	Node0x3c7439a0 [shape=record,label="{lauxlib.c:1068:}"];
+}

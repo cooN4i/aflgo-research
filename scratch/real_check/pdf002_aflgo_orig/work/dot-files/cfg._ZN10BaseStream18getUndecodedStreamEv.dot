@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10BaseStream18getUndecodedStreamEv' function" {
+	label="CFG for '_ZN10BaseStream18getUndecodedStreamEv' function";
+
+	Node0x3f243ba0 [shape=record,label="{Stream.h:333:}"];
+}

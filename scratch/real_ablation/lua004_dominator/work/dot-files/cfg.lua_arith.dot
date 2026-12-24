@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_arith' function" {
+	label="CFG for 'lua_arith' function";
+
+	Node0xdee36e0 [shape=record,label="{lapi.c:339:}"];
+	Node0xdee36e0 -> Node0xdee3aa0;
+	Node0xdee36e0 -> Node0xdee3c90 [weight=0.2];
+	Node0xdee3aa0 [shape=record,label="{lapi.c:343:}"];
+	Node0xdee3aa0 -> Node0xdee3c90 [weight=0.2];
+	Node0xdee3c90 [shape=record,label="{lapi.c:347:}"];
+}

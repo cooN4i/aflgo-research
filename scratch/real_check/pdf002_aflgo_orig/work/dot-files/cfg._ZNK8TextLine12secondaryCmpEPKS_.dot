@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK8TextLine12secondaryCmpEPKS_' function" {
+	label="CFG for '_ZNK8TextLine12secondaryCmpEPKS_' function";
+
+	Node0x12049ef0 [shape=record,label="{TextOutputDev.cc:1139:}"];
+	Node0x12049ef0 -> Node0x1204ae80;
+	Node0x12049ef0 -> Node0x1204aed0;
+	Node0x1204ae80 [shape=record,label="{TextOutputDev.cc:1139:}"];
+	Node0x1204ae80 -> Node0x1204aed0;
+	Node0x1204aed0 [shape=record,label="{TextOutputDev.cc:1140:}"];
+}

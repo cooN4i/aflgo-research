@@ -1,0 +1,12 @@
+digraph "CFG for 'checkmode' function" {
+	label="CFG for 'checkmode' function";
+
+	Node0x28cc100 [shape=record,label="{ldo.c:934:}"];
+	Node0x28cc100 -> Node0x28d0130;
+	Node0x28cc100 -> Node0x28d0180;
+	Node0x28d0180 [shape=record,label="{ldo.c:934:}"];
+	Node0x28d0180 -> Node0x28cf880;
+	Node0x28d0180 -> Node0x28d0130;
+	Node0x28cf880 [shape=record,label="{ldo.c:935:}"];
+	Node0x28d0130 [shape=record,label="{ldo.c:939:}"];
+}

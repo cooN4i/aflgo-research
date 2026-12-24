@@ -1,0 +1,10 @@
+digraph "CFG for 'opencheck' function" {
+	label="CFG for 'opencheck' function";
+
+	Node0x38d563d0 [shape=record,label="{liolib.c:262:}"];
+	Node0x38d563d0 -> Node0x38c490f0;
+	Node0x38d563d0 -> Node0x38dad4d0;
+	Node0x38c490f0 [shape=record,label="{liolib.c:265:}"];
+	Node0x38c490f0 -> Node0x38dad4d0;
+	Node0x38dad4d0 [shape=record,label="{liolib.c:266:}"];
+}

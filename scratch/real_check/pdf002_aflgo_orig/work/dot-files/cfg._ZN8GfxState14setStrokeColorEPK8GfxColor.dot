@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN8GfxState14setStrokeColorEPK8GfxColor' function" {
+	label="CFG for '_ZN8GfxState14setStrokeColorEPK8GfxColor' function";
+
+	Node0x405b3d10 [shape=record,label="{GfxState.h:1569:}"];
+}

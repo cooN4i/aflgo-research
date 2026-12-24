@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN14RGBGrayEncoderD2Ev' function" {
+	label="CFG for '_ZN14RGBGrayEncoderD2Ev' function";
+
+	Node0x271014a0 [shape=record,label="{Stream.cc:5142:}"];
+	Node0x271014a0 -> Node0x2710d1e0;
+	Node0x271014a0 -> Node0x27114ac0;
+	Node0x2710d1e0 [shape=record,label="{Stream.cc:5144:}"];
+	Node0x2710d1e0 -> Node0x27114ac0;
+	Node0x2710d1e0 -> Node0x27114c30;
+	Node0x27114c30 [shape=record,label="{Stream.cc:5144:}"];
+	Node0x27114c30 -> Node0x27114ac0;
+	Node0x27114ac0 [shape=record,label="{Stream.cc:5145:}"];
+}

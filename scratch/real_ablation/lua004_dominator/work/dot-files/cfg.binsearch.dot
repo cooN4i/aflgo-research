@@ -1,0 +1,11 @@
+digraph "CFG for 'binsearch' function" {
+	label="CFG for 'binsearch' function";
+
+	Node0x27a19eb0 [shape=record,label="{ltable.c:883:}"];
+	Node0x27a19eb0 -> Node0x27a1da20;
+	Node0x27a19eb0 -> Node0x27a1d670;
+	Node0x27a1da20 [shape=record,label="{ltable.c:884:}"];
+	Node0x27a1da20 -> Node0x27a1da20;
+	Node0x27a1da20 -> Node0x27a1d670;
+	Node0x27a1d670 [shape=record,label="{ltable.c:888:}"];
+}

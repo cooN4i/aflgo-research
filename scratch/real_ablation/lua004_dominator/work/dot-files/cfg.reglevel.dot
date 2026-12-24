@@ -1,0 +1,15 @@
+digraph "CFG for 'reglevel' function" {
+	label="CFG for 'reglevel' function";
+
+	Node0x2baeb610 [shape=record,label="{lparser.c:230:}"];
+	Node0x2baeb610 -> Node0x2baebe50;
+	Node0x2baebe50 [shape=record,label="{lparser.c:230:}"];
+	Node0x2baebe50 -> Node0x2bb0e650;
+	Node0x2baebe50 -> Node0x2baa3e90;
+	Node0x2bb0e650 [shape=record,label="{lparser.c:231:}"];
+	Node0x2bb0e650 -> Node0x2baebe50;
+	Node0x2bb0e650 -> Node0x2bb22d90;
+	Node0x2bb22d90 [shape=record,label="{lparser.c:233:}"];
+	Node0x2bb22d90 -> Node0x2baa3e90;
+	Node0x2baa3e90 [shape=record,label="{lparser.c:236:}"];
+}

@@ -1,0 +1,43 @@
+digraph "CFG for 'setpath' function" {
+	label="CFG for 'setpath' function";
+
+	Node0xf098e20 [shape=record,label="{loadlib.c:301:}"];
+	Node0xf098e20 -> Node0xf13c0b0;
+	Node0xf098e20 -> Node0xf13c5b0;
+	Node0xf13c0b0 [shape=record,label="{loadlib.c:304:}"];
+	Node0xf13c0b0 -> Node0xf13c4c0;
+	Node0xf13c0b0 -> Node0xf13c5b0;
+	Node0xf13c5b0 [shape=record,label="{loadlib.c:305:}"];
+	Node0xf13c5b0 -> Node0xf13c560;
+	Node0xf13c5b0 -> Node0xf13c4c0;
+	Node0xf13c4c0 [shape=record,label="{loadlib.c:306:}"];
+	Node0xf13c4c0 -> Node0xf13c510;
+	Node0xf13c560 [shape=record,label="{loadlib.c:307:}"];
+	Node0xf13c560 -> Node0xf0020d0;
+	Node0xf13c560 -> Node0xf13d1b0;
+	Node0xf0020d0 [shape=record,label="{loadlib.c:308:}"];
+	Node0xf0020d0 -> Node0xf13c510;
+	Node0xf13d1b0 [shape=record,label="{loadlib.c:310:}"];
+	Node0xf13d1b0 -> Node0xf139c00 [weight=2.25];
+	Node0xf13d1b0 -> Node0xf13e9d0 [weight=2.25];
+	Node0xf139c00 [shape=record,label="{loadlib.c:314:}"];
+	Node0xf139c00 -> Node0xf13f0c0;
+	Node0xf139c00 -> Node0xf13f550;
+	Node0xf13f550 [shape=record,label="{loadlib.c:315:}"];
+	Node0xf13f550 -> Node0xf13f0c0;
+	Node0xf13f0c0 [shape=record,label="{loadlib.c:315:}"];
+	Node0xf13f0c0 -> Node0xf13e9d0;
+	Node0xf13e9d0 [shape=record,label="{loadlib.c:317:}"];
+	Node0xf13e9d0 -> Node0xf140150 [weight=2.25];
+	Node0xf13e9d0 -> Node0xf1401a0;
+	Node0xf140150 [shape=record,label="{loadlib.c:319:}"];
+	Node0xf140150 -> Node0xf140850;
+	Node0xf140150 -> Node0xf1408a0;
+	Node0xf1408a0 [shape=record,label="{loadlib.c:319:}"];
+	Node0xf1408a0 -> Node0xf140850;
+	Node0xf140850 [shape=record,label="{loadlib.c:319:}"];
+	Node0xf140850 -> Node0xf1401a0;
+	Node0xf1401a0 [shape=record,label="{loadlib.c:322:}"];
+	Node0xf1401a0 -> Node0xf13c510;
+	Node0xf13c510 [shape=record,label="{loadlib.c:325:}"];
+}

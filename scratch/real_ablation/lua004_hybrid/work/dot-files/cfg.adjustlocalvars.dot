@@ -1,0 +1,13 @@
+digraph "CFG for 'adjustlocalvars' function" {
+	label="CFG for 'adjustlocalvars' function";
+
+	Node0x371e7780 [shape=record,label="{lparser.c:312:}"];
+	Node0x371e7780 -> Node0x3729d350;
+	Node0x371e7780 -> Node0x371e93b0;
+	Node0x3729d350 [shape=record,label="{lparser.c:313:}"];
+	Node0x3729d350 -> Node0x371e9740;
+	Node0x371e9740 [shape=record,label="{lparser.c:316:}"];
+	Node0x371e9740 -> Node0x371e93b0;
+	Node0x371e9740 -> Node0x371e9740 [weight=4.75];
+	Node0x371e93b0 [shape=record,label="{lparser.c:321:}"];
+}

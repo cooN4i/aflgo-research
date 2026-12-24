@@ -1,0 +1,21 @@
+digraph "CFG for 'luaD_growstack' function" {
+	label="CFG for 'luaD_growstack' function";
+
+	Node0x343e73c0 [shape=record,label="{ldo.c:220:}"];
+	Node0x343e73c0 -> Node0x343e3510;
+	Node0x343e73c0 -> Node0x343ecc80 [weight=0.2];
+	Node0x343e3510 [shape=record,label="{ldo.c:226:}"];
+	Node0x343e3510 -> Node0x343ed7e0;
+	Node0x343e3510 -> Node0x343ed350;
+	Node0x343ed350 [shape=record,label="{ldo.c:227:}"];
+	Node0x343ecc80 [shape=record,label="{ldo.c:231:}"];
+	Node0x343ecc80 -> Node0x343ef9b0;
+	Node0x343ecc80 -> Node0x343efa50 [weight=0.2];
+	Node0x343ef9b0 [shape=record,label="{ldo.c:238:}"];
+	Node0x343ef9b0 -> Node0x343ed7e0;
+	Node0x343efa50 [shape=record,label="{ldo.c:241:}"];
+	Node0x343efa50 -> Node0x343ed7e0;
+	Node0x343efa50 -> Node0x343f08a0 [weight=0.2];
+	Node0x343f08a0 [shape=record,label="{ldo.c:243:}"];
+	Node0x343ed7e0 [shape=record,label="{ldo.c:247:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK8GfxState4copyEb' function" {
+	label="CFG for '_ZNK8GfxState4copyEb' function";
+
+	Node0x3b48a520 [shape=record,label="{GfxState.h:1458:}"];
+}

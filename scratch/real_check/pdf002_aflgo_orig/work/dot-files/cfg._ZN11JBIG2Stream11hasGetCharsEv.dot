@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11JBIG2Stream11hasGetCharsEv' function" {
+	label="CFG for '_ZN11JBIG2Stream11hasGetCharsEv' function";
+
+	Node0x277d1a50 [shape=record,label="{JBIG2Stream.h:62:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'codeABRK' function" {
+	label="CFG for 'codeABRK' function";
+
+	Node0x3906ce20 [shape=record,label="{lcode.c:1040:}"];
+}

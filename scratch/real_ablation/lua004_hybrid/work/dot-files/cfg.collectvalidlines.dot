@@ -1,0 +1,21 @@
+digraph "CFG for 'collectvalidlines' function" {
+	label="CFG for 'collectvalidlines' function";
+
+	Node0x3b1c7c50 [shape=record,label="{ldebug.c:295:}"];
+	Node0x3b1c7c50 -> Node0x3b240120;
+	Node0x3b1c7c50 -> Node0x3b240c40 [weight=1.731];
+	Node0x3b240c40 [shape=record,label="{ldebug.c:295:}"];
+	Node0x3b240c40 -> Node0x3b240120;
+	Node0x3b240c40 -> Node0x3b240bf0 [weight=1.731];
+	Node0x3b240120 [shape=record,label="{ldebug.c:296:}"];
+	Node0x3b240120 -> Node0x3b240430;
+	Node0x3b240bf0 [shape=record,label="{ldebug.c:301:}"];
+	Node0x3b240bf0 -> Node0x3b245bf0;
+	Node0x3b240bf0 -> Node0x3b242350;
+	Node0x3b245bf0 [shape=record,label="{ldebug.c:309:}"];
+	Node0x3b245bf0 -> Node0x3b245bf0;
+	Node0x3b245bf0 -> Node0x3b242350;
+	Node0x3b242350 [shape=record,label="{ldebug.c:312:}"];
+	Node0x3b242350 -> Node0x3b240430;
+	Node0x3b240430 [shape=record,label="{ldebug.c:313:}"];
+}

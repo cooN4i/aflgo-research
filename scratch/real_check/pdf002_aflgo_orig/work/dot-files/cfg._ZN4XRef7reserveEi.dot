@@ -1,0 +1,23 @@
+digraph "CFG for '_ZN4XRef7reserveEi' function" {
+	label="CFG for '_ZN4XRef7reserveEi' function";
+
+	Node0x1264f210 [shape=record,label="{XRef.cc:404:}"];
+	Node0x1264f210 -> Node0x1264fbf0;
+	Node0x1264f210 -> Node0x1264fc40;
+	Node0x1264fbf0 [shape=record,label="{XRef.cc:407:}"];
+	Node0x1264fbf0 -> Node0x12650d30;
+	Node0x12650d30 [shape=record,label="{XRef.cc:407:}"];
+	Node0x12650d30 -> Node0x12650d30;
+	Node0x12650d30 -> Node0x126503e0;
+	Node0x126503e0 [shape=record,label="{XRef.cc:409:}"];
+	Node0x126503e0 -> Node0x1264f090;
+	Node0x126503e0 -> Node0x12651b40;
+	Node0x12651b40 [shape=record,label="{XRef.cc:413:}"];
+	Node0x12651b40 -> Node0x1264f090;
+	Node0x12651b40 -> Node0x126530c0;
+	Node0x126530c0 [shape=record,label="{XRef.cc:418:}"];
+	Node0x126530c0 -> Node0x1264fc40;
+	Node0x1264fc40 [shape=record,label="{XRef.cc:422:}"];
+	Node0x1264fc40 -> Node0x1264f090;
+	Node0x1264f090 [shape=record,label="{XRef.cc:423:}"];
+}

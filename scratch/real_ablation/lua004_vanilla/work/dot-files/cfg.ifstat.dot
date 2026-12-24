@@ -1,0 +1,16 @@
+digraph "CFG for 'ifstat' function" {
+	label="CFG for 'ifstat' function";
+
+	Node0x25101050 [shape=record,label="{lparser.c:1676:}"];
+	Node0x25101050 -> Node0x25181610;
+	Node0x25101050 -> Node0x25181130;
+	Node0x25181610 [shape=record,label="{lparser.c:1680:}"];
+	Node0x25181610 -> Node0x25181610;
+	Node0x25181610 -> Node0x25181130;
+	Node0x25181130 [shape=record,label="{lparser.c:1681:}"];
+	Node0x25181130 -> Node0x251819c0;
+	Node0x25181130 -> Node0x25181970;
+	Node0x25181970 [shape=record,label="{lparser.c:1682:}"];
+	Node0x25181970 -> Node0x251819c0;
+	Node0x251819c0 [shape=record,label="{lparser.c:1683:}"];
+}

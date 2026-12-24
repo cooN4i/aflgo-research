@@ -1,0 +1,10 @@
+digraph "CFG for 'lua_pushvfstring' function" {
+	label="CFG for 'lua_pushvfstring' function";
+
+	Node0x22ac170 [shape=record,label="{lapi.c:561:}"];
+	Node0x22ac170 -> Node0x224f5d0;
+	Node0x22ac170 -> Node0x22b3910;
+	Node0x224f5d0 [shape=record,label="{lapi.c:562:}"];
+	Node0x224f5d0 -> Node0x22b3910;
+	Node0x22b3910 [shape=record,label="{lapi.c:564:}"];
+}

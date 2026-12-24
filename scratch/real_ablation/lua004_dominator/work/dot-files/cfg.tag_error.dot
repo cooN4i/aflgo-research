@@ -1,0 +1,5 @@
+digraph "CFG for 'tag_error' function" {
+	label="CFG for 'tag_error' function";
+
+	Node0x3c6f68c0 [shape=record,label="{lauxlib.c:208:}"];
+}

@@ -1,0 +1,18 @@
+digraph "CFG for 'load_aux' function" {
+	label="CFG for 'load_aux' function";
+
+	Node0x14759e00 [shape=record,label="{lbaselib.c:308:}"];
+	Node0x14759e00 -> Node0x1475b880;
+	Node0x14759e00 -> Node0x1475b920;
+	Node0x1475b880 [shape=record,label="{lbaselib.c:309:}"];
+	Node0x1475b880 -> Node0x146657d0;
+	Node0x1475b880 -> Node0x1475be80;
+	Node0x1475be80 [shape=record,label="{lbaselib.c:310:}"];
+	Node0x1475be80 -> Node0x1475c4c0;
+	Node0x1475be80 -> Node0x146657d0;
+	Node0x1475c4c0 [shape=record,label="{lbaselib.c:312:}"];
+	Node0x1475c4c0 -> Node0x146657d0;
+	Node0x1475b920 [shape=record,label="{lbaselib.c:317:}"];
+	Node0x1475b920 -> Node0x146657d0;
+	Node0x146657d0 [shape=record,label="{lbaselib.c:321:}"];
+}

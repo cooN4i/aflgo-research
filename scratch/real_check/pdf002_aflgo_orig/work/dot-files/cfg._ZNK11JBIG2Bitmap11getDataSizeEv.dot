@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK11JBIG2Bitmap11getDataSizeEv' function" {
+	label="CFG for '_ZNK11JBIG2Bitmap11getDataSizeEv' function";
+
+	Node0x27be26d0 [shape=record,label="{JBIG2Stream.cc:600:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'luaopen_os' function" {
+	label="CFG for 'luaopen_os' function";
+
+	Node0x335f3390 [shape=record,label="{loslib.c:427:}"];
+}

@@ -1,0 +1,44 @@
+digraph "CFG for 'luaV_finishget' function" {
+	label="CFG for 'luaV_finishget' function";
+
+	Node0x21bc140 [shape=record,label="{lvm.c:291:}"];
+	Node0x21bc140 -> Node0x25636a0;
+	Node0x25636a0 [shape=record,label="{lvm.c:292:}"];
+	Node0x25636a0 -> Node0x2563aa0;
+	Node0x25636a0 -> Node0x2563b40;
+	Node0x2563aa0 [shape=record,label="{lvm.c:294:}"];
+	Node0x2563aa0 -> Node0x25645d0;
+	Node0x2563aa0 -> Node0x2563af0;
+	Node0x25645d0 [shape=record,label="{lvm.c:296:}"];
+	Node0x2563b40 [shape=record,label="{lvm.c:301:}"];
+	Node0x2563b40 -> Node0x257ad50;
+	Node0x2563b40 -> Node0x2568b70;
+	Node0x2568b70 [shape=record,label="{lvm.c:301:}"];
+	Node0x2568b70 -> Node0x2568bc0;
+	Node0x2568b70 -> Node0x257ad50;
+	Node0x2568bc0 [shape=record,label="{lvm.c:301:}"];
+	Node0x2568bc0 -> Node0x257ad50;
+	Node0x2568bc0 -> Node0x2547400;
+	Node0x2547400 [shape=record,label="{lvm.c:308:}"];
+	Node0x2547400 -> Node0x2563af0;
+	Node0x257ad50 [shape=record,label="{lvm.c:303:}"];
+	Node0x257ad50 -> Node0x257b4d0;
+	Node0x2563af0 [shape=record,label="{lvm.c:308:}"];
+	Node0x2563af0 -> Node0x257b7f0;
+	Node0x2563af0 -> Node0x257b840;
+	Node0x257b7f0 [shape=record,label="{lvm.c:309:}"];
+	Node0x257b7f0 -> Node0x257b4d0;
+	Node0x257b840 [shape=record,label="{lvm.c:313:}"];
+	Node0x257b840 -> Node0x257d0e0 [weight=2.824];
+	Node0x257b840 -> Node0x2563650 [weight=2.824];
+	Node0x257d0e0 [shape=record,label="{lvm.c:313:}"];
+	Node0x257d0e0 -> Node0x2563650 [weight=2.824];
+	Node0x257d0e0 -> Node0x257cff0;
+	Node0x257cff0 [shape=record,label="{lvm.c:313:}"];
+	Node0x257cff0 -> Node0x257b4d0;
+	Node0x2563650 [shape=record,label="{lvm.c:313:}"];
+	Node0x2563650 -> Node0x2563350;
+	Node0x2563650 -> Node0x25636a0 [weight=2.824];
+	Node0x2563350 [shape=record,label="{lvm.c:319:}"];
+	Node0x257b4d0 [shape=record,label="{lvm.c:320:}"];
+}

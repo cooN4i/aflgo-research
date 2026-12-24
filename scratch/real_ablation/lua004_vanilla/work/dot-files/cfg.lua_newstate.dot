@@ -1,0 +1,13 @@
+digraph "CFG for 'lua_newstate' function" {
+	label="CFG for 'lua_newstate' function";
+
+	Node0x1b4d6a00 [shape=record,label="{lstate.c:360:}"];
+	Node0x1b4d6a00 -> Node0x1b5161a0;
+	Node0x1b4d6a00 -> Node0x1b4c8ac0;
+	Node0x1b4c8ac0 [shape=record,label="{lstate.c:362:}"];
+	Node0x1b4c8ac0 -> Node0x1b5161a0;
+	Node0x1b4c8ac0 -> Node0x1b524ac0;
+	Node0x1b524ac0 [shape=record,label="{lstate.c:405:}"];
+	Node0x1b524ac0 -> Node0x1b5161a0;
+	Node0x1b5161a0 [shape=record,label="{lstate.c:409:}"];
+}

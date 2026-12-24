@@ -1,0 +1,5 @@
+digraph "CFG for 'removelastinstruction' function" {
+	label="CFG for 'removelastinstruction' function";
+
+	Node0x38f670d0 [shape=record,label="{lcode.c:373:}"];
+}

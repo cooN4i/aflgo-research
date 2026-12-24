@@ -1,0 +1,18 @@
+digraph "CFG for 'luaD_throw' function" {
+	label="CFG for 'luaD_throw' function";
+
+	Node0x2787770 [shape=record,label="{ldo.c:116:}"];
+	Node0x2787770 -> Node0x278f780;
+	Node0x2787770 -> Node0x278f6e0;
+	Node0x278f6e0 [shape=record,label="{ldo.c:117:}"];
+	Node0x278f780 [shape=record,label="{ldo.c:121:}"];
+	Node0x278f780 -> Node0x27937b0;
+	Node0x278f780 -> Node0x27933c0;
+	Node0x27933c0 [shape=record,label="{ldo.c:124:}"];
+	Node0x27937b0 [shape=record,label="{ldo.c:128:}"];
+	Node0x27937b0 -> Node0x2795a60;
+	Node0x27937b0 -> Node0x27958a0;
+	Node0x27958a0 [shape=record,label="{ldo.c:130:}"];
+	Node0x27958a0 -> Node0x2795a60;
+	Node0x2795a60 [shape=record,label="{ldo.c:132:}"];
+}

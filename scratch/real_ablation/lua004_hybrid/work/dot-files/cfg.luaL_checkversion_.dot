@@ -1,0 +1,15 @@
+digraph "CFG for 'luaL_checkversion_' function" {
+	label="CFG for 'luaL_checkversion_' function";
+
+	Node0x37c7c4d0 [shape=record,label="{lauxlib.c:1098:}"];
+	Node0x37c7c4d0 -> Node0x37c8a850 [weight=2.25];
+	Node0x37c7c4d0 -> Node0x37c8a9d0 [weight=2.25];
+	Node0x37c8a9d0 [shape=record,label="{lauxlib.c:1100:}"];
+	Node0x37c8a9d0 -> Node0x37c8a4a0;
+	Node0x37c8a850 [shape=record,label="{lauxlib.c:1101:}"];
+	Node0x37c8a850 -> Node0x37be92f0;
+	Node0x37c8a850 -> Node0x37c8a4a0;
+	Node0x37be92f0 [shape=record,label="{lauxlib.c:1102:}"];
+	Node0x37be92f0 -> Node0x37c8a4a0;
+	Node0x37c8a4a0 [shape=record,label="{lauxlib.c:1104:}"];
+}

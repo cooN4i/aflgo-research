@@ -1,0 +1,15 @@
+digraph "CFG for 'queryUserForClipping' function" {
+	label="CFG for 'queryUserForClipping' function";
+
+	Node0x18704a00 [shape=record,label="{mp3gain.c:1208:}"];
+	Node0x18704a00 -> Node0x187070c0;
+	Node0x187070c0 [shape=record,label="{mp3gain.c:1212:}"];
+	Node0x187070c0 -> Node0x18707a40;
+	Node0x187070c0 -> Node0x186ba7d0;
+	Node0x187070c0 -> Node0x1870a1e0;
+	Node0x18707a40 [shape=record,label="{mp3gain.c:1213:}"];
+	Node0x18707a40 -> Node0x187070c0;
+	Node0x186ba7d0 [shape=record,label="{mp3gain.c:1222:}"];
+	Node0x186ba7d0 -> Node0x1870a1e0;
+	Node0x1870a1e0 [shape=record,label="{mp3gain.c:1222:}"];
+}

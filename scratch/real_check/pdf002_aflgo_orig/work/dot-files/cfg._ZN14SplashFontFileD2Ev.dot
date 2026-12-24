@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN14SplashFontFileD2Ev' function" {
+	label="CFG for '_ZN14SplashFontFileD2Ev' function";
+
+	Node0x363acb20 [shape=record,label="{SplashFontFile.cc:48:}"];
+	Node0x363acb20 -> Node0x363b2fb0;
+	Node0x363acb20 -> Node0x363a67d0;
+	Node0x363a67d0 [shape=record,label="{SplashFontFile.cc:50:}"];
+	Node0x363a67d0 -> Node0x363b2fb0;
+	Node0x363b2fb0 [shape=record,label="{SplashFontFile.cc:51:}"];
+}

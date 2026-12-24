@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN16GfxImageColorMap13getColorSpaceEv' function" {
+	label="CFG for '_ZN16GfxImageColorMap13getColorSpaceEv' function";
+
+	Node0x17be9db0 [shape=record,label="{GfxState.h:1210:}"];
+}

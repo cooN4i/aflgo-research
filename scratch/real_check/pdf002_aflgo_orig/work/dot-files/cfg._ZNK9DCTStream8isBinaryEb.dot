@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK9DCTStream8isBinaryEb' function" {
+	label="CFG for '_ZNK9DCTStream8isBinaryEb' function";
+
+	Node0x35d86a20 [shape=record,label="{DCTStream.cc:254:}"];
+}

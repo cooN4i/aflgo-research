@@ -1,0 +1,16 @@
+digraph "CFG for 'tremove' function" {
+	label="CFG for 'tremove' function";
+
+	Node0x3b341880 [shape=record,label="{ltablib.c:91:}"];
+	Node0x3b341880 -> Node0x3b34a710;
+	Node0x3b341880 -> Node0x3b34a320 [weight=0.2];
+	Node0x3b34a710 [shape=record,label="{ltablib.c:95:}"];
+	Node0x3b34a710 -> Node0x3b34a320 [weight=0.2];
+	Node0x3b34a320 [shape=record,label="{ltablib.c:97:}"];
+	Node0x3b34a320 -> Node0x3b34b680 [weight=0.2];
+	Node0x3b34a320 -> Node0x3b34b3d0 [weight=0.2];
+	Node0x3b34b680 [shape=record,label="{ltablib.c:99:}"];
+	Node0x3b34b680 -> Node0x3b34b3d0 [weight=0.2];
+	Node0x3b34b680 -> Node0x3b34b680 [weight=0.2];
+	Node0x3b34b3d0 [shape=record,label="{ltablib.c:102:}"];
+}

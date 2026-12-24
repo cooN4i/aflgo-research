@@ -1,0 +1,29 @@
+digraph "CFG for 'matchbalance' function" {
+	label="CFG for 'matchbalance' function";
+
+	Node0x21cf1ba0 [shape=record,label="{lstrlib.c:488:}"];
+	Node0x21cf1ba0 -> Node0x21d24cc0;
+	Node0x21cf1ba0 -> Node0x21d24c70 [weight=0.2];
+	Node0x21d24c70 [shape=record,label="{lstrlib.c:489:}"];
+	Node0x21d24c70 -> Node0x21d24cc0;
+	Node0x21d24cc0 [shape=record,label="{lstrlib.c:490:}"];
+	Node0x21d24cc0 -> Node0x21cb2950;
+	Node0x21d24cc0 -> Node0x21d06ee0;
+	Node0x21cb2950 [shape=record,label="{lstrlib.c:493:}"];
+	Node0x21cb2950 -> Node0x21d28160;
+	Node0x21cb2950 -> Node0x21d06ee0;
+	Node0x21d28160 [shape=record,label="{lstrlib.c:496:}"];
+	Node0x21d28160 -> Node0x21d28370;
+	Node0x21d28160 -> Node0x21d28410;
+	Node0x21d28370 [shape=record,label="{lstrlib.c:497:}"];
+	Node0x21d28370 -> Node0x21d290c0;
+	Node0x21d28370 -> Node0x21d283c0;
+	Node0x21d28410 [shape=record,label="{lstrlib.c:499:}"];
+	Node0x21d28410 -> Node0x21d283c0;
+	Node0x21d283c0 [shape=record,label="{lstrlib.c:495:}"];
+	Node0x21d283c0 -> Node0x21d28160;
+	Node0x21d283c0 -> Node0x21d06ee0;
+	Node0x21d290c0 [shape=record,label="{lstrlib.c:497:}"];
+	Node0x21d290c0 -> Node0x21d06ee0;
+	Node0x21d06ee0 [shape=record,label="{%33}"];
+}

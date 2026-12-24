@@ -1,0 +1,42 @@
+digraph "CFG for '_ZL17insertChildHelperRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEij3RefP6PDFDocP4XRefRSt6vectorIP11OutlineItemSaISE_EE' function" {
+	label="CFG for '_ZL17insertChildHelperRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEij3RefP6PDFDocP4XRefRSt6vectorIP11OutlineItemSaISE_EE' function";
+
+	Node0xa730d20 [shape=record,label="{Outline.cc:69:}"];
+	Node0xa730d20 -> Node0xae5c110;
+	Node0xa730d20 -> Node0xacddc90;
+	Node0xacddc90 [shape=record,label="{Outline.cc:71:}"];
+	Node0xacddc90 -> Node0xae5bf80;
+	Node0xae5c110 [shape=record,label="{Outline.cc:73:}"];
+	Node0xae5c110 -> Node0xae5bf80;
+	Node0xae5bf80 [shape=record,label="{Outline.cc:76:}"];
+	Node0xae5bf80 -> Node0xaff7490;
+	Node0xae5bf80 -> Node0xa9b4ff0;
+	Node0xa9b4ff0 [shape=record,label="{Outline.cc:79:}"];
+	Node0xa9b4ff0 -> Node0xae5c420;
+	Node0xaff7490 [shape=record,label="{Outline.cc:87:}"];
+	Node0xaff7490 -> Node0xae5c420;
+	Node0xae5c420 [shape=record,label="{Outline.cc:89:}"];
+	Node0xae5c420 -> Node0xafff6f0;
+	Node0xae5c420 -> Node0xafff740;
+	Node0xafff6f0 [shape=record,label="{Outline.cc:115:}"];
+	Node0xafff6f0 -> Node0xafff740;
+	Node0xafff740 [shape=record,label="{Outline.cc:117:}"];
+	Node0xafff740 -> Node0xac8a120;
+	Node0xafff740 -> Node0xac8bf60;
+	Node0xac8a120 [shape=record,label="{Outline.cc:120:}"];
+	Node0xac8a120 -> Node0xac8bf60;
+	Node0xac8bf60 [shape=record,label="{Outline.cc:123:}"];
+	Node0xac8bf60 -> Node0xaffff70;
+	Node0xac8bf60 -> Node0xb002010;
+	Node0xaffff70 [shape=record,label="{Outline.cc:124:}"];
+	Node0xaffff70 -> Node0xb001fc0;
+	Node0xaffff70 -> Node0xb0028d0;
+	Node0xb0028d0 [shape=record,label="{Outline.cc:126:}"];
+	Node0xb0028d0 -> Node0xb001fc0;
+	Node0xb002010 [shape=record,label="{Outline.cc:132:}"];
+	Node0xb002010 -> Node0xa9b3ca0;
+	Node0xb002010 -> Node0xb001fc0;
+	Node0xa9b3ca0 [shape=record,label="{Outline.cc:139:}"];
+	Node0xa9b3ca0 -> Node0xb001fc0;
+	Node0xb001fc0 [shape=record,label="{Outline.cc:146:}"];
+}

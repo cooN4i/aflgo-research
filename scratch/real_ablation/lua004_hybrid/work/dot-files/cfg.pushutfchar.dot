@@ -1,0 +1,10 @@
+digraph "CFG for 'pushutfchar' function" {
+	label="CFG for 'pushutfchar' function";
+
+	Node0x1397ff0 [shape=record,label="{lutf8lib.c:152:}"];
+	Node0x1397ff0 -> Node0x13a0090 [weight=2.652];
+	Node0x1397ff0 -> Node0x13a00e0 [weight=2.652];
+	Node0x13a00e0 [shape=record,label="{lutf8lib.c:153:}"];
+	Node0x13a00e0 -> Node0x13a0090;
+	Node0x13a0090 [shape=record,label="{lutf8lib.c:154:}"];
+}

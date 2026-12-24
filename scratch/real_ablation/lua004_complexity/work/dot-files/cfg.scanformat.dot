@@ -1,0 +1,29 @@
+digraph "CFG for 'scanformat' function" {
+	label="CFG for 'scanformat' function";
+
+	Node0xb582930 [shape=record,label="{lstrlib.c:1194:}"];
+	Node0xb582930 -> Node0xb5b1680;
+	Node0xb582930 -> Node0xb5b1750;
+	Node0xb5b1750 [shape=record,label="{lstrlib.c:1194:}"];
+	Node0xb5b1750 -> Node0xb5b21b0;
+	Node0xb5b1750 -> Node0xb5b1680;
+	Node0xb5b21b0 [shape=record,label="{lstrlib.c:1194:}"];
+	Node0xb5b21b0 -> Node0xb5b1680;
+	Node0xb5b21b0 -> Node0xb5b1750;
+	Node0xb5b1680 [shape=record,label="{lstrlib.c:1195:}"];
+	Node0xb5b1680 -> Node0xb5b25c0;
+	Node0xb5b1680 -> Node0xb5b2610;
+	Node0xb5b25c0 [shape=record,label="{lstrlib.c:1196:}"];
+	Node0xb5b25c0 -> Node0xb5b2610;
+	Node0xb5b2610 [shape=record,label="{lstrlib.c:1197:}"];
+	Node0xb5b2610 -> Node0xb5b4050 [weight=2.25];
+	Node0xb5b2610 -> Node0xb5b40a0 [weight=2.25];
+	Node0xb5b4050 [shape=record,label="{lstrlib.c:1200:}"];
+	Node0xb5b4050 -> Node0xb5b40a0;
+	Node0xb5b40a0 [shape=record,label="{lstrlib.c:1204:}"];
+	Node0xb5b40a0 -> Node0xb5b5bc0;
+	Node0xb5b40a0 -> Node0xb5b5b70;
+	Node0xb5b5b70 [shape=record,label="{lstrlib.c:1205:}"];
+	Node0xb5b5b70 -> Node0xb5b5bc0;
+	Node0xb5b5bc0 [shape=record,label="{lstrlib.c:1206:}"];
+}

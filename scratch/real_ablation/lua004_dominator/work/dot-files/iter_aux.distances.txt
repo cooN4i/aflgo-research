@@ -1,0 +1,7 @@
+lutf8lib.c:225:,110.0
+lutf8lib.c:234:,71.4
+lutf8lib.c:227:,71.6
+lutf8lib.c:232:,71.6
+lutf8lib.c:234:,71.4
+lutf8lib.c:237:,71.2
+lutf8lib.c:240:,70.0

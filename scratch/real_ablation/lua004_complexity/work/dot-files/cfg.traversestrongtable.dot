@@ -1,0 +1,48 @@
+digraph "CFG for 'traversestrongtable' function" {
+	label="CFG for 'traversestrongtable' function";
+
+	Node0x2e522c0 [shape=record,label="{lgc.c:518:}"];
+	Node0x2e522c0 -> Node0x2e55910;
+	Node0x2e522c0 -> Node0x2ebf300;
+	Node0x2ebf300 [shape=record,label="{lgc.c:521:}"];
+	Node0x2ebf300 -> Node0x2e55ce0 [weight=6.0];
+	Node0x2e55ce0 [shape=record,label="{lgc.c:522:}"];
+	Node0x2e55ce0 -> Node0x2e55c50;
+	Node0x2e55ce0 -> Node0x2e56300;
+	Node0x2e56300 [shape=record,label="{lgc.c:522:}"];
+	Node0x2e56300 -> Node0x2e55c50;
+	Node0x2e56300 -> Node0x2e56260;
+	Node0x2e56260 [shape=record,label="{lgc.c:522:}"];
+	Node0x2e56260 -> Node0x2e55c50;
+	Node0x2e55c50 [shape=record,label="{lgc.c:521:}"];
+	Node0x2e55c50 -> Node0x2e55910 [weight=6.0];
+	Node0x2e55c50 -> Node0x2e55ce0 [weight=6.0];
+	Node0x2e55910 [shape=record,label="{lgc.c:523:}"];
+	Node0x2e55910 -> Node0x2e580d0 [weight=2.25];
+	Node0x2e55910 -> Node0x2e57b30 [weight=2.25];
+	Node0x2e580d0 [shape=record,label="{lgc.c:524:}"];
+	Node0x2e580d0 -> Node0x2e58550;
+	Node0x2e580d0 -> Node0x2e585f0;
+	Node0x2e58550 [shape=record,label="{lgc.c:525:}"];
+	Node0x2e58550 -> Node0x2e58040;
+	Node0x2e585f0 [shape=record,label="{lgc.c:528:}"];
+	Node0x2e585f0 -> Node0x2e58e00;
+	Node0x2e585f0 -> Node0x2e58e50;
+	Node0x2e58e50 [shape=record,label="{lgc.c:528:}"];
+	Node0x2e58e50 -> Node0x2e58e00;
+	Node0x2e58e50 -> Node0x2e58db0;
+	Node0x2e58db0 [shape=record,label="{lgc.c:528:}"];
+	Node0x2e58db0 -> Node0x2e58e00;
+	Node0x2e58e00 [shape=record,label="{lgc.c:529:}"];
+	Node0x2e58e00 -> Node0x2e58040;
+	Node0x2e58e00 -> Node0x2e5a050;
+	Node0x2e5a050 [shape=record,label="{lgc.c:529:}"];
+	Node0x2e5a050 -> Node0x2e58040;
+	Node0x2e5a050 -> Node0x2e59fb0;
+	Node0x2e59fb0 [shape=record,label="{lgc.c:529:}"];
+	Node0x2e59fb0 -> Node0x2e58040;
+	Node0x2e58040 [shape=record,label="{lgc.c:523:}"];
+	Node0x2e58040 -> Node0x2e580d0 [weight=2.25];
+	Node0x2e58040 -> Node0x2e57b30 [weight=2.25];
+	Node0x2e57b30 [shape=record,label="{lgc.c:532:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'lsys_load' function" {
+	label="CFG for 'lsys_load' function";
+
+	Node0x27e1300 [shape=record,label="{loadlib.c:134:}"];
+	Node0x27e1300 -> Node0x27ec990 [weight=0.2];
+	Node0x27e1300 -> Node0x27ec590;
+	Node0x27ec990 [shape=record,label="{loadlib.c:136:}"];
+	Node0x27ec990 -> Node0x27ec590;
+	Node0x27ec590 [shape=record,label="{loadlib.c:137:}"];
+}

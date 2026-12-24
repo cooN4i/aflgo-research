@@ -1,0 +1,15 @@
+digraph "CFG for 'luaL_getmetafield' function" {
+	label="CFG for 'luaL_getmetafield' function";
+
+	Node0x101ba770 [shape=record,label="{lauxlib.c:846:}"];
+	Node0x101ba770 -> Node0x101bdd10;
+	Node0x101ba770 -> Node0x101bf6c0;
+	Node0x101bf6c0 [shape=record,label="{lauxlib.c:850:}"];
+	Node0x101bf6c0 -> Node0x1020f300;
+	Node0x101bf6c0 -> Node0x10056c00;
+	Node0x10056c00 [shape=record,label="{lauxlib.c:855:}"];
+	Node0x10056c00 -> Node0x1020f300;
+	Node0x1020f300 [shape=record,label="{lauxlib.c:858:}"];
+	Node0x1020f300 -> Node0x101bdd10;
+	Node0x101bdd10 [shape=record,label="{lauxlib.c:858:}"];
+}

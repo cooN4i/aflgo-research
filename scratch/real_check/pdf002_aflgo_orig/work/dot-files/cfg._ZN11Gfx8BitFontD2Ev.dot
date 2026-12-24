@@ -1,0 +1,18 @@
+digraph "CFG for '_ZN11Gfx8BitFontD2Ev' function" {
+	label="CFG for '_ZN11Gfx8BitFontD2Ev' function";
+
+	Node0x3b9c1430 [shape=record,label="{GfxFont.cc:1426:}"];
+	Node0x3b9c1430 -> Node0x3b9c5860;
+	Node0x3b9c5860 [shape=record,label="{GfxFont.cc:1430:}"];
+	Node0x3b9c5860 -> Node0x3b9c57d0;
+	Node0x3b9c5860 -> Node0x3b9c5ca0;
+	Node0x3b9c5ca0 [shape=record,label="{GfxFont.cc:1430:}"];
+	Node0x3b9c5ca0 -> Node0x3b9c57d0;
+	Node0x3b9c5ca0 -> Node0x3b9c5c00;
+	Node0x3b9c5c00 [shape=record,label="{GfxFont.cc:1431:}"];
+	Node0x3b9c5c00 -> Node0x3b9c57d0;
+	Node0x3b9c57d0 [shape=record,label="{GfxFont.cc:1429:}"];
+	Node0x3b9c57d0 -> Node0x3b9ad7d0;
+	Node0x3b9c57d0 -> Node0x3b9c5860;
+	Node0x3b9ad7d0 [shape=record,label="{GfxFont.cc:1434:}"];
+}

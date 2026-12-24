@@ -1,0 +1,38 @@
+digraph "CFG for 'id3_decode_mp3gain_frame' function" {
+	label="CFG for 'id3_decode_mp3gain_frame' function";
+
+	Node0x21dbca10 [shape=record,label="{id3tag.c:432:}"];
+	Node0x21dbca10 -> Node0x21d4a3b0;
+	Node0x21dbca10 -> Node0x21de00f0;
+	Node0x21d4a3b0 [shape=record,label="{id3tag.c:440:}"];
+	Node0x21d4a3b0 -> Node0x21de05a0;
+	Node0x21d4a3b0 -> Node0x21de00f0;
+	Node0x21de05a0 [shape=record,label="{id3tag.c:443:}"];
+	Node0x21de05a0 -> Node0x21de00f0 [weight=2.25];
+	Node0x21de05a0 -> Node0x21de0550 [weight=2.25];
+	Node0x21de0550 [shape=record,label="{id3tag.c:445:}"];
+	Node0x21de0550 -> Node0x21de3540 [weight=6.768];
+	Node0x21de0550 -> Node0x21de35e0 [weight=6.768];
+	Node0x21de3540 [shape=record,label="{id3tag.c:456:}"];
+	Node0x21de3540 -> Node0x21de3d20;
+	Node0x21de3540 -> Node0x21de00f0;
+	Node0x21de3d20 [shape=record,label="{id3tag.c:458:}"];
+	Node0x21de3d20 -> Node0x21de00f0 [weight=2.009];
+	Node0x21de35e0 [shape=record,label="{id3tag.c:464:}"];
+	Node0x21de35e0 -> Node0x21de68d0 [weight=7.009];
+	Node0x21de35e0 -> Node0x21de6970 [weight=7.009];
+	Node0x21de68d0 [shape=record,label="{id3tag.c:466:}"];
+	Node0x21de68d0 -> Node0x21de6ef0;
+	Node0x21de68d0 -> Node0x21de00f0;
+	Node0x21de6ef0 [shape=record,label="{id3tag.c:468:}"];
+	Node0x21de6ef0 -> Node0x21de00f0;
+	Node0x21de6970 [shape=record,label="{id3tag.c:473:}"];
+	Node0x21de6970 -> Node0x21d82560 [weight=7.652];
+	Node0x21de6970 -> Node0x21de00f0 [weight=7.652];
+	Node0x21d82560 [shape=record,label="{id3tag.c:475:}"];
+	Node0x21d82560 -> Node0x21d82b30;
+	Node0x21d82560 -> Node0x21de00f0;
+	Node0x21d82b30 [shape=record,label="{id3tag.c:477:}"];
+	Node0x21d82b30 -> Node0x21de00f0;
+	Node0x21de00f0 [shape=record,label="{id3tag.c:485:}"];
+}

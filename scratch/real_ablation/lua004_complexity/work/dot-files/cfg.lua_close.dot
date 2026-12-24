@@ -1,0 +1,5 @@
+digraph "CFG for 'lua_close' function" {
+	label="CFG for 'lua_close' function";
+
+	Node0x236f06c0 [shape=record,label="{lstate.c:414:}"];
+}

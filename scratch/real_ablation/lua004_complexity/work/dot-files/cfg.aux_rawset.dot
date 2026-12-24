@@ -1,0 +1,16 @@
+digraph "CFG for 'aux_rawset' function" {
+	label="CFG for 'aux_rawset' function";
+
+	Node0x2406610 [shape=record,label="{lapi.c:902:}"];
+	Node0x2406610 -> Node0x2410d80;
+	Node0x2406610 -> Node0x2410e20;
+	Node0x2410e20 [shape=record,label="{lapi.c:905:}"];
+	Node0x2410e20 -> Node0x2410d80;
+	Node0x2410e20 -> Node0x2410dd0;
+	Node0x2410dd0 [shape=record,label="{lapi.c:905:}"];
+	Node0x2410dd0 -> Node0x2410d80;
+	Node0x2410dd0 -> Node0x2410ce0;
+	Node0x2410ce0 [shape=record,label="{lapi.c:905:}"];
+	Node0x2410ce0 -> Node0x2410d80;
+	Node0x2410d80 [shape=record,label="{lapi.c:906:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12GlobalParams17getPSShrinkLargerEv' function" {
+	label="CFG for '_ZN12GlobalParams17getPSShrinkLargerEv' function";
+
+	Node0x81b77c0 [shape=record,label="{GlobalParams.cc:1131:}"];
+}

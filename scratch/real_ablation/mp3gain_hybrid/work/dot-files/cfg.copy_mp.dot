@@ -1,0 +1,18 @@
+digraph "CFG for 'copy_mp' function" {
+	label="CFG for 'copy_mp' function";
+
+	Node0x24026b40 [shape=record,label="{interface.c:179:}"];
+	Node0x24026b40 -> Node0x2402e260;
+	Node0x24026b40 -> Node0x2402c0f0;
+	Node0x2402e260 [shape=record,label="{interface.c:179:}"];
+	Node0x2402e260 -> Node0x2402c3b0;
+	Node0x2402c3b0 [shape=record,label="{interface.c:181:}"];
+	Node0x2402c3b0 -> Node0x24032530 [weight=6.028];
+	Node0x2402c3b0 -> Node0x24033510 [weight=6.028];
+	Node0x24032530 [shape=record,label="{interface.c:193:}"];
+	Node0x24032530 -> Node0x24033510;
+	Node0x24033510 [shape=record,label="{interface.c:179:}"];
+	Node0x24033510 -> Node0x2402c3b0;
+	Node0x24033510 -> Node0x2402c0f0;
+	Node0x2402c0f0 [shape=record,label="{interface.c:196:}"];
+}

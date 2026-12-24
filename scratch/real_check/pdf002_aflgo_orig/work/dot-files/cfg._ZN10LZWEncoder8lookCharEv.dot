@@ -1,0 +1,32 @@
+digraph "CFG for '_ZN10LZWEncoder8lookCharEv' function" {
+	label="CFG for '_ZN10LZWEncoder8lookCharEv' function";
+
+	Node0x270d4870 [shape=record,label="{Stream.cc:4998:}"];
+	Node0x270d4870 -> Node0x26ab3d30;
+	Node0x270d4870 -> Node0x26ab3ba0;
+	Node0x26ab3d30 [shape=record,label="{Stream.cc:4998:}"];
+	Node0x26ab3d30 -> Node0x270e0930;
+	Node0x26ab3d30 -> Node0x26ab3ba0;
+	Node0x270e0930 [shape=record,label="{Stream.cc:4998:}"];
+	Node0x270e0930 -> Node0x26ab3da0;
+	Node0x270e0930 -> Node0x26ab3ba0;
+	Node0x26ab3ba0 [shape=record,label="{Stream.cc:5001:}"];
+	Node0x26ab3ba0 -> Node0x270e30d0;
+	Node0x26ab3ba0 -> Node0x270e3080;
+	Node0x270e30d0 [shape=record,label="{Stream.cc:5001:}"];
+	Node0x270e30d0 -> Node0x270e3030;
+	Node0x270e30d0 -> Node0x270e3450;
+	Node0x270e3450 [shape=record,label="{Stream.cc:5001:}"];
+	Node0x270e3450 -> Node0x270e3080;
+	Node0x270e3450 -> Node0x270e3030;
+	Node0x270e3030 [shape=record,label="{Stream.cc:5002:}"];
+	Node0x270e3030 -> Node0x270e3080;
+	Node0x270e3080 [shape=record,label="{Stream.cc:5004:}"];
+	Node0x270e3080 -> Node0x270e3cc0;
+	Node0x270e3080 -> Node0x270e3d60;
+	Node0x270e3cc0 [shape=record,label="{Stream.cc:5005:}"];
+	Node0x270e3cc0 -> Node0x26ab3da0;
+	Node0x270e3d60 [shape=record,label="{Stream.cc:5007:}"];
+	Node0x270e3d60 -> Node0x26ab3da0;
+	Node0x26ab3da0 [shape=record,label="{Stream.cc:5009:}"];
+}

@@ -1,0 +1,18 @@
+digraph "CFG for 'luaC_step' function" {
+	label="CFG for 'luaC_step' function";
+
+	Node0xecdb630 [shape=record,label="{lgc.c:1679:}"];
+	Node0xecdb630 -> Node0xecac9b0;
+	Node0xecdb630 -> Node0xecac960;
+	Node0xecac960 [shape=record,label="{lgc.c:1682:}"];
+	Node0xecac960 -> Node0xecacd60;
+	Node0xecac960 -> Node0xecace50;
+	Node0xecace50 [shape=record,label="{lgc.c:1682:}"];
+	Node0xecace50 -> Node0xecace00;
+	Node0xecace50 -> Node0xecacd60;
+	Node0xecacd60 [shape=record,label="{lgc.c:1683:}"];
+	Node0xecacd60 -> Node0xecac9b0;
+	Node0xecace00 [shape=record,label="{lgc.c:1685:}"];
+	Node0xecace00 -> Node0xecac9b0;
+	Node0xecac9b0 [shape=record,label="{lgc.c:1687:}"];
+}

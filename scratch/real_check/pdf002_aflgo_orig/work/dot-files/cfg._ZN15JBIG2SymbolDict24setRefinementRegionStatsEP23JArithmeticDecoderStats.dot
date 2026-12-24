@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15JBIG2SymbolDict24setRefinementRegionStatsEP23JArithmeticDecoderStats' function" {
+	label="CFG for '_ZN15JBIG2SymbolDict24setRefinementRegionStatsEP23JArithmeticDecoderStats' function";
+
+	Node0x27c23110 [shape=record,label="{JBIG2Stream.cc:972:}"];
+}

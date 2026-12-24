@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7GfxFont8getWModeEv' function" {
+	label="CFG for '_ZN7GfxFont8getWModeEv' function";
+
+	Node0x3be95570 [shape=record,label="{GfxFont.h:270:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for 'entergen' function" {
+	label="CFG for 'entergen' function";
+
+	Node0x2e5f1d0 [shape=record,label="{lgc.c:1295:}"];
+}

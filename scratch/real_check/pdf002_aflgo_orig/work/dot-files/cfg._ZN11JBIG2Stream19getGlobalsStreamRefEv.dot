@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN11JBIG2Stream19getGlobalsStreamRefEv' function" {
+	label="CFG for '_ZN11JBIG2Stream19getGlobalsStreamRefEv' function";
+
+	Node0x27ccbec0 [shape=record,label="{JBIG2Stream.h:59:}"];
+}

@@ -1,0 +1,20 @@
+digraph "CFG for 'luaT_trybinTM' function" {
+	label="CFG for 'luaT_trybinTM' function";
+
+	Node0x3613a1a0 [shape=record,label="{ltm.c:150:}"];
+	Node0x3613a1a0 -> Node0x36123dd0;
+	Node0x3613a1a0 -> Node0x36123e20;
+	Node0x36123dd0 [shape=record,label="{ltm.c:151:}"];
+	Node0x36123dd0 -> Node0x3613f440;
+	Node0x36123dd0 -> Node0x3613f850;
+	Node0x3613f850 [shape=record,label="{ltm.c:154:}"];
+	Node0x3613f850 -> Node0x3613fb60;
+	Node0x3613f850 -> Node0x3613fb10;
+	Node0x3613fb60 [shape=record,label="{ltm.c:154:}"];
+	Node0x3613fb60 -> Node0x3613fa70;
+	Node0x3613fb60 -> Node0x3613fb10;
+	Node0x3613fa70 [shape=record,label="{ltm.c:155:}"];
+	Node0x3613fb10 [shape=record,label="{ltm.c:157:}"];
+	Node0x3613f440 [shape=record,label="{ltm.c:161:}"];
+	Node0x36123e20 [shape=record,label="{ltm.c:164:}"];
+}

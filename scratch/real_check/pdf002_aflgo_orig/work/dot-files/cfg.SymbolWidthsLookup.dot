@@ -1,0 +1,24 @@
+digraph "CFG for 'SymbolWidthsLookup' function" {
+	label="CFG for 'SymbolWidthsLookup' function";
+
+	Node0xa301910 [shape=record,label="{SymbolWidths.gperf:191:}"];
+	Node0xa301910 -> Node0xa32e8c0;
+	Node0xa301910 -> Node0xa32e910;
+	Node0xa32e8c0 [shape=record,label="{SymbolWidths.gperf:192:}"];
+	Node0xa32e8c0 -> Node0xa2034e0;
+	Node0xa32e8c0 -> Node0xa356220;
+	Node0xa2034e0 [shape=record,label="{SymbolWidths.gperf:195:}"];
+	Node0xa2034e0 -> Node0xa354240;
+	Node0xa2034e0 -> Node0xa32e870;
+	Node0xa354240 [shape=record,label="{SymbolWidths.gperf:197:}"];
+	Node0xa354240 -> Node0xa356220;
+	Node0xa354240 -> Node0xa32e870;
+	Node0xa32e870 [shape=record,label="{%17}"];
+	Node0xa32e870 -> Node0xa356220;
+	Node0xa356220 [shape=record,label="{%18}"];
+	Node0xa356220 -> Node0xa32e910;
+	Node0xa356220 -> Node0xa2002a0;
+	Node0xa32e910 [shape=record,label="{SymbolWidths.gperf:201:}"];
+	Node0xa32e910 -> Node0xa2002a0;
+	Node0xa2002a0 [shape=record,label="{SymbolWidths.gperf:202:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZL16splashClearColorPh' function" {
+	label="CFG for '_ZL16splashClearColorPh' function";
+
+	Node0x2fc21ec0 [shape=record,label="{SplashTypes.h:163:}"];
+}

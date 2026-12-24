@@ -1,0 +1,24 @@
+digraph "CFG for 'isSCnumber' function" {
+	label="CFG for 'isSCnumber' function";
+
+	Node0xdc1bc40 [shape=record,label="{lcode.c:1256:}"];
+	Node0xdc1bc40 -> Node0xdca0800;
+	Node0xdc1bc40 -> Node0xdc9f100;
+	Node0xdc1bc40 -> Node0xdc9f9d0;
+	Node0xdc9f100 [shape=record,label="{lcode.c:1258:}"];
+	Node0xdc9f100 -> Node0xdc9f150;
+	Node0xdc9f9d0 [shape=record,label="{lcode.c:1259:}"];
+	Node0xdc9f9d0 -> Node0xdca0800;
+	Node0xdc9f9d0 -> Node0xdc9f8e0;
+	Node0xdc9f8e0 [shape=record,label="{lcode.c:1260:}"];
+	Node0xdc9f8e0 -> Node0xdc9f150;
+	Node0xdc9f150 [shape=record,label="{lcode.c:1263:}"];
+	Node0xdc9f150 -> Node0xdca0ae0;
+	Node0xdc9f150 -> Node0xdca0800;
+	Node0xdca0ae0 [shape=record,label="{lcode.c:1263:}"];
+	Node0xdca0ae0 -> Node0xdca0800;
+	Node0xdca0ae0 -> Node0xdca09f0;
+	Node0xdca09f0 [shape=record,label="{lcode.c:1264:}"];
+	Node0xdca09f0 -> Node0xdca0800;
+	Node0xdca0800 [shape=record,label="{lcode.c:1269:}"];
+}

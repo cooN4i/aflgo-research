@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash15getThinLineModeEv' function" {
+	label="CFG for '_ZN6Splash15getThinLineModeEv' function";
+
+	Node0x174fccc0 [shape=record,label="{Splash.h:237:}"];
+}

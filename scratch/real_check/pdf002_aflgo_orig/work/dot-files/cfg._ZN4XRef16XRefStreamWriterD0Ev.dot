@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN4XRef16XRefStreamWriterD0Ev' function" {
+	label="CFG for '_ZN4XRef16XRefStreamWriterD0Ev' function";
+
+	Node0x1276e720 [shape=record,label="{XRef.h:291:}"];
+}

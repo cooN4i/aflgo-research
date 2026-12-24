@@ -1,0 +1,18 @@
+digraph "CFG for 'max_expand' function" {
+	label="CFG for 'max_expand' function";
+
+	Node0xb524cc0 [shape=record,label="{lstrlib.c:509:}"];
+	Node0xb524cc0 -> Node0xb527d80;
+	Node0xb527d80 [shape=record,label="{lstrlib.c:509:}"];
+	Node0xb527d80 -> Node0xb4d88a0;
+	Node0xb527d80 -> Node0xb527d80;
+	Node0xb4d88a0 [shape=record,label="{lstrlib.c:512:}"];
+	Node0xb4d88a0 -> Node0xb575980;
+	Node0xb575980 [shape=record,label="{lstrlib.c:508:}"];
+	Node0xb575980 -> Node0xb575cc0;
+	Node0xb575980 -> Node0xb5772a0;
+	Node0xb575cc0 [shape=record,label="{lstrlib.c:513:}"];
+	Node0xb575cc0 -> Node0xb575980;
+	Node0xb575cc0 -> Node0xb5772a0;
+	Node0xb5772a0 [shape=record,label="{lstrlib.c:518:}"];
+}

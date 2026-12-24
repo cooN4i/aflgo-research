@@ -1,0 +1,4 @@
+lstrlib.c:396:,73.0
+lstrlib.c:397:,72.0
+lstrlib.c:398:,73.0
+lstrlib.c:399:,70.0

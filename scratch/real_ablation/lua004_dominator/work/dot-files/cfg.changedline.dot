@@ -1,0 +1,23 @@
+digraph "CFG for 'changedline' function" {
+	label="CFG for 'changedline' function";
+
+	Node0x1c636800 [shape=record,label="{ldebug.c:831:}"];
+	Node0x1c636800 -> Node0x1c5b2de0;
+	Node0x1c636800 -> Node0x1c639d00;
+	Node0x1c639d00 [shape=record,label="{ldebug.c:833:}"];
+	Node0x1c639d00 -> Node0x1c5a0f70;
+	Node0x1c639d00 -> Node0x1c63a290;
+	Node0x1c5a0f70 [shape=record,label="{ldebug.c:838:}"];
+	Node0x1c5a0f70 -> Node0x1c63b260;
+	Node0x1c63b260 [shape=record,label="{ldebug.c:834:}"];
+	Node0x1c63b260 -> Node0x1c63a290;
+	Node0x1c63b260 -> Node0x1c63bf80;
+	Node0x1c63bf80 [shape=record,label="{ldebug.c:837:}"];
+	Node0x1c63bf80 -> Node0x1c63d0d0;
+	Node0x1c63bf80 -> Node0x1c63b260;
+	Node0x1c63d0d0 [shape=record,label="{ldebug.c:842:}"];
+	Node0x1c63d0d0 -> Node0x1c5b2de0;
+	Node0x1c63a290 [shape=record,label="{ldebug.c:847:}"];
+	Node0x1c63a290 -> Node0x1c5b2de0;
+	Node0x1c5b2de0 [shape=record,label="{ldebug.c:848:}"];
+}

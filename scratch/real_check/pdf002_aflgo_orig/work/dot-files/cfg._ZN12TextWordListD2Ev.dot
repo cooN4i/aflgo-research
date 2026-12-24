@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN12TextWordListD2Ev' function" {
+	label="CFG for '_ZN12TextWordListD2Ev' function";
+
+	Node0x12205a70 [shape=record,label="{TextOutputDev.cc:2381:}"];
+	Node0x12205a70 -> Node0x121f27f0;
+	Node0x12205a70 -> Node0x121f27a0;
+	Node0x121f27a0 [shape=record,label="{TextOutputDev.cc:2381:}"];
+	Node0x121f27a0 -> Node0x121f27f0;
+	Node0x121f27f0 [shape=record,label="{TextOutputDev.cc:2382:}"];
+}

@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN14CCITTFaxStream10ccittResetEb' function" {
+	label="CFG for '_ZN14CCITTFaxStream10ccittResetEb' function";
+
+	Node0x26e77160 [shape=record,label="{Stream.cc:1818:}"];
+	Node0x26e77160 -> Node0x26e7adf0;
+	Node0x26e77160 -> Node0x26e7ae90;
+	Node0x26e7adf0 [shape=record,label="{Stream.cc:1819:}"];
+	Node0x26e7adf0 -> Node0x26e7ae40;
+	Node0x26e7ae90 [shape=record,label="{Stream.cc:1821:}"];
+	Node0x26e7ae90 -> Node0x26e7ae40;
+	Node0x26e7ae40 [shape=record,label="{Stream.cc:1823:}"];
+}

@@ -1,0 +1,12 @@
+lobject.c:91:,81.99798869138401
+lobject.c:95:,82.19987834549877
+lobject.c:96:,81.2
+lobject.c:96:,81.2
+lobject.c:96:,81.2
+lobject.c:96:,81.2
+lobject.c:96:,81.2
+lobject.c:97:,80.0
+lobject.c:97:,80.0
+lobject.c:112:,81.2
+lobject.c:112:,81.2
+lobject.c:113:,80.0

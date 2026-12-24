@@ -1,0 +1,5 @@
+digraph "CFG for 'luaK_patchlist' function" {
+	label="CFG for 'luaK_patchlist' function";
+
+	Node0x1c225df0 [shape=record,label="{lcode.c:308:}"];
+}

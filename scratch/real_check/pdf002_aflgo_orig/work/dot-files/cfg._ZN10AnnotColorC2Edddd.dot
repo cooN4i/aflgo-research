@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10AnnotColorC2Edddd' function" {
+	label="CFG for '_ZN10AnnotColorC2Edddd' function";
+
+	Node0x15c648a0 [shape=record,label="{Annot.cc:710:}"];
+}

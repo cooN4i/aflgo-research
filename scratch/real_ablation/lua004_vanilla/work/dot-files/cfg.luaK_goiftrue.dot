@@ -1,0 +1,13 @@
+digraph "CFG for 'luaK_goiftrue' function" {
+	label="CFG for 'luaK_goiftrue' function";
+
+	Node0x1c2a4030 [shape=record,label="{lcode.c:1135:}"];
+	Node0x1c2a4030 -> Node0x1c2a8010;
+	Node0x1c2a4030 -> Node0x1c2a83b0;
+	Node0x1c2a4030 -> Node0x1c2a4110;
+	Node0x1c2a83b0 [shape=record,label="{lcode.c:1138:}"];
+	Node0x1c2a83b0 -> Node0x1c2a4110;
+	Node0x1c2a8010 [shape=record,label="{lcode.c:1147:}"];
+	Node0x1c2a8010 -> Node0x1c2a4110;
+	Node0x1c2a4110 [shape=record,label="{lcode.c:1151:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'db_getmetatable' function" {
+	label="CFG for 'db_getmetatable' function";
+
+	Node0x34f4f180 [shape=record,label="{ldblib.c:48:}"];
+	Node0x34f4f180 -> Node0x34f51e20;
+	Node0x34f4f180 -> Node0x34f51e70;
+	Node0x34f51e20 [shape=record,label="{ldblib.c:50:}"];
+	Node0x34f51e20 -> Node0x34f51e70;
+	Node0x34f51e70 [shape=record,label="{ldblib.c:52:}"];
+}

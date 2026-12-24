@@ -1,0 +1,10 @@
+digraph "CFG for 'luaB_rawlen' function" {
+	label="CFG for 'luaB_rawlen' function";
+
+	Node0x14757e90 [shape=record,label="{lbaselib.c:158:}"];
+	Node0x14757e90 -> Node0x14758460;
+	Node0x14757e90 -> Node0x1478da80;
+	Node0x1478da80 [shape=record,label="{lbaselib.c:159:}"];
+	Node0x1478da80 -> Node0x14758460;
+	Node0x14758460 [shape=record,label="{lbaselib.c:161:}"];
+}

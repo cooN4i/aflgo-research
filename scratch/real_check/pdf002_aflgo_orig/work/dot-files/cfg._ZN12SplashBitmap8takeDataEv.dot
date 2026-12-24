@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN12SplashBitmap8takeDataEv' function" {
+	label="CFG for '_ZN12SplashBitmap8takeDataEv' function";
+
+	Node0xe747ec0 [shape=record,label="{SplashBitmap.cc:334:}"];
+}

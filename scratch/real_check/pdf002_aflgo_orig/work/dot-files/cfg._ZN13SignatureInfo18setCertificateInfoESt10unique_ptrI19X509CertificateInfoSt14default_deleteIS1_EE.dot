@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN13SignatureInfo18setCertificateInfoESt10unique_ptrI19X509CertificateInfoSt14default_deleteIS1_EE' function" {
+	label="CFG for '_ZN13SignatureInfo18setCertificateInfoESt10unique_ptrI19X509CertificateInfoSt14default_deleteIS1_EE' function";
+
+	Node0x28207f10 [shape=record,label="{SignatureInfo.cc:161:}"];
+}

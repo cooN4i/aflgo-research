@@ -1,0 +1,15 @@
+digraph "CFG for 'newupval' function" {
+	label="CFG for 'newupval' function";
+
+	Node0x22ce1b70 [shape=record,label="{lfunc.c:66:}"];
+	Node0x22ce1b70 -> Node0x22ced0b0;
+	Node0x22ce1b70 -> Node0x22ced060;
+	Node0x22ced060 [shape=record,label="{lfunc.c:74:}"];
+	Node0x22ced060 -> Node0x22ced0b0;
+	Node0x22ced0b0 [shape=record,label="{lfunc.c:75:}"];
+	Node0x22ced0b0 -> Node0x22cedd50;
+	Node0x22ced0b0 -> Node0x22cedda0;
+	Node0x22cedd50 [shape=record,label="{lfunc.c:77:}"];
+	Node0x22cedd50 -> Node0x22cedda0;
+	Node0x22cedda0 [shape=record,label="{lfunc.c:80:}"];
+}

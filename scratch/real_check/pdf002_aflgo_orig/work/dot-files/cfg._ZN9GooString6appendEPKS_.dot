@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9GooString6appendEPKS_' function" {
+	label="CFG for '_ZN9GooString6appendEPKS_' function";
+
+	Node0x2fc108a0 [shape=record,label="{GooString.h:170:}"];
+}

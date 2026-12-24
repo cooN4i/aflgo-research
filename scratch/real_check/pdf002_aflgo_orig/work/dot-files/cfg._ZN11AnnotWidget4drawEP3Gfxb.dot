@@ -1,0 +1,24 @@
+digraph "CFG for '_ZN11AnnotWidget4drawEP3Gfxb' function" {
+	label="CFG for '_ZN11AnnotWidget4drawEP3Gfxb' function";
+
+	Node0x168b0000 [shape=record,label="{Annot.cc:5143:}"];
+	Node0x168b0000 -> Node0x168b24a0;
+	Node0x168b0000 -> Node0x168a92d0;
+	Node0x168b24a0 [shape=record,label="{Annot.cc:5146:}"];
+	Node0x168b24a0 -> Node0x168b2f70;
+	Node0x168b24a0 -> Node0x168b2f20;
+	Node0x168b2f20 [shape=record,label="{Annot.cc:5152:}"];
+	Node0x168b2f20 -> Node0x168b3370;
+	Node0x168b2f20 -> Node0x168b3410;
+	Node0x168b3410 [shape=record,label="{Annot.cc:5152:}"];
+	Node0x168b3410 -> Node0x168b2f70;
+	Node0x168b3410 -> Node0x168b36d0;
+	Node0x168b36d0 [shape=record,label="{Annot.cc:5152:}"];
+	Node0x168b36d0 -> Node0x168b3370;
+	Node0x168b36d0 -> Node0x168b2f70;
+	Node0x168b3370 [shape=record,label="{Annot.cc:5153:}"];
+	Node0x168b3370 -> Node0x168b2f70;
+	Node0x168b2f70 [shape=record,label="{Annot.cc:5158:}"];
+	Node0x168b2f70 -> Node0x168a92d0;
+	Node0x168a92d0 [shape=record,label="{Annot.cc:5160:}"];
+}

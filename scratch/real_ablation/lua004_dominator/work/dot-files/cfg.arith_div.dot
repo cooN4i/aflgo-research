@@ -1,0 +1,5 @@
+digraph "CFG for 'arith_div' function" {
+	label="CFG for 'arith_div' function";
+
+	Node0x21e69b80 [shape=record,label="{lstrlib.c:318:}"];
+}

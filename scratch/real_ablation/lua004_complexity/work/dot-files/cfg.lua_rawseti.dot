@@ -1,0 +1,16 @@
+digraph "CFG for 'lua_rawseti' function" {
+	label="CFG for 'lua_rawseti' function";
+
+	Node0x21e2340 [shape=record,label="{lapi.c:927:}"];
+	Node0x21e2340 -> Node0x234ce40;
+	Node0x21e2340 -> Node0x234cee0;
+	Node0x234cee0 [shape=record,label="{lapi.c:929:}"];
+	Node0x234cee0 -> Node0x234ce40;
+	Node0x234cee0 -> Node0x234ce90;
+	Node0x234ce90 [shape=record,label="{lapi.c:929:}"];
+	Node0x234ce90 -> Node0x234ce40;
+	Node0x234ce90 -> Node0x234cda0;
+	Node0x234cda0 [shape=record,label="{lapi.c:929:}"];
+	Node0x234cda0 -> Node0x234ce40;
+	Node0x234ce40 [shape=record,label="{lapi.c:930:}"];
+}

@@ -1,0 +1,17 @@
+digraph "CFG for 'io_type' function" {
+	label="CFG for 'io_type' function";
+
+	Node0x14f45220 [shape=record,label="{liolib.c:165:}"];
+	Node0x14f45220 -> Node0x14efbc00;
+	Node0x14f45220 -> Node0x14f47060;
+	Node0x14efbc00 [shape=record,label="{liolib.c:168:}"];
+	Node0x14efbc00 -> Node0x14f46000;
+	Node0x14f47060 [shape=record,label="{liolib.c:169:}"];
+	Node0x14f47060 -> Node0x14f4ba50;
+	Node0x14f47060 -> Node0x14f4baf0;
+	Node0x14f4ba50 [shape=record,label="{liolib.c:170:}"];
+	Node0x14f4ba50 -> Node0x14f46000;
+	Node0x14f4baf0 [shape=record,label="{liolib.c:172:}"];
+	Node0x14f4baf0 -> Node0x14f46000;
+	Node0x14f46000 [shape=record,label="{liolib.c:173:}"];
+}

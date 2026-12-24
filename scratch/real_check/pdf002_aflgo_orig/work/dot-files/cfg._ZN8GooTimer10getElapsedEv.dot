@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN8GooTimer10getElapsedEv' function" {
+	label="CFG for '_ZN8GooTimer10getElapsedEv' function";
+
+	Node0x21c46d40 [shape=record,label="{GooTimer.cc:56:}"];
+	Node0x21c46d40 -> Node0x21c48a70;
+	Node0x21c46d40 -> Node0x21c48a20;
+	Node0x21c48a20 [shape=record,label="{GooTimer.cc:57:}"];
+	Node0x21c48a20 -> Node0x21c48a70;
+	Node0x21c48a70 [shape=record,label="{GooTimer.cc:59:}"];
+	Node0x21c48a70 -> Node0x21c4aa50;
+	Node0x21c48a70 -> Node0x21c4aaa0;
+	Node0x21c4aa50 [shape=record,label="{GooTimer.cc:60:}"];
+	Node0x21c4aa50 -> Node0x21c4aaa0;
+	Node0x21c4aaa0 [shape=record,label="{GooTimer.cc:64:}"];
+}

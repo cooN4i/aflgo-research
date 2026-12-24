@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN15JBIG2SymbolDict7getTypeEv' function" {
+	label="CFG for '_ZN15JBIG2SymbolDict7getTypeEv' function";
+
+	Node0x27cb1120 [shape=record,label="{JBIG2Stream.cc:966:}"];
+}

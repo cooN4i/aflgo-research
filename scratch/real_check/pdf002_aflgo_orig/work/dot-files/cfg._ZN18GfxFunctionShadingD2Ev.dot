@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN18GfxFunctionShadingD2Ev' function" {
+	label="CFG for '_ZN18GfxFunctionShadingD2Ev' function";
+
+	Node0x395c46e0 [shape=record,label="{GfxState.cc:3589:}"];
+}

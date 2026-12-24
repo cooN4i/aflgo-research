@@ -1,0 +1,15 @@
+digraph "CFG for 'getlocalattribute' function" {
+	label="CFG for 'getlocalattribute' function";
+
+	Node0x2510a630 [shape=record,label="{lparser.c:1702:}"];
+	Node0x2510a630 -> Node0x252d0830;
+	Node0x2510a630 -> Node0x252d2c10;
+	Node0x252d2c10 [shape=record,label="{lparser.c:1703:}"];
+	Node0x252d2c10 -> Node0x252d0830;
+	Node0x252d2c10 -> Node0x252d3ce0;
+	Node0x252d3ce0 [shape=record,label="{lparser.c:1707:}"];
+	Node0x252d3ce0 -> Node0x252d0830;
+	Node0x252d3ce0 -> Node0x252d5270;
+	Node0x252d5270 [shape=record,label="{lparser.c:1711:}"];
+	Node0x252d0830 [shape=record,label="{lparser.c:1714:}"];
+}

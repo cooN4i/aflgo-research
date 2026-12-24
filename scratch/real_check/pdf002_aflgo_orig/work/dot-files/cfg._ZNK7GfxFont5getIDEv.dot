@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxFont5getIDEv' function" {
+	label="CFG for '_ZNK7GfxFont5getIDEv' function";
+
+	Node0x179d2090 [shape=record,label="{GfxFont.h:198:}"];
+}

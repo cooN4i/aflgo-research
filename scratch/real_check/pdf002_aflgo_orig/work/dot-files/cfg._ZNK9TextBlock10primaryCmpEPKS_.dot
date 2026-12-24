@@ -1,0 +1,21 @@
+digraph "CFG for '_ZNK9TextBlock10primaryCmpEPKS_' function" {
+	label="CFG for '_ZNK9TextBlock10primaryCmpEPKS_' function";
+
+	Node0x120ad610 [shape=record,label="{TextOutputDev.cc:2008:}"];
+	Node0x120ad610 -> Node0x120ae9f0;
+	Node0x120ad610 -> Node0x120aef10;
+	Node0x120ad610 -> Node0x120af430;
+	Node0x120ad610 -> Node0x120afa30;
+	Node0x120ad610 -> Node0x120b0030;
+	Node0x120aef10 [shape=record,label="{TextOutputDev.cc:2010:}"];
+	Node0x120aef10 -> Node0x120c23c0;
+	Node0x120af430 [shape=record,label="{TextOutputDev.cc:2013:}"];
+	Node0x120af430 -> Node0x120c23c0;
+	Node0x120afa30 [shape=record,label="{TextOutputDev.cc:2016:}"];
+	Node0x120afa30 -> Node0x120c23c0;
+	Node0x120b0030 [shape=record,label="{TextOutputDev.cc:2019:}"];
+	Node0x120b0030 -> Node0x120c23c0;
+	Node0x120c23c0 [shape=record,label="{TextOutputDev.cc:2022:}"];
+	Node0x120c23c0 -> Node0x120ae9f0;
+	Node0x120ae9f0 [shape=record,label="{TextOutputDev.cc:2022:}"];
+}

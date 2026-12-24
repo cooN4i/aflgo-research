@@ -1,0 +1,21 @@
+digraph "CFG for '_ZN12GlobalParams16getEncodingNamesEv' function" {
+	label="CFG for '_ZN12GlobalParams16getEncodingNamesEv' function";
+
+	Node0x81e1d30 [shape=record,label="{GlobalParams.cc:1211:}"];
+	Node0x81e1d30 -> Node0x7fcd600;
+	Node0x81e1d30 -> Node0x81e9900;
+	Node0x7fcd600 [shape=record,label="{GlobalParams.cc:1212:}"];
+	Node0x7fcd600 -> Node0x81e9950;
+	Node0x81e9900 [shape=record,label="{GlobalParams.cc:1212:}"];
+	Node0x81e9900 -> Node0x80e6280;
+	Node0x81e9900 -> Node0x81ecd50;
+	Node0x80e6280 [shape=record,label="{GlobalParams.cc:1215:}"];
+	Node0x80e6280 -> Node0x81ecda0;
+	Node0x81e9950 [shape=record,label="{GlobalParams.cc:1212:}"];
+	Node0x81e9950 -> Node0x81e9950;
+	Node0x81e9950 -> Node0x81e9900;
+	Node0x81ecd50 [shape=record,label="{GlobalParams.cc:1215:}"];
+	Node0x81ecda0 [shape=record,label="{GlobalParams.cc:1215:}"];
+	Node0x81ecda0 -> Node0x81ecda0;
+	Node0x81ecda0 -> Node0x81ecd50;
+}

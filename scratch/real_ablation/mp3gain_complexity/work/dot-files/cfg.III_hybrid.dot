@@ -1,0 +1,37 @@
+digraph "CFG for 'III_hybrid' function" {
+	label="CFG for 'III_hybrid' function";
+
+	Node0x2c7b4ef0 [shape=record,label="{layer3.c:1472:}"];
+	Node0x2c7b4ef0 -> Node0x2c7e4270;
+	Node0x2c7b4ef0 -> Node0x2c7e4220;
+	Node0x2c7e4220 [shape=record,label="{layer3.c:1490:}"];
+	Node0x2c7e4220 -> Node0x2c7e4270;
+	Node0x2c7e4270 [shape=record,label="{layer3.c:1495:}"];
+	Node0x2c7e4270 -> Node0x2c7929e0;
+	Node0x2c7e4270 -> Node0x2c6ea040;
+	Node0x2c6ea040 [shape=record,label="{layer3.c:1503:}"];
+	Node0x2c6ea040 -> Node0x2c75a9a0;
+	Node0x2c6ea040 -> Node0x2c6bf520;
+	Node0x2c75a9a0 [shape=record,label="{layer3.c:1503:}"];
+	Node0x2c75a9a0 -> Node0x2c7e8ff0;
+	Node0x2c7929e0 [shape=record,label="{layer3.c:1497:}"];
+	Node0x2c7929e0 -> Node0x2c78d120;
+	Node0x2c7929e0 -> Node0x2c6bf520;
+	Node0x2c78d120 [shape=record,label="{layer3.c:1497:}"];
+	Node0x2c78d120 -> Node0x2c7e69b0;
+	Node0x2c7e69b0 [shape=record,label="{layer3.c:1498:}"];
+	Node0x2c7e69b0 -> Node0x2c7e69b0;
+	Node0x2c7e69b0 -> Node0x2c7e6380;
+	Node0x2c7e8ff0 [shape=record,label="{layer3.c:1504:}"];
+	Node0x2c7e8ff0 -> Node0x2c7e8ff0;
+	Node0x2c7e8ff0 -> Node0x2c7e6380;
+	Node0x2c7e6380 [shape=record,label="{layer3.c:1492:}"];
+	Node0x2c7e6380 -> Node0x2c6bf520;
+	Node0x2c7e6380 -> Node0x2c7e9cd0;
+	Node0x2c6bf520 [shape=record,label="{layer3.c:1509:}"];
+	Node0x2c6bf520 -> Node0x2c768580;
+	Node0x2c768580 [shape=record,label="{layer3.c:1512:}"];
+	Node0x2c768580 -> Node0x2c7e9cd0 [weight=1.731];
+	Node0x2c768580 -> Node0x2c768580 [weight=1.731];
+	Node0x2c7e9cd0 [shape=record,label="{layer3.c:1516:}"];
+}

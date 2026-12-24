@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN14CCITTFaxStream7eatBitsEi' function" {
+	label="CFG for '_ZN14CCITTFaxStream7eatBitsEi' function";
+
+	Node0x26edffe0 [shape=record,label="{Stream.h:994:}"];
+}

@@ -1,0 +1,13 @@
+digraph "CFG for '_ZN16GfxImageColorMap8getColorEPKhP8GfxColor' function" {
+	label="CFG for '_ZN16GfxImageColorMap8getColorEPKhP8GfxColor' function";
+
+	Node0x3adfdef0 [shape=record,label="{GfxState.cc:6135:}"];
+	Node0x3adfdef0 -> Node0x3ad0b120;
+	Node0x3adfdef0 -> Node0x3ae05520;
+	Node0x3ad0b120 [shape=record,label="{GfxState.cc:6134:}"];
+	Node0x3ad0b120 -> Node0x3ae05870;
+	Node0x3ae05870 [shape=record,label="{GfxState.cc:6136:}"];
+	Node0x3ae05870 -> Node0x3ae05870;
+	Node0x3ae05870 -> Node0x3ae05520;
+	Node0x3ae05520 [shape=record,label="{GfxState.cc:6138:}"];
+}

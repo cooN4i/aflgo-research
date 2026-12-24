@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN10BaseStream11getFileNameEv' function" {
+	label="CFG for '_ZN10BaseStream11getFileNameEv' function";
+
+	Node0x3efde3f0 [shape=record,label="{Stream.h:336:}"];
+}

@@ -1,0 +1,25 @@
+digraph "CFG for 'luaF_closeupval' function" {
+	label="CFG for 'luaF_closeupval' function";
+
+	Node0x6fb40b0 [shape=record,label="{lfunc.c:197:}"];
+	Node0x6fb40b0 -> Node0x6fba630;
+	Node0x6fb40b0 -> Node0x6fba700;
+	Node0x6fba700 [shape=record,label="{lfunc.c:197:}"];
+	Node0x6fba700 -> Node0x6fba630;
+	Node0x6fba700 -> Node0x6fbb9d0;
+	Node0x6fbb9d0 [shape=record,label="{lfunc.c:198:}"];
+	Node0x6fbb9d0 -> Node0x6fbd410;
+	Node0x6fbb9d0 -> Node0x6fbf1a0;
+	Node0x6fbd410 [shape=record,label="{lfunc.c:204:}"];
+	Node0x6fbd410 -> Node0x6fbf1a0;
+	Node0x6fbd410 -> Node0x6fbfb60;
+	Node0x6fbfb60 [shape=record,label="{lfunc.c:205:}"];
+	Node0x6fbfb60 -> Node0x6fbf1a0;
+	Node0x6fbfb60 -> Node0x6fbfa70;
+	Node0x6fbfa70 [shape=record,label="{lfunc.c:205:}"];
+	Node0x6fbfa70 -> Node0x6fbf1a0;
+	Node0x6fbf1a0 [shape=record,label="{lfunc.c:197:}"];
+	Node0x6fbf1a0 -> Node0x6fba630;
+	Node0x6fbf1a0 -> Node0x6fba700;
+	Node0x6fba630 [shape=record,label="{lfunc.c:208:}"];
+}

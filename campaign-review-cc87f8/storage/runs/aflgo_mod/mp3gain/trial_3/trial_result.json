@@ -1,0 +1,14 @@
+{
+  "fuzzer": "aflgo_mod",
+  "target": "mp3gain",
+  "trial": 3,
+  "status": "SUCCESS",
+  "reached": true,
+  "ttt": 95.93,
+  "ett": 5446,
+  "triggered": true,
+  "tte": 95.93,
+  "ete": 5446,
+  "total_execs": 7787,
+  "wall_time": 43200
+}

@@ -1,0 +1,25 @@
+digraph "CFG for 'skipID3v2' function" {
+	label="CFG for 'skipID3v2' function";
+
+	Node0x3765fe20 [shape=record,label="{mp3gain.c:312:}"];
+	Node0x3765fe20 -> Node0x376689e0;
+	Node0x3765fe20 -> Node0x37668840;
+	Node0x376689e0 [shape=record,label="{mp3gain.c:312:}"];
+	Node0x376689e0 -> Node0x37668960;
+	Node0x376689e0 -> Node0x37668840;
+	Node0x37668960 [shape=record,label="{mp3gain.c:312:}"];
+	Node0x37668960 -> Node0x376688e0;
+	Node0x37668960 -> Node0x37668840;
+	Node0x376688e0 [shape=record,label="{mp3gain.c:313:}"];
+	Node0x376688e0 -> Node0x37668840;
+	Node0x376688e0 -> Node0x37668890;
+	Node0x37668890 [shape=record,label="{mp3gain.c:313:}"];
+	Node0x37668890 -> Node0x37668840;
+	Node0x37668890 -> Node0x376687f0;
+	Node0x376687f0 [shape=record,label="{mp3gain.c:315:}"];
+	Node0x376687f0 -> Node0x3766b400;
+	Node0x376687f0 -> Node0x37668840;
+	Node0x3766b400 [shape=record,label="{mp3gain.c:323:}"];
+	Node0x3766b400 -> Node0x37668840;
+	Node0x37668840 [shape=record,label="{mp3gain.c:328:}"];
+}

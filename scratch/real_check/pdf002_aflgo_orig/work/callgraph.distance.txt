@@ -1,0 +1,5 @@
+_ZN9JPXStream8getCharsEiPh,2
+_ZN9JPXStream4initEv,1
+_ZN9JPXStream7getCharEv,2
+_ZN9JPXStream8lookCharEv,2
+_ZN9JPXStream14getImageParamsEPiP20StreamColorSpaceMode,2

@@ -1,0 +1,23 @@
+digraph "CFG for 'str_packsize' function" {
+	label="CFG for 'str_packsize' function";
+
+	Node0x21d664f0 [shape=record,label="{lstrlib.c:1641:}"];
+	Node0x21d664f0 -> Node0x21e35990;
+	Node0x21d664f0 -> Node0x21e3bd40 [weight=0.2];
+	Node0x21e3bd40 [shape=record,label="{lstrlib.c:1645:}"];
+	Node0x21e3bd40 -> Node0x21e35cf0 [weight=0.2];
+	Node0x21e35cf0 [shape=record,label="{lstrlib.c:1646:}"];
+	Node0x21e35cf0 -> Node0x21e36da0 [weight=0.2];
+	Node0x21e35cf0 -> Node0x21e36c90 [weight=0.2];
+	Node0x21e36da0 [shape=record,label="{lstrlib.c:1648:}"];
+	Node0x21e36da0 -> Node0x21e36c90 [weight=0.2];
+	Node0x21e36c90 [shape=record,label="{lstrlib.c:1650:}"];
+	Node0x21e36c90 -> Node0x21e37e00 [weight=0.2];
+	Node0x21e36c90 -> Node0x21e37db0;
+	Node0x21e37e00 [shape=record,label="{lstrlib.c:1651:}"];
+	Node0x21e37e00 -> Node0x21e37db0;
+	Node0x21e37db0 [shape=record,label="{lstrlib.c:1653:}"];
+	Node0x21e37db0 -> Node0x21e35990;
+	Node0x21e37db0 -> Node0x21e35cf0 [weight=0.2];
+	Node0x21e35990 [shape=record,label="{lstrlib.c:1655:}"];
+}

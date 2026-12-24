@@ -1,0 +1,12 @@
+digraph "CFG for 'luaS_hashlongstr' function" {
+	label="CFG for 'luaS_hashlongstr' function";
+
+	Node0x165507b0 [shape=record,label="{lstring.c:53:}"];
+	Node0x165507b0 -> Node0x16559100;
+	Node0x165507b0 -> Node0x165cf920;
+	Node0x165cf920 [shape=record,label="{lstring.c:58:}"];
+	Node0x165cf920 -> Node0x16559150;
+	Node0x16559100 [shape=record,label="{lstring.c:54:}"];
+	Node0x16559100 -> Node0x16559150;
+	Node0x16559150 [shape=record,label="{lstring.c:58:}"];
+}

@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GooFile4readEPcix' function" {
+	label="CFG for '_ZNK7GooFile4readEPcix' function";
+
+	Node0x37195ab0 [shape=record,label="{gfile.cc:388:}"];
+}

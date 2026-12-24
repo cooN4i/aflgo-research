@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_addlstring' function" {
+	label="CFG for 'luaL_addlstring' function";
+
+	Node0x1016f520 [shape=record,label="{lauxlib.c:580:}"];
+	Node0x1016f520 -> Node0x101729c0;
+	Node0x1016f520 -> Node0x1016f780;
+	Node0x1016f780 [shape=record,label="{lauxlib.c:581:}"];
+	Node0x1016f780 -> Node0x101729c0;
+	Node0x101729c0 [shape=record,label="{lauxlib.c:585:}"];
+}

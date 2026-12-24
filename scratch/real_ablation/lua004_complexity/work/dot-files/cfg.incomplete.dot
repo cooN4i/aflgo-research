@@ -1,0 +1,18 @@
+digraph "CFG for 'incomplete' function" {
+	label="CFG for 'incomplete' function";
+
+	Node0x34937bc0 [shape=record,label="{lua.c:464:}"];
+	Node0x34937bc0 -> Node0x3493fdc0;
+	Node0x34937bc0 -> Node0x34940300;
+	Node0x3493fdc0 [shape=record,label="{lua.c:465:}"];
+	Node0x3493fdc0 -> Node0x34943050;
+	Node0x3493fdc0 -> Node0x349443a0;
+	Node0x34943050 [shape=record,label="{lua.c:467:}"];
+	Node0x34943050 -> Node0x34942fb0;
+	Node0x34943050 -> Node0x349443a0;
+	Node0x34942fb0 [shape=record,label="{lua.c:468:}"];
+	Node0x34942fb0 -> Node0x34940300;
+	Node0x349443a0 [shape=record,label="{lua.c:471:}"];
+	Node0x349443a0 -> Node0x34940300;
+	Node0x34940300 [shape=record,label="{lua.c:473:}"];
+}

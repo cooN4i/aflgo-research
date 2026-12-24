@@ -1,0 +1,17 @@
+digraph "CFG for 'auxupvalue' function" {
+	label="CFG for 'auxupvalue' function";
+
+	Node0x3044ef80 [shape=record,label="{ldblib.c:260:}"];
+	Node0x3044ef80 -> Node0x304532c0;
+	Node0x3044ef80 -> Node0x30452e80;
+	Node0x30452e80 [shape=record,label="{ldblib.c:262:}"];
+	Node0x30452e80 -> Node0x30453310;
+	Node0x304532c0 [shape=record,label="{ldblib.c:262:}"];
+	Node0x304532c0 -> Node0x30453310;
+	Node0x30453310 [shape=record,label="{ldblib.c:262:}"];
+	Node0x30453310 -> Node0x30429630;
+	Node0x30453310 -> Node0x30452a70;
+	Node0x30452a70 [shape=record,label="{ldblib.c:264:}"];
+	Node0x30452a70 -> Node0x30429630;
+	Node0x30429630 [shape=record,label="{ldblib.c:267:}"];
+}

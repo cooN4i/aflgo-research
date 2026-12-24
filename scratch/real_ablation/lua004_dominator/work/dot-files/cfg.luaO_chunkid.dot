@@ -1,0 +1,32 @@
+digraph "CFG for 'luaO_chunkid' function" {
+	label="CFG for 'luaO_chunkid' function";
+
+	Node0x2e3b4340 [shape=record,label="{lobject.c:559:}"];
+	Node0x2e3b4340 -> Node0x2e3c2650;
+	Node0x2e3b4340 -> Node0x2e3c0ca0;
+	Node0x2e3b4340 -> Node0x2e3c1a50;
+	Node0x2e3c0ca0 [shape=record,label="{lobject.c:560:}"];
+	Node0x2e3c0ca0 -> Node0x2e3c1220;
+	Node0x2e3c0ca0 -> Node0x2e3c12c0;
+	Node0x2e3c1220 [shape=record,label="{lobject.c:561:}"];
+	Node0x2e3c1220 -> Node0x2e3c0cf0;
+	Node0x2e3c12c0 [shape=record,label="{lobject.c:563:}"];
+	Node0x2e3c12c0 -> Node0x2e3c0cf0;
+	Node0x2e3c1a50 [shape=record,label="{lobject.c:568:}"];
+	Node0x2e3c1a50 -> Node0x2e3c2b70;
+	Node0x2e3c1a50 -> Node0x2e3c2c10;
+	Node0x2e3c2b70 [shape=record,label="{lobject.c:569:}"];
+	Node0x2e3c2b70 -> Node0x2e3c0cf0;
+	Node0x2e3c2c10 [shape=record,label="{lobject.c:571:}"];
+	Node0x2e3c2c10 -> Node0x2e3c0cf0;
+	Node0x2e3c2650 [shape=record,label="{lobject.c:577:}"];
+	Node0x2e3c2650 -> Node0x2e3c5ca0;
+	Node0x2e3c2650 -> Node0x2e3c5d40;
+	Node0x2e3c5ca0 [shape=record,label="{lobject.c:581:}"];
+	Node0x2e3c5ca0 -> Node0x2e3c5cf0;
+	Node0x2e3c5d40 [shape=record,label="{lobject.c:584:}"];
+	Node0x2e3c5d40 -> Node0x2e3c5cf0;
+	Node0x2e3c5cf0 [shape=record,label="{lobject.c:589:}"];
+	Node0x2e3c5cf0 -> Node0x2e3c0cf0;
+	Node0x2e3c0cf0 [shape=record,label="{lobject.c:591:}"];
+}

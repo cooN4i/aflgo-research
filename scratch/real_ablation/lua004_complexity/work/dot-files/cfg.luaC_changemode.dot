@@ -1,0 +1,15 @@
+digraph "CFG for 'luaC_changemode' function" {
+	label="CFG for 'luaC_changemode' function";
+
+	Node0x2e10610 [shape=record,label="{lgc.c:1324:}"];
+	Node0x2e10610 -> Node0x2e11710;
+	Node0x2e10610 -> Node0x2e116c0 [weight=4.75];
+	Node0x2e116c0 [shape=record,label="{lgc.c:1326:}"];
+	Node0x2e116c0 -> Node0x2e11d60;
+	Node0x2e116c0 -> Node0x2e11e00;
+	Node0x2e11d60 [shape=record,label="{lgc.c:1327:}"];
+	Node0x2e11d60 -> Node0x2e11710;
+	Node0x2e11e00 [shape=record,label="{lgc.c:1329:}"];
+	Node0x2e11e00 -> Node0x2e11710;
+	Node0x2e11710 [shape=record,label="{lgc.c:1331:}"];
+}

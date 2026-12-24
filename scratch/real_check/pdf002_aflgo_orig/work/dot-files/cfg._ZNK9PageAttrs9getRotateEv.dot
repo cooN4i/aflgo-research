@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK9PageAttrs9getRotateEv' function" {
+	label="CFG for '_ZNK9PageAttrs9getRotateEv' function";
+
+	Node0x172dd750 [shape=record,label="{Page.h:102:}"];
+}

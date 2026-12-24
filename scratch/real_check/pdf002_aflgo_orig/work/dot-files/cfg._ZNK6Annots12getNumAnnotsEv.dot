@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK6Annots12getNumAnnotsEv' function" {
+	label="CFG for '_ZNK6Annots12getNumAnnotsEv' function";
+
+	Node0x2fb7df20 [shape=record,label="{Annot.h:1738:}"];
+}

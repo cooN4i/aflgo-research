@@ -1,0 +1,13 @@
+digraph "CFG for 'luaK_exp2anyregup' function" {
+	label="CFG for 'luaK_exp2anyregup' function";
+
+	Node0x1c23c070 [shape=record,label="{lcode.c:977:}"];
+	Node0x1c23c070 -> Node0x1c23d4c0;
+	Node0x1c23c070 -> Node0x1c23a7a0;
+	Node0x1c23d4c0 [shape=record,label="{lcode.c:977:}"];
+	Node0x1c23d4c0 -> Node0x1c23a340;
+	Node0x1c23d4c0 -> Node0x1c23a7a0;
+	Node0x1c23a7a0 [shape=record,label="{lcode.c:978:}"];
+	Node0x1c23a7a0 -> Node0x1c23a340;
+	Node0x1c23a340 [shape=record,label="{lcode.c:979:}"];
+}

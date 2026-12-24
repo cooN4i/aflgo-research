@@ -1,0 +1,3 @@
+bench.c:8:,1.2
+bench.c:10:,1.2
+bench.c:13:,0

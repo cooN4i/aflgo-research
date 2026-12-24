@@ -1,0 +1,10 @@
+digraph "CFG for 'reportPercentAnalyzed' function" {
+	label="CFG for 'reportPercentAnalyzed' function";
+
+	Node0x1850b6a0 [shape=record,label="{mp3gain.c:604:}"];
+	Node0x1850b6a0 -> Node0x1850fee0;
+	Node0x1850b6a0 -> Node0x1850fe90;
+	Node0x1850fe90 [shape=record,label="{mp3gain.c:608:}"];
+	Node0x1850fe90 -> Node0x1850fee0;
+	Node0x1850fee0 [shape=record,label="{mp3gain.c:610:}"];
+}

@@ -1,0 +1,16 @@
+lauxlib.c:884:,60
+lauxlib.c:885:,84.413793103448285
+lauxlib.c:886:,70
+lauxlib.c:889:,94.189813476605309
+lauxlib.c:891:,87.979166666666657
+lauxlib.c:892:,80
+lauxlib.c:894:,80
+lauxlib.c:898:,102
+lauxlib.c:901:,100
+lauxlib.c:904:,100
+lauxlib.c:907:,110
+lauxlib.c:908:,80
+lauxlib.c:909:,91.308108108108115
+lauxlib.c:908:,80
+lauxlib.c:912:,102
+lauxlib.c:917:,100

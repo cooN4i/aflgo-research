@@ -1,0 +1,31 @@
+digraph "CFG for '_ZN12TextLineFrag12cmpXYLineRotEPKvS1_' function" {
+	label="CFG for '_ZN12TextLineFrag12cmpXYLineRotEPKvS1_' function";
+
+	Node0x120c7550 [shape=record,label="{TextOutputDev.cc:1496:}"];
+	Node0x120c7550 -> Node0x120c92d0;
+	Node0x120c7550 -> Node0x120c9a60;
+	Node0x120c7550 -> Node0x120cab30;
+	Node0x120c7550 -> Node0x120cbc00;
+	Node0x120c7550 -> Node0x120cccd0;
+	Node0x120c9a60 [shape=record,label="{TextOutputDev.cc:1498:}"];
+	Node0x120c9a60 -> Node0x120c9b50;
+	Node0x120c9a60 -> Node0x120c92d0;
+	Node0x120c9b50 [shape=record,label="{TextOutputDev.cc:1499:}"];
+	Node0x120c9b50 -> Node0x120c92d0;
+	Node0x120cab30 [shape=record,label="{TextOutputDev.cc:1503:}"];
+	Node0x120cab30 -> Node0x120cac20;
+	Node0x120cab30 -> Node0x120c92d0;
+	Node0x120cac20 [shape=record,label="{TextOutputDev.cc:1504:}"];
+	Node0x120cac20 -> Node0x120c92d0;
+	Node0x120cbc00 [shape=record,label="{TextOutputDev.cc:1508:}"];
+	Node0x120cbc00 -> Node0x120cbcf0;
+	Node0x120cbc00 -> Node0x120c92d0;
+	Node0x120cbcf0 [shape=record,label="{TextOutputDev.cc:1509:}"];
+	Node0x120cbcf0 -> Node0x120c92d0;
+	Node0x120cccd0 [shape=record,label="{TextOutputDev.cc:1513:}"];
+	Node0x120cccd0 -> Node0x120ccdc0;
+	Node0x120cccd0 -> Node0x120c92d0;
+	Node0x120ccdc0 [shape=record,label="{TextOutputDev.cc:1514:}"];
+	Node0x120ccdc0 -> Node0x120c92d0;
+	Node0x120c92d0 [shape=record,label="{TextOutputDev.cc:1518:}"];
+}

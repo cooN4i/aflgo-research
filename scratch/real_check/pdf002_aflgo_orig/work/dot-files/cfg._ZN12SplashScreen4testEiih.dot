@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN12SplashScreen4testEiih' function" {
+	label="CFG for '_ZN12SplashScreen4testEiih' function";
+
+	Node0xc40f570 [shape=record,label="{SplashScreen.h:49:}"];
+	Node0xc40f570 -> Node0xc41bf80;
+	Node0xc40f570 -> Node0xc3f9d50;
+	Node0xc41bf80 [shape=record,label="{SplashScreen.h:50:}"];
+	Node0xc41bf80 -> Node0xc3f9d50;
+	Node0xc3f9d50 [shape=record,label="{SplashScreen.h:51:}"];
+}

@@ -1,0 +1,14 @@
+digraph "CFG for 'primaryexp' function" {
+	label="CFG for 'primaryexp' function";
+
+	Node0x17ced130 [shape=record,label="{lparser.c:1081:}"];
+	Node0x17ced130 -> Node0x17ce9a30 [weight=2.25];
+	Node0x17ced130 -> Node0x17cee4c0 [weight=2.25];
+	Node0x17ced130 -> Node0x17cef7e0;
+	Node0x17cee4c0 [shape=record,label="{lparser.c:1083:}"];
+	Node0x17cee4c0 -> Node0x17ce74b0;
+	Node0x17cef7e0 [shape=record,label="{lparser.c:1091:}"];
+	Node0x17cef7e0 -> Node0x17ce74b0;
+	Node0x17ce9a30 [shape=record,label="{lparser.c:1095:}"];
+	Node0x17ce74b0 [shape=record,label="{lparser.c:1098:}"];
+}

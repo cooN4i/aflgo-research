@@ -1,0 +1,22 @@
+digraph "CFG for '_ZN3Gfx15contentIsHiddenEv' function" {
+	label="CFG for '_ZN3Gfx15contentIsHiddenEv' function";
+
+	Node0x3fbd6bc0 [shape=record,label="{Gfx.cc:4975:}"];
+	Node0x3fbd6bc0 -> Node0x3fbd81f0;
+	Node0x3fbd6bc0 -> Node0x3fbd8240;
+	Node0x3fbd8240 [shape=record,label="{Gfx.cc:4976:}"];
+	Node0x3fbd8240 -> Node0x3fbd81f0;
+	Node0x3fbd81f0 [shape=record,label="{Gfx.cc:4977:}"];
+	Node0x3fbd81f0 -> Node0x40b6ea10;
+	Node0x3fbd81f0 -> Node0x3fbd89c0;
+	Node0x40b6ea10 [shape=record,label="{Gfx.cc:4977:}"];
+	Node0x40b6ea10 -> Node0x3fbd89c0;
+	Node0x40b6ea10 -> Node0x3fbd92d0;
+	Node0x3fbd8a90 [shape=record,label="{Gfx.cc:4977:}"];
+	Node0x3fbd8a90 -> Node0x3fbd89c0;
+	Node0x3fbd8a90 -> Node0x3fbd92d0;
+	Node0x3fbd92d0 [shape=record,label="{Gfx.cc:4979:}"];
+	Node0x3fbd92d0 -> Node0x3fbd89c0;
+	Node0x3fbd92d0 -> Node0x3fbd8a90;
+	Node0x3fbd89c0 [shape=record,label="{Gfx.cc:4977:}"];
+}

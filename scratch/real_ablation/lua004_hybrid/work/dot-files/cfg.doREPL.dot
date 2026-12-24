@@ -1,0 +1,20 @@
+digraph "CFG for 'doREPL' function" {
+	label="CFG for 'doREPL' function";
+
+	Node0x121f7000 [shape=record,label="{lua.c:579:}"];
+	Node0x121f7000 -> Node0x123135a0;
+	Node0x123135a0 [shape=record,label="{lua.c:582:}"];
+	Node0x123135a0 -> Node0x12314890 [weight=2.25];
+	Node0x123135a0 -> Node0x12313700;
+	Node0x123135a0 -> Node0x12314270 [weight=2.25];
+	Node0x12314270 [shape=record,label="{lua.c:584:}"];
+	Node0x12314270 -> Node0x123147f0;
+	Node0x12314270 -> Node0x12314890;
+	Node0x123147f0 [shape=record,label="{lua.c:585:}"];
+	Node0x123147f0 -> Node0x12314840;
+	Node0x12314890 [shape=record,label="{lua.c:586:}"];
+	Node0x12314890 -> Node0x12314840;
+	Node0x12314840 [shape=record,label="{lua.c:582:}"];
+	Node0x12314840 -> Node0x123135a0 [weight=2.25];
+	Node0x12313700 [shape=record,label="{lua.c:588:}"];
+}

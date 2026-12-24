@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK4XRef10getRootGenEv' function" {
+	label="CFG for '_ZNK4XRef10getRootGenEv' function";
+
+	Node0xb45e660 [shape=record,label="{XRef.h:178:}"];
+}

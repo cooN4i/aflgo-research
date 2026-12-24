@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN5Annot9setBorderEOSt10unique_ptrI11AnnotBorderSt14default_deleteIS1_EE' function" {
+	label="CFG for '_ZN5Annot9setBorderEOSt10unique_ptrI11AnnotBorderSt14default_deleteIS1_EE' function";
+
+	Node0x1604c040 [shape=record,label="{Annot.cc:1463:}"];
+	Node0x1604c040 -> Node0x16069690;
+	Node0x1604c040 -> Node0x16069730;
+	Node0x16069690 [shape=record,label="{Annot.cc:1466:}"];
+	Node0x16069690 -> Node0x160696e0;
+	Node0x16069730 [shape=record,label="{Annot.cc:1470:}"];
+	Node0x16069730 -> Node0x160696e0;
+	Node0x160696e0 [shape=record,label="{Annot.cc:1472:}"];
+}

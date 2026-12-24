@@ -1,0 +1,21 @@
+digraph "CFG for '_ZN3Gfx15doPatternStrokeEv' function" {
+	label="CFG for '_ZN3Gfx15doPatternStrokeEv' function";
+
+	Node0x3f6c7ea0 [shape=record,label="{Gfx.cc:1913:}"];
+	Node0x3f6c7ea0 -> Node0x3f6c8f60;
+	Node0x3f6c7ea0 -> Node0x3f6c9140;
+	Node0x3f6c8f60 [shape=record,label="{Gfx.cc:1917:}"];
+	Node0x3f6c8f60 -> Node0x3f6c9140;
+	Node0x3f6c8f60 -> Node0x3f6c9f30;
+	Node0x3f6c9f30 [shape=record,label="{Gfx.cc:1920:}"];
+	Node0x3f6c9f30 -> Node0x3f6ca810;
+	Node0x3f6c9f30 -> Node0x3f6cb190;
+	Node0x3f6c9f30 -> Node0x3f6cb300;
+	Node0x3f6cb190 [shape=record,label="{Gfx.cc:1922:}"];
+	Node0x3f6cb190 -> Node0x3f6c9140;
+	Node0x3f6cb300 [shape=record,label="{Gfx.cc:1925:}"];
+	Node0x3f6cb300 -> Node0x3f6c9140;
+	Node0x3f6ca810 [shape=record,label="{Gfx.cc:1928:}"];
+	Node0x3f6ca810 -> Node0x3f6c9140;
+	Node0x3f6c9140 [shape=record,label="{Gfx.cc:1931:}"];
+}

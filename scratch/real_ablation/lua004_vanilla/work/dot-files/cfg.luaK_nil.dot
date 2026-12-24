@@ -1,0 +1,18 @@
+digraph "CFG for 'luaK_nil' function" {
+	label="CFG for 'luaK_nil' function";
+
+	Node0x1c1f1ac0 [shape=record,label="{lcode.c:132:}"];
+	Node0x1c1f1ac0 -> Node0x1c1c6c30;
+	Node0x1c1f1ac0 -> Node0x1c1ffad0;
+	Node0x1c1c6c30 [shape=record,label="{lcode.c:135:}"];
+	Node0x1c1c6c30 -> Node0x1c207110;
+	Node0x1c1c6c30 -> Node0x1c206590;
+	Node0x1c207110 [shape=record,label="{lcode.c:138:}"];
+	Node0x1c207110 -> Node0x1c1ffad0;
+	Node0x1c207110 -> Node0x1c206590;
+	Node0x1c206590 [shape=record,label="{lcode.c:139:}"];
+	Node0x1c206590 -> Node0x1c1f34c0;
+	Node0x1c1ffad0 [shape=record,label="{lcode.c:146:}"];
+	Node0x1c1ffad0 -> Node0x1c1f34c0;
+	Node0x1c1f34c0 [shape=record,label="{lcode.c:147:}"];
+}

@@ -1,0 +1,21 @@
+digraph "CFG for 'readdigits' function" {
+	label="CFG for 'readdigits' function";
+
+	Node0x14f24170 [shape=record,label="{liolib.c:466:}"];
+	Node0x14f24170 -> Node0x14f28630;
+	Node0x14f28630 [shape=record,label="{liolib.c:466:}"];
+	Node0x14f28630 -> Node0x14f28890;
+	Node0x14f28630 -> Node0x14f28840;
+	Node0x14f28840 [shape=record,label="{liolib.c:466:}"];
+	Node0x14f28840 -> Node0x14f28720;
+	Node0x14f28840 -> Node0x14f287f0;
+	Node0x14f28890 [shape=record,label="{liolib.c:466:}"];
+	Node0x14f28890 -> Node0x14f28720;
+	Node0x14f28890 -> Node0x14f287f0;
+	Node0x14f287f0 [shape=record,label="{liolib.c:466:}"];
+	Node0x14f287f0 -> Node0x14f28720;
+	Node0x14f287f0 -> Node0x14f29c30;
+	Node0x14f29c30 [shape=record,label="{liolib.c:467:}"];
+	Node0x14f29c30 -> Node0x14f28630;
+	Node0x14f28720 [shape=record,label="{liolib.c:468:}"];
+}

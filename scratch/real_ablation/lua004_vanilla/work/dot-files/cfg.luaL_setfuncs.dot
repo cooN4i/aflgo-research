@@ -1,0 +1,28 @@
+digraph "CFG for 'luaL_setfuncs' function" {
+	label="CFG for 'luaL_setfuncs' function";
+
+	Node0x296938e0 [shape=record,label="{lauxlib.c:927:}"];
+	Node0x296938e0 -> Node0x29696a10;
+	Node0x296938e0 -> Node0x295433f0;
+	Node0x295433f0 [shape=record,label="{lauxlib.c:928:}"];
+	Node0x295433f0 -> Node0x29696be0;
+	Node0x29696be0 [shape=record,label="{lauxlib.c:929:}"];
+	Node0x29696be0 -> Node0x29696cc0;
+	Node0x29696be0 -> Node0x29645320;
+	Node0x29645320 [shape=record,label="{lauxlib.c:933:}"];
+	Node0x29645320 -> Node0x296980a0;
+	Node0x29645320 -> Node0x29697cd0;
+	Node0x29696cc0 [shape=record,label="{lauxlib.c:930:}"];
+	Node0x29696cc0 -> Node0x29697260;
+	Node0x296980a0 [shape=record,label="{lauxlib.c:934:}"];
+	Node0x296980a0 -> Node0x29646de0;
+	Node0x296980a0 -> Node0x296980a0;
+	Node0x29646de0 [shape=record,label="{lauxlib.c:935:}"];
+	Node0x29646de0 -> Node0x29697cd0;
+	Node0x29697cd0 [shape=record,label="{lauxlib.c:935:}"];
+	Node0x29697cd0 -> Node0x29697260;
+	Node0x29697260 [shape=record,label="{lauxlib.c:937:}"];
+	Node0x29697260 -> Node0x29696a10;
+	Node0x29697260 -> Node0x29696be0;
+	Node0x29696a10 [shape=record,label="{lauxlib.c:939:}"];
+}

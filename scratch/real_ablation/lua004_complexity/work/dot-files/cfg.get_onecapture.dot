@@ -1,0 +1,23 @@
+digraph "CFG for 'get_onecapture' function" {
+	label="CFG for 'get_onecapture' function";
+
+	Node0xb57fd90 [shape=record,label="{lstrlib.c:704:}"];
+	Node0xb57fd90 -> Node0xb583820;
+	Node0xb57fd90 -> Node0xb583780;
+	Node0xb583780 [shape=record,label="{lstrlib.c:705:}"];
+	Node0xb583780 -> Node0xb583ec0;
+	Node0xb583780 -> Node0xb583e70;
+	Node0xb583e70 [shape=record,label="{lstrlib.c:706:}"];
+	Node0xb583e70 -> Node0xb583ec0;
+	Node0xb583ec0 [shape=record,label="{lstrlib.c:707:}"];
+	Node0xb583ec0 -> Node0xb57ffa0;
+	Node0xb583820 [shape=record,label="{lstrlib.c:711:}"];
+	Node0xb583820 -> Node0xb57ffa0;
+	Node0xb583820 -> Node0xb5360c0 [weight=2.25];
+	Node0xb583820 -> Node0xb536c60;
+	Node0xb5360c0 [shape=record,label="{lstrlib.c:714:}"];
+	Node0xb5360c0 -> Node0xb57ffa0;
+	Node0xb536c60 [shape=record,label="{lstrlib.c:716:}"];
+	Node0xb536c60 -> Node0xb57ffa0;
+	Node0xb57ffa0 [shape=record,label="{lstrlib.c:719:}"];
+}

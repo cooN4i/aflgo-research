@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN11EmbedStreamC2EP6StreamO6Objectbxb' function" {
+	label="CFG for '_ZN11EmbedStreamC2EP6StreamO6Objectbxb' function";
+
+	Node0x26d80a70 [shape=record,label="{Stream.cc:1111:}"];
+	Node0x26d80a70 -> Node0x26d90160;
+	Node0x26d80a70 -> Node0x26d8f7c0;
+	Node0x26d8f7c0 [shape=record,label="{Stream.cc:1120:}"];
+	Node0x26d8f7c0 -> Node0x26d90160;
+	Node0x26d90160 [shape=record,label="{Stream.cc:1125:}"];
+}

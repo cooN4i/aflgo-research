@@ -1,0 +1,15 @@
+digraph "CFG for '_ZN3Gfx12restoreStateEv' function" {
+	label="CFG for '_ZN3Gfx12restoreStateEv' function";
+
+	Node0x3fc33f10 [shape=record,label="{Gfx.cc:5318:}"];
+	Node0x3fc33f10 -> Node0x3fc34610;
+	Node0x3fc33f10 -> Node0x3fc34570;
+	Node0x3fc34610 [shape=record,label="{Gfx.cc:5318:}"];
+	Node0x3fc34610 -> Node0x3fc345c0;
+	Node0x3fc34610 -> Node0x3fc34570;
+	Node0x3fc34570 [shape=record,label="{Gfx.cc:5319:}"];
+	Node0x3fc34570 -> Node0x3fc33f60;
+	Node0x3fc345c0 [shape=record,label="{Gfx.cc:5323:}"];
+	Node0x3fc345c0 -> Node0x3fc33f60;
+	Node0x3fc33f60 [shape=record,label="{Gfx.cc:5326:}"];
+}

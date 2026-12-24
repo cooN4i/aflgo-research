@@ -1,0 +1,5 @@
+digraph "CFG for 'newfile' function" {
+	label="CFG for 'newfile' function";
+
+	Node0x14eacd30 [shape=record,label="{liolib.c:254:}"];
+}

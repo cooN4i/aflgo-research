@@ -1,0 +1,33 @@
+digraph "CFG for 'codepoint' function" {
+	label="CFG for 'codepoint' function";
+
+	Node0x12597e30 [shape=record,label="{lutf8lib.c:123:}"];
+	Node0x12597e30 -> Node0x1259f960;
+	Node0x12597e30 -> Node0x1259f9b0;
+	Node0x1259f9b0 [shape=record,label="{lutf8lib.c:130:}"];
+	Node0x1259f9b0 -> Node0x1259f960;
+	Node0x1259f960 [shape=record,label="{lutf8lib.c:131:}"];
+	Node0x1259f960 -> Node0x125a02e0;
+	Node0x1259f960 -> Node0x125a0290;
+	Node0x125a02e0 [shape=record,label="{lutf8lib.c:131:}"];
+	Node0x125a02e0 -> Node0x125a0290;
+	Node0x125a0290 [shape=record,label="{lutf8lib.c:132:}"];
+	Node0x125a0290 -> Node0x125a1290;
+	Node0x125a0290 -> Node0x125a0d30;
+	Node0x125a0d30 [shape=record,label="{lutf8lib.c:133:}"];
+	Node0x125a0d30 -> Node0x125a1590 [weight=2.652];
+	Node0x125a0d30 -> Node0x1259feb0 [weight=2.652];
+	Node0x125a1590 [shape=record,label="{lutf8lib.c:134:}"];
+	Node0x125a1590 -> Node0x125a1290;
+	Node0x1259feb0 [shape=record,label="{lutf8lib.c:135:}"];
+	Node0x1259feb0 -> Node0x125a5d60;
+	Node0x125a5d60 [shape=record,label="{lutf8lib.c:140:}"];
+	Node0x125a5d60 -> Node0x1258b0f0;
+	Node0x125a5d60 -> Node0x125a7780;
+	Node0x1258b0f0 [shape=record,label="{lutf8lib.c:143:}"];
+	Node0x1258b0f0 -> Node0x125a1290;
+	Node0x125a7780 [shape=record,label="{lutf8lib.c:144:}"];
+	Node0x125a7780 -> Node0x125a5d60 [weight=2.25];
+	Node0x125a7780 -> Node0x125a1290;
+	Node0x125a1290 [shape=record,label="{lutf8lib.c:148:}"];
+}

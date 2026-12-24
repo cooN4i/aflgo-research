@@ -1,0 +1,31 @@
+digraph "CFG for 'lua_seti' function" {
+	label="CFG for 'lua_seti' function";
+
+	Node0x38d4fa00 [shape=record,label="{lapi.c:884:}"];
+	Node0x38d4fa00 -> Node0x38d57550 [weight=2.009];
+	Node0x38d4fa00 -> Node0x38d574b0 [weight=2.009];
+	Node0x38d57550 [shape=record,label="{lapi.c:885:}"];
+	Node0x38d57550 -> Node0x38d57ad0;
+	Node0x38d57550 -> Node0x38d57b20;
+	Node0x38d57ad0 [shape=record,label="{lapi.c:885:}"];
+	Node0x38d57ad0 -> Node0x38d57b70;
+	Node0x38d57b20 [shape=record,label="{lapi.c:885:}"];
+	Node0x38d57b20 -> Node0x38d57b70;
+	Node0x38d57b70 [shape=record,label="{lapi.c:885:}"];
+	Node0x38d57b70 -> Node0x38d574b0;
+	Node0x38d57b70 -> Node0x38d57410;
+	Node0x38d57410 [shape=record,label="{lapi.c:886:}"];
+	Node0x38d57410 -> Node0x38d57460;
+	Node0x38d57410 -> Node0x38d5ad10;
+	Node0x38d5ad10 [shape=record,label="{lapi.c:886:}"];
+	Node0x38d5ad10 -> Node0x38d57460;
+	Node0x38d5ad10 -> Node0x38d5acc0;
+	Node0x38d5acc0 [shape=record,label="{lapi.c:886:}"];
+	Node0x38d5acc0 -> Node0x38d57460;
+	Node0x38d5acc0 -> Node0x38d5abd0;
+	Node0x38d5abd0 [shape=record,label="{lapi.c:886:}"];
+	Node0x38d5abd0 -> Node0x38d57460;
+	Node0x38d574b0 [shape=record,label="{lapi.c:885:}"];
+	Node0x38d574b0 -> Node0x38d57460;
+	Node0x38d57460 [shape=record,label="{lapi.c:893:}"];
+}

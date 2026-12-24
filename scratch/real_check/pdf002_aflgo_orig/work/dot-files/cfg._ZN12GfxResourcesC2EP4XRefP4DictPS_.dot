@@ -1,0 +1,30 @@
+digraph "CFG for '_ZN12GfxResourcesC2EP4XRefP4DictPS_' function" {
+	label="CFG for '_ZN12GfxResourcesC2EP4XRefP4DictPS_' function";
+
+	Node0x3f4c26c0 [shape=record,label="{Gfx.cc:239:}"];
+	Node0x3f4c26c0 -> Node0x3f4d8790;
+	Node0x3f4c26c0 -> Node0x3f4d86f0;
+	Node0x3f4d86f0 [shape=record,label="{Gfx.cc:246:}"];
+	Node0x3f4d86f0 -> Node0x3f4db9c0;
+	Node0x3f4d86f0 -> Node0x3f4dba60;
+	Node0x3f4db9c0 [shape=record,label="{Gfx.cc:250:}"];
+	Node0x3f4db9c0 -> Node0x3f4dc7d0;
+	Node0x3f4db9c0 -> Node0x3f4dc820;
+	Node0x3f4dc7d0 [shape=record,label="{Gfx.cc:252:}"];
+	Node0x3f4dc7d0 -> Node0x3f4dc820;
+	Node0x3f4dc820 [shape=record,label="{Gfx.cc:255:}"];
+	Node0x3f4dc820 -> Node0x3f4dba10;
+	Node0x3f4dba60 [shape=record,label="{Gfx.cc:255:}"];
+	Node0x3f4dba60 -> Node0x3db87c50;
+	Node0x3f4dba60 -> Node0x3f4dba10;
+	Node0x3db87c50 [shape=record,label="{Gfx.cc:256:}"];
+	Node0x3db87c50 -> Node0x3f4dba10;
+	Node0x3f4dba10 [shape=record,label="{Gfx.cc:260:}"];
+	Node0x3f4dba10 -> Node0x3f4d8740;
+	Node0x3f4dba10 -> Node0x3db9bff0;
+	Node0x3db9bff0 [shape=record,label="{Gfx.cc:277:}"];
+	Node0x3db9bff0 -> Node0x3f4d8740;
+	Node0x3f4d8790 [shape=record,label="{Gfx.cc:279:}"];
+	Node0x3f4d8790 -> Node0x3f4d8740;
+	Node0x3f4d8740 [shape=record,label="{Gfx.cc:288:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'formatvarinfo' function" {
+	label="CFG for 'formatvarinfo' function";
+
+	Node0x3b216270 [shape=record,label="{ldebug.c:684:}"];
+	Node0x3b216270 -> Node0x3b29d840;
+	Node0x3b216270 -> Node0x3b29ed40;
+	Node0x3b29ed40 [shape=record,label="{ldebug.c:687:}"];
+	Node0x3b29ed40 -> Node0x3b29d840;
+	Node0x3b29d840 [shape=record,label="{ldebug.c:688:}"];
+}

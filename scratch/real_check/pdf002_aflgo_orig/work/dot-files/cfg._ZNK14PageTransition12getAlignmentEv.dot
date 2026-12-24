@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK14PageTransition12getAlignmentEv' function" {
+	label="CFG for '_ZNK14PageTransition12getAlignmentEv' function";
+
+	Node0x63cbee0 [shape=record,label="{PageTransition.h:80:}"];
+}

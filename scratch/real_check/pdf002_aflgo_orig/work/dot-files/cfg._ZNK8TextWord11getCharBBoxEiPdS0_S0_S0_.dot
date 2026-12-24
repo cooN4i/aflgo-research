@@ -1,0 +1,25 @@
+digraph "CFG for '_ZNK8TextWord11getCharBBoxEiPdS0_S0_S0_' function" {
+	label="CFG for '_ZNK8TextWord11getCharBBoxEiPdS0_S0_S0_' function";
+
+	Node0xfc03ed0 [shape=record,label="{TextOutputDev.cc:871:}"];
+	Node0xfc03ed0 -> Node0x120049d0;
+	Node0xfc03ed0 -> Node0x120041d0;
+	Node0x120041d0 [shape=record,label="{TextOutputDev.cc:871:}"];
+	Node0x120041d0 -> Node0x12004180;
+	Node0x120041d0 -> Node0x120049d0;
+	Node0x12004180 [shape=record,label="{TextOutputDev.cc:874:}"];
+	Node0x12004180 -> Node0x120049d0;
+	Node0x12004180 -> Node0x12004f60;
+	Node0x12004180 -> Node0x12006000;
+	Node0x12004180 -> Node0x120070a0;
+	Node0x12004180 -> Node0x120081e0;
+	Node0x12004f60 [shape=record,label="{TextOutputDev.cc:876:}"];
+	Node0x12004f60 -> Node0x120049d0;
+	Node0x12006000 [shape=record,label="{TextOutputDev.cc:882:}"];
+	Node0x12006000 -> Node0x120049d0;
+	Node0x120070a0 [shape=record,label="{TextOutputDev.cc:888:}"];
+	Node0x120070a0 -> Node0x120049d0;
+	Node0x120081e0 [shape=record,label="{TextOutputDev.cc:894:}"];
+	Node0x120081e0 -> Node0x120049d0;
+	Node0x120049d0 [shape=record,label="{TextOutputDev.cc:900:}"];
+}

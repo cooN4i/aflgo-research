@@ -1,0 +1,27 @@
+digraph "CFG for 'lua_xmove' function" {
+	label="CFG for 'lua_xmove' function";
+
+	Node0x38c0dbe0 [shape=record,label="{lapi.c:131:}"];
+	Node0x38c0dbe0 -> Node0x38c11490 [weight=2.25];
+	Node0x38c0dbe0 -> Node0x38c111b0 [weight=2.25];
+	Node0x38c111b0 [shape=record,label="{lapi.c:136:}"];
+	Node0x38c111b0 -> Node0x38ced610;
+	Node0x38c111b0 -> Node0x38c11490;
+	Node0x38ced610 [shape=record,label="{lapi.c:138:}"];
+	Node0x38ced610 -> Node0x38c11490;
+	Node0x38ced610 -> Node0x38c6d2a0;
+	Node0x38c6d2a0 [shape=record,label="{lapi.c:137:}"];
+	Node0x38c6d2a0 -> Node0x38c37cd0;
+	Node0x38c6d2a0 -> Node0x38cfdf80;
+	Node0x38cfdf80 [shape=record,label="{lapi.c:137:}"];
+	Node0x38cfdf80 -> Node0x38dab210;
+	Node0x38dab210 [shape=record,label="{lapi.c:137:}"];
+	Node0x38dab210 -> Node0x38c37cd0;
+	Node0x38dab210 -> Node0x38dab210;
+	Node0x38c37cd0 [shape=record,label="{lapi.c:137:}"];
+	Node0x38c37cd0 -> Node0x38c11490;
+	Node0x38c37cd0 -> Node0x38d98c60;
+	Node0x38d98c60 [shape=record,label="{lapi.c:137:}"];
+	Node0x38d98c60 -> Node0x38c11490;
+	Node0x38c11490 [shape=record,label="{lapi.c:142:}"];
+}

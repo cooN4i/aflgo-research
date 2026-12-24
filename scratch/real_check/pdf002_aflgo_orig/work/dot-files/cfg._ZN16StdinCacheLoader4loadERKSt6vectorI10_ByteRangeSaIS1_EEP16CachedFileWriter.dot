@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN16StdinCacheLoader4loadERKSt6vectorI10_ByteRangeSaIS1_EEP16CachedFileWriter' function" {
+	label="CFG for '_ZN16StdinCacheLoader4loadERKSt6vectorI10_ByteRangeSaIS1_EEP16CachedFileWriter' function";
+
+	Node0xcf91b90 [shape=record,label="{StdinCachedFile.cc:44:}"];
+}

@@ -1,0 +1,17 @@
+digraph "CFG for '_ZN14LinkJavaScriptC2EP6Object' function" {
+	label="CFG for '_ZN14LinkJavaScriptC2EP6Object' function";
+
+	Node0x28890020 [shape=record,label="{Link.cc:752:}"];
+	Node0x28890020 -> Node0x28853110;
+	Node0x28890020 -> Node0x288959a0;
+	Node0x28853110 [shape=record,label="{Link.cc:756:}"];
+	Node0x28853110 -> Node0x288e8040;
+	Node0x288959a0 [shape=record,label="{Link.cc:758:}"];
+	Node0x288959a0 -> Node0x28896a00;
+	Node0x288959a0 -> Node0x28895950;
+	Node0x28896a00 [shape=record,label="{Link.cc:759:}"];
+	Node0x28896a00 -> Node0x288e8040;
+	Node0x288e8040 [shape=record,label="{Link.cc:763:}"];
+	Node0x288e8040 -> Node0x28895950;
+	Node0x28895950 [shape=record,label="{Link.cc:763:}"];
+}

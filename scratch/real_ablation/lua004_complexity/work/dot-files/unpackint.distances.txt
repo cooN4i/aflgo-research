@@ -1,0 +1,15 @@
+lstrlib.c:1672:,79.75
+lstrlib.c:1675:,79.75
+lstrlib.c:1677:,78.75
+lstrlib.c:1683:,77.75
+lstrlib.c:1684:,76.75
+lstrlib.c:1686:,75.75
+lstrlib.c:1687:,70.0
+lstrlib.c:1685:,80.5
+lstrlib.c:1674:,79.75
+lstrlib.c:1674:,79.75
+lstrlib.c:1674:,79.75
+lstrlib.c:1674:,79.75
+lstrlib.c:1674:,79.75
+lstrlib.c:1674:,79.75
+lstrlib.c:1674:,79.75

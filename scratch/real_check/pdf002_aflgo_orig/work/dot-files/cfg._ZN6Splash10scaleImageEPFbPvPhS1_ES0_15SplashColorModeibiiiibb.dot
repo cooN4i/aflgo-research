@@ -1,0 +1,40 @@
+digraph "CFG for '_ZN6Splash10scaleImageEPFbPvPhS1_ES0_15SplashColorModeibiiiibb' function" {
+	label="CFG for '_ZN6Splash10scaleImageEPFbPvPhS1_ES0_15SplashColorModeibiiiibb' function";
+
+	Node0xc02d0c0 [shape=record,label="{Splash.cc:3931:}"];
+	Node0xc02d0c0 -> Node0xb325d30;
+	Node0xc02d0c0 -> Node0xc0372a0;
+	Node0xb325d30 [shape=record,label="{Splash.cc:3934:}"];
+	Node0xb325d30 -> Node0xc030e40;
+	Node0xb325d30 -> Node0xc030ee0;
+	Node0xc030e40 [shape=record,label="{Splash.cc:3935:}"];
+	Node0xc030e40 -> Node0xc031210;
+	Node0xc030e40 -> Node0xc0312b0;
+	Node0xc031210 [shape=record,label="{Splash.cc:3936:}"];
+	Node0xc031210 -> Node0xc030e90;
+	Node0xc0312b0 [shape=record,label="{Splash.cc:3938:}"];
+	Node0xc0312b0 -> Node0xc030e90;
+	Node0xc030ee0 [shape=record,label="{Splash.cc:3941:}"];
+	Node0xc030ee0 -> Node0xc031b50;
+	Node0xc030ee0 -> Node0xc032d90;
+	Node0xc031b50 [shape=record,label="{Splash.cc:3942:}"];
+	Node0xc031b50 -> Node0xc030e90;
+	Node0xc032d90 [shape=record,label="{Splash.cc:3944:}"];
+	Node0xc032d90 -> Node0xc033ea0;
+	Node0xc032d90 -> Node0xc033ef0;
+	Node0xc033ef0 [shape=record,label="{Splash.cc:3944:}"];
+	Node0xc033ef0 -> Node0xc033aa0;
+	Node0xc033ef0 -> Node0xc033ea0;
+	Node0xc033aa0 [shape=record,label="{Splash.cc:3945:}"];
+	Node0xc033aa0 -> Node0xc030e90;
+	Node0xc033ea0 [shape=record,label="{Splash.cc:3947:}"];
+	Node0xc033ea0 -> Node0xc0300e0;
+	Node0xc030e90 [shape=record,label="{Splash.cc:3951:}"];
+	Node0xc030e90 -> Node0xc0300e0;
+	Node0xc030e90 -> Node0xc036b20;
+	Node0xc036b20 [shape=record,label="{Splash.cc:3952:}"];
+	Node0xc036b20 -> Node0xc0300e0;
+	Node0xc0372a0 [shape=record,label="{Splash.cc:3956:}"];
+	Node0xc0372a0 -> Node0xc0300e0;
+	Node0xc0300e0 [shape=record,label="{Splash.cc:3959:}"];
+}

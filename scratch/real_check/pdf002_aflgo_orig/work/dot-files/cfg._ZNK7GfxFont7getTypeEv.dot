@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GfxFont7getTypeEv' function" {
+	label="CFG for '_ZNK7GfxFont7getTypeEv' function";
+
+	Node0x17cf1f50 [shape=record,label="{GfxFont.h:222:}"];
+}

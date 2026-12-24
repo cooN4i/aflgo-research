@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN23GfxSeparationColorSpaceD0Ev' function" {
+	label="CFG for '_ZN23GfxSeparationColorSpaceD0Ev' function";
+
+	Node0x3a4326f0 [shape=record,label="{GfxState.cc:2598:}"];
+}

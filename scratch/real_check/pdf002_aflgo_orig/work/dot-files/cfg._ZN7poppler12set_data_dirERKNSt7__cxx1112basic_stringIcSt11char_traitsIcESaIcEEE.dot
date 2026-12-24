@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler12set_data_dirERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function" {
+	label="CFG for '_ZN7poppler12set_data_dirERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE' function";
+
+	Node0x1430c760 [shape=record,label="{poppler-global.cpp:361:}"];
+}

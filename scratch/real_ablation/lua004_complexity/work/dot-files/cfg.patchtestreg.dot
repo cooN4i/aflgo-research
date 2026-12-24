@@ -1,0 +1,20 @@
+digraph "CFG for 'patchtestreg' function" {
+	label="CFG for 'patchtestreg' function";
+
+	Node0x3901e1b0 [shape=record,label="{lcode.c:260:}"];
+	Node0x3901e1b0 -> Node0x38f4f8d0 [weight=2.009];
+	Node0x3901e1b0 -> Node0x39021a50 [weight=2.009];
+	Node0x38f4f8d0 [shape=record,label="{lcode.c:263:}"];
+	Node0x38f4f8d0 -> Node0x39021cb0 [weight=4.75];
+	Node0x38f4f8d0 -> Node0x39021d00 [weight=4.75];
+	Node0x39021d00 [shape=record,label="{lcode.c:263:}"];
+	Node0x39021d00 -> Node0x39021cb0 [weight=4.75];
+	Node0x39021d00 -> Node0x39021c10 [weight=4.75];
+	Node0x39021c10 [shape=record,label="{lcode.c:264:}"];
+	Node0x39021c10 -> Node0x39021c60;
+	Node0x39021cb0 [shape=record,label="{lcode.c:268:}"];
+	Node0x39021cb0 -> Node0x39021c60;
+	Node0x39021c60 [shape=record,label="{lcode.c:270:}"];
+	Node0x39021c60 -> Node0x39021a50;
+	Node0x39021a50 [shape=record,label="{lcode.c:271:}"];
+}

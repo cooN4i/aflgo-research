@@ -1,0 +1,23 @@
+digraph "CFG for 'checkoption' function" {
+	label="CFG for 'checkoption' function";
+
+	Node0x12a8d0b0 [shape=record,label="{loslib.c:278:}"];
+	Node0x12a8d0b0 -> Node0x12a92610;
+	Node0x12a8d0b0 -> Node0x12a92360;
+	Node0x12a92610 [shape=record,label="{loslib.c:279:}"];
+	Node0x12a92610 -> Node0x12a930a0 [weight=2.009];
+	Node0x12a92610 -> Node0x12a93140 [weight=2.009];
+	Node0x12a930a0 [shape=record,label="{loslib.c:280:}"];
+	Node0x12a930a0 -> Node0x12a92580;
+	Node0x12a93140 [shape=record,label="{loslib.c:281:}"];
+	Node0x12a93140 -> Node0x12a937a0;
+	Node0x12a93140 -> Node0x12a92580;
+	Node0x12a937a0 [shape=record,label="{loslib.c:282:}"];
+	Node0x12a937a0 -> Node0x12a94b60;
+	Node0x12a92580 [shape=record,label="{loslib.c:278:}"];
+	Node0x12a92580 -> Node0x12a92610;
+	Node0x12a92580 -> Node0x12a92360;
+	Node0x12a92360 [shape=record,label="{loslib.c:288:}"];
+	Node0x12a92360 -> Node0x12a94b60;
+	Node0x12a94b60 [shape=record,label="{loslib.c:290:}"];
+}

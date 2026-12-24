@@ -1,0 +1,12 @@
+digraph "CFG for '_ZN3Gfx10opCurveTo2EP6Objecti' function" {
+	label="CFG for '_ZN3Gfx10opCurveTo2EP6Objecti' function";
+
+	Node0x3f77ab80 [shape=record,label="{Gfx.cc:1666:}"];
+	Node0x3f77ab80 -> Node0x3f782120;
+	Node0x3f77ab80 -> Node0x3f780e50;
+	Node0x3f780e50 [shape=record,label="{Gfx.cc:1667:}"];
+	Node0x3f780e50 -> Node0x3f7828e0;
+	Node0x3f782120 [shape=record,label="{Gfx.cc:1670:}"];
+	Node0x3f782120 -> Node0x3f7828e0;
+	Node0x3f7828e0 [shape=record,label="{Gfx.cc:1677:}"];
+}

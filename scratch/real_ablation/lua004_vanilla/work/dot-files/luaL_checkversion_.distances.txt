@@ -1,0 +1,4 @@
+lauxlib.c:1098:,72.49655172413793
+lauxlib.c:1100:,70
+lauxlib.c:1101:,72
+lauxlib.c:1102:,70

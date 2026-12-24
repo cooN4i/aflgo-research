@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK8TextWord7getBBoxEPdS0_S0_S0_' function" {
+	label="CFG for '_ZNK8TextWord7getBBoxEPdS0_S0_S0_' function";
+
+	Node0x184b5f50 [shape=record,label="{TextOutputDev.h:192:}"];
+}

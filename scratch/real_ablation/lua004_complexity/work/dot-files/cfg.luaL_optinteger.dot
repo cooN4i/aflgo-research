@@ -1,0 +1,10 @@
+digraph "CFG for 'luaL_optinteger' function" {
+	label="CFG for 'luaL_optinteger' function";
+
+	Node0x1015ee20 [shape=record,label="{lauxlib.c:454:}"];
+	Node0x1015ee20 -> Node0x10167e80;
+	Node0x1015ee20 -> Node0x10164e00;
+	Node0x10164e00 [shape=record,label="{lauxlib.c:454:}"];
+	Node0x10164e00 -> Node0x10167e80;
+	Node0x10167e80 [shape=record,label="{lauxlib.c:454:}"];
+}

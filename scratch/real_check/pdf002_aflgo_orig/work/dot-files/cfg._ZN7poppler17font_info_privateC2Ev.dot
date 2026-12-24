@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN7poppler17font_info_privateC2Ev' function" {
+	label="CFG for '_ZN7poppler17font_info_privateC2Ev' function";
+
+	Node0x1d7657e0 [shape=record,label="{poppler-font-private.h:34:}"];
+}

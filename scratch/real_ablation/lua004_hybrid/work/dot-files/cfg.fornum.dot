@@ -1,0 +1,12 @@
+digraph "CFG for 'fornum' function" {
+	label="CFG for 'fornum' function";
+
+	Node0x372c26b0 [shape=record,label="{lparser.c:1570:}"];
+	Node0x372c26b0 -> Node0x372c8b10;
+	Node0x372c26b0 -> Node0x3713af30;
+	Node0x3713af30 [shape=record,label="{lparser.c:1581:}"];
+	Node0x3713af30 -> Node0x372c8690;
+	Node0x372c8b10 [shape=record,label="{lparser.c:1583:}"];
+	Node0x372c8b10 -> Node0x372c8690;
+	Node0x372c8690 [shape=record,label="{lparser.c:1571:}"];
+}

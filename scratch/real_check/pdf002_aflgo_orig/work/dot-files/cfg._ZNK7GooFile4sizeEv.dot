@@ -1,0 +1,5 @@
+digraph "CFG for '_ZNK7GooFile4sizeEv' function" {
+	label="CFG for '_ZNK7GooFile4sizeEv' function";
+
+	Node0x371814d0 [shape=record,label="{gfile.cc:397:}"];
+}

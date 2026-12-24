@@ -1,0 +1,10 @@
+digraph "CFG for 'll_loadlib' function" {
+	label="CFG for 'll_loadlib' function";
+
+	Node0xf098b40 [shape=record,label="{loadlib.c:412:}"];
+	Node0xf098b40 -> Node0xf0d80e0;
+	Node0xf098b40 -> Node0xf0d7ab0;
+	Node0xf0d7ab0 [shape=record,label="{loadlib.c:418:}"];
+	Node0xf0d7ab0 -> Node0xf0d80e0;
+	Node0xf0d80e0 [shape=record,label="{loadlib.c:423:}"];
+}

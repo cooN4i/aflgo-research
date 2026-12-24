@@ -1,0 +1,36 @@
+digraph "CFG for 'luaK_infix' function" {
+	label="CFG for 'luaK_infix' function";
+
+	Node0xdc42950 [shape=record,label="{lcode.c:1593:}"];
+	Node0xdc42950 -> Node0xdc6b700;
+	Node0xdc42950 -> Node0xdc6bbd0;
+	Node0xdc42950 -> Node0xdc6bfc0;
+	Node0xdc42950 -> Node0xdc6c3b0;
+	Node0xdc42950 -> Node0xdc6c7a0;
+	Node0xdc42950 -> Node0xdc6d8f0 [weight=0.2];
+	Node0xdc42950 -> Node0xdc6e1f0;
+	Node0xdc6bbd0 [shape=record,label="{lcode.c:1596:}"];
+	Node0xdc6bbd0 -> Node0xdc6b700;
+	Node0xdc6bfc0 [shape=record,label="{lcode.c:1600:}"];
+	Node0xdc6bfc0 -> Node0xdc6b700;
+	Node0xdc6c3b0 [shape=record,label="{lcode.c:1604:}"];
+	Node0xdc6c3b0 -> Node0xdc6b700;
+	Node0xdc6c7a0 [shape=record,label="{lcode.c:1612:}"];
+	Node0xdc6c7a0 -> Node0xdc6d150;
+	Node0xdc6c7a0 -> Node0xdc6b700;
+	Node0xdc6d150 [shape=record,label="{lcode.c:1613:}"];
+	Node0xdc6d150 -> Node0xdc6b700;
+	Node0xdc6d8f0 [shape=record,label="{lcode.c:1618:}"];
+	Node0xdc6d8f0 -> Node0xdc6da50 [weight=0.2];
+	Node0xdc6d8f0 -> Node0xdc6b700;
+	Node0xdc6da50 [shape=record,label="{lcode.c:1619:}"];
+	Node0xdc6da50 -> Node0xdc6b700;
+	Node0xdc6e1f0 [shape=record,label="{lcode.c:1625:}"];
+	Node0xdc6e1f0 -> Node0xdc6eb80;
+	Node0xdc6e1f0 -> Node0xdc6ebd0;
+	Node0xdc6eb80 [shape=record,label="{lcode.c:1627:}"];
+	Node0xdc6eb80 -> Node0xdc6ebd0;
+	Node0xdc6ebd0 [shape=record,label="{lcode.c:1630:}"];
+	Node0xdc6ebd0 -> Node0xdc6b700;
+	Node0xdc6b700 [shape=record,label="{lcode.c:1633:}"];
+}

@@ -1,0 +1,27 @@
+digraph "CFG for 'lua_getinfo' function" {
+	label="CFG for 'lua_getinfo' function";
+
+	Node0x23801f80 [shape=record,label="{ldebug.c:392:}"];
+	Node0x23801f80 -> Node0x23aa19f0;
+	Node0x23801f80 -> Node0x23aa1a90;
+	Node0x23aa19f0 [shape=record,label="{ldebug.c:394:}"];
+	Node0x23aa19f0 -> Node0x23aa1a40;
+	Node0x23aa1a90 [shape=record,label="{ldebug.c:400:}"];
+	Node0x23aa1a90 -> Node0x23aa1a40;
+	Node0x23aa1a40 [shape=record,label="{ldebug.c:404:}"];
+	Node0x23aa1a40 -> Node0x23ad3ba0;
+	Node0x23aa1a40 -> Node0x23ad3b00;
+	Node0x23ad3b00 [shape=record,label="{ldebug.c:404:}"];
+	Node0x23ad3b00 -> Node0x23ad3ba0;
+	Node0x23ad3ba0 [shape=record,label="{ldebug.c:404:}"];
+	Node0x23ad3ba0 -> Node0x23aa3d30;
+	Node0x23ad3ba0 -> Node0x23acbd80;
+	Node0x23acbd80 [shape=record,label="{ldebug.c:407:}"];
+	Node0x23acbd80 -> Node0x23aa3d30;
+	Node0x23aa3d30 [shape=record,label="{ldebug.c:410:}"];
+	Node0x23aa3d30 -> Node0x23ad7970;
+	Node0x23aa3d30 -> Node0x23ad0860;
+	Node0x23ad0860 [shape=record,label="{ldebug.c:411:}"];
+	Node0x23ad0860 -> Node0x23ad7970;
+	Node0x23ad7970 [shape=record,label="{ldebug.c:413:}"];
+}

@@ -1,0 +1,14 @@
+{
+  "fuzzer": "aflgo_orig",
+  "target": "pdf002",
+  "trial": 1,
+  "status": "SUCCESS",
+  "reached": true,
+  "ttt": 4693.77,
+  "ett": 116500,
+  "triggered": true,
+  "tte": 4693.77,
+  "ete": 116500,
+  "total_execs": 117407,
+  "wall_time": 43200
+}

@@ -1,0 +1,13 @@
+digraph "CFG for 'l_print' function" {
+	label="CFG for 'l_print' function";
+
+	Node0x34875900 [shape=record,label="{lua.c:561:}"];
+	Node0x34875900 -> Node0x34945530;
+	Node0x34875900 -> Node0x34945640;
+	Node0x34945530 [shape=record,label="{lua.c:563:}"];
+	Node0x34945530 -> Node0x34945640;
+	Node0x34945530 -> Node0x34947530;
+	Node0x34947530 [shape=record,label="{lua.c:567:}"];
+	Node0x34947530 -> Node0x34945640;
+	Node0x34945640 [shape=record,label="{lua.c:570:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN3Gfx12popResourcesEv' function" {
+	label="CFG for '_ZN3Gfx12popResourcesEv' function";
+
+	Node0x3c2d8d10 [shape=record,label="{Gfx.cc:5360:}"];
+	Node0x3c2d8d10 -> Node0x3fc3cc00;
+	Node0x3c2d8d10 -> Node0x3f0ba4a0;
+	Node0x3f0ba4a0 [shape=record,label="{Gfx.cc:5361:}"];
+	Node0x3f0ba4a0 -> Node0x3fc3cc00;
+	Node0x3fc3cc00 [shape=record,label="{Gfx.cc:5362:}"];
+}

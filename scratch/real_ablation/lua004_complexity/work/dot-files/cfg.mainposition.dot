@@ -1,0 +1,33 @@
+digraph "CFG for 'mainposition' function" {
+	label="CFG for 'mainposition' function";
+
+	Node0x3ab59c80 [shape=record,label="{ltable.c:154:}"];
+	Node0x3ab59c80 -> Node0x3ab7ed60 [weight=4.231];
+	Node0x3ab59c80 -> Node0x3ab7f110 [weight=4.231];
+	Node0x3ab59c80 -> Node0x3ab7fbf0 [weight=4.231];
+	Node0x3ab59c80 -> Node0x3a9fa1f0 [weight=4.231];
+	Node0x3ab59c80 -> Node0x3ab81fd0 [weight=4.231];
+	Node0x3ab59c80 -> Node0x3ab2d190 [weight=4.231];
+	Node0x3ab59c80 -> Node0x3ab2ddc0 [weight=4.231];
+	Node0x3ab59c80 -> Node0x3ab2e5e0 [weight=4.231];
+	Node0x3ab59c80 -> Node0x3ab2f8a0 [weight=4.231];
+	Node0x3ab7f110 [shape=record,label="{ltable.c:156:}"];
+	Node0x3ab7f110 -> Node0x3ab78070;
+	Node0x3ab7fbf0 [shape=record,label="{ltable.c:160:}"];
+	Node0x3ab7fbf0 -> Node0x3ab78070;
+	Node0x3a9fa1f0 [shape=record,label="{ltable.c:164:}"];
+	Node0x3a9fa1f0 -> Node0x3ab78070;
+	Node0x3ab81fd0 [shape=record,label="{ltable.c:168:}"];
+	Node0x3ab81fd0 -> Node0x3ab78070;
+	Node0x3ab2d190 [shape=record,label="{ltable.c:172:}"];
+	Node0x3ab2d190 -> Node0x3ab78070;
+	Node0x3ab2ddc0 [shape=record,label="{ltable.c:174:}"];
+	Node0x3ab2ddc0 -> Node0x3ab78070;
+	Node0x3ab2e5e0 [shape=record,label="{ltable.c:176:}"];
+	Node0x3ab2e5e0 -> Node0x3ab78070;
+	Node0x3ab2f8a0 [shape=record,label="{ltable.c:180:}"];
+	Node0x3ab2f8a0 -> Node0x3ab78070;
+	Node0x3ab7ed60 [shape=record,label="{ltable.c:184:}"];
+	Node0x3ab7ed60 -> Node0x3ab78070;
+	Node0x3ab78070 [shape=record,label="{ltable.c:188:}"];
+}

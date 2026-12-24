@@ -1,0 +1,10 @@
+digraph "CFG for 'end_capture' function" {
+	label="CFG for 'end_capture' function";
+
+	Node0xb50f8c0 [shape=record,label="{lstrlib.c:550:}"];
+	Node0xb50f8c0 -> Node0xb511ca0;
+	Node0xb50f8c0 -> Node0xb511cf0;
+	Node0xb511ca0 [shape=record,label="{lstrlib.c:554:}"];
+	Node0xb511ca0 -> Node0xb511cf0;
+	Node0xb511cf0 [shape=record,label="{lstrlib.c:555:}"];
+}

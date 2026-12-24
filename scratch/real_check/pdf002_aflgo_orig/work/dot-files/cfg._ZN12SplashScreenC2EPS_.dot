@@ -1,0 +1,10 @@
+digraph "CFG for '_ZN12SplashScreenC2EPS_' function" {
+	label="CFG for '_ZN12SplashScreenC2EPS_' function";
+
+	Node0x330ce5d0 [shape=record,label="{SplashScreen.cc:370:}"];
+	Node0x330ce5d0 -> Node0x330cfea0;
+	Node0x330ce5d0 -> Node0x330cfe50;
+	Node0x330cfe50 [shape=record,label="{SplashScreen.cc:376:}"];
+	Node0x330cfe50 -> Node0x330cfea0;
+	Node0x330cfea0 [shape=record,label="{SplashScreen.cc:378:}"];
+}

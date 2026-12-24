@@ -1,0 +1,13 @@
+digraph "CFG for 'luaM_realloc_' function" {
+	label="CFG for 'luaM_realloc_' function";
+
+	Node0x2d921c60 [shape=record,label="{lmem.c:164:}"];
+	Node0x2d921c60 -> Node0x2d926bc0;
+	Node0x2d921c60 -> Node0x2d926c10;
+	Node0x2d926bc0 [shape=record,label="{lmem.c:168:}"];
+	Node0x2d926bc0 -> Node0x2d913c80;
+	Node0x2d926bc0 -> Node0x2d926c10;
+	Node0x2d926c10 [shape=record,label="{lmem.c:173:}"];
+	Node0x2d926c10 -> Node0x2d913c80;
+	Node0x2d913c80 [shape=record,label="{lmem.c:175:}"];
+}

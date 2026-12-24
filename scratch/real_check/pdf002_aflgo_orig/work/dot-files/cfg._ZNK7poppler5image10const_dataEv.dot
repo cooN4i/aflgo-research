@@ -1,0 +1,10 @@
+digraph "CFG for '_ZNK7poppler5image10const_dataEv' function" {
+	label="CFG for '_ZNK7poppler5image10const_dataEv' function";
+
+	Node0x40efb050 [shape=record,label="{poppler-image.cpp:299:}"];
+	Node0x40efb050 -> Node0x40efa250;
+	Node0x40efb050 -> Node0x40efa0e0;
+	Node0x40efa0e0 [shape=record,label="{poppler-image.cpp:299:}"];
+	Node0x40efa0e0 -> Node0x40efa250;
+	Node0x40efa250 [shape=record,label="{poppler-image.cpp:299:}"];
+}

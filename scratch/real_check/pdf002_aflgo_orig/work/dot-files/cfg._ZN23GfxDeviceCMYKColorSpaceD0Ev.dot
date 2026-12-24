@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN23GfxDeviceCMYKColorSpaceD0Ev' function" {
+	label="CFG for '_ZN23GfxDeviceCMYKColorSpaceD0Ev' function";
+
+	Node0x3a3ff690 [shape=record,label="{GfxState.cc:1245:}"];
+}

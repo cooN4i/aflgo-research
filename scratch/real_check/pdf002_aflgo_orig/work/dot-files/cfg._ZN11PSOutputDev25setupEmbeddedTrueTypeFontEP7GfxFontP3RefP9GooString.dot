@@ -1,0 +1,30 @@
+digraph "CFG for '_ZN11PSOutputDev25setupEmbeddedTrueTypeFontEP7GfxFontP3RefP9GooString' function" {
+	label="CFG for '_ZN11PSOutputDev25setupEmbeddedTrueTypeFontEP7GfxFontP3RefP9GooString' function";
+
+	Node0x2e8aadc0 [shape=record,label="{PSOutputDev.cc:2430:}"];
+	Node0x2e8aadc0 -> Node0x2e8afc40;
+	Node0x2e8aadc0 -> Node0x2e8afbf0;
+	Node0x2e8afbf0 [shape=record,label="{PSOutputDev.cc:2442:}"];
+	Node0x2e8afbf0 -> Node0x2e8b03c0;
+	Node0x2e8afbf0 -> Node0x2e8b0370;
+	Node0x2e8b0370 [shape=record,label="{PSOutputDev.cc:2443:}"];
+	Node0x2e8b0370 -> Node0x2e8b12c0;
+	Node0x2e8b0370 -> Node0x2e8b1860;
+	Node0x2e8b12c0 [shape=record,label="{PSOutputDev.cc:2444:}"];
+	Node0x2e8b12c0 -> Node0x2e8b1860;
+	Node0x2e8b1860 [shape=record,label="{PSOutputDev.cc:2444:}"];
+	Node0x2e8b1860 -> Node0x2e8b2f20;
+	Node0x2e8b1860 -> Node0x2e8b1e20;
+	Node0x2e8b1e20 [shape=record,label="{PSOutputDev.cc:2446:}"];
+	Node0x2e8b1e20 -> Node0x2e8b2430;
+	Node0x2e8b1e20 -> Node0x2e8b23e0;
+	Node0x2e8b23e0 [shape=record,label="{PSOutputDev.cc:2447:}"];
+	Node0x2e8b23e0 -> Node0x2e8b2430;
+	Node0x2e8b2430 [shape=record,label="{PSOutputDev.cc:2450:}"];
+	Node0x2e8b2430 -> Node0x2e8b2f20;
+	Node0x2e8b2f20 [shape=record,label="{PSOutputDev.cc:2454:}"];
+	Node0x2e8b2f20 -> Node0x2e8b03c0;
+	Node0x2e8b03c0 [shape=record,label="{PSOutputDev.cc:2456:}"];
+	Node0x2e8b03c0 -> Node0x2e8afc40;
+	Node0x2e8afc40 [shape=record,label="{PSOutputDev.cc:2460:}"];
+}

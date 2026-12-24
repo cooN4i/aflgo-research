@@ -1,0 +1,12 @@
+digraph "CFG for 'lua_error' function" {
+	label="CFG for 'lua_error' function";
+
+	Node0x22da820 [shape=record,label="{lapi.c:1241:}"];
+	Node0x22da820 -> Node0x22e3190 [weight=2.009];
+	Node0x22da820 -> Node0x22e3140 [weight=2.009];
+	Node0x22e3190 [shape=record,label="{lapi.c:1244:}"];
+	Node0x22e3190 -> Node0x22e30a0;
+	Node0x22e3190 -> Node0x22e3140 [weight=2.25];
+	Node0x22e30a0 [shape=record,label="{lapi.c:1245:}"];
+	Node0x22e3140 [shape=record,label="{lapi.c:1247:}"];
+}

@@ -1,0 +1,10 @@
+digraph "CFG for 'luaF_newLclosure' function" {
+	label="CFG for 'luaF_newLclosure' function";
+
+	Node0x6ddbd00 [shape=record,label="{lfunc.c:36:}"];
+	Node0x6ddbd00 -> Node0x6f8fbe0;
+	Node0x6ddbd00 -> Node0x6fa1ed0;
+	Node0x6fa1ed0 [shape=record,label="{lfunc.c:40:}"];
+	Node0x6fa1ed0 -> Node0x6f8fbe0;
+	Node0x6f8fbe0 [shape=record,label="{lfunc.c:41:}"];
+}

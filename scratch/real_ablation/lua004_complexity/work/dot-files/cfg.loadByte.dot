@@ -1,0 +1,14 @@
+digraph "CFG for 'loadByte' function" {
+	label="CFG for 'loadByte' function";
+
+	Node0x272c1cb0 [shape=record,label="{lundump.c:62:}"];
+	Node0x272c1cb0 -> Node0x272dc2a0;
+	Node0x272c1cb0 -> Node0x272eeba0;
+	Node0x272eeba0 [shape=record,label="{lundump.c:62:}"];
+	Node0x272eeba0 -> Node0x272dfa40;
+	Node0x272dc2a0 [shape=record,label="{lundump.c:62:}"];
+	Node0x272dc2a0 -> Node0x272df9f0;
+	Node0x272dc2a0 -> Node0x272dfa40;
+	Node0x272df9f0 [shape=record,label="{lundump.c:64:}"];
+	Node0x272dfa40 [shape=record,label="{lundump.c:65:}"];
+}

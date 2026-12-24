@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN9GooString6formatEPKcz' function" {
+	label="CFG for '_ZN9GooString6formatEPKcz' function";
+
+	Node0x402c3060 [shape=record,label="{GooString.cc:126:}"];
+}

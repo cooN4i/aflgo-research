@@ -1,0 +1,37 @@
+digraph "CFG for '_ZN8TextWord14visitSelectionEP20TextSelectionVisitorPK12PDFRectangle14SelectionStyle' function" {
+	label="CFG for '_ZN8TextWord14visitSelectionEP20TextSelectionVisitorPK12PDFRectangle14SelectionStyle' function";
+
+	Node0x11f3c280 [shape=record,label="{TextOutputDev.cc:4762:}"];
+	Node0x11f3c280 -> Node0x121ad6a0;
+	Node0x11f3c280 -> Node0x126bd6b0;
+	Node0x121ad6a0 [shape=record,label="{TextOutputDev.cc:4764:}"];
+	Node0x121ad6a0 -> Node0x126bda80;
+	Node0x126bda80 [shape=record,label="{TextOutputDev.cc:4765:}"];
+	Node0x126bda80 -> Node0x126be970;
+	Node0x126bda80 -> Node0x126bea10;
+	Node0x126bea10 [shape=record,label="{TextOutputDev.cc:4766:}"];
+	Node0x126bea10 -> Node0x126bf350;
+	Node0x126bea10 -> Node0x126be9c0;
+	Node0x126be970 [shape=record,label="{TextOutputDev.cc:4767:}"];
+	Node0x126be970 -> Node0x126bf350;
+	Node0x126be970 -> Node0x126be9c0;
+	Node0x126bf350 [shape=record,label="{TextOutputDev.cc:4768:}"];
+	Node0x126bf350 -> Node0x126be9c0;
+	Node0x126be9c0 [shape=record,label="{TextOutputDev.cc:4769:}"];
+	Node0x126be9c0 -> Node0x126bfa10;
+	Node0x126be9c0 -> Node0x126bfab0;
+	Node0x126bfab0 [shape=record,label="{TextOutputDev.cc:4769:}"];
+	Node0x126bfab0 -> Node0x126bfa10;
+	Node0x126bfab0 -> Node0x126bd9f0;
+	Node0x126bfa10 [shape=record,label="{TextOutputDev.cc:4770:}"];
+	Node0x126bfa10 -> Node0x126bd9f0;
+	Node0x126bd9f0 [shape=record,label="{TextOutputDev.cc:4764:}"];
+	Node0x126bd9f0 -> Node0x126bd6b0;
+	Node0x126bd9f0 -> Node0x126bda80;
+	Node0x126bd6b0 [shape=record,label="{TextOutputDev.cc:4774:}"];
+	Node0x126bd6b0 -> Node0x126c0c00;
+	Node0x126bd6b0 -> Node0x126c1030;
+	Node0x126c0c00 [shape=record,label="{TextOutputDev.cc:4777:}"];
+	Node0x126c0c00 -> Node0x126c1030;
+	Node0x126c1030 [shape=record,label="{TextOutputDev.cc:4778:}"];
+}

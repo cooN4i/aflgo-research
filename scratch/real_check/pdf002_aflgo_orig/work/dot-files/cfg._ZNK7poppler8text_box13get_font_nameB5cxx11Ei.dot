@@ -1,0 +1,17 @@
+digraph "CFG for '_ZNK7poppler8text_box13get_font_nameB5cxx11Ei' function" {
+	label="CFG for '_ZNK7poppler8text_box13get_font_nameB5cxx11Ei' function";
+
+	Node0x1808a720 [shape=record,label="{poppler-page.cpp:368:}"];
+	Node0x1808a720 -> Node0x1808b460;
+	Node0x1808a720 -> Node0x1808a640;
+	Node0x1808a640 [shape=record,label="{poppler-page.cpp:369:}"];
+	Node0x1808a640 -> Node0x18089b80;
+	Node0x1808b460 [shape=record,label="{poppler-page.cpp:371:}"];
+	Node0x1808b460 -> Node0x1808aa70;
+	Node0x1808b460 -> Node0x181c19a0;
+	Node0x1808aa70 [shape=record,label="{poppler-page.cpp:373:}"];
+	Node0x1808aa70 -> Node0x18089b80;
+	Node0x181c19a0 [shape=record,label="{poppler-page.cpp:375:}"];
+	Node0x181c19a0 -> Node0x18089b80;
+	Node0x18089b80 [shape=record,label="{poppler-page.cpp:376:}"];
+}

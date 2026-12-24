@@ -1,0 +1,5 @@
+digraph "CFG for '_ZN6Splash7getClipEv' function" {
+	label="CFG for '_ZN6Splash7getClipEv' function";
+
+	Node0xbc96220 [shape=record,label="{Splash.cc:1565:}"];
+}

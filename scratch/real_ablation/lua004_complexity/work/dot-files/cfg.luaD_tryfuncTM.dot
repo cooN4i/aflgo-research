@@ -1,0 +1,17 @@
+digraph "CFG for 'luaD_tryfuncTM' function" {
+	label="CFG for 'luaD_tryfuncTM' function";
+
+	Node0x1d222db0 [shape=record,label="{ldo.c:400:}"];
+	Node0x1d222db0 -> Node0x1d22a360;
+	Node0x1d222db0 -> Node0x1d22a3b0;
+	Node0x1d22a360 [shape=record,label="{ldo.c:403:}"];
+	Node0x1d22a3b0 [shape=record,label="{ldo.c:404:}"];
+	Node0x1d22a3b0 -> Node0x1d22b710;
+	Node0x1d22a3b0 -> Node0x1d22b2a0;
+	Node0x1d22b710 [shape=record,label="{ldo.c:405:}"];
+	Node0x1d22b710 -> Node0x1d22b710;
+	Node0x1d22b710 -> Node0x1d25cd20;
+	Node0x1d25cd20 [shape=record,label="{ldo.c:406:}"];
+	Node0x1d25cd20 -> Node0x1d22b2a0;
+	Node0x1d22b2a0 [shape=record,label="{ldo.c:406:}"];
+}
