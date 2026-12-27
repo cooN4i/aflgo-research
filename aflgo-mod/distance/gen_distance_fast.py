@@ -54,6 +54,9 @@ MOD_MODE = os.environ.get("AFLGO_MOD_MODE", "hybrid").strip().lower()
 COMPLEXITY_ALPHA = float(os.environ.get("AFLGO_COMPLEXITY_ALPHA", "1.25"))
 COMPLEXITY_CAP = float(os.environ.get("AFLGO_COMPLEXITY_CAP", "8.0"))
 COMPLEXITY_FREE_BITS = float(os.environ.get("AFLGO_COMPLEXITY_FREE_BITS", "4.0"))
+USE_CG_WEIGHT = os.environ.get("AFLGO_CG_WEIGHT", "1").strip() != "0"
+CG_WEIGHT_ALPHA = float(os.environ.get("AFLGO_CG_ALPHA", "0.25"))
+CG_WEIGHT_CAP = float(os.environ.get("AFLGO_CG_CAP", "2.0"))
 STRICT_COMPLEXITY = os.environ.get("AFLGO_STRICT_COMPLEXITY", "1").strip() != "0"
 DOM_DISCOUNT_ENV = os.environ.get("AFLGO_DOM_DISCOUNT", "").strip()
 USE_DOM_DISCOUNT = (
@@ -587,13 +590,85 @@ def calculating_distances(args):
     if STEP == 1:
         print(f"({STEP}) Computing distance for callgraph")
         log_p = args.temporary_directory / f"step{STEP}.log"
+        cg_to_use = callgraph
+        cg_py = args.python_only
+        if MOD_MODE == "hybrid" and USE_CG_WEIGHT and (exact_map or base_map):
+            cg_dom_early = load_cg_dominators(callgraph, ftargets)
+            target_funcs = set()
+            if ftargets.exists():
+                target_funcs = {
+                    line.strip()
+                    for line in ftargets.read_text(encoding="utf-8", errors="ignore").splitlines()
+                    if line.strip()
+                }
+            func_comp = {}
+            for cfg_dot in dot_files.glob("cfg.*.dot"):
+                fname = cfg_dot.name[4:-4]
+                n2b = parse_node_mapping(cfg_dot.read_text(encoding="utf-8", errors="ignore"))
+                total_excess = 0.0
+                for bb in n2b.values():
+                    c = exact_map.get(bb, base_map.get(bb.split("#")[0], 0.0))
+                    if c > COMPLEXITY_FREE_BITS:
+                        total_excess += (c - COMPLEXITY_FREE_BITS)
+                if total_excess > 0.0:
+                    func_comp[fname] = total_excess
+
+            cg_text = callgraph.read_text(encoding="utf-8", errors="ignore")
+            cg_n2f = {}
+            for line in cg_text.splitlines():
+                m = re.match(r'^\s*"?(Node[0-9a-fxA-F]+)"?\s*\[.*?label="\{([^}]+)\}"', line)
+                if m:
+                    cg_n2f[m.group(1)] = m.group(2).strip()
+
+            w_edges, p_dom = 0, 0
+            out_lines = []
+            edge_re = re.compile(
+                r'^(\s*"?(Node[0-9a-fxA-F]+)"?\s*->\s*"?(Node[0-9a-fxA-F]+)"?)\s*(?:\[(.*)\])?\s*;?\s*$'
+            )
+            for line in cg_text.splitlines():
+                m = edge_re.match(line)
+                if not m:
+                    out_lines.append(line)
+                    continue
+                prefix, _src_id, dst_id, attrs = (
+                    m.group(1),
+                    m.group(2),
+                    m.group(3),
+                    (m.group(4) or "").strip(),
+                )
+                dst_fn = cg_n2f.get(dst_id, "")
+                if dst_fn in cg_dom_early or dst_fn in target_funcs:
+                    w = 1.0
+                    p_dom += 1
+                else:
+                    ex = func_comp.get(dst_fn, 0.0)
+                    w = round(min(1.0 + CG_WEIGHT_ALPHA * math.log2(ex), CG_WEIGHT_CAP), 3) if ex > 1.0 else 1.0
+                if w > 1.0:
+                    w_edges += 1
+                    if "weight=" in attrs:
+                        attrs = re.sub(r'weight=\d+(\.\d+)?', f'weight={w}', attrs)
+                    else:
+                        attrs = f"{attrs}, weight={w}" if attrs else f"weight={w}"
+                    out_lines.append(f"{prefix} [{attrs}];")
+                else:
+                    out_lines.append(line)
+
+            cg_weighted = dot_files / "callgraph.weighted.dot"
+            cg_weighted.write_text("\n".join(out_lines), encoding="utf-8")
+            cg_to_use = cg_weighted
+            cg_py = True
+            print(
+                f"({STEP}) CG complexity weighting: funcs_complex={len(func_comp)}, "
+                f"dom_protected={len(cg_dom_early)}, cg_edges_penalized={w_edges}, "
+                f"cg_edges_dom_protected={p_dom}, cg_alpha={CG_WEIGHT_ALPHA}, cg_cap={CG_WEIGHT_CAP}"
+            )
         try:
             r = exec_distance_prog(
-                callgraph,
+                cg_to_use,
                 ftargets,
                 callgraph_distance,
                 fnames,
-                py_version=args.python_only,
+                py_version=cg_py,
             )
         except subprocess.CalledProcessError as err:
             with log_p.open("w") as f:
