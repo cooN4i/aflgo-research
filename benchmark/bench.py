@@ -373,6 +373,9 @@ def build_target_binary(target: Dict[str, Any], fuzzer: Dict[str, Any], config: 
         cd /src/{target_id}
         find . -type f \\( -name "configure*" -o -name "*.sh" -o -name "*.ac" -o -name "*.in" -o -name "config.*" -o -name "mkinstalldirs" -o -name "install-sh" -o -name "depcomp" -o -name "compile" -o -name "move-if-change" -o -name "*.sed" \\) | xargs sed -i 's/\\r$//' 2>/dev/null || true
         ASAN_OPTIONS="abort_on_error=1:detect_leaks=0:use_sigaltstack=0" SRC_DIR="/src/{target_id}" WORK_DIR="/work" OUT_DIR="/out" /tmp/recipe/build.sh all
+        for artifact in distance.cfg.txt callgraph.distance.txt BBcomplexities.txt; do
+            if [ -f "/work/$artifact" ]; then cp "/work/$artifact" "/out/$artifact"; fi
+        done
         """
     ]
 
